@@ -432,425 +432,533 @@ window.MI_DATA = {
 },
 
   hazanas: [
-  {
-    "id": "trofeo-100",
-    "trophyNro": 100,
-    "badge": "TROFEO #100 · CENTENARIO",
-    "torneo": "OLYMPUS CUP",
-    "instancia": "FINAL",
-    "federacion": "Torneo Oficial eFootball",
-    "fecha": "13/12/2023",
-    "rival": "RAGNAROK",
-    "rivalLogo": "assets/rival-ragnarok.jpg",
-    "marcadorMI": 6,
-    "marcadorRival": 4,
-    "notaMarcador": null,
-    "desempate": null,
-    "camino": null,
-    "banner": "assets/banner-100.jpg",
-    "captura": "assets/captura-100.jpg",
-    "protagonista": {
-      "nombre": "FelipeMj",
-      "rol": "Presidente & DT · Autor de un punto clave (2-1 vs Sánchez)",
-      "foto": "assets/players/felipemj.jpg",
-      "fotoFull": "assets/players/felipemj-full.jpg"
-    },
-    "resumen": "El título que coronó el año de reconstrucción y metió a Master Invictus en el club de los tres dígitos. En una serie durísima a 11 tableros frente al clásico rival Ragnarok, el equipo sacó la jerarquía en el cierre ganando los últimos tres duelos consecutivos (FelipeMj, Karlos S y Alan A) para sellar el 6-4 definitivo y levantar la copa #100.",
-    "datoCurioso": "Joyita histórica del vestuario: aquella noche Luccas y Diego K defendían a Ragnarok; tiempo después ficharían por Master Invictus para convertirse en referentes, Junta Directiva y protagonistas de la era dorada.",
-    "duelos": [
-      {
-        "nro": 1,
-        "mi": "Victor Allan",
-        "gMI": 5,
-        "gRival": 3,
-        "rival": "Caliel",
-        "res": "W"
+    {
+      "id": "trofeo-100",
+      "trophyNro": 100,
+      "badge": "TROFEO #100 · CENTENARIO",
+      "torneo": "OLYMPUS CUP",
+      "instancia": "FINAL",
+      "federacion": "Torneo Oficial eFootball",
+      "fecha": "13/12/2023",
+      "rival": "RAGNAROK",
+      "rivalLogo": "assets/rival-ragnarok.jpg",
+      "marcadorMI": 6,
+      "marcadorRival": 4,
+      "notaMarcador": null,
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-100.jpg",
+      "captura": "assets/captura-100.jpg",
+      "protagonista": {
+        "nombre": "FelipeMj",
+        "rol": "Presidente & DT · Autor de un punto clave (2-1 vs Sánchez)",
+        "foto": "assets/players/felipemj.jpg",
+        "fotoFull": "assets/players/felipemj-full.jpg"
       },
-      {
-        "nro": 2,
-        "mi": "Gabriel",
-        "gMI": 0,
-        "gRival": 2,
-        "rival": "Juninho",
-        "res": "L"
-      },
-      {
-        "nro": 3,
-        "mi": "Eraldinho",
-        "gMI": 5,
-        "gRival": 2,
-        "rival": "Poncinho",
-        "res": "W"
-      },
-      {
-        "nro": 4,
-        "mi": "LV7",
-        "gMI": 2,
-        "gRival": 2,
-        "rival": "Cariel",
-        "res": "D"
-      },
-      {
-        "nro": 5,
-        "mi": "Josue V",
-        "gMI": 2,
-        "gRival": 0,
-        "rival": "Medrado",
-        "res": "W"
-      },
-      {
-        "nro": 6,
-        "mi": "Diego F",
-        "gMI": 3,
-        "gRival": 5,
-        "rival": "Luccas",
-        "res": "L"
-      },
-      {
-        "nro": 7,
-        "mi": "Bruninho",
-        "gMI": 0,
-        "gRival": 1,
-        "rival": "Alexandre",
-        "res": "L"
-      },
-      {
-        "nro": 8,
-        "mi": "Sebas N",
-        "gMI": 0,
-        "gRival": 1,
-        "rival": "Pedro",
-        "res": "L"
-      },
-      {
-        "nro": 9,
-        "mi": "FelipeMj",
-        "gMI": 2,
-        "gRival": 1,
-        "rival": "Sánchez",
-        "res": "W"
-      },
-      {
-        "nro": 10,
-        "mi": "Karlos S",
-        "gMI": 3,
-        "gRival": 1,
-        "rival": "Diego K",
-        "res": "W"
-      },
-      {
-        "nro": 11,
-        "mi": "Alan A",
-        "gMI": 2,
-        "gRival": 1,
-        "rival": "Nicolás",
-        "res": "W"
-      }
-    ]
-  },
-  {
-    "id": "trofeo-150",
-    "trophyNro": 150,
-    "badge": "TROFEO #150 · HISTÓRICO",
-    "torneo": "COPA DA LIGA",
-    "instancia": "GRAN FINAL",
-    "federacion": "MERCOSUL",
-    "fecha": "16/11/2024",
-    "rival": "ORION E-SPORTS",
-    "rivalLogo": "assets/rival-orion.jpg",
-    "marcadorMI": 6,
-    "marcadorRival": 1,
-    "notaMarcador": "SERIE DEFINIDA EN 7 TABLEROS · CAMPEÓN",
-    "desempate": null,
-    "camino": null,
-    "banner": "assets/banner-150.jpg",
-    "captura": "assets/captura-150.jpg",
-    "protagonista": {
-      "nombre": "Karlos S",
-      "rol": "Tiki-Taka Chileno · Victoria clave (2-1 vs Daniel) en la goleada global",
-      "foto": "assets/players/karlos-s.jpg",
-      "fotoFull": "assets/players/karlos-s-full.jpg"
-    },
-    "resumen": "El símbolo del gran resurgir de 2024 (56 títulos en el año). En la Gran Final de la Copa da Liga de Mercosul frente a Orion E-Sports, Master Invictus impuso una superioridad aplastante desde el arranque: victorias contundentes de FelipeMj, Dhiego N, Luis David, GB7, Karlos S y Fernando sellaron el 6-1 inapelable cuando aún quedaban cuatro tableros sin necesidad de disputarse.",
-    "datoCurioso": "Fue una de las finales más dominantes de un hito redondo del club: 6 victorias en los primeros 7 tableros resueltos, con goleadas 3-0 de Dhiego N y Luis David y cierre categórico sin darle respiro a Orion.",
-    "duelos": [
-      {
-        "nro": 1,
-        "mi": "Pedrinho",
-        "gMI": null,
-        "gRival": null,
-        "rival": "Murcia",
-        "res": "NJ"
-      },
-      {
-        "nro": 2,
-        "mi": "FelipeMj",
-        "gMI": 1,
-        "gRival": 0,
-        "rival": "Shaggy",
-        "res": "W"
-      },
-      {
-        "nro": 3,
-        "mi": "Rique",
-        "gMI": 1,
-        "gRival": 3,
-        "rival": "Nicolás",
-        "res": "L"
-      },
-      {
-        "nro": 4,
-        "mi": "Dhiego N",
-        "gMI": 3,
-        "gRival": 0,
-        "rival": "Diego A",
-        "res": "W"
-      },
-      {
-        "nro": 5,
-        "mi": "Luis David",
-        "gMI": 3,
-        "gRival": 0,
-        "rival": "Dudu",
-        "res": "W"
-      },
-      {
-        "nro": 6,
-        "mi": "Jairo C",
-        "gMI": null,
-        "gRival": null,
-        "rival": "Titinho",
-        "res": "NJ"
-      },
-      {
-        "nro": 7,
-        "mi": "GB7",
-        "gMI": 1,
-        "gRival": 0,
-        "rival": "Yonatan",
-        "res": "W"
-      },
-      {
-        "nro": 8,
-        "mi": "Karlos S",
-        "gMI": 2,
-        "gRival": 1,
-        "rival": "Daniel",
-        "res": "W"
-      },
-      {
-        "nro": 9,
-        "mi": "Blackwhite",
-        "gMI": null,
-        "gRival": null,
-        "rival": "Liu",
-        "res": "NJ"
-      },
-      {
-        "nro": 10,
-        "mi": "Fernando",
-        "gMI": 2,
-        "gRival": 1,
-        "rival": "Emmanuel",
-        "res": "W"
-      },
-      {
-        "nro": 11,
-        "mi": "Paltozo",
-        "gMI": null,
-        "gRival": null,
-        "rival": "Diego F",
-        "res": "NJ"
-      }
-    ]
-  },
-  {
-    "id": "trofeo-200",
-    "trophyNro": 200,
-    "badge": "TROFEO #200 · BICENTENARIO",
-    "torneo": "XTETRME SOCCER",
-    "instancia": "GRAN FINAL",
-    "federacion": "FED BEST EFOOTBALL",
-    "fecha": "05/07/2025",
-    "rival": "DEATH ATTACK",
-    "rivalLogo": "assets/rival-death-attack.jpg",
-    "marcadorMI": 3,
-    "marcadorRival": 3,
-    "notaMarcador": null,
-    "desempate": {
-      "mi": "Luccas",
-      "gMI": 1,
-      "gRival": 0,
-      "rival": "Sotto"
-    },
-    "camino": {
-      "mi": [
+      "resumen": "El título que coronó el año de reconstrucción y metió a Master Invictus en el club de los tres dígitos. En una serie durísima a 11 tableros frente al clásico rival Ragnarok, el equipo sacó la jerarquía en el cierre ganando los últimos tres duelos consecutivos (FelipeMj, Karlos S y Alan A) para sellar el 6-4 definitivo y levantar la copa #100.",
+      "datoCurioso": "Joyita histórica del vestuario: aquella noche Luccas y Diego K defendían a Ragnarok; tiempo después ficharían por Master Invictus para convertirse en referentes, Junta Directiva y protagonistas de la era dorada.",
+      "duelos": [
         {
-          "fase": "Cuartos de Final",
-          "rival": "COBE"
+          "nro": 1,
+          "mi": "Victor Allan",
+          "gMI": 5,
+          "gRival": 3,
+          "rival": "Caliel",
+          "res": "W"
         },
         {
-          "fase": "Semifinal",
-          "rival": "Tutty FC"
-        }
-      ],
-      "rival": [
-        {
-          "fase": "Cuartos de Final",
-          "rival": "Ragnarok"
+          "nro": 2,
+          "mi": "Gabriel",
+          "gMI": 0,
+          "gRival": 2,
+          "rival": "Juninho",
+          "res": "L"
         },
         {
-          "fase": "Semifinal",
-          "rival": "Annihilators"
+          "nro": 3,
+          "mi": "Eraldinho",
+          "gMI": 5,
+          "gRival": 2,
+          "rival": "Poncinho",
+          "res": "W"
+        },
+        {
+          "nro": 4,
+          "mi": "LV7",
+          "gMI": 2,
+          "gRival": 2,
+          "rival": "Cariel",
+          "res": "D"
+        },
+        {
+          "nro": 5,
+          "mi": "Josue V",
+          "gMI": 2,
+          "gRival": 0,
+          "rival": "Medrado",
+          "res": "W"
+        },
+        {
+          "nro": 6,
+          "mi": "Diego F",
+          "gMI": 3,
+          "gRival": 5,
+          "rival": "Luccas",
+          "res": "L"
+        },
+        {
+          "nro": 7,
+          "mi": "Bruninho",
+          "gMI": 0,
+          "gRival": 1,
+          "rival": "Alexandre",
+          "res": "L"
+        },
+        {
+          "nro": 8,
+          "mi": "Sebas N",
+          "gMI": 0,
+          "gRival": 1,
+          "rival": "Pedro",
+          "res": "L"
+        },
+        {
+          "nro": 9,
+          "mi": "FelipeMj",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Sánchez",
+          "res": "W"
+        },
+        {
+          "nro": 10,
+          "mi": "Karlos S",
+          "gMI": 3,
+          "gRival": 1,
+          "rival": "Diego K",
+          "res": "W"
+        },
+        {
+          "nro": 11,
+          "mi": "Alan A",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Nicolás",
+          "res": "W"
         }
       ]
     },
-    "banner": "assets/banner-200.jpg",
-    "captura": "assets/captura-200.jpg",
-    "protagonista": {
-      "nombre": "Luccas",
-      "rol": "Héroe Bicentenario · Derrotó a Kaio (2-0) y ganó el desempate decisivo (1-0 vs Sotto)",
-      "foto": "assets/players/luccas.jpg",
-      "fotoFull": "assets/players/luccas-full.jpg"
+    {
+      "id": "trofeo-150",
+      "trophyNro": 150,
+      "badge": "TROFEO #150 · HISTÓRICO",
+      "torneo": "COPA DA LIGA",
+      "instancia": "GRAN FINAL",
+      "federacion": "MERCOSUL",
+      "fecha": "16/11/2024",
+      "rival": "ORION E-SPORTS",
+      "rivalLogo": "assets/rival-orion.jpg",
+      "marcadorMI": 6,
+      "marcadorRival": 1,
+      "notaMarcador": "SERIE DEFINIDA EN 7 TABLEROS · CAMPEÓN",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-150.jpg",
+      "captura": "assets/captura-150.jpg",
+      "protagonista": {
+        "nombre": "Karlos S",
+        "rol": "Tiki-Taka Chileno · Victoria clave (2-1 vs Daniel) en la goleada global",
+        "foto": "assets/players/karlos-s.jpg",
+        "fotoFull": "assets/players/karlos-s-full.jpg"
+      },
+      "resumen": "El símbolo del gran resurgir de 2024 (56 títulos en el año). En la Gran Final de la Copa da Liga de Mercosul frente a Orion E-Sports, Master Invictus impuso una superioridad aplastante desde el arranque: victorias contundentes de FelipeMj, Dhiego N, Luis David, GB7, Karlos S y Fernando sellaron el 6-1 inapelable cuando aún quedaban cuatro tableros sin necesidad de disputarse.",
+      "datoCurioso": "Fue una de las finales más dominantes de un hito redondo del club: 6 victorias en los primeros 7 tableros resueltos, con goleadas 3-0 de Dhiego N y Luis David y cierre categórico sin darle respiro a Orion.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Pedrinho",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Murcia",
+          "res": "NJ"
+        },
+        {
+          "nro": 2,
+          "mi": "FelipeMj",
+          "gMI": 1,
+          "gRival": 0,
+          "rival": "Shaggy",
+          "res": "W"
+        },
+        {
+          "nro": 3,
+          "mi": "Rique",
+          "gMI": 1,
+          "gRival": 3,
+          "rival": "Nicolás",
+          "res": "L"
+        },
+        {
+          "nro": 4,
+          "mi": "Dhiego N",
+          "gMI": 3,
+          "gRival": 0,
+          "rival": "Diego A",
+          "res": "W"
+        },
+        {
+          "nro": 5,
+          "mi": "Luis David",
+          "gMI": 3,
+          "gRival": 0,
+          "rival": "Dudu",
+          "res": "W"
+        },
+        {
+          "nro": 6,
+          "mi": "Jairo C",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Titinho",
+          "res": "NJ"
+        },
+        {
+          "nro": 7,
+          "mi": "GB7",
+          "gMI": 1,
+          "gRival": 0,
+          "rival": "Yonatan",
+          "res": "W"
+        },
+        {
+          "nro": 8,
+          "mi": "Karlos S",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Daniel",
+          "res": "W"
+        },
+        {
+          "nro": 9,
+          "mi": "Blackwhite",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Liu",
+          "res": "NJ"
+        },
+        {
+          "nro": 10,
+          "mi": "Fernando",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Emmanuel",
+          "res": "W"
+        },
+        {
+          "nro": 11,
+          "mi": "Paltozo",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Diego F",
+          "res": "NJ"
+        }
+      ]
     },
-    "resumen": "En pleno 2025 récord (101 títulos en un año), Master Invictus superó a COBE en cuartos y a Tutty FC en semifinales para llegar a una Gran Final de infarto ante un Death Attack que venía de eliminar a Ragnarok y Annihilators. Luccas dio el golpe inicial venciendo 2-0 a Kaio —la máxima figura rival—, Joel Ac y VP sumaron puntos clave para igualar 3-3 el global, y en el desempate a partido único Luccas venció 1-0 a Sotto para sellar la copa #200.",
-    "datoCurioso": "El destino cerró el círculo perfecto: Luccas, quien había estado en la vereda rival en la final del Trofeo #100, venció al mejor jugador de Death Attack (Kaio) y luego definió el desempate con la franja roja para darle a Master Invictus su histórico Trofeo #200.",
-    "duelos": [
-      {
-        "nro": 1,
+    {
+      "id": "trofeo-200",
+      "trophyNro": 200,
+      "badge": "TROFEO #200 · BICENTENARIO",
+      "torneo": "XTETRME SOCCER",
+      "instancia": "GRAN FINAL",
+      "federacion": "FED BEST EFOOTBALL",
+      "fecha": "05/07/2025",
+      "rival": "DEATH ATTACK",
+      "rivalLogo": "assets/rival-death-attack.jpg",
+      "marcadorMI": 3,
+      "marcadorRival": 3,
+      "notaMarcador": null,
+      "desempate": {
         "mi": "Luccas",
-        "gMI": 2,
-        "gRival": 0,
-        "rival": "Kaio",
-        "res": "W"
-      },
-      {
-        "nro": 2,
-        "mi": "Joel Ac",
-        "gMI": 2,
-        "gRival": 1,
-        "rival": "Patukzn",
-        "res": "W"
-      },
-      {
-        "nro": 3,
-        "mi": "Exe",
-        "gMI": 0,
-        "gRival": 5,
-        "rival": "Mendonca",
-        "res": "L"
-      },
-      {
-        "nro": 4,
-        "mi": "Abdiel",
-        "gMI": 1,
-        "gRival": 2,
-        "rival": "Sotto",
-        "res": "L"
-      },
-      {
-        "nro": 5,
-        "mi": "Luiz Nub",
-        "gMI": 1,
-        "gRival": 1,
-        "rival": "Stiven Restrepo",
-        "res": "D"
-      },
-      {
-        "nro": 6,
-        "mi": "Cardona",
-        "gMI": 1,
-        "gRival": 3,
-        "rival": "Titinho",
-        "res": "L"
-      },
-      {
-        "nro": 7,
-        "mi": "VP",
         "gMI": 1,
         "gRival": 0,
-        "rival": "Boyka",
-        "res": "W"
-      }
-    ]
-  },
-  {
-    "id": "trofeo-250",
-    "trophyNro": 250,
-    "badge": "TROFEO #250 · LEYENDA",
-    "torneo": "PRIMERA DIVISIÓN",
-    "instancia": "GRAN FINAL",
-    "federacion": "FIEM",
-    "fecha": "18/11/2025",
-    "rival": "PURESKILL",
-    "rivalLogo": "assets/rival-pureskill.jpg",
-    "marcadorMI": 2,
-    "marcadorRival": 1,
-    "notaMarcador": "3 EMPATES · CAMPEÓN · 18/11/2025",
-    "desempate": null,
-    "camino": null,
-    "banner": "assets/banner-250.jpg",
-    "captura": "assets/captura-250.jpg",
-    "protagonista": {
-      "nombre": "Nik",
-      "rol": "Exjugador Histórico · Triunfo decisivo 3-2 ante Matías J. en la final #250",
-      "foto": "assets/players/nik.jpg",
-      "fotoFull": "assets/players/nik-full.jpg"
+        "rival": "Sotto"
+      },
+      "camino": {
+        "mi": [
+          {
+            "fase": "Cuartos de Final",
+            "rival": "COBE"
+          },
+          {
+            "fase": "Semifinal",
+            "rival": "Tutty FC"
+          }
+        ],
+        "rival": [
+          {
+            "fase": "Cuartos de Final",
+            "rival": "Ragnarok"
+          },
+          {
+            "fase": "Semifinal",
+            "rival": "Annihilators"
+          }
+        ]
+      },
+      "banner": "assets/banner-200.jpg",
+      "captura": "assets/captura-200.jpg",
+      "protagonista": {
+        "nombre": "Luccas",
+        "rol": "Héroe Bicentenario · Derrotó a Kaio (2-0) y ganó el desempate decisivo (1-0 vs Sotto)",
+        "foto": "assets/players/luccas.jpg",
+        "fotoFull": "assets/players/luccas-full.jpg"
+      },
+      "resumen": "En pleno 2025 récord (101 títulos en un año), Master Invictus superó a COBE en cuartos y a Tutty FC en semifinales para llegar a una Gran Final de infarto ante un Death Attack que venía de eliminar a Ragnarok y Annihilators. Luccas dio el golpe inicial venciendo 2-0 a Kaio —la máxima figura rival—, Joel Ac y VP sumaron puntos clave para igualar 3-3 el global, y en el desempate a partido único Luccas venció 1-0 a Sotto para sellar la copa #200.",
+      "datoCurioso": "El destino cerró el círculo perfecto: Luccas, quien había estado en la vereda rival en la final del Trofeo #100, venció al mejor jugador de Death Attack (Kaio) y luego definió el desempate con la franja roja para darle a Master Invictus su histórico Trofeo #200.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Luccas",
+          "gMI": 2,
+          "gRival": 0,
+          "rival": "Kaio",
+          "res": "W"
+        },
+        {
+          "nro": 2,
+          "mi": "Joel Ac",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Patukzn",
+          "res": "W"
+        },
+        {
+          "nro": 3,
+          "mi": "Exe",
+          "gMI": 0,
+          "gRival": 5,
+          "rival": "Mendonca",
+          "res": "L"
+        },
+        {
+          "nro": 4,
+          "mi": "Abdiel",
+          "gMI": 1,
+          "gRival": 2,
+          "rival": "Sotto",
+          "res": "L"
+        },
+        {
+          "nro": 5,
+          "mi": "Luiz Nub",
+          "gMI": 1,
+          "gRival": 1,
+          "rival": "Stiven Restrepo",
+          "res": "D"
+        },
+        {
+          "nro": 6,
+          "mi": "Cardona",
+          "gMI": 1,
+          "gRival": 3,
+          "rival": "Titinho",
+          "res": "L"
+        },
+        {
+          "nro": 7,
+          "mi": "VP",
+          "gMI": 1,
+          "gRival": 0,
+          "rival": "Boyka",
+          "res": "W"
+        }
+      ]
     },
-    "resumen": "A dos meses de cerrar el año más bestial de nuestra historia, Master Invictus alcanzó la barrera legendaria de los 250 títulos levantando la Primera División de FIEM frente a PureSkill. En una serie cerradísima a 6 partidos con tres empates (Cardona, Diego K y Jean Franco), las victorias de Nico (2-1) y de un imparable Nik (3-2 ante Matías J.) inclinaron la balanza 2-1 para desatar otra vuelta olímpica.",
-    "datoCurioso": "Aunque hoy ya no integra la plantilla activa, Nik dejó su nombre grabado para siempre en el museo de Master Invictus con aquella victoria 3-2 que aseguró la histórica corona #250.",
-    "duelos": [
-      {
-        "nro": 1,
-        "mi": "Nico",
-        "gMI": 2,
-        "gRival": 1,
-        "rival": "Gabi",
-        "res": "W"
+    {
+      "id": "trofeo-231",
+      "trophyNro": 231,
+      "badge": "TROFEO #231 · HISTÓRICO",
+      "torneo": "THE MESSI EXPERIENCE",
+      "instancia": "GRAN FINAL",
+      "federacion": "FEDELATAM",
+      "fecha": "26/08/2025",
+      "rival": "TM FORZE",
+      "rivalLogo": "assets/rival-forze.jpg",
+      "marcadorMI": 5,
+      "marcadorRival": 4,
+      "notaMarcador": "1 EMPATE · CAMPEÓN · 26/08/2025",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-231.jpg",
+      "captura": "assets/captura-231.jpg",
+      "protagonista": {
+        "nombre": "Exe",
+        "rol": "Figura Decisiva · Venció 1-0 a Kayyoum en el último VS para sellar el título #231",
+        "foto": "assets/players/exe.jpg",
+        "fotoFull": "assets/players/exe-full.jpg"
       },
-      {
-        "nro": 2,
-        "mi": "Cardona",
-        "gMI": 2,
-        "gRival": 2,
-        "rival": "JV",
-        "res": "D"
+      "resumen": "TM Forze era el clan del momento: un proyecto armado a base de fuerte inversión económica y reforzado con nombres de peso como Coringa, Eugenio (nuestro querido Velhinho, quien había vestido la franja antes de partir por una mejora económica) y cracks profesionales del otro lado del mundo como Kayyoum y Tubako. Enfrente, Master Invictus salió con equipo de casa, solidez y camiseta. Pese a sufrir las duras derrotas de sus dos estrellas del momento —César (2-3) y Nik (1-3)—, el resto del plantel sacó la serie adelante a pura garra: Pastrana rescató un empate clave, Cardona, Nico y Luccas golpearon con autoridad, un FelipeMj ya en el tramo final de su carrera dio una lección de oficio goleando 3-0 a Tubako, y en el último duelo en disputarse Exe se vistió de figura venciendo 1-0 a Kayyoum para firmar el 5-4 definitivo. Aquella noche, la historia venció a la chequera.",
+      "datoCurioso": "Dos de los golpes más recordados de la final llegaron justamente frente a los fichajes internacionales del otro lado del mundo: el 3-0 a puro oficio de FelipeMj sobre Tubako y el 1-0 decisivo de Exe ante Kayyoum en el último encuentro de la serie. En la vereda rival también estuvo Eugenio (Velhinho), recordado exjugador de Master Invictus.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Joel Ac",
+          "gMI": 1,
+          "gRival": 2,
+          "rival": "Calcina",
+          "res": "L"
+        },
+        {
+          "nro": 2,
+          "mi": "Cesar",
+          "gMI": 2,
+          "gRival": 3,
+          "rival": "Coringa",
+          "res": "L"
+        },
+        {
+          "nro": 3,
+          "mi": "Nik",
+          "gMI": 1,
+          "gRival": 3,
+          "rival": "Eugenio",
+          "res": "L"
+        },
+        {
+          "nro": 4,
+          "mi": "Pastrana",
+          "gMI": 2,
+          "gRival": 2,
+          "rival": "Gabriel",
+          "res": "D"
+        },
+        {
+          "nro": 5,
+          "mi": "Cardona",
+          "gMI": 1,
+          "gRival": 0,
+          "rival": "Merynho",
+          "res": "W"
+        },
+        {
+          "nro": 6,
+          "mi": "Rique",
+          "gMI": 1,
+          "gRival": 2,
+          "rival": "Israel",
+          "res": "L"
+        },
+        {
+          "nro": 7,
+          "mi": "Exe",
+          "gMI": 1,
+          "gRival": 0,
+          "rival": "Kayyoum",
+          "res": "W"
+        },
+        {
+          "nro": 8,
+          "mi": "FelipeMj",
+          "gMI": 3,
+          "gRival": 0,
+          "rival": "Tubako",
+          "res": "W"
+        },
+        {
+          "nro": 9,
+          "mi": "Nico",
+          "gMI": 2,
+          "gRival": 0,
+          "rival": "Javier Fierro",
+          "res": "W"
+        },
+        {
+          "nro": 10,
+          "mi": "Luccas",
+          "gMI": 3,
+          "gRival": 0,
+          "rival": "Andy",
+          "res": "W"
+        }
+      ]
+    },
+    {
+      "id": "trofeo-250",
+      "trophyNro": 250,
+      "badge": "TROFEO #250 · LEYENDA",
+      "torneo": "PRIMERA DIVISIÓN",
+      "instancia": "GRAN FINAL",
+      "federacion": "FIEM",
+      "fecha": "18/11/2025",
+      "rival": "PURESKILL",
+      "rivalLogo": "assets/rival-pureskill.jpg",
+      "marcadorMI": 2,
+      "marcadorRival": 1,
+      "notaMarcador": "3 EMPATES · CAMPEÓN · 18/11/2025",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-250.jpg",
+      "captura": "assets/captura-250.jpg",
+      "protagonista": {
+        "nombre": "Nik",
+        "rol": "Exjugador Histórico · Triunfo decisivo 3-2 ante Matías J. en la final #250",
+        "foto": "assets/players/nik.jpg",
+        "fotoFull": "assets/players/nik-full.jpg"
       },
-      {
-        "nro": 3,
-        "mi": "Nik",
-        "gMI": 3,
-        "gRival": 2,
-        "rival": "Matías J.",
-        "res": "W"
-      },
-      {
-        "nro": 4,
-        "mi": "Exe",
-        "gMI": 0,
-        "gRival": 4,
-        "rival": "Twelve",
-        "res": "L"
-      },
-      {
-        "nro": 5,
-        "mi": "Diego K",
-        "gMI": 1,
-        "gRival": 1,
-        "rival": "Pepe",
-        "res": "D"
-      },
-      {
-        "nro": 6,
-        "mi": "Jean Franco",
-        "gMI": 2,
-        "gRival": 2,
-        "rival": "Gustavo",
-        "res": "D"
-      }
-    ]
-  }
-],
+      "resumen": "A dos meses de cerrar el año más bestial de nuestra historia, Master Invictus alcanzó la barrera legendaria de los 250 títulos levantando la Primera División de FIEM frente a PureSkill. En una serie cerradísima a 6 partidos con tres empates (Cardona, Diego K y Jean Franco), las victorias de Nico (2-1) y de un imparable Nik (3-2 ante Matías J.) inclinaron la balanza 2-1 para desatar otra vuelta olímpica.",
+      "datoCurioso": "Aunque hoy ya no integra la plantilla activa, Nik dejó su nombre grabado para siempre en el museo de Master Invictus con aquella victoria 3-2 que aseguró la histórica corona #250.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Nico",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Gabi",
+          "res": "W"
+        },
+        {
+          "nro": 2,
+          "mi": "Cardona",
+          "gMI": 2,
+          "gRival": 2,
+          "rival": "JV",
+          "res": "D"
+        },
+        {
+          "nro": 3,
+          "mi": "Nik",
+          "gMI": 3,
+          "gRival": 2,
+          "rival": "Matías J.",
+          "res": "W"
+        },
+        {
+          "nro": 4,
+          "mi": "Exe",
+          "gMI": 0,
+          "gRival": 4,
+          "rival": "Twelve",
+          "res": "L"
+        },
+        {
+          "nro": 5,
+          "mi": "Diego K",
+          "gMI": 1,
+          "gRival": 1,
+          "rival": "Pepe",
+          "res": "D"
+        },
+        {
+          "nro": 6,
+          "mi": "Jean Franco",
+          "gMI": 2,
+          "gRival": 2,
+          "rival": "Gustavo",
+          "res": "D"
+        }
+      ]
+    }
+  ],
 
   plantilla: [
   {
