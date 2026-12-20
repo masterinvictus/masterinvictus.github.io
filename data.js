@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v11 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v12 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -976,6 +976,45 @@ window.MI_DATA = {
   // Historial VS y Clásicos — para cargar un historial oficial, reemplaza null por los números reales en g, e, p
   rivalidades: [
     {
+      "id": "black-leyends",
+      "nombre": "BLACK LEYENDS",
+      "sigla": "BKL",
+      "logo": "assets/rival-black-leyends.jpg",
+      "categoria": "Clásico Histórico",
+      "etiquetaEspecial": "#1 · LA MÁXIMA RIVALIDAD",
+      "era": "PES & eFootball",
+      "g": 71,
+      "e": 15,
+      "p": 62,
+      "finales": {
+        "mi": 21,
+        "rival": 14
+      },
+      "resumen": "La máxima rivalidad en la historia de PES y eFootball. 148 enfrentamientos oficiales y 35 finales disputadas frente a frente entre los dos grandes colosos del circuito, con historial favorable para Master Invictus tanto en el balance general (71G · 15E · 62P) como en finales directas por el título (21–14).",
+      "duelosClave": [],
+      "figurasMI": [
+        "Osorio",
+        "Quintero",
+        "Sebas N",
+        "FelipeMj",
+        "Joel Ac",
+        "Ayman",
+        "ReadyForIt",
+        "Josué"
+      ],
+      "figurasRival": [
+        "Arellano",
+        "Paltozo",
+        "Samuel",
+        "Dary Werner",
+        "Brian A",
+        "Juan Jimenez",
+        "Kelly",
+        "Guiguiba"
+      ],
+      "dobleCamiseta": []
+    },
+    {
       "id": "ragnarok",
       "nombre": "RAGNAROK",
       "sigla": "RGK",
@@ -1148,26 +1187,6 @@ window.MI_DATA = {
         "JV"
       ],
       "dobleCamiseta": []
-    },
-    {
-      "id": "black-leyends",
-      "nombre": "BLACK LEYENDS",
-      "sigla": "BL",
-      "logo": null,
-      "categoria": "Clásico Histórico",
-      "era": "Era PES Clásico",
-      "g": null,
-      "e": null,
-      "p": null,
-      "resumen": "Gran clásico de la época dorada del PES Mobile (2020–2022), en torneos largos de más de 100 clanes donde Master Invictus forjó su hegemonía continental.",
-      "duelosClave": [],
-      "figurasMI": [
-        "Josué",
-        "Osorio",
-        "FelipeMj"
-      ],
-      "figurasRival": [],
-      "dobleCamiseta": []
     }
   ],
 
@@ -1301,7 +1320,8 @@ window.MI_DATA = {
     "roles": [
       "Junta Directiva",
       "Ayudante Técnico"
-    ]
+    ],
+    "foto": "assets/players/sayan.jpg"
   },
   {
     "num": 11,
@@ -1370,7 +1390,9 @@ window.MI_DATA = {
     "code": "BR",
     "pais": "Brasil",
     "flag": "🇧🇷",
-    "roles": [],
+    "roles": [
+      "★ Histórico"
+    ],
     "foto": "assets/players/edson.jpg",
     "fotoFull": "assets/players/edson-full.jpg"
   },
@@ -1534,7 +1556,9 @@ window.MI_DATA = {
     "code": "BO",
     "pais": "Bolivia",
     "flag": "🇧🇴",
-    "roles": []
+    "roles": [
+      "★ Histórico"
+    ]
   },
   {
     "num": 33,

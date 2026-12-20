@@ -1368,6 +1368,66 @@
     .riv-seg-g { background: var(--red); }
     .riv-seg-e { background: #7A7A8C; }
     .riv-seg-p { background: #1E1E2C; }
+    .rivalry-card.top-rivalry {
+      border: 2px solid var(--gold);
+      box-shadow: 0 14px 38px rgba(198, 151, 44, 0.16);
+    }
+    .riv-rank-pill {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--gold) 0%, #E7BD4E 100%);
+      color: #0D0D12;
+      margin-bottom: 6px;
+    }
+    .riv-finals-bar {
+      margin-top: 12px;
+      background: linear-gradient(95deg, #0D0D12 0%, #241319 55%, #4A0B18 100%);
+      color: var(--white);
+      border: 1px solid rgba(245, 206, 98, 0.4);
+      border-radius: 11px;
+      padding: 11px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .riv-finals-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+    .riv-finals-score {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--white);
+    }
+    .riv-finals-score span { color: var(--gold-bright); }
+    .riv-finals-diff {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #15803D;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .riv-finals-diff.draw { background: #525260; }
+    .riv-finals-diff.loss { background: #991B1B; }
+
     .riv-pending-note {
       display: flex;
       flex-wrap: wrap;
@@ -1481,6 +1541,7 @@
       height: 22px;
       border-radius: 50%;
       object-fit: cover;
+      object-position: top center;
       background: #000;
       border: 1px solid var(--red);
     }
@@ -1820,6 +1881,7 @@
       height: 24px;
       border-radius: 50%;
       object-fit: cover;
+      object-position: top center;
       background: #000;
       border: 1px solid var(--red);
     }
@@ -1843,6 +1905,7 @@
       height: 30px;
       border-radius: 8px;
       object-fit: cover;
+      object-position: top center;
       background: #000;
       border: 1.5px solid var(--red);
       cursor: zoom-in;
@@ -2953,6 +3016,7 @@
                 <span class="idol-chip">Kevin Fuentes</span>
                 <span class="idol-chip">Armando</span>
                 <span class="idol-chip">Aldair</span>
+                <span class="idol-chip">Edson</span>
               </div>
             </div>
 
@@ -2960,7 +3024,8 @@
               <div class="idol-group-title">🌎 TALENTO &amp; ENTREGA</div>
               <div class="idol-chips">
                 <span class="idol-chip">Eraldinho</span>
-                <span class="idol-chip">Carlinhos</span>
+                <span class="idol-chip">Carlinhos (BR)</span>
+                <span class="idol-chip">Carlinhos (BO)</span>
                 <span class="idol-chip">Diego F</span>
                 <span class="idol-chip">Fernandito</span>
                 <span class="idol-chip">Jairo C</span>
@@ -3307,7 +3372,7 @@
   </footer>
 
   <!-- Base de datos externa -->
-  <script src="data.js?v=11"></script>
+  <script src="data.js?v=12"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4183,6 +4248,8 @@
         const totE = withStats.reduce((s, r) => s + r.e, 0);
         const totP = withStats.reduce((s, r) => s + r.p, 0);
         const favorCnt = withStats.filter(r => r.g > r.p).length;
+        const totFinalsMI = RIVALIDADES.reduce((s, r) => s + (r.finales ? r.finales.mi : 0), 0);
+        const totFinalsRiv = RIVALIDADES.reduce((s, r) => s + (r.finales ? r.finales.rival : 0), 0);
         const totDuels = RIVALIDADES.reduce((s, r) => s + (r.duelosClave ? r.duelosClave.length : 0), 0);
 
         const balanceStr = withStats.length ? `${totG}G · ${totE}E · ${totP}P` : 'En carga';
@@ -4206,9 +4273,9 @@
             <div class="riv-kpi-sub">Ventaja directa frente a rivales</div>
           </div>
           <div class="riv-kpi-card">
-            <div class="riv-kpi-val">${totDuels}</div>
-            <div class="riv-kpi-lbl">Duelos Destacados</div>
-            <div class="riv-kpi-sub">Finales y cruces documentados</div>
+            <div class="riv-kpi-val">${(totFinalsMI + totFinalsRiv) > 0 ? `${totFinalsMI} - ${totFinalsRiv}` : totDuels}</div>
+            <div class="riv-kpi-lbl">${(totFinalsMI + totFinalsRiv) > 0 ? 'Finales Directas' : 'Duelos Destacados'}</div>
+            <div class="riv-kpi-sub">${(totFinalsMI + totFinalsRiv) > 0 ? `${totFinalsMI + totFinalsRiv} finales registradas · ${totDuels} actas` : 'Finales y cruces documentados'}</div>
           </div>
         `;
       }
@@ -4279,6 +4346,18 @@
                   <div class="riv-seg-e" style="width:${ePct}%"></div>
                   <div class="riv-seg-p" style="width:${pPct}%"></div>
                 </div>
+                ${r.finales ? (() => {
+                  const fDiff = r.finales.mi - r.finales.rival;
+                  const fTot = r.finales.mi + r.finales.rival;
+                  const fCls = fDiff > 0 ? '' : (fDiff < 0 ? 'loss' : 'draw');
+                  const fTxt = fDiff > 0 ? `+${fDiff} EN FINALES (${fTot} jugadas)` : (fDiff < 0 ? `${fDiff} EN FINALES (${fTot} jugadas)` : `EMPATE (${fTot} jugadas)`);
+                  return `
+                    <div class="riv-finals-bar">
+                      <div class="riv-finals-left">🏆 FINALES DISPUTADAS</div>
+                      <div class="riv-finals-score">MASTER INVICTUS <span>${r.finales.mi} - ${r.finales.rival}</span> ${r.nombre}</div>
+                      <span class="riv-finals-diff ${fCls}">${fTxt}</span>
+                    </div>`;
+                })() : ''}
               </div>`;
           } else {
             h2hStripHtml = `
@@ -4307,7 +4386,19 @@
                     </div>`;
                 }).join('')}
                </div>`
-            : `<p class="riv-empty-mini">Sin duelos individuales cargados todavía para este clásico.</p>`;
+            : (r.finales
+                ? `<div class="riv-duel-list">
+                     <div class="riv-duel-item">
+                       <div>
+                         <div class="riv-duel-title">🏆 Balance Histórico en Finales</div>
+                         <div class="riv-duel-date">${r.finales.mi + r.finales.rival} finales directas entre ambos clanes</div>
+                       </div>
+                       <div class="riv-duel-right">
+                         <span class="riv-duel-score ${r.finales.mi >= r.finales.rival ? 'W' : 'L'}">${r.finales.mi} - ${r.finales.rival}</span>
+                       </div>
+                     </div>
+                   </div>`
+                : `<p class="riv-empty-mini">Sin duelos individuales cargados todavía para este clásico.</p>`);
 
           const figMIHtml = (r.figurasMI && r.figurasMI.length)
             ? r.figurasMI.map(name => {
@@ -4329,7 +4420,10 @@
             : '';
 
           const card = document.createElement('article');
-          card.className = 'rivalry-card';
+          card.className = 'rivalry-card' + (r.etiquetaEspecial ? ' top-rivalry' : '');
+          const topBadgeHtml = r.etiquetaEspecial
+            ? `<div class="riv-rank-pill">★ ${r.etiquetaEspecial}</div>`
+            : `<div class="riv-cat-pill">${r.categoria}</div>`;
           card.innerHTML = `
             <div class="riv-head">
               <div class="riv-team left">
@@ -4340,7 +4434,7 @@
                 </div>
               </div>
               <div class="riv-center">
-                <div class="riv-cat-pill">${r.categoria}</div>
+                ${topBadgeHtml}
                 <div class="riv-vs-big">${vsCenterTxt}</div>
                 <div class="riv-balance-pill ${balCls}">${balTxt}</div>
               </div>
