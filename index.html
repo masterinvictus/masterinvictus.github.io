@@ -180,11 +180,12 @@
       gap: 2px;
       flex-shrink: 1;
     }
+    .navbar .container { max-width: 1280px; }
     .nav-tab {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--ink-soft);
-      padding: 7px 10px;
+      padding: 7px 8px;
       border-radius: 999px;
       transition: all 0.18s;
       white-space: nowrap;
@@ -1170,6 +1171,350 @@
     .tl-title { font-size: 0.9rem; font-weight: 800; color: var(--ink); margin-top: 3px; line-height: 1.25; }
     .tl-meta { font-size: 0.76rem; color: var(--ink-muted); margin-top: 4px; }
 
+    /* ================= RIVALIDADES & HISTORIAL VS ================= */
+    .riv-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .riv-kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--red);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .riv-kpi-card.dark {
+      background: #0D0D12;
+      color: var(--white);
+      border-color: #242432;
+    }
+    .riv-kpi-val {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--red);
+    }
+    .riv-kpi-card.dark .riv-kpi-val { color: var(--gold-bright); }
+    .riv-kpi-lbl {
+      margin-top: 5px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .riv-kpi-card.dark .riv-kpi-lbl { color: #DFDFE8; }
+    .riv-kpi-sub { font-size: 0.74rem; color: var(--ink-muted); margin-top: 2px; }
+    .riv-kpi-card.dark .riv-kpi-sub { color: #9A9AA8; }
+
+    .riv-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .riv-filter-pills { display: flex; flex-wrap: wrap; gap: 7px; }
+
+    .riv-list { display: flex; flex-direction: column; gap: 22px; }
+    .rivalry-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .rivalry-card:hover { border-color: rgba(200, 16, 46, 0.45); }
+
+    .riv-head {
+      background: linear-gradient(125deg, #0D0D12 0%, #171722 52%, #3B0913 100%);
+      color: var(--white);
+      padding: 20px 26px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 3px solid var(--red);
+    }
+    .riv-team { display: flex; align-items: center; gap: 14px; }
+    .riv-team.right { justify-content: flex-end; text-align: right; }
+    .riv-crest {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.28);
+      background: #000;
+      flex-shrink: 0;
+    }
+    .riv-team.left .riv-crest { border-color: var(--gold-bright); }
+    .riv-crest-fallback {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #242434 0%, #111118 100%);
+      border: 2px solid rgba(255, 255, 255, 0.26);
+      color: var(--gold-bright);
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .riv-team-name {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+    .riv-team-meta {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #C2C2D2;
+      margin-top: 4px;
+    }
+    .riv-team.left .riv-team-meta { color: var(--gold-bright); }
+
+    .riv-center { text-align: center; }
+    .riv-cat-pill {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--gold-bright);
+      margin-bottom: 6px;
+    }
+    .riv-vs-big {
+      font-family: var(--font-display);
+      font-size: 2.15rem;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: 0.06em;
+      color: var(--white);
+    }
+    .riv-balance-pill {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 3px 11px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .riv-balance-pill.win { background: #15803D; color: var(--white); }
+    .riv-balance-pill.draw { background: #525260; color: var(--white); }
+    .riv-balance-pill.loss { background: #991B1B; color: var(--white); }
+    .riv-balance-pill.pending { background: rgba(245, 206, 98, 0.16); color: var(--gold-bright); border: 1px solid rgba(245, 206, 98, 0.35); }
+
+    .riv-h2h-strip {
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 26px;
+    }
+    .riv-gep-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .riv-stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+    .riv-stat-box strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--ink);
+    }
+    .riv-stat-box.g strong { color: var(--green); }
+    .riv-stat-box.p strong { color: var(--red); }
+    .riv-stat-box span {
+      font-size: 0.69rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+    .riv-dom-bar {
+      height: 12px;
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+      background: var(--bg-muted);
+    }
+    .riv-seg-g { background: var(--red); }
+    .riv-seg-e { background: #7A7A8C; }
+    .riv-seg-p { background: #1E1E2C; }
+    .riv-pending-note {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+    .riv-pending-note strong { color: var(--ink); }
+
+    .riv-body {
+      padding: 22px 26px 26px;
+    }
+    .riv-summary {
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      margin-bottom: 18px;
+      border-left: 3px solid var(--red);
+      padding-left: 14px;
+    }
+    .riv-cols {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .riv-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 16px;
+    }
+    .riv-box-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      margin-bottom: 11px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .riv-duel-list { display: flex; flex-direction: column; gap: 8px; }
+    .riv-duel-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .riv-duel-item.clickable { cursor: pointer; transition: border-color 0.16s, transform 0.16s; }
+    .riv-duel-item.clickable:hover { border-color: var(--red); transform: translateY(-1px); }
+    .riv-duel-title { font-size: 0.85rem; font-weight: 800; color: var(--ink); line-height: 1.2; }
+    .riv-duel-date { font-size: 0.74rem; color: var(--ink-muted); margin-top: 2px; }
+    .riv-duel-right { display: flex; align-items: center; gap: 8px; }
+    .riv-duel-score {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 7px;
+      background: var(--bg-muted);
+      color: var(--ink);
+    }
+    .riv-duel-score.W { background: var(--green-soft); color: var(--green); border: 1px solid rgba(21,128,61,0.25); }
+    .riv-duel-score.L { background: var(--red-soft); color: var(--red); }
+    .riv-acta-btn {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--white);
+      background: var(--red);
+      padding: 4px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .riv-sublabel {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 7px;
+    }
+    .riv-sublabel.rival { color: var(--ink-muted); margin-top: 12px; }
+    .riv-sublabel.both { color: var(--gold-text); margin-top: 12px; }
+    .riv-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .riv-player-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .riv-player-chip.with-pic { padding-left: 4px; cursor: zoom-in; }
+    .riv-player-chip.with-pic:hover { border-color: var(--red); }
+    .riv-player-chip img {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #000;
+      border: 1px solid var(--red);
+    }
+    .riv-player-chip.gold {
+      background: var(--gold-soft);
+      border-color: rgba(198, 151, 44, 0.4);
+      color: var(--gold-text);
+    }
+    .riv-empty-mini { font-size: 0.8rem; color: var(--ink-muted); font-style: italic; }
+
+    .hub-riv-banner {
+      margin-top: 14px;
+      width: 100%;
+      background: linear-gradient(125deg, #0D0D12 0%, #1B1218 58%, #470A16 100%);
+      color: var(--white);
+      border: 1px solid rgba(200, 16, 46, 0.35);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      text-align: left;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .hub-riv-banner:hover { transform: translateY(-3px); border-color: var(--red); box-shadow: var(--shadow-md); }
+    .hub-riv-left { display: flex; align-items: center; gap: 14px; }
+    .hub-riv-left .hub-icon { margin-bottom: 0; background: rgba(200, 16, 46, 0.24); color: var(--gold-bright); }
+    .hub-riv-left h3 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: var(--white); }
+    .hub-riv-left p { font-size: 0.83rem; color: #C6C6D6; margin-top: 2px; }
+    .hub-riv-pill { background: var(--red); color: var(--white); padding: 8px 16px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; white-space: nowrap; }
+
     /* ================= ESTADÍSTICAS & MULTICAMPEONATOS ================= */
     .era-compare-card {
       background: var(--surface);
@@ -1447,7 +1792,10 @@
       flex-shrink: 0;
       cursor: zoom-in;
     }
+    .pres-badges-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
     .pres-badge { display: inline-block; background: var(--red); color: var(--white); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
+    .pres-badge.hist { background: rgba(245, 206, 98, 0.16); color: var(--gold-bright); border: 1px solid rgba(245, 206, 98, 0.45); cursor: pointer; }
+    .pres-badge.hist:hover { background: var(--gold); color: #0D0D12; }
     .pres-name { font-family: var(--font-display); font-size: 2.3rem; font-weight: 800; line-height: 1; margin-top: 6px; }
     .pres-sub { font-size: 0.86rem; color: #C7C7D4; margin-top: 5px; }
     .junta-box { padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.12); }
@@ -1595,7 +1943,7 @@
       background: var(--red-soft);
       color: var(--red);
     }
-    .role-badge.hist { background: var(--gold-soft); color: var(--gold-text); }
+    .role-badge.hist { background: var(--gold-soft); color: var(--gold-text); border: 1px solid rgba(198, 151, 44, 0.35); }
 
     /* ================= PRUEBAS OFICIALES ================= */
     .pruebas-hero {
@@ -2073,14 +2421,14 @@
     .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 18px; font-size: 0.78rem; color: #9393A2; }
 
     /* ================= RESPONSIVE ================= */
-    @media (max-width: 1180px) {
+    @media (max-width: 1240px) {
       .nav-tabs { display: none; }
       .mobile-tabbar { display: flex; }
-      .hero-grid, .stats-grid, .board-grid, .kit-grid, .hazana-content, .pruebas-hero, .chapters-grid, .idols-grid { grid-template-columns: 1fr; }
+      .hero-grid, .stats-grid, .board-grid, .kit-grid, .hazana-content, .pruebas-hero, .chapters-grid, .idols-grid, .riv-cols { grid-template-columns: 1fr; }
       .hero-wrap::before { display: none; }
       .hero-visual { order: -1; }
       .crest-showcase { max-width: 280px; }
-      .kpi-grid, .milestones-grid, .req-grid { grid-template-columns: repeat(2, 1fr); }
+      .kpi-grid, .milestones-grid, .req-grid, .riv-kpi-grid { grid-template-columns: repeat(2, 1fr); }
       .multi-grid { grid-template-columns: repeat(2, 1fr); }
       .roster-grid { grid-template-columns: repeat(2, 1fr); }
       .hub-grid, .crest-evo-grid { grid-template-columns: repeat(2, 1fr); }
@@ -2091,7 +2439,9 @@
       .hero-wrap, .pruebas-hero { padding: 24px 20px; }
       .featured-hazanas-grid, .trophy-grid, .staff-grid, .palette-list, .hub-grid, .crest-evo-grid, .road-strip { grid-template-columns: 1fr; }
       .filter-row-top { grid-template-columns: 1fr; }
-      .scoreboard-bar { grid-template-columns: 1fr; text-align: center; gap: 14px; padding: 18px 16px; }
+      .scoreboard-bar, .riv-head { grid-template-columns: 1fr; text-align: center; gap: 14px; padding: 18px 16px; }
+      .riv-team, .riv-team.right { justify-content: center; text-align: left; }
+      .riv-body, .riv-h2h-strip { padding: 16px; }
       .sb-team, .sb-team.right { justify-content: center; text-align: left; }
       .hazana-content { padding: 18px; }
       .road-strip { padding: 14px 18px; }
@@ -2103,7 +2453,8 @@
       .latest-title { font-size: 1.5rem; }
     }
     @media (max-width: 520px) {
-      .kpi-grid, .milestones-grid, .roster-grid, .multi-grid, .req-grid { grid-template-columns: 1fr; }
+      .kpi-grid, .milestones-grid, .roster-grid, .multi-grid, .req-grid, .riv-kpi-grid { grid-template-columns: 1fr; }
+      .riv-gep-grid { grid-template-columns: repeat(2, 1fr); }
       .hero-ctas, .pruebas-ctas { flex-direction: column; }
       .btn-primary, .btn-secondary, .btn-wa-big, .btn-ig-ghost { justify-content: center; width: 100%; }
       .pres-top { flex-direction: column; align-items: flex-start; }
@@ -2129,6 +2480,7 @@
         <button class="nav-tab active" data-tab="inicio">Inicio</button>
         <button class="nav-tab" data-tab="palmares">Palmarés <span class="tab-badge js-total-count">290</span></button>
         <button class="nav-tab" data-tab="hazanas">★ Hazañas</button>
+        <button class="nav-tab" data-tab="rivalidades">Rivalidades</button>
         <button class="nav-tab" data-tab="estadisticas">Estadísticas</button>
         <button class="nav-tab" data-tab="historia">Historia</button>
         <button class="nav-tab" data-tab="plantilla">Plantilla</button>
@@ -2160,6 +2512,7 @@
       <button class="nav-tab active" data-tab="inicio">🏠 Inicio</button>
       <button class="nav-tab" data-tab="palmares">🏆 Palmarés (<span class="js-total-count">290</span>)</button>
       <button class="nav-tab" data-tab="hazanas">★ Hazañas</button>
+      <button class="nav-tab" data-tab="rivalidades">⚔️ Rivalidades</button>
       <button class="nav-tab" data-tab="estadisticas">📊 Estadísticas</button>
       <button class="nav-tab" data-tab="historia">📜 Historia</button>
       <button class="nav-tab" data-tab="plantilla">👥 Plantilla</button>
@@ -2229,8 +2582,8 @@
             <div class="kpi-note">Ininterrumpidos desde 2018 →</div>
           </div>
           <div class="kpi-card" data-go-tab="plantilla">
-            <div class="kpi-value" id="kpiSquadVal">58</div>
-            <div class="kpi-label" id="kpiCountriesLbl">Jugadores · 13 Países</div>
+            <div class="kpi-value" id="kpiSquadVal">53</div>
+            <div class="kpi-label" id="kpiCountriesLbl">Jugadores · 12 Países</div>
             <div class="kpi-note">Plantilla internacional →</div>
           </div>
         </div>
@@ -2268,7 +2621,7 @@
           <button class="hub-card" data-go-tab="plantilla">
             <div class="hub-icon">👥</div>
             <h3>Directiva y Plantilla</h3>
-            <p>Retratos oficiales estilo Transfermarkt, Junta Directiva, Cuerpo Técnico y los 58 guerreros del club.</p>
+            <p>Retratos oficiales estilo Transfermarkt, Junta Directiva, Cuerpo Técnico y los <span class="js-squad-count">53</span> guerreros del club.</p>
           </button>
           <button class="hub-card" data-go-tab="pruebas">
             <div class="hub-icon">🎯</div>
@@ -2281,6 +2634,16 @@
             <p>Camiseta oficial, paleta Blanco-Rojo-Negro y evolución de nuestros tres escudos históricos (2018–2026).</p>
           </button>
         </div>
+        <button class="hub-riv-banner" data-go-tab="rivalidades">
+          <div class="hub-riv-left">
+            <div class="hub-icon">🔥</div>
+            <div>
+              <h3>⚔️ Rivalidades &amp; Historial VS</h3>
+              <p>Frente a frente ante los grandes clanes: historial (G/E/P), duelos definitorios y figuras clave de cada clásico.</p>
+            </div>
+          </div>
+          <span class="hub-riv-pill">Explorar Clásicos →</span>
+        </button>
       </div>
     </section>
 
@@ -2362,6 +2725,41 @@
           <h2>Línea de Tiempo de Hitos del Club</h2>
         </div>
         <div class="timeline-grid" id="hazanasTimeline"></div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECCIÓN 3B: RIVALIDADES & HISTORIAL VS                    -->
+    <!-- ========================================================= -->
+    <section id="view-rivalidades" class="view-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Clásicos &amp; Frente a Frente</div>
+            <h2 class="section-title">Rivalidades e Historial VS</h2>
+            <p class="section-desc">
+              El registro cara a cara de Master Invictus frente a los clanes más fuertes de PES y eFootball: historial oficial (G / E / P), finales definitorias y figuras clave de cada clásico.
+            </p>
+          </div>
+        </div>
+
+        <div class="riv-kpi-grid" id="rivKpiGrid"></div>
+
+        <div class="riv-controls">
+          <div class="riv-filter-pills" id="rivFilterPills">
+            <button class="pill-btn active" data-riv-filter="ALL">Todos los Rivales</button>
+            <button class="pill-btn" data-riv-filter="Clásico Histórico">🔥 Clásicos Históricos</button>
+            <button class="pill-btn" data-riv-filter="Choque de Titanes">⚡ Choques de Titanes</button>
+            <button class="pill-btn" data-riv-filter="Rival de Élite">⚔️ Rivales de Élite</button>
+            <button class="pill-btn" data-riv-filter="FAVOR">✅ Historial a Favor</button>
+          </div>
+          <div class="search-wrap" style="min-width: 230px; flex: 0 1 290px;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="rivSearch" class="input-field" placeholder="Buscar clan rival o jugador..." />
+          </div>
+        </div>
+
+        <div class="riv-list" id="rivList"></div>
       </div>
     </section>
 
@@ -2637,7 +3035,7 @@
             <div class="pres-top">
               <img src="assets/players/felipemj.jpg" alt="FelipeMj — Presidente y Director Técnico" class="pres-avatar js-zoom" data-src="assets/players/felipemj-full.jpg" data-caption="FelipeMj — Presidente y Director Técnico de Master Invictus" />
               <div>
-                <span class="pres-badge">Presidente &amp; Director Técnico</span>
+                <div class="pres-badges-row"><span class="pres-badge">Presidente &amp; Director Técnico</span><span class="pres-badge hist" data-go-tab="historia" title="Miembro del ★ Salón de la Fama">★ Histórico</span></div>
                 <div class="pres-name">FelipeMj 🇨🇱</div>
                 <p class="pres-sub">
                   En el club desde 2020 · Líder desde 2023 · Comandante de la era más laureada de nuestra historia.
@@ -2645,7 +3043,7 @@
               </div>
             </div>
             <div class="junta-box">
-              <div class="junta-label">Junta Directiva (10 Miembros)</div>
+              <div class="junta-label" id="juntaLabel">Junta Directiva (13 Miembros)</div>
               <div class="junta-chips" id="juntaChips"></div>
             </div>
           </div>
@@ -2732,7 +3130,7 @@
           <div>
             <h3>Área de Scouting y Evaluación</h3>
             <p>
-              Las pruebas oficiales son evaluadas por nuestro Jefe de Scouting (<strong>Exe</strong>), los Ayudantes Técnicos (<strong>Sayan, Jamg y Angel</strong>) y la Dirección Técnica de <strong>FelipeMj</strong>. Al entrar al grupo de WhatsApp, preséntate con tu país, disponibilidad horaria y captura de tu equipo base.
+              Las pruebas oficiales son evaluadas por nuestra área de Scouting (<strong>Exe</strong> y <strong>Angel</strong>), los Ayudantes Técnicos (<strong>Sayan, Jamg y Angel</strong>) y la Dirección Técnica de <strong>FelipeMj</strong>. Al entrar al grupo de WhatsApp, preséntate con tu país, disponibilidad horaria y captura de tu equipo base.
             </p>
           </div>
           <a href="https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z" target="_blank" rel="noopener noreferrer" class="btn-primary">
@@ -2909,7 +3307,7 @@
   </footer>
 
   <!-- Base de datos externa -->
-  <script src="data.js?v=9"></script>
+  <script src="data.js?v=11"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -2940,7 +3338,7 @@
       });
 
       // ================= CORE DATA SETUP =================
-      const VALID_TABS = ['inicio', 'palmares', 'hazanas', 'estadisticas', 'historia', 'plantilla', 'pruebas', 'identidad'];
+      const VALID_TABS = ['inicio', 'palmares', 'hazanas', 'rivalidades', 'estadisticas', 'historia', 'plantilla', 'pruebas', 'identidad'];
       const total = DATA.palmares.length;
 
       // Normalización sin tildes para búsquedas y agrupaciones
@@ -3021,6 +3419,9 @@
 
       const confirmedCountries = [...new Set(DATA.plantilla.filter(p => p.code !== 'INT').map(p => p.pais))];
       document.getElementById('kpiSquadVal').textContent = DATA.plantilla.length;
+      document.querySelectorAll('.js-squad-count').forEach(el => { el.textContent = DATA.plantilla.length; });
+      const juntaLblEl = document.getElementById('juntaLabel');
+      if (juntaLblEl) juntaLblEl.textContent = `Junta Directiva (${DATA.directiva.juntaDirectiva.length} Miembros)`;
       document.getElementById('kpiCountriesLbl').textContent = `Jugadores · ${confirmedCountries.length} Países`;
 
       // ================= BANNER AUTOMÁTICO: ÚLTIMO TÍTULO =================
@@ -3738,7 +4139,7 @@
           const isLeader = p.roles.some(r => r.includes('Presidente') || r.includes('Junta') || r.includes('Ayudante'));
           const numStr = String(p.num).padStart(2, '0');
           const rolesHtml = p.roles.length
-            ? `<div class="player-roles">${p.roles.map(r => `<span class="role-badge ${r === 'Histórico' ? 'hist' : ''}">${r}</span>`).join('')}</div>`
+            ? `<div class="player-roles">${p.roles.map(r => `<span class="role-badge ${r.includes('Histórico') ? 'hist' : ''}" ${r.includes('Histórico') ? 'title="Miembro del ★ Salón de la Fama"' : ''}>${r}</span>`).join('')}</div>`
             : '';
 
           const avatarHtml = p.foto
@@ -3768,7 +4169,238 @@
         renderRoster();
       });
 
+
+      // ================= RIVALIDADES & HISTORIAL VS =================
+      const RIVALIDADES = DATA.rivalidades || [];
+      let rivCatFilter = 'ALL';
+      let rivQuery = '';
+
+      function renderRivKpis() {
+        const kpiEl = document.getElementById('rivKpiGrid');
+        if (!kpiEl) return;
+        const withStats = RIVALIDADES.filter(r => typeof r.g === 'number' && typeof r.e === 'number' && typeof r.p === 'number');
+        const totG = withStats.reduce((s, r) => s + r.g, 0);
+        const totE = withStats.reduce((s, r) => s + r.e, 0);
+        const totP = withStats.reduce((s, r) => s + r.p, 0);
+        const favorCnt = withStats.filter(r => r.g > r.p).length;
+        const totDuels = RIVALIDADES.reduce((s, r) => s + (r.duelosClave ? r.duelosClave.length : 0), 0);
+
+        const balanceStr = withStats.length ? `${totG}G · ${totE}E · ${totP}P` : 'En carga';
+        const balanceSub = withStats.length ? `${totG + totE + totP} series oficiales registradas` : 'Pendiente de cargar G/E/P';
+        const favorStr = withStats.length ? `${favorCnt} / ${withStats.length}` : 'En carga';
+
+        kpiEl.innerHTML = `
+          <div class="riv-kpi-card dark">
+            <div class="riv-kpi-val">${RIVALIDADES.length}</div>
+            <div class="riv-kpi-lbl">Clanes en Historial</div>
+            <div class="riv-kpi-sub">Rivales y clásicos registrados</div>
+          </div>
+          <div class="riv-kpi-card">
+            <div class="riv-kpi-val">${balanceStr}</div>
+            <div class="riv-kpi-lbl">Balance Global</div>
+            <div class="riv-kpi-sub">${balanceSub}</div>
+          </div>
+          <div class="riv-kpi-card">
+            <div class="riv-kpi-val">${favorStr}</div>
+            <div class="riv-kpi-lbl">Historiales a Favor</div>
+            <div class="riv-kpi-sub">Ventaja directa frente a rivales</div>
+          </div>
+          <div class="riv-kpi-card">
+            <div class="riv-kpi-val">${totDuels}</div>
+            <div class="riv-kpi-lbl">Duelos Destacados</div>
+            <div class="riv-kpi-sub">Finales y cruces documentados</div>
+          </div>
+        `;
+      }
+
+      function renderRivalidades() {
+        const listEl = document.getElementById('rivList');
+        if (!listEl) return;
+        const q = normText(rivQuery);
+        const items = RIVALIDADES.filter(r => {
+          const hasH2H = typeof r.g === 'number' && typeof r.e === 'number' && typeof r.p === 'number';
+          if (rivCatFilter === 'FAVOR') {
+            if (!hasH2H || r.g <= r.p) return false;
+          } else if (rivCatFilter !== 'ALL' && r.categoria !== rivCatFilter) {
+            return false;
+          }
+          if (q) {
+            const hay = normText(`${r.nombre} ${r.categoria} ${r.era} ${r.resumen} ${(r.figurasMI || []).join(' ')} ${(r.figurasRival || []).join(' ')}`);
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        if (!items.length) {
+          listEl.innerHTML = `
+            <div class="empty-state">
+              <p style="font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:6px;">No hay rivalidades con ese filtro</p>
+              <p>Prueba seleccionando "Todos los Rivales" o limpiando el buscador.</p>
+            </div>`;
+          return;
+        }
+
+        listEl.innerHTML = '';
+        items.forEach(r => {
+          const hasH2H = typeof r.g === 'number' && typeof r.e === 'number' && typeof r.p === 'number';
+          const pj = hasH2H ? (r.g + r.e + r.p) : 0;
+          const diff = hasH2H ? (r.g - r.p) : 0;
+
+          let balCls = 'pending';
+          let balTxt = '📋 Historial G/E/P en carga';
+          let vsCenterTxt = 'VS';
+          if (hasH2H) {
+            vsCenterTxt = `${r.g} - ${r.p}`;
+            if (diff > 0) { balCls = 'win'; balTxt = `+${diff} A FAVOR DE M.I`; }
+            else if (diff < 0) { balCls = 'loss'; balTxt = `${diff} EN CONTRA`; }
+            else { balCls = 'draw'; balTxt = 'HISTORIAL EMPATADO'; }
+          }
+
+          const rivalCrestHtml = r.logo
+            ? `<img src="${r.logo}" alt="${r.nombre}" class="riv-crest" />`
+            : `<div class="riv-crest-fallback">${r.sigla || r.nombre.slice(0, 2).toUpperCase()}</div>`;
+
+          let h2hStripHtml = '';
+          if (hasH2H && pj > 0) {
+            const gPct = Math.round((r.g / pj) * 100);
+            const ePct = Math.round((r.e / pj) * 100);
+            const pPct = Math.max(0, 100 - gPct - ePct);
+            const effPct = Math.round(((r.g * 3 + r.e) / (pj * 3)) * 100);
+            h2hStripHtml = `
+              <div class="riv-h2h-strip">
+                <div class="riv-gep-grid">
+                  <div class="riv-stat-box"><strong>${pj}</strong><span>Jugados (PJ)</span></div>
+                  <div class="riv-stat-box g"><strong>${r.g}</strong><span>Ganados (G)</span></div>
+                  <div class="riv-stat-box"><strong>${r.e}</strong><span>Empates (E)</span></div>
+                  <div class="riv-stat-box p"><strong>${r.p}</strong><span>Perdidos (P)</span></div>
+                </div>
+                <div class="riv-dom-bar" title="Efectividad M.I: ${effPct}%">
+                  <div class="riv-seg-g" style="width:${gPct}%"></div>
+                  <div class="riv-seg-e" style="width:${ePct}%"></div>
+                  <div class="riv-seg-p" style="width:${pPct}%"></div>
+                </div>
+              </div>`;
+          } else {
+            h2hStripHtml = `
+              <div class="riv-h2h-strip">
+                <div class="riv-pending-note">
+                  <span><strong>Historial Global (G / E / P):</strong> Pendiente de carga oficial</span>
+                  <span>Se actualiza automáticamente al ingresar el conteo en <code>data.js</code></span>
+                </div>
+              </div>`;
+          }
+
+          const duelsHtml = (r.duelosClave && r.duelosClave.length)
+            ? `<div class="riv-duel-list">
+                ${r.duelosClave.map(d => {
+                  const hasHaz = typeof d.hazanaNro === 'number' && HAZANA_BY_NRO.has(d.hazanaNro);
+                  return `
+                    <div class="riv-duel-item ${hasHaz ? 'clickable' : ''}" ${hasHaz ? `data-riv-hazana="${d.hazanaNro}"` : ''}>
+                      <div>
+                        <div class="riv-duel-title">🏆 ${d.torneo}</div>
+                        <div class="riv-duel-date">${d.fecha || ''}</div>
+                      </div>
+                      <div class="riv-duel-right">
+                        <span class="riv-duel-score ${d.res || ''}">${d.marcador}</span>
+                        ${hasHaz ? `<span class="riv-acta-btn">Ver acta #${d.hazanaNro} →</span>` : ''}
+                      </div>
+                    </div>`;
+                }).join('')}
+               </div>`
+            : `<p class="riv-empty-mini">Sin duelos individuales cargados todavía para este clásico.</p>`;
+
+          const figMIHtml = (r.figurasMI && r.figurasMI.length)
+            ? r.figurasMI.map(name => {
+                const pl = PLAYER_BY_NAME.get(name.toLowerCase());
+                if (pl && pl.foto) {
+                  return `<span class="riv-player-chip with-pic js-zoom" data-src="${pl.fotoFull || pl.foto}" data-caption="${pl.nombre} — Figura en el clásico vs ${r.nombre}"><img src="${pl.foto}" alt="${name}" />${name}</span>`;
+                }
+                return `<span class="riv-player-chip">${name}</span>`;
+              }).join('')
+            : `<span class="riv-empty-mini">Por cargar</span>`;
+
+          const figRivHtml = (r.figurasRival && r.figurasRival.length)
+            ? r.figurasRival.map(name => `<span class="riv-player-chip">${name}</span>`).join('')
+            : `<span class="riv-empty-mini">Por cargar</span>`;
+
+          const dobleHtml = (r.dobleCamiseta && r.dobleCamiseta.length)
+            ? `<div class="riv-sublabel both">★ Jugaron en ambos clanes</div>
+               <div class="riv-chips">${r.dobleCamiseta.map(n => `<span class="riv-player-chip gold">${n}</span>`).join('')}</div>`
+            : '';
+
+          const card = document.createElement('article');
+          card.className = 'rivalry-card';
+          card.innerHTML = `
+            <div class="riv-head">
+              <div class="riv-team left">
+                <img src="assets/escudo-290.jpg" alt="Master Invictus" class="riv-crest" />
+                <div>
+                  <div class="riv-team-name">MASTER INVICTUS</div>
+                  <div class="riv-team-meta">『M.I』 · ${r.era}</div>
+                </div>
+              </div>
+              <div class="riv-center">
+                <div class="riv-cat-pill">${r.categoria}</div>
+                <div class="riv-vs-big">${vsCenterTxt}</div>
+                <div class="riv-balance-pill ${balCls}">${balTxt}</div>
+              </div>
+              <div class="riv-team right">
+                <div>
+                  <div class="riv-team-name">${r.nombre}</div>
+                  <div class="riv-team-meta">CLAN RIVAL</div>
+                </div>
+                ${rivalCrestHtml}
+              </div>
+            </div>
+            ${h2hStripHtml}
+            <div class="riv-body">
+              <p class="riv-summary">${r.resumen}</p>
+              <div class="riv-cols">
+                <div class="riv-box">
+                  <div class="riv-box-title">⚔️ Duelos Más Importantes</div>
+                  ${duelsHtml}
+                </div>
+                <div class="riv-box">
+                  <div class="riv-box-title">⭐ Jugadores Destacados</div>
+                  <div class="riv-sublabel">Por Master Invictus</div>
+                  <div class="riv-chips">${figMIHtml}</div>
+                  <div class="riv-sublabel rival">Por ${r.nombre}</div>
+                  <div class="riv-chips">${figRivHtml}</div>
+                  ${dobleHtml}
+                </div>
+              </div>
+            </div>
+          `;
+
+          card.querySelectorAll('[data-riv-hazana]').forEach(el => {
+            el.addEventListener('click', () => goToHazana(Number(el.dataset.rivHazana)));
+          });
+          listEl.appendChild(card);
+        });
+      }
+
+      const rivFilterPills = document.getElementById('rivFilterPills');
+      if (rivFilterPills) {
+        rivFilterPills.addEventListener('click', e => {
+          const btn = e.target.closest('.pill-btn');
+          if (!btn) return;
+          rivFilterPills.querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          rivCatFilter = btn.dataset.rivFilter;
+          renderRivalidades();
+        });
+      }
+      const rivSearchEl = document.getElementById('rivSearch');
+      if (rivSearchEl) {
+        rivSearchEl.addEventListener('input', e => {
+          rivQuery = e.target.value;
+          renderRivalidades();
+        });
+      }
+
       // Render inicial
+      renderRivKpis();
+      renderRivalidades();
       renderYearPills();
       renderPalmares();
       renderCountryPills();

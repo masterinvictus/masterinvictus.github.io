@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v8 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v11 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -10,6 +10,10 @@
 // ¿QUIERES AGREGAR LA FOTO DE OTRO JUGADOR?
 // Sube su foto a `assets/players/nombre.jpg` y agrega `"foto": "assets/players/nombre.jpg"`
 // dentro de su ficha en `plantilla`.
+//
+// ¿QUIERES CARGAR UN HISTORIAL VS (G/E/P)?
+// En `rivalidades`, cambia `g`, `e`, `p` de `null` a los números reales (ej. "g": 12, "e": 2, "p": 4)
+// y la web calcula automáticamente partidos jugados, balance, barra de dominio y efectividad.
 // =========================================================================
 
 window.MI_DATA = {
@@ -404,6 +408,12 @@ window.MI_DATA = {
       ]
     },
     {
+      "cargo": "Scouting",
+      "miembros": [
+        "Angel"
+      ]
+    },
+    {
       "cargo": "Analistas Tácticos",
       "miembros": [
         "Osorio",
@@ -420,14 +430,17 @@ window.MI_DATA = {
   "juntaDirectiva": [
     "Josué",
     "Osorio",
-    "Valentino",
-    "Exe",
+    "Joel Ac",
     "Luccas",
     "Diego K",
-    "Jessinho",
+    "Exe",
+    "Valentino",
     "Andres",
-    "Joel Ac",
-    "Richard"
+    "Sayan",
+    "Richard",
+    "Jamg",
+    "Angel",
+    "Jessinho"
   ]
 },
 
@@ -960,6 +973,204 @@ window.MI_DATA = {
     }
   ],
 
+  // Historial VS y Clásicos — para cargar un historial oficial, reemplaza null por los números reales en g, e, p
+  rivalidades: [
+    {
+      "id": "ragnarok",
+      "nombre": "RAGNAROK",
+      "sigla": "RGK",
+      "logo": "assets/rival-ragnarok.jpg",
+      "categoria": "Clásico Histórico",
+      "era": "PES & eFootball",
+      "g": null,
+      "e": null,
+      "p": null,
+      "resumen": "Uno de los grandes clásicos desde la era dorada del PES Mobile hasta eFootball. Cruces de máxima tensión que incluyeron la inolvidable final del Trofeo #100.",
+      "duelosClave": [
+        {
+          "torneo": "Olympus Cup · Final (Trofeo #100)",
+          "fecha": "13/12/2023",
+          "marcador": "6 - 4",
+          "res": "W",
+          "hazanaNro": 100
+        }
+      ],
+      "figurasMI": [
+        "FelipeMj",
+        "Karlos S",
+        "Alan A",
+        "Eraldinho"
+      ],
+      "figurasRival": [
+        "Luccas (ex)",
+        "Diego K (ex)",
+        "Juninho"
+      ],
+      "dobleCamiseta": [
+        "Luccas",
+        "Diego K"
+      ]
+    },
+    {
+      "id": "tm-forze",
+      "nombre": "TM FORZE",
+      "sigla": "FRZ",
+      "logo": "assets/rival-forze.jpg",
+      "categoria": "Choque de Titanes",
+      "era": "Era eFootball",
+      "g": null,
+      "e": null,
+      "p": null,
+      "resumen": "La historia contra la chequera: el proyecto de mayor inversión económica del momento, reforzado con estrellas internacionales, frente a la garra y solidez de Master Invictus.",
+      "duelosClave": [
+        {
+          "torneo": "The Messi Experience · Gran Final (Trofeo #231)",
+          "fecha": "26/08/2025",
+          "marcador": "5 - 4",
+          "res": "W",
+          "hazanaNro": 231
+        }
+      ],
+      "figurasMI": [
+        "Exe",
+        "FelipeMj",
+        "Luccas",
+        "Nico",
+        "Cardona"
+      ],
+      "figurasRival": [
+        "Coringa",
+        "Eugenio (Velhinho)",
+        "Kayyoum",
+        "Tubako"
+      ],
+      "dobleCamiseta": [
+        "Eugenio (Velhinho)"
+      ]
+    },
+    {
+      "id": "death-attack",
+      "nombre": "DEATH ATTACK",
+      "sigla": "DA",
+      "logo": "assets/rival-death-attack.jpg",
+      "categoria": "Rival de Élite",
+      "era": "Era eFootball",
+      "g": null,
+      "e": null,
+      "p": null,
+      "resumen": "Protagonistas de una de las finales más vibrantes de 2025: serie empatada 3-3 y definida en partido único de desempate para sellar nuestro Bicentenario (#200).",
+      "duelosClave": [
+        {
+          "torneo": "Xtetrme Soccer · Gran Final (Trofeo #200)",
+          "fecha": "05/07/2025",
+          "marcador": "3 - 3 (1-0 Des.)",
+          "res": "W",
+          "hazanaNro": 200
+        }
+      ],
+      "figurasMI": [
+        "Luccas",
+        "Joel Ac",
+        "VP"
+      ],
+      "figurasRival": [
+        "Kaio",
+        "Sotto",
+        "Mendonca",
+        "Titinho"
+      ],
+      "dobleCamiseta": []
+    },
+    {
+      "id": "orion-esports",
+      "nombre": "ORION E-SPORTS",
+      "sigla": "ORN",
+      "logo": "assets/rival-orion.jpg",
+      "categoria": "Rival de Élite",
+      "era": "Era eFootball",
+      "g": null,
+      "e": null,
+      "p": null,
+      "resumen": "Rival directo en la gran explosión de 2024, recordado por la contundente goleada 6-1 en la Gran Final de la Copa da Liga Mercosul que marcó nuestro Trofeo #150.",
+      "duelosClave": [
+        {
+          "torneo": "Copa da Liga Mercosul · Gran Final (Trofeo #150)",
+          "fecha": "16/11/2024",
+          "marcador": "6 - 1",
+          "res": "W",
+          "hazanaNro": 150
+        }
+      ],
+      "figurasMI": [
+        "Karlos S",
+        "FelipeMj",
+        "Dhiego N",
+        "Luis David",
+        "Fernando"
+      ],
+      "figurasRival": [
+        "Nicolás",
+        "Shaggy",
+        "Daniel"
+      ],
+      "dobleCamiseta": []
+    },
+    {
+      "id": "pureskill",
+      "nombre": "PURESKILL",
+      "sigla": "PSK",
+      "logo": "assets/rival-pureskill.jpg",
+      "categoria": "Rival de Élite",
+      "era": "Era eFootball",
+      "g": null,
+      "e": null,
+      "p": null,
+      "resumen": "Duelo cerradísimo de máxima exigencia táctica, inmortalizado en la final de Primera División de FIEM que nos llevó a la barrera histórica de los 250 títulos.",
+      "duelosClave": [
+        {
+          "torneo": "Primera División FIEM · Gran Final (Trofeo #250)",
+          "fecha": "18/11/2025",
+          "marcador": "2 - 1",
+          "res": "W",
+          "hazanaNro": 250
+        }
+      ],
+      "figurasMI": [
+        "Nik",
+        "Nico",
+        "Cardona",
+        "Diego K",
+        "Jean Franco"
+      ],
+      "figurasRival": [
+        "Matías J.",
+        "Twelve",
+        "JV"
+      ],
+      "dobleCamiseta": []
+    },
+    {
+      "id": "black-leyends",
+      "nombre": "BLACK LEYENDS",
+      "sigla": "BL",
+      "logo": null,
+      "categoria": "Clásico Histórico",
+      "era": "Era PES Clásico",
+      "g": null,
+      "e": null,
+      "p": null,
+      "resumen": "Gran clásico de la época dorada del PES Mobile (2020–2022), en torneos largos de más de 100 clanes donde Master Invictus forjó su hegemonía continental.",
+      "duelosClave": [],
+      "figurasMI": [
+        "Josué",
+        "Osorio",
+        "FelipeMj"
+      ],
+      "figurasRival": [],
+      "dobleCamiseta": []
+    }
+  ],
+
   plantilla: [
   {
     "num": 1,
@@ -969,68 +1180,77 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Presidente",
-      "Director Técnico"
+      "Director Técnico",
+      "★ Histórico"
     ],
     "foto": "assets/players/felipemj.jpg",
     "fotoFull": "assets/players/felipemj-full.jpg"
   },
   {
     "num": 2,
-    "nombre": "Diego K",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
+    "nombre": "Josue",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
     "roles": [
       "Junta Directiva",
-      "Analista"
+      "★ Histórico"
     ],
-    "foto": "assets/players/diego-k.jpg",
-    "fotoFull": "assets/players/diego-k-full.jpg"
+    "foto": "assets/players/josue.jpg",
+    "fotoFull": "assets/players/josue-full.jpg"
   },
   {
     "num": 3,
-    "nombre": "Luccas",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
+    "nombre": "Osorio",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
     "roles": [
-      "Junta Directiva"
+      "Junta Directiva",
+      "Analista",
+      "★ Histórico"
     ],
-    "foto": "assets/players/luccas.jpg",
-    "fotoFull": "assets/players/luccas-full.jpg"
+    "foto": "assets/players/osorio.jpg",
+    "fotoFull": "assets/players/osorio-full.jpg"
   },
   {
     "num": 4,
-    "nombre": "Edson",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": [],
-    "foto": "assets/players/edson.jpg",
-    "fotoFull": "assets/players/edson-full.jpg"
-  },
-  {
-    "num": 5,
-    "nombre": "Alan A",
-    "code": "PY",
-    "pais": "Paraguay",
-    "flag": "🇵🇾",
-    "roles": [
-      "Histórico"
-    ],
-    "foto": "assets/players/alan-a.jpg",
-    "fotoFull": "assets/players/alan-a-full.jpg"
-  },
-  {
-    "num": 6,
     "nombre": "Joel Ac",
     "code": "EC",
     "pais": "Ecuador",
     "flag": "🇪🇨",
     "roles": [
       "Junta Directiva",
-      "Diseño Gráfico"
+      "Diseño Gráfico",
+      "★ Histórico"
     ]
+  },
+  {
+    "num": 5,
+    "nombre": "Luccas",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva",
+      "★ Histórico"
+    ],
+    "foto": "assets/players/luccas.jpg",
+    "fotoFull": "assets/players/luccas-full.jpg"
+  },
+  {
+    "num": 6,
+    "nombre": "Diego K",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva",
+      "Analista",
+      "★ Histórico"
+    ],
+    "foto": "assets/players/diego-k.jpg",
+    "fotoFull": "assets/players/diego-k-full.jpg"
   },
   {
     "num": 7,
@@ -1040,173 +1260,88 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Junta Directiva",
-      "Jefe de Scouting"
+      "Jefe de Scouting",
+      "★ Histórico"
     ],
     "foto": "assets/players/exe.jpg",
     "fotoFull": "assets/players/exe-full.jpg"
   },
   {
     "num": 8,
-    "nombre": "Kev",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": []
-  },
-  {
-    "num": 9,
-    "nombre": "Luis Fernando",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": [],
-    "foto": "assets/players/luis-fernando.jpg",
-    "fotoFull": "assets/players/luis-fernando-full.jpg"
-  },
-  {
-    "num": 10,
-    "nombre": "Richard",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": [
-      "Junta Directiva"
-    ]
-  },
-  {
-    "num": 11,
-    "nombre": "Panda",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": []
-  },
-  {
-    "num": 12,
-    "nombre": "Joao Guilherme",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 13,
-    "nombre": "Roney",
-    "code": "CR",
-    "pais": "Costa Rica",
-    "flag": "🇨🇷",
-    "roles": []
-  },
-  {
-    "num": 14,
-    "nombre": "Pineda",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
-    "roles": []
-  },
-  {
-    "num": 15,
-    "nombre": "Braigton",
-    "code": "EC",
-    "pais": "Ecuador",
-    "flag": "🇪🇨",
-    "roles": []
-  },
-  {
-    "num": 16,
-    "nombre": "Belman",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
-    "roles": [],
-    "foto": "assets/players/belman.jpg",
-    "fotoFull": "assets/players/belman-full.jpg"
-  },
-  {
-    "num": 17,
-    "nombre": "Josue",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": [
-      "Junta Directiva"
-    ],
-    "foto": "assets/players/josue.jpg",
-    "fotoFull": "assets/players/josue-full.jpg"
-  },
-  {
-    "num": 18,
     "nombre": "Valentino",
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": [
-      "Junta Directiva"
+      "Junta Directiva",
+      "★ Histórico"
     ],
     "foto": "assets/players/valentino.jpg",
     "fotoFull": "assets/players/valentino-full.jpg"
   },
   {
-    "num": 19,
-    "nombre": "Vinizinn",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 20,
-    "nombre": "Charles Arturo",
+    "num": 9,
+    "nombre": "Andres",
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
-    "roles": []
+    "roles": [
+      "Junta Directiva",
+      "★ Histórico"
+    ],
+    "foto": "assets/players/andres.jpg",
+    "fotoFull": "assets/players/andres-full.jpg"
   },
   {
-    "num": 21,
-    "nombre": "Carlinhos",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": [],
-    "foto": "assets/players/carlinhos-br.jpg",
-    "fotoFull": "assets/players/carlinhos-br-full.jpg"
+    "num": 10,
+    "nombre": "Sayan",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva",
+      "Ayudante Técnico"
+    ]
   },
   {
-    "num": 22,
-    "nombre": "Sandrinho",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
+    "num": 11,
+    "nombre": "Richard",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
+    "roles": [
+      "Junta Directiva",
+      "★ Histórico"
+    ]
   },
   {
-    "num": 23,
-    "nombre": "JDiego",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": []
+    "num": 12,
+    "nombre": "Jamg",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
+    "roles": [
+      "Junta Directiva",
+      "Ayudante Técnico",
+      "★ Histórico"
+    ],
+    "foto": "assets/players/jamg.jpg",
+    "fotoFull": "assets/players/jamg-full.jpg"
   },
   {
-    "num": 24,
-    "nombre": "Mike",
-    "code": "INT",
-    "pais": "Internacional",
-    "flag": "🌎",
-    "roles": []
+    "num": 13,
+    "nombre": "Angel",
+    "code": "HN",
+    "pais": "Honduras",
+    "flag": "🇭🇳",
+    "roles": [
+      "Junta Directiva",
+      "Ayudante Técnico",
+      "Scouting"
+    ]
   },
   {
-    "num": 25,
-    "nombre": "D.Saloto",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 26,
+    "num": 14,
     "nombre": "Jessinho",
     "code": "CL",
     "pais": "Chile",
@@ -1216,6 +1351,134 @@ window.MI_DATA = {
     ],
     "foto": "assets/players/jessinho.jpg",
     "fotoFull": "assets/players/jessinho-full.jpg"
+  },
+  {
+    "num": 15,
+    "nombre": "Alan A",
+    "code": "PY",
+    "pais": "Paraguay",
+    "flag": "🇵🇾",
+    "roles": [
+      "★ Histórico"
+    ],
+    "foto": "assets/players/alan-a.jpg",
+    "fotoFull": "assets/players/alan-a-full.jpg"
+  },
+  {
+    "num": 16,
+    "nombre": "Edson",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": [],
+    "foto": "assets/players/edson.jpg",
+    "fotoFull": "assets/players/edson-full.jpg"
+  },
+  {
+    "num": 17,
+    "nombre": "Obando",
+    "code": "CR",
+    "pais": "Costa Rica",
+    "flag": "🇨🇷",
+    "roles": [
+      "★ Histórico"
+    ],
+    "foto": "assets/players/obando.jpg",
+    "fotoFull": "assets/players/obando-full.jpg"
+  },
+  {
+    "num": 18,
+    "nombre": "Pineda",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
+    "roles": [
+      "★ Histórico"
+    ]
+  },
+  {
+    "num": 19,
+    "nombre": "Belman",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
+    "roles": [
+      "★ Histórico"
+    ],
+    "foto": "assets/players/belman.jpg",
+    "fotoFull": "assets/players/belman-full.jpg"
+  },
+  {
+    "num": 20,
+    "nombre": "Karlos S",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "★ Histórico"
+    ],
+    "foto": "assets/players/karlos-s.jpg",
+    "fotoFull": "assets/players/karlos-s-full.jpg"
+  },
+  {
+    "num": 21,
+    "nombre": "Luis Fernando",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": [
+      "★ Histórico"
+    ],
+    "foto": "assets/players/luis-fernando.jpg",
+    "fotoFull": "assets/players/luis-fernando-full.jpg"
+  },
+  {
+    "num": 22,
+    "nombre": "Kev",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": []
+  },
+  {
+    "num": 23,
+    "nombre": "Panda",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
+    "roles": []
+  },
+  {
+    "num": 24,
+    "nombre": "Roney",
+    "code": "CR",
+    "pais": "Costa Rica",
+    "flag": "🇨🇷",
+    "roles": [
+      "★ Histórico"
+    ],
+    "foto": "assets/players/roney.jpg",
+    "fotoFull": "assets/players/roney-full.jpg"
+  },
+  {
+    "num": 25,
+    "nombre": "Carlinhos",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": [
+      "★ Histórico"
+    ],
+    "foto": "assets/players/carlinhos-br.jpg",
+    "fotoFull": "assets/players/carlinhos-br-full.jpg"
+  },
+  {
+    "num": 26,
+    "nombre": "Braigton",
+    "code": "EC",
+    "pais": "Ecuador",
+    "flag": "🇪🇨",
+    "roles": []
   },
   {
     "num": 27,
@@ -1229,18 +1492,26 @@ window.MI_DATA = {
   },
   {
     "num": 28,
-    "nombre": "Jamg",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
+    "nombre": "Alejo",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
     "roles": [
-      "Ayudante Técnico"
-    ],
-    "foto": "assets/players/jamg.jpg",
-    "fotoFull": "assets/players/jamg-full.jpg"
+      "★ Histórico"
+    ]
   },
   {
     "num": 29,
+    "nombre": "Camilo B",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": [
+      "★ Histórico"
+    ]
+  },
+  {
+    "num": 30,
     "nombre": "Nelson",
     "code": "PE",
     "pais": "Perú",
@@ -1248,158 +1519,17 @@ window.MI_DATA = {
     "roles": []
   },
   {
-    "num": 30,
-    "nombre": "Caio",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
     "num": 31,
-    "nombre": "Choutinho",
-    "code": "HT",
-    "pais": "Haití",
-    "flag": "🇭🇹",
-    "roles": []
-  },
-  {
-    "num": 32,
-    "nombre": "Osorio",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": [
-      "Junta Directiva",
-      "Analista"
-    ],
-    "foto": "assets/players/osorio.jpg",
-    "fotoFull": "assets/players/osorio-full.jpg"
-  },
-  {
-    "num": 33,
-    "nombre": "Andres Tm",
-    "code": "EC",
-    "pais": "Ecuador",
-    "flag": "🇪🇨",
-    "roles": []
-  },
-  {
-    "num": 34,
-    "nombre": "René",
-    "code": "EC",
-    "pais": "Ecuador",
-    "flag": "🇪🇨",
-    "roles": []
-  },
-  {
-    "num": 35,
-    "nombre": "Saxofonista",
-    "code": "DO",
-    "pais": "Rep. Dominicana",
-    "flag": "🇩🇴",
-    "roles": []
-  },
-  {
-    "num": 36,
-    "nombre": "Jfc",
-    "code": "HN",
-    "pais": "Honduras",
-    "flag": "🇭🇳",
-    "roles": []
-  },
-  {
-    "num": 37,
-    "nombre": "Obando",
-    "code": "CR",
-    "pais": "Costa Rica",
-    "flag": "🇨🇷",
-    "roles": [
-      "Histórico"
-    ],
-    "foto": "assets/players/obando.jpg",
-    "fotoFull": "assets/players/obando-full.jpg"
-  },
-  {
-    "num": 38,
-    "nombre": "Ronald",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": []
-  },
-  {
-    "num": 39,
-    "nombre": "Axel",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": []
-  },
-  {
-    "num": 40,
-    "nombre": "Karlos S",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [],
-    "foto": "assets/players/karlos-s.jpg",
-    "fotoFull": "assets/players/karlos-s-full.jpg"
-  },
-  {
-    "num": 41,
-    "nombre": "Camilo B",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": []
-  },
-  {
-    "num": 42,
-    "nombre": "Alejo",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": []
-  },
-  {
-    "num": 43,
-    "nombre": "Angel",
-    "code": "HN",
-    "pais": "Honduras",
-    "flag": "🇭🇳",
-    "roles": [
-      "Ayudante Técnico"
-    ]
-  },
-  {
-    "num": 44,
-    "nombre": "Sayan",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Ayudante Técnico"
-    ]
-  },
-  {
-    "num": 45,
     "nombre": "Villa",
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
-    "roles": []
+    "roles": [
+      "★ Histórico"
+    ]
   },
   {
-    "num": 46,
-    "nombre": "Leonardo",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": []
-  },
-  {
-    "num": 47,
+    "num": 32,
     "nombre": "Carlinhos",
     "code": "BO",
     "pais": "Bolivia",
@@ -1407,97 +1537,179 @@ window.MI_DATA = {
     "roles": []
   },
   {
-    "num": 48,
+    "num": 33,
     "nombre": "Orlando",
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
+    "roles": [
+      "★ Histórico"
+    ]
+  },
+  {
+    "num": 34,
+    "nombre": "Axel",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "★ Histórico"
+    ]
+  },
+  {
+    "num": 35,
+    "nombre": "Joao Guilherme",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
     "roles": []
   },
   {
-    "num": 49,
-    "nombre": "Mateo",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
+    "num": 36,
+    "nombre": "Caio",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
     "roles": []
   },
   {
-    "num": 50,
-    "nombre": "Aleph",
+    "num": 37,
+    "nombre": "Vinizinn",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 38,
+    "nombre": "D.Saloto",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 39,
+    "nombre": "Mike",
     "code": "PE",
     "pais": "Perú",
     "flag": "🇵🇪",
     "roles": []
   },
   {
-    "num": 51,
-    "nombre": "Gabriel Souza",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": [
-      "Histórico"
-    ]
-  },
-  {
-    "num": 52,
-    "nombre": "Andres",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Junta Directiva"
-    ],
-    "foto": "assets/players/andres.jpg",
-    "fotoFull": "assets/players/andres-full.jpg"
-  },
-  {
-    "num": 53,
-    "nombre": "Yori",
-    "code": "PA",
-    "pais": "Panamá",
-    "flag": "🇵🇦",
+    "num": 40,
+    "nombre": "Ronald",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
     "roles": []
   },
   {
-    "num": 54,
-    "nombre": "Yester",
+    "num": 41,
+    "nombre": "Choutinho",
+    "code": "HT",
+    "pais": "Haití",
+    "flag": "🇭🇹",
+    "roles": []
+  },
+  {
+    "num": 42,
+    "nombre": "Andres Tm",
+    "code": "EC",
+    "pais": "Ecuador",
+    "flag": "🇪🇨",
+    "roles": []
+  },
+  {
+    "num": 43,
+    "nombre": "René",
+    "code": "EC",
+    "pais": "Ecuador",
+    "flag": "🇪🇨",
+    "roles": []
+  },
+  {
+    "num": 44,
+    "nombre": "Saxofonista",
+    "code": "DO",
+    "pais": "Rep. Dominicana",
+    "flag": "🇩🇴",
+    "roles": []
+  },
+  {
+    "num": 45,
+    "nombre": "Enos",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 46,
+    "nombre": "SV Kratos",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 47,
+    "nombre": "Farrell Dias",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 48,
+    "nombre": "Jfc",
     "code": "HN",
     "pais": "Honduras",
     "flag": "🇭🇳",
     "roles": []
   },
   {
-    "num": 55,
-    "nombre": "Eder",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
-    "roles": []
-  },
-  {
-    "num": 56,
-    "nombre": "Barbara",
+    "num": 49,
+    "nombre": "Leonardo",
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": []
   },
   {
-    "num": 57,
-    "nombre": "Daviz",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
+    "num": 50,
+    "nombre": "Gabriel Souza",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": [
+      "★ Histórico"
+    ]
+  },
+  {
+    "num": 51,
+    "nombre": "Barbara",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "★ Histórico"
+    ]
+  },
+  {
+    "num": 52,
+    "nombre": "Charles Arturo",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
     "roles": []
   },
   {
-    "num": 58,
-    "nombre": "Juanma",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
+    "num": 53,
+    "nombre": "Mateo",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
     "roles": []
   }
 ],
