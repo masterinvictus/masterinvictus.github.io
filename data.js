@@ -1,26 +1,27 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v2 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v3 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
-// Solo agrega UNA línea al principio de PALMARES (justo debajo del corchete [):
+// Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
 //   {"torneo": "NOMBRE DEL TORNEO", "fed": "FEDERACIÓN", "fecha": "DD/MM/AAAA", "anio": 2027, "era": "eFootball"},
-// Guarda el archivo en GitHub y toda la web (contadores, gráficos y filtros)
-// se actualizará automáticamente.
+// Guarda en GitHub y toda la web (contadores, banner de último título,
+// multicampeonatos, gráficos y vitrina) se actualizará automáticamente.
 //
-// ¿QUIERES AGREGAR OTRA HAZAÑA / FINAL HISTÓRICA (ej. Trofeo #300)?
-// Agrega un bloque nuevo dentro de `hazanas` indicando `trophyNro: 300`, y
-// automáticamente quedará enlazado al hacer clic en ese trofeo en el Palmarés.
+// ¿QUIERES AGREGAR LA FOTO DE OTRO JUGADOR?
+// Sube su foto a `assets/players/nombre.jpg` y agrega `"foto": "assets/players/nombre.jpg"`
+// dentro de su ficha en `plantilla`.
 // =========================================================================
 
 window.MI_DATA = {
   club: {
-    nombre: "MASTER INVICTUS",
-    sigla: "『M.I』",
-    fundacion: 2018,
-    lema: "MÁS QUE UN CLUB · FÚTBOL TOTAL DESDE 2018",
-    instagram: "https://www.instagram.com/master_invictus/",
-    instagramHandle: "@master_invictus"
-  },
+  "nombre": "MASTER INVICTUS",
+  "sigla": "『M.I』",
+  "fundacion": 2018,
+  "lema": "MÁS QUE UN CLUB · FÚTBOL TOTAL DESDE 2018",
+  "instagram": "https://www.instagram.com/master_invictus/",
+  "instagramHandle": "@master_invictus",
+  "pruebasWhatsapp": "https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z"
+},
 
   directiva: {
   "presidente": {
@@ -46,7 +47,7 @@ window.MI_DATA = {
     {
       "cargo": "Jefe de Scouting",
       "miembros": [
-        "Exe_ren"
+        "Exe"
       ]
     },
     {
@@ -67,7 +68,7 @@ window.MI_DATA = {
     "Josué",
     "Osorio",
     "Valentino",
-    "Exe_ren",
+    "Exe",
     "Luccas",
     "Diego K",
     "Jessinho",
@@ -91,12 +92,14 @@ window.MI_DATA = {
     "marcadorMI": 6,
     "marcadorRival": 4,
     "desempate": null,
+    "camino": null,
     "banner": "assets/banner-100.jpg",
     "captura": "assets/captura-100.jpg",
     "protagonista": {
       "nombre": "FelipeMj",
       "rol": "Presidente & DT · Autor de un punto clave (2-1 vs Sánchez)",
-      "foto": "assets/felipemj.jpg"
+      "foto": "assets/players/felipemj.jpg",
+      "fotoFull": "assets/players/felipemj-full.jpg"
     },
     "resumen": "El título que consagró a Master Invictus en el club de los tres dígitos. En una serie a 11 tableros frente a Ragnarok, el clan sacó toda su jerarquía en el cierre ganando los últimos tres duelos consecutivos (FelipeMj, Karlos S y Alan A) para sellar el 6-4 definitivo y levantar la copa #100.",
     "datoCurioso": "Joyita histórica del vestuario: aquella noche Luccas y Diego K defendían a Ragnarok; tiempo después ficharían por Master Invictus para convertirse en referentes, Junta Directiva y protagonistas de la era dorada.",
@@ -209,22 +212,45 @@ window.MI_DATA = {
       "gRival": 0,
       "rival": "Sotto"
     },
+    "camino": {
+      "mi": [
+        {
+          "fase": "Cuartos de Final",
+          "rival": "COBE"
+        },
+        {
+          "fase": "Semifinal",
+          "rival": "Tutty FC"
+        }
+      ],
+      "rival": [
+        {
+          "fase": "Cuartos de Final",
+          "rival": "Ragnarok"
+        },
+        {
+          "fase": "Semifinal",
+          "rival": "Annihilators"
+        }
+      ]
+    },
     "banner": "assets/banner-200.jpg",
     "captura": "assets/captura-200.jpg",
     "protagonista": {
       "nombre": "Luccas",
-      "rol": "Héroe Bicentenario · Ganó su tablero (2-0) y el desempate decisivo (1-0 vs Sotto)",
-      "foto": "assets/luccas.jpg"
+      "rol": "Héroe Bicentenario · Derrotó a Kaio (2-0) y ganó el desempate decisivo (1-0 vs Sotto)",
+      "foto": "assets/players/luccas.jpg",
+      "fotoFull": "assets/players/luccas-full.jpg"
     },
-    "resumen": "En pleno 2025 récord (101 títulos en un año), Master Invictus alcanzó la barrera mítica de los 200 campeonatos en una final de infarto frente a Death Attack. Tras un global igualado 3-3 en los 7 tableros, todo se definió a partido único en el desempate y Luccas no falló: 1-0 frente a Sotto para desatar la gloria bicentenaria.",
-    "datoCurioso": "El destino cerró el círculo perfecto: Luccas, quien había estado en la vereda rival en la final del Trofeo #100, se vistió de héroe absoluto con la franja roja para darle a Master Invictus el histórico Trofeo #200.",
+    "resumen": "En pleno 2025 récord (101 títulos en un año), Master Invictus superó a COBE en cuartos y a Tutty FC en semifinales para llegar a una Gran Final de infarto ante un Death Attack que venía de eliminar a Ragnarok y Annihilators. Luccas dio el golpe inicial venciendo 2-0 a Kaio —la máxima figura rival—, Joel Ac y VP sumaron puntos clave para igualar 3-3 el global, y en el desempate a partido único Luccas venció 1-0 a Sotto para sellar la copa #200.",
+    "datoCurioso": "El destino cerró el círculo perfecto: Luccas, quien había estado en la vereda rival en la final del Trofeo #100, venció al mejor jugador de Death Attack (Kaio) y luego definió el desempate con la franja roja para darle a Master Invictus su histórico Trofeo #200.",
     "duelos": [
       {
         "nro": 1,
         "mi": "Luccas",
         "gMI": 2,
         "gRival": 0,
-        "rival": "Rival Death Attack",
+        "rival": "Kaio",
         "res": "W"
       },
       {
@@ -232,7 +258,7 @@ window.MI_DATA = {
         "mi": "Joel Ac",
         "gMI": 2,
         "gRival": 1,
-        "rival": "Rival Death Attack",
+        "rival": "Patukzn",
         "res": "W"
       },
       {
@@ -272,7 +298,7 @@ window.MI_DATA = {
         "mi": "VP",
         "gMI": 1,
         "gRival": 0,
-        "rival": "Rival Death Attack",
+        "rival": "Boyka",
         "res": "W"
       }
     ]
@@ -289,7 +315,9 @@ window.MI_DATA = {
     "roles": [
       "Presidente",
       "Director Técnico"
-    ]
+    ],
+    "foto": "assets/players/felipemj.jpg",
+    "fotoFull": "assets/players/felipemj-full.jpg"
   },
   {
     "num": 2,
@@ -300,7 +328,9 @@ window.MI_DATA = {
     "roles": [
       "Junta Directiva",
       "Analista"
-    ]
+    ],
+    "foto": "assets/players/diego-k.jpg",
+    "fotoFull": "assets/players/diego-k-full.jpg"
   },
   {
     "num": 3,
@@ -310,7 +340,9 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Junta Directiva"
-    ]
+    ],
+    "foto": "assets/players/luccas.jpg",
+    "fotoFull": "assets/players/luccas-full.jpg"
   },
   {
     "num": 4,
@@ -318,7 +350,9 @@ window.MI_DATA = {
     "code": "BR",
     "pais": "Brasil",
     "flag": "🇧🇷",
-    "roles": []
+    "roles": [],
+    "foto": "assets/players/edson.jpg",
+    "fotoFull": "assets/players/edson-full.jpg"
   },
   {
     "num": 5,
@@ -429,9 +463,9 @@ window.MI_DATA = {
   {
     "num": 17,
     "nombre": "Josue",
-    "code": "US",
-    "pais": "Estados Unidos",
-    "flag": "🇺🇸",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
     "roles": [
       "Junta Directiva"
     ]
@@ -489,9 +523,9 @@ window.MI_DATA = {
   {
     "num": 24,
     "nombre": "Mike",
-    "code": "US",
-    "pais": "Estados Unidos",
-    "flag": "🇺🇸",
+    "code": "INT",
+    "pais": "Internacional",
+    "flag": "🌎",
     "roles": []
   },
   {
@@ -549,9 +583,9 @@ window.MI_DATA = {
   {
     "num": 31,
     "nombre": "Choutinho",
-    "code": "US",
-    "pais": "Estados Unidos",
-    "flag": "🇺🇸",
+    "code": "HT",
+    "pais": "Haití",
+    "flag": "🇭🇹",
     "roles": []
   },
   {
@@ -629,7 +663,9 @@ window.MI_DATA = {
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
-    "roles": []
+    "roles": [],
+    "foto": "assets/players/karlos-s.jpg",
+    "fotoFull": "assets/players/karlos-s-full.jpg"
   },
   {
     "num": 41,
@@ -733,7 +769,9 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Junta Directiva"
-    ]
+    ],
+    "foto": "assets/players/andres.jpg",
+    "fotoFull": "assets/players/andres-full.jpg"
   },
   {
     "num": 53,
