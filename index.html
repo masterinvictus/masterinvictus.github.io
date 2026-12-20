@@ -1743,8 +1743,8 @@
       height: 36px;
       padding: 0 12px;
       border-radius: 999px;
-      border: 1.5px solid var(--border);
-      background: var(--bg-soft);
+      border: 1.5px solid rgba(200, 16, 46, 0.45);
+      background: var(--red-soft);
       color: var(--ink);
       font-size: 0.78rem;
       font-weight: 800;
@@ -1756,25 +1756,33 @@
       background: var(--red);
       border-color: var(--red);
       color: var(--white);
-      box-shadow: 0 4px 14px rgba(200, 16, 46, 0.32);
+      box-shadow: 0 4px 14px rgba(200, 16, 46, 0.35);
     }
-    .radio-eq {
+    .radio-note {
+      font-size: 0.9rem;
+      line-height: 1;
       display: inline-flex;
+      align-items: center;
+    }
+    .radio-nav-btn.playing .radio-note { display: none; }
+    .radio-eq {
+      display: none;
       align-items: flex-end;
       gap: 2px;
-      height: 12px;
+      height: 13px;
     }
+    .radio-nav-btn.playing .radio-eq { display: inline-flex; }
     .radio-eq i {
       display: block;
       width: 2.5px;
-      height: 4px;
+      height: 6px;
       background: currentColor;
       border-radius: 2px;
     }
-    .radio-nav-btn.playing .radio-eq i:nth-child(1) { animation: eqBar 0.7s ease-in-out infinite alternate; }
-    .radio-nav-btn.playing .radio-eq i:nth-child(2) { animation: eqBar 0.55s ease-in-out 0.15s infinite alternate; }
-    .radio-nav-btn.playing .radio-eq i:nth-child(3) { animation: eqBar 0.65s ease-in-out 0.3s infinite alternate; }
-    @keyframes eqBar { from { height: 3px; } to { height: 12px; } }
+    .radio-nav-btn.playing .radio-eq i:nth-child(1) { animation: eqBar 0.65s ease-in-out infinite alternate; }
+    .radio-nav-btn.playing .radio-eq i:nth-child(2) { animation: eqBar 0.5s ease-in-out 0.15s infinite alternate; }
+    .radio-nav-btn.playing .radio-eq i:nth-child(3) { animation: eqBar 0.6s ease-in-out 0.3s infinite alternate; }
+    @keyframes eqBar { from { height: 4px; } to { height: 13px; } }
 
     .radio-dock {
       position: fixed;
@@ -1929,8 +1937,64 @@
     .radio-pl-t { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .radio-pl-a { font-size: 0.7rem; color: #9A9AAE; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     @media (max-width: 768px) {
-      .radio-nav-btn .radio-label { display: none; }
+      .nav-inner { gap: 6px; }
+      .brand { gap: 8px; }
+      .brand-logo { width: 34px; height: 34px; }
+      .brand-title { font-size: 1.08rem; }
+      .brand-sub { font-size: 0.6rem; letter-spacing: 0.08em; }
+      .nav-right { gap: 6px; }
+      .radio-nav-btn { height: 34px; padding: 0 10px; font-size: 0.76rem; gap: 5px; }
+      .radio-nav-btn .radio-mi-tag { display: none; }
+      .theme-toggle, .btn-ig-nav { width: 34px; height: 34px; padding: 0; justify-content: center; }
       .radio-dock { right: 12px; bottom: 12px; width: calc(100vw - 24px); }
+    }
+    @media (max-width: 380px) {
+      .container { padding: 0 12px; }
+      .brand-title { font-size: 0.98rem; }
+      .radio-nav-btn { padding: 0 8px; font-size: 0.72rem; }
+    }
+
+    
+    /* ================= BOTÓN VOLVER ARRIBA ================= */
+    .scroll-top-btn {
+      position: fixed;
+      left: 18px;
+      bottom: 18px;
+      z-index: 210;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #101017;
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+      font-size: 1.1rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.2s, transform 0.2s, background 0.18s, border-color 0.18s;
+    }
+    .scroll-top-btn.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .scroll-top-btn:hover { background: var(--red); border-color: var(--red); }
+
+    .radio-pl-group {
+      padding: 6px 14px;
+      font-size: 0.66rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      background: rgba(255, 255, 255, 0.04);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      position: sticky;
+      top: 0;
+    }
+    @media (max-width: 768px) {
+      .scroll-top-btn { left: 12px; bottom: 14px; width: 38px; height: 38px; }
     }
 
     /* ================= LIGHTBOX MODAL ================= */
@@ -2069,8 +2133,9 @@
 
       <div class="nav-right">
                 <button class="radio-nav-btn" id="radioNavBtn" aria-label="Abrir Radio Master Invictus" title="Radio 『M.I』 (50 temas)">
+          <span class="radio-note" aria-hidden="true">🎵</span>
           <span class="radio-eq" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="radio-label">Radio 『M.I』</span>
+          <span class="radio-label">Radio <span class="radio-mi-tag">『M.I』</span></span>
         </button>
 
         <button class="theme-toggle" id="themeToggle" aria-label="Cambiar modo claro u oscuro" title="Cambiar entre Modo Claro y Modo Noche">
@@ -2260,7 +2325,10 @@
 
         <div class="results-bar">
           <span id="resultsCount">Mostrando <strong>290</strong> de <strong>290</strong> títulos</span>
-          <button id="resetFiltersBtn" class="clear-filters" style="display:none;">Limpiar filtros</button>
+          <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+            <button id="toggleYearsBtn" class="clear-filters" style="color:var(--ink-soft);text-decoration:none;">📂 Colapsar años</button>
+            <button id="resetFiltersBtn" class="clear-filters" style="display:none;">Limpiar filtros</button>
+          </div>
         </div>
 
         <div id="palmaresContainer"></div>
@@ -2318,7 +2386,7 @@
 
           <div class="panel-card">
             <h3 class="panel-title">Top Federaciones Conquistadas</h3>
-            <p class="panel-sub">Federaciones con mayor cosecha registrada (Era eFootball)</p>
+            <p class="panel-sub">Federaciones con mayor cosecha registrada (Todas las eras)</p>
             <div class="fed-bars" id="fedBarList"></div>
           </div>
         </div>
@@ -2729,7 +2797,10 @@
 
   </main>
 
-    <!-- ================= RADIO MASTER INVICTUS 『M.I』 ================= -->
+      <!-- Botón discreto Volver Arriba -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Volver arriba" title="Volver arriba">↑</button>
+
+  <!-- ================= RADIO MASTER INVICTUS 『M.I』 ================= -->
   <aside class="radio-dock" id="radioDock" aria-label="Reproductor Radio Master Invictus">
     <div class="radio-head">
       <div class="radio-brand">🎵 RADIO <span>『M.I』</span></div>
@@ -2803,7 +2874,7 @@
   </footer>
 
   <!-- Base de datos externa -->
-  <script src="data.js?v=5"></script>
+  <script src="data.js?v=7"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -2837,16 +2908,25 @@
       const VALID_TABS = ['inicio', 'palmares', 'hazanas', 'estadisticas', 'historia', 'plantilla', 'pruebas', 'identidad'];
       const total = DATA.palmares.length;
 
+      // Normalización sin tildes para búsquedas y agrupaciones
+      function normText(str) {
+        return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+      }
+
       // Normalizador de familias para Multicampeonatos (sin tocar el nombre original que se muestra)
       function getTournamentFamily(rawName) {
-        let s = rawName.toUpperCase().trim()
-          .replace(/Á/g, 'A').replace(/É/g, 'E').replace(/Í/g, 'I')
-          .replace(/Ó/g, 'O').replace(/Ú/g, 'U').replace(/Ü/g, 'U')
-          .replace(/\s+/g, ' ');
+        let s = normText(rawName).toUpperCase().replace(/\s+/g, ' ');
         s = s.replace(/^(TORNEO|COPA|CAMPEONATO|THE)\s+/, '');
-        if (s === 'PRIMERA DIVISION' || s === '1RA DIVISION') return { key: 'PRIMERA_DIV', label: 'Primera División' };
-        if (s === 'SEGUNDA DIVISION' || s === '2DA DIVISION') return { key: 'SEGUNDA_DIV', label: 'Segunda División' };
-        if (s === 'TERCERA DIVISION' || s === '3RA DIVISION') return { key: 'TERCERA_DIV', label: 'Tercera División' };
+        const sNoEd = s.replace(/\s+(ED\.?\s*\d+|2019\s*ED1|T\d+)$/, '');
+        if (sNoEd === 'PRIMERA DIVISION' || sNoEd === '1RA DIVISION') return { key: 'PRIMERA_DIV', label: 'Primera División' };
+        if (sNoEd === 'SEGUNDA DIVISION' || sNoEd === '2DA DIVISION') return { key: 'SEGUNDA_DIV', label: 'Segunda División' };
+        if (sNoEd === 'TERCERA DIVISION' || sNoEd === '3RA DIVISION') return { key: 'TERCERA_DIV', label: 'Tercera División' };
+        if (s.endsWith('GUERRA DE CLANES')) return { key: 'GUERRA_DE_CLANES', label: 'Guerra de Clanes' };
+        if (s.includes('ROAR LEAGUE')) return { key: 'ROAR_LEAGUE', label: 'Roar League' };
+        if (sNoEd === 'LEONES LATINOS') return { key: 'LEONES_LATINOS', label: 'Leones Latinos' };
+        if (sNoEd === 'LIGA DE CLANES') return { key: 'LIGA_DE_CLANES', label: 'Liga de Clanes' };
+        if (s === 'RELAMPAGO' || s === 'RELAMPAGO DE CLANES') return { key: 'RELAMPAGO', label: 'Torneo Relámpago' };
+        if (s === 'SUPER CUP' || s === 'SUPERCUP') return { key: 'SUPER_CUP', label: 'Super Cup' };
         if (s === 'SULAMERICANO' || s === 'SULAMERICANA') return { key: 'SULAMERICANO', label: 'Campeonato Sulamericano' };
         if (s === 'ALIANZA') return { key: 'ALIANZA', label: 'Copa Alianza' };
         if (s === 'DREAM TEAM') return { key: 'DREAM_TEAM', label: 'Dream Team' };
@@ -2861,9 +2941,9 @@
         if (s === 'DE MAESTROS') return { key: 'MAESTROS', label: 'Torneo de Maestros' };
         if (s === 'AIRMALL' || s === 'AIR MALL') return { key: 'AIRMALL', label: 'Air Mall' };
         if (s === 'ELEMENTRIX') return { key: 'ELEMENTRIX', label: 'Copa Elementrix' };
-        if (s === 'SEGUNDA DIVISION ASO-PES') return { key: '2DA_ASOPES', label: '2da División ASO-PES' };
         if (s === 'FIDP') return { key: 'FIDP', label: 'Copa FIDP' };
-        // Default: Title Case clean label
+        if (s === 'FOOTBALL LAGLINE' || s === 'FOOTBAL LAGLINE') return { key: 'LAGLINE', label: 'Football Lagline' };
+        if (s === 'SOCCER SPORT CLUB' || s === 'SOCCER SPORTS CLUB') return { key: 'SOCCER_SC', label: 'Soccer Sports Club' };
         const pretty = rawName.trim();
         return { key: s, label: pretty };
       }
@@ -3075,7 +3155,7 @@
       }
 
       function getFilteredTrophies() {
-        const q = state.search.trim().toLowerCase();
+        const q = normText(state.search);
         let list = ALL_TROPHIES.filter(t => {
           if (state.era !== 'ALL' && t.era !== state.era) return false;
           if (state.year !== 'ALL' && t.anio !== state.year) return false;
@@ -3085,7 +3165,7 @@
             if (state.fed !== 'SIN_FED' && t.fed !== state.fed) return false;
           }
           if (q) {
-            const hay = `${t.torneo} ${t.fed} ${t.fecha} ${t.anio} #${t.nro}`.toLowerCase();
+            const hay = normText(`${t.torneo} ${t.fed} ${t.fecha} ${t.anio} #${t.nro}`);
             if (!hay.includes(q)) return false;
           }
           return true;
@@ -3478,7 +3558,7 @@
       const topFeds = Object.entries(fedCounts)
         .filter(([k]) => k !== 'SIN_FED')
         .sort((a, b) => b[1] - a[1])
-        .slice(0, 8);
+        .slice(0, 10);
       const maxFed = topFeds[0] ? topFeds[0][1] : 1;
 
       topFeds.forEach(([fed, cnt]) => {
@@ -3611,11 +3691,11 @@
 
       const rosterGrid = document.getElementById('rosterGrid');
       function renderRoster() {
-        const q = playerQuery.trim().toLowerCase();
+        const q = normText(playerQuery);
         const list = DATA.plantilla.filter(p => {
           const label = `${p.flag} ${p.pais}`;
           if (selectedCountry !== 'ALL' && label !== selectedCountry) return false;
-          if (q && !(`${p.nombre} ${p.pais} ${p.roles.join(' ')} #${p.num}`).toLowerCase().includes(q)) return false;
+          if (q && !normText(`${p.nombre} ${p.pais} ${p.roles.join(' ')} #${p.num}`).includes(q)) return false;
           return true;
         });
 
@@ -3660,12 +3740,42 @@
       renderRoster();
       applyHashRoute();
 
+      // ================= COLAPSAR / EXPANDIR AÑOS (PALMARÉS) =================
+      let allYearsCollapsed = false;
+      const toggleYearsBtn = document.getElementById('toggleYearsBtn');
+      if (toggleYearsBtn) {
+        toggleYearsBtn.addEventListener('click', () => {
+          const blocks = palmaresContainer.querySelectorAll('.year-block');
+          if (!blocks.length) return;
+          allYearsCollapsed = !allYearsCollapsed;
+          blocks.forEach(b => b.classList.toggle('collapsed', allYearsCollapsed));
+          toggleYearsBtn.textContent = allYearsCollapsed ? '📂 Expandir años' : '📂 Colapsar años';
+        });
+      }
+
+      // ================= BOTÓN VOLVER ARRIBA =================
+      const scrollTopBtn = document.getElementById('scrollTopBtn');
+      if (scrollTopBtn) {
+        window.addEventListener('scroll', () => {
+          scrollTopBtn.classList.toggle('visible', window.scrollY > 420);
+        }, { passive: true });
+        scrollTopBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
       // ================= RADIO MASTER INVICTUS 『M.I』 =================
       const PLAYLIST = DATA.playlist || [];
       if (PLAYLIST.length > 0) {
         const audio = new Audio();
         audio.preload = 'none';
-        audio.volume = 0.4;
+
+        let savedVol = 0.4;
+        try {
+          const v = parseFloat(localStorage.getItem('mi_radio_vol'));
+          if (isFinite(v) && v >= 0 && v <= 1) savedVol = v;
+        } catch (e) {}
+        audio.volume = savedVol;
 
         let curIdx = 0;
         let isShuffle = false;
@@ -3688,6 +3798,8 @@
         const volEl = document.getElementById('radioVol');
         const plWrap = document.getElementById('radioPlaylist');
 
+        volEl.value = String(savedVol);
+
         function fmtTime(sec) {
           if (!isFinite(sec) || sec < 0) return '0:00';
           const m = Math.floor(sec / 60);
@@ -3695,22 +3807,50 @@
           return `${m}:${s < 10 ? '0' : ''}${s}`;
         }
 
+        function updateMediaSession(track) {
+          if (!('mediaSession' in navigator) || !track) return;
+          try {
+            navigator.mediaSession.metadata = new MediaMetadata({
+              title: `${String(track.nro).padStart(2, '0')}. ${track.titulo}`,
+              artist: track.artista,
+              album: `Radio Master Invictus 『M.I』 · ${track.bloque}`,
+              artwork: [
+                { src: 'assets/escudo-290.jpg', sizes: '512x512', type: 'image/jpeg' }
+              ]
+            });
+          } catch (e) {}
+        }
+
         function renderPlaylistUI() {
-          plWrap.innerHTML = PLAYLIST.map((t, i) => `
-            <button class="radio-pl-item ${i === curIdx ? 'active' : ''}" data-idx="${i}">
-              <span class="radio-pl-num">${String(t.nro).padStart(2, '0')}</span>
-              <span class="radio-pl-text">
-                <div class="radio-pl-t">${t.titulo}</div>
-                <div class="radio-pl-a">${t.artista} · ${t.bloque}</div>
-              </span>
-            </button>
-          `).join('');
+          let lastBlock = '';
+          let out = '';
+          PLAYLIST.forEach((t, i) => {
+            if (t.bloque !== lastBlock) {
+              lastBlock = t.bloque;
+              out += `<div class="radio-pl-group">${t.bloque}</div>`;
+            }
+            out += `
+              <button class="radio-pl-item ${i === curIdx ? 'active' : ''}" data-idx="${i}">
+                <span class="radio-pl-num">${String(t.nro).padStart(2, '0')}</span>
+                <span class="radio-pl-text">
+                  <div class="radio-pl-t">${t.titulo}</div>
+                  <div class="radio-pl-a">${t.artista}</div>
+                </span>
+              </button>
+            `;
+          });
+          plWrap.innerHTML = out;
           plWrap.querySelectorAll('.radio-pl-item').forEach(btn => {
             btn.addEventListener('click', () => {
               consecutiveErrors = 0;
               loadTrack(Number(btn.dataset.idx), true);
             });
           });
+        }
+
+        function scrollActiveTrackIntoView() {
+          const activeItem = plWrap.querySelector('.radio-pl-item.active');
+          if (activeItem) activeItem.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         }
 
         function loadTrack(idx, autoPlay) {
@@ -3723,7 +3863,9 @@
           curTimeEl.textContent = '0:00';
           durTimeEl.textContent = '0:00';
           audio.src = t.src;
+          updateMediaSession(t);
           renderPlaylistUI();
+          if (plWrap.classList.contains('open')) scrollActiveTrackIntoView();
           if (autoPlay) {
             audio.play().catch(() => {
               statusEl.textContent = 'Pulsa ▶ para iniciar el audio';
@@ -3741,15 +3883,26 @@
           }
         }
 
+        if ('mediaSession' in navigator) {
+          try {
+            navigator.mediaSession.setActionHandler('play', () => audio.play().catch(() => {}));
+            navigator.mediaSession.setActionHandler('pause', () => audio.pause());
+            navigator.mediaSession.setActionHandler('previoustrack', () => { consecutiveErrors = 0; loadTrack(curIdx - 1, true); });
+            navigator.mediaSession.setActionHandler('nexttrack', () => { consecutiveErrors = 0; nextTrack(); });
+          } catch (e) {}
+        }
+
         audio.addEventListener('play', () => {
           consecutiveErrors = 0;
           playBtn.textContent = '⏸';
           navBtn.classList.add('playing');
           statusEl.textContent = '';
+          if ('mediaSession' in navigator) { try { navigator.mediaSession.playbackState = 'playing'; } catch (e) {} }
         });
         audio.addEventListener('pause', () => {
           playBtn.textContent = '▶';
           navBtn.classList.remove('playing');
+          if ('mediaSession' in navigator) { try { navigator.mediaSession.playbackState = 'paused'; } catch (e) {} }
         });
         audio.addEventListener('ended', () => {
           consecutiveErrors = 0;
@@ -3805,12 +3958,15 @@
         listBtn.addEventListener('click', () => {
           plWrap.classList.toggle('open');
           listBtn.classList.toggle('active', plWrap.classList.contains('open'));
+          if (plWrap.classList.contains('open')) scrollActiveTrackIntoView();
         });
         seekEl.addEventListener('input', () => {
           if (audio.duration) audio.currentTime = (seekEl.value / 100) * audio.duration;
         });
         volEl.addEventListener('input', () => {
-          audio.volume = Number(volEl.value);
+          const val = Number(volEl.value);
+          audio.volume = val;
+          try { localStorage.setItem('mi_radio_vol', String(val)); } catch (e) {}
         });
 
         loadTrack(0, false);
