@@ -1,0 +1,1081 @@
+// =========================================================================
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v2 (data.js)
+// =========================================================================
+// ¿GANARON UN NUEVO TÍTULO?
+// Solo agrega UNA línea al principio de PALMARES (justo debajo del corchete [):
+//   {"torneo": "NOMBRE DEL TORNEO", "fed": "FEDERACIÓN", "fecha": "DD/MM/AAAA", "anio": 2027, "era": "eFootball"},
+// Guarda el archivo en GitHub y toda la web (contadores, gráficos y filtros)
+// se actualizará automáticamente.
+//
+// ¿QUIERES AGREGAR OTRA HAZAÑA / FINAL HISTÓRICA (ej. Trofeo #300)?
+// Agrega un bloque nuevo dentro de `hazanas` indicando `trophyNro: 300`, y
+// automáticamente quedará enlazado al hacer clic en ese trofeo en el Palmarés.
+// =========================================================================
+
+window.MI_DATA = {
+  club: {
+    nombre: "MASTER INVICTUS",
+    sigla: "『M.I』",
+    fundacion: 2018,
+    lema: "MÁS QUE UN CLUB · FÚTBOL TOTAL DESDE 2018",
+    instagram: "https://www.instagram.com/master_invictus/",
+    instagramHandle: "@master_invictus"
+  },
+
+  directiva: {
+  "presidente": {
+    "nombre": "FelipeMj",
+    "cargo": "Presidente & Director Técnico",
+    "pais": "🇨🇱"
+  },
+  "cuerpoTecnico": [
+    {
+      "cargo": "Director Técnico",
+      "miembros": [
+        "FelipeMj"
+      ]
+    },
+    {
+      "cargo": "Ayudantes Técnicos (Colíderes)",
+      "miembros": [
+        "Sayan",
+        "Jamg",
+        "Angel"
+      ]
+    },
+    {
+      "cargo": "Jefe de Scouting",
+      "miembros": [
+        "Exe_ren"
+      ]
+    },
+    {
+      "cargo": "Analistas Tácticos",
+      "miembros": [
+        "Osorio",
+        "Diego K"
+      ]
+    },
+    {
+      "cargo": "Diseño Gráfico",
+      "miembros": [
+        "Joel Ac"
+      ]
+    }
+  ],
+  "juntaDirectiva": [
+    "Josué",
+    "Osorio",
+    "Valentino",
+    "Exe_ren",
+    "Luccas",
+    "Diego K",
+    "Jessinho",
+    "Andres",
+    "Joel Ac",
+    "Richard"
+  ]
+},
+
+  hazanas: [
+  {
+    "id": "trofeo-100",
+    "trophyNro": 100,
+    "badge": "TROFEO #100 · CENTENARIO",
+    "torneo": "OLYMPUS CUP",
+    "instancia": "FINAL",
+    "federacion": "Torneo Oficial eFootball",
+    "fecha": "13/12/2023",
+    "rival": "RAGNAROK",
+    "rivalLogo": "assets/rival-ragnarok.jpg",
+    "marcadorMI": 6,
+    "marcadorRival": 4,
+    "desempate": null,
+    "banner": "assets/banner-100.jpg",
+    "captura": "assets/captura-100.jpg",
+    "protagonista": {
+      "nombre": "FelipeMj",
+      "rol": "Presidente & DT · Autor de un punto clave (2-1 vs Sánchez)",
+      "foto": "assets/felipemj.jpg"
+    },
+    "resumen": "El título que consagró a Master Invictus en el club de los tres dígitos. En una serie a 11 tableros frente a Ragnarok, el clan sacó toda su jerarquía en el cierre ganando los últimos tres duelos consecutivos (FelipeMj, Karlos S y Alan A) para sellar el 6-4 definitivo y levantar la copa #100.",
+    "datoCurioso": "Joyita histórica del vestuario: aquella noche Luccas y Diego K defendían a Ragnarok; tiempo después ficharían por Master Invictus para convertirse en referentes, Junta Directiva y protagonistas de la era dorada.",
+    "duelos": [
+      {
+        "nro": 1,
+        "mi": "Victor Allan",
+        "gMI": 5,
+        "gRival": 3,
+        "rival": "Caliel",
+        "res": "W"
+      },
+      {
+        "nro": 2,
+        "mi": "Gabriel",
+        "gMI": 0,
+        "gRival": 2,
+        "rival": "Juninho",
+        "res": "L"
+      },
+      {
+        "nro": 3,
+        "mi": "Eraldinho",
+        "gMI": 5,
+        "gRival": 2,
+        "rival": "Poncinho",
+        "res": "W"
+      },
+      {
+        "nro": 4,
+        "mi": "LV7",
+        "gMI": 2,
+        "gRival": 2,
+        "rival": "Cariel",
+        "res": "D"
+      },
+      {
+        "nro": 5,
+        "mi": "Josue V",
+        "gMI": 2,
+        "gRival": 0,
+        "rival": "Medrado",
+        "res": "W"
+      },
+      {
+        "nro": 6,
+        "mi": "Diego F",
+        "gMI": 3,
+        "gRival": 5,
+        "rival": "Luccas",
+        "res": "L"
+      },
+      {
+        "nro": 7,
+        "mi": "Bruninho",
+        "gMI": 0,
+        "gRival": 1,
+        "rival": "Alexandre",
+        "res": "L"
+      },
+      {
+        "nro": 8,
+        "mi": "Sebas N",
+        "gMI": 0,
+        "gRival": 1,
+        "rival": "Pedro",
+        "res": "L"
+      },
+      {
+        "nro": 9,
+        "mi": "FelipeMj",
+        "gMI": 2,
+        "gRival": 1,
+        "rival": "Sánchez",
+        "res": "W"
+      },
+      {
+        "nro": 10,
+        "mi": "Karlos S",
+        "gMI": 3,
+        "gRival": 1,
+        "rival": "Diego K",
+        "res": "W"
+      },
+      {
+        "nro": 11,
+        "mi": "Alan A",
+        "gMI": 2,
+        "gRival": 1,
+        "rival": "Nicolás",
+        "res": "W"
+      }
+    ]
+  },
+  {
+    "id": "trofeo-200",
+    "trophyNro": 200,
+    "badge": "TROFEO #200 · BICENTENARIO",
+    "torneo": "XTETRME SOCCER",
+    "instancia": "GRAN FINAL",
+    "federacion": "FED BEST EFOOTBALL",
+    "fecha": "05/07/2025",
+    "rival": "DEATH ATTACK",
+    "rivalLogo": "assets/rival-death-attack.jpg",
+    "marcadorMI": 3,
+    "marcadorRival": 3,
+    "desempate": {
+      "mi": "Luccas",
+      "gMI": 1,
+      "gRival": 0,
+      "rival": "Sotto"
+    },
+    "banner": "assets/banner-200.jpg",
+    "captura": "assets/captura-200.jpg",
+    "protagonista": {
+      "nombre": "Luccas",
+      "rol": "Héroe Bicentenario · Ganó su tablero (2-0) y el desempate decisivo (1-0 vs Sotto)",
+      "foto": "assets/luccas.jpg"
+    },
+    "resumen": "En pleno 2025 récord (101 títulos en un año), Master Invictus alcanzó la barrera mítica de los 200 campeonatos en una final de infarto frente a Death Attack. Tras un global igualado 3-3 en los 7 tableros, todo se definió a partido único en el desempate y Luccas no falló: 1-0 frente a Sotto para desatar la gloria bicentenaria.",
+    "datoCurioso": "El destino cerró el círculo perfecto: Luccas, quien había estado en la vereda rival en la final del Trofeo #100, se vistió de héroe absoluto con la franja roja para darle a Master Invictus el histórico Trofeo #200.",
+    "duelos": [
+      {
+        "nro": 1,
+        "mi": "Luccas",
+        "gMI": 2,
+        "gRival": 0,
+        "rival": "Rival Death Attack",
+        "res": "W"
+      },
+      {
+        "nro": 2,
+        "mi": "Joel Ac",
+        "gMI": 2,
+        "gRival": 1,
+        "rival": "Rival Death Attack",
+        "res": "W"
+      },
+      {
+        "nro": 3,
+        "mi": "Exe",
+        "gMI": 0,
+        "gRival": 5,
+        "rival": "Mendonca",
+        "res": "L"
+      },
+      {
+        "nro": 4,
+        "mi": "Abdiel",
+        "gMI": 1,
+        "gRival": 2,
+        "rival": "Sotto",
+        "res": "L"
+      },
+      {
+        "nro": 5,
+        "mi": "Luiz Nub",
+        "gMI": 1,
+        "gRival": 1,
+        "rival": "Stiven Restrepo",
+        "res": "D"
+      },
+      {
+        "nro": 6,
+        "mi": "Cardona",
+        "gMI": 1,
+        "gRival": 3,
+        "rival": "Titinho",
+        "res": "L"
+      },
+      {
+        "nro": 7,
+        "mi": "VP",
+        "gMI": 1,
+        "gRival": 0,
+        "rival": "Rival Death Attack",
+        "res": "W"
+      }
+    ]
+  }
+],
+
+  plantilla: [
+  {
+    "num": 1,
+    "nombre": "FelipeMj",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Presidente",
+      "Director Técnico"
+    ]
+  },
+  {
+    "num": 2,
+    "nombre": "Diego K",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva",
+      "Analista"
+    ]
+  },
+  {
+    "num": 3,
+    "nombre": "Luccas",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva"
+    ]
+  },
+  {
+    "num": 4,
+    "nombre": "Edson",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 5,
+    "nombre": "Alan A",
+    "code": "PY",
+    "pais": "Paraguay",
+    "flag": "🇵🇾",
+    "roles": [
+      "Histórico"
+    ]
+  },
+  {
+    "num": 6,
+    "nombre": "Joel Ac",
+    "code": "EC",
+    "pais": "Ecuador",
+    "flag": "🇪🇨",
+    "roles": [
+      "Junta Directiva",
+      "Diseño Gráfico"
+    ]
+  },
+  {
+    "num": 7,
+    "nombre": "Exe",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva",
+      "Jefe de Scouting"
+    ]
+  },
+  {
+    "num": 8,
+    "nombre": "Kev",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": []
+  },
+  {
+    "num": 9,
+    "nombre": "Luis Fernando",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": []
+  },
+  {
+    "num": 10,
+    "nombre": "Richard",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
+    "roles": [
+      "Junta Directiva"
+    ]
+  },
+  {
+    "num": 11,
+    "nombre": "Panda",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
+    "roles": []
+  },
+  {
+    "num": 12,
+    "nombre": "Joao Guilherme",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 13,
+    "nombre": "Roney",
+    "code": "CR",
+    "pais": "Costa Rica",
+    "flag": "🇨🇷",
+    "roles": []
+  },
+  {
+    "num": 14,
+    "nombre": "Pineda",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
+    "roles": []
+  },
+  {
+    "num": 15,
+    "nombre": "Braigton",
+    "code": "EC",
+    "pais": "Ecuador",
+    "flag": "🇪🇨",
+    "roles": []
+  },
+  {
+    "num": 16,
+    "nombre": "Belman",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
+    "roles": []
+  },
+  {
+    "num": 17,
+    "nombre": "Josue",
+    "code": "US",
+    "pais": "Estados Unidos",
+    "flag": "🇺🇸",
+    "roles": [
+      "Junta Directiva"
+    ]
+  },
+  {
+    "num": 18,
+    "nombre": "Valentino",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva"
+    ]
+  },
+  {
+    "num": 19,
+    "nombre": "Vinizinn",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 20,
+    "nombre": "Charles Arturo",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": []
+  },
+  {
+    "num": 21,
+    "nombre": "Carlinhos",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 22,
+    "nombre": "Sandrinho",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 23,
+    "nombre": "JDiego",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": []
+  },
+  {
+    "num": 24,
+    "nombre": "Mike",
+    "code": "US",
+    "pais": "Estados Unidos",
+    "flag": "🇺🇸",
+    "roles": []
+  },
+  {
+    "num": 25,
+    "nombre": "D.Saloto",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 26,
+    "nombre": "Jessinho",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva"
+    ]
+  },
+  {
+    "num": 27,
+    "nombre": "Wilson Reyes",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": []
+  },
+  {
+    "num": 28,
+    "nombre": "Jamg",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
+    "roles": [
+      "Ayudante Técnico"
+    ]
+  },
+  {
+    "num": 29,
+    "nombre": "Nelson",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
+    "roles": []
+  },
+  {
+    "num": 30,
+    "nombre": "Caio",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": []
+  },
+  {
+    "num": 31,
+    "nombre": "Choutinho",
+    "code": "US",
+    "pais": "Estados Unidos",
+    "flag": "🇺🇸",
+    "roles": []
+  },
+  {
+    "num": 32,
+    "nombre": "Osorio",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": [
+      "Junta Directiva",
+      "Analista"
+    ]
+  },
+  {
+    "num": 33,
+    "nombre": "Andres Tm",
+    "code": "EC",
+    "pais": "Ecuador",
+    "flag": "🇪🇨",
+    "roles": []
+  },
+  {
+    "num": 34,
+    "nombre": "René",
+    "code": "EC",
+    "pais": "Ecuador",
+    "flag": "🇪🇨",
+    "roles": []
+  },
+  {
+    "num": 35,
+    "nombre": "Saxofonista",
+    "code": "DO",
+    "pais": "Rep. Dominicana",
+    "flag": "🇩🇴",
+    "roles": []
+  },
+  {
+    "num": 36,
+    "nombre": "Jfc",
+    "code": "HN",
+    "pais": "Honduras",
+    "flag": "🇭🇳",
+    "roles": []
+  },
+  {
+    "num": 37,
+    "nombre": "Obando",
+    "code": "CR",
+    "pais": "Costa Rica",
+    "flag": "🇨🇷",
+    "roles": [
+      "Histórico"
+    ]
+  },
+  {
+    "num": 38,
+    "nombre": "Ronald",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
+    "roles": []
+  },
+  {
+    "num": 39,
+    "nombre": "Axel",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": []
+  },
+  {
+    "num": 40,
+    "nombre": "Karlos S",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": []
+  },
+  {
+    "num": 41,
+    "nombre": "Camilo B",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": []
+  },
+  {
+    "num": 42,
+    "nombre": "Alejo",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": []
+  },
+  {
+    "num": 43,
+    "nombre": "Angel",
+    "code": "HN",
+    "pais": "Honduras",
+    "flag": "🇭🇳",
+    "roles": [
+      "Ayudante Técnico"
+    ]
+  },
+  {
+    "num": 44,
+    "nombre": "Sayan",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Ayudante Técnico"
+    ]
+  },
+  {
+    "num": 45,
+    "nombre": "Villa",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": []
+  },
+  {
+    "num": 46,
+    "nombre": "Leonardo",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": []
+  },
+  {
+    "num": 47,
+    "nombre": "Carlinhos",
+    "code": "BO",
+    "pais": "Bolivia",
+    "flag": "🇧🇴",
+    "roles": []
+  },
+  {
+    "num": 48,
+    "nombre": "Orlando",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": []
+  },
+  {
+    "num": 49,
+    "nombre": "Mateo",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
+    "roles": []
+  },
+  {
+    "num": 50,
+    "nombre": "Aleph",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
+    "roles": []
+  },
+  {
+    "num": 51,
+    "nombre": "Gabriel Souza",
+    "code": "BR",
+    "pais": "Brasil",
+    "flag": "🇧🇷",
+    "roles": [
+      "Histórico"
+    ]
+  },
+  {
+    "num": 52,
+    "nombre": "Andres",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": [
+      "Junta Directiva"
+    ]
+  },
+  {
+    "num": 53,
+    "nombre": "Yori",
+    "code": "PA",
+    "pais": "Panamá",
+    "flag": "🇵🇦",
+    "roles": []
+  },
+  {
+    "num": 54,
+    "nombre": "Yester",
+    "code": "HN",
+    "pais": "Honduras",
+    "flag": "🇭🇳",
+    "roles": []
+  },
+  {
+    "num": 55,
+    "nombre": "Eder",
+    "code": "MX",
+    "pais": "México",
+    "flag": "🇲🇽",
+    "roles": []
+  },
+  {
+    "num": 56,
+    "nombre": "Barbara",
+    "code": "CL",
+    "pais": "Chile",
+    "flag": "🇨🇱",
+    "roles": []
+  },
+  {
+    "num": 57,
+    "nombre": "Daviz",
+    "code": "PE",
+    "pais": "Perú",
+    "flag": "🇵🇪",
+    "roles": []
+  },
+  {
+    "num": 58,
+    "nombre": "Juanma",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
+    "roles": []
+  }
+],
+
+  // Ordenados del más reciente (#290) al más antiguo (#1)
+  palmares: [
+    {"torneo": "COPA ANUBIS", "fed": "OBQ", "fecha": "08/11/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "SUPER CUP", "fed": "AKL FEDERATIONS", "fecha": "30/10/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "SLYTHERIN CUP", "fed": "INTERCONTINENTAL", "fecha": "18/10/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "FORTIS ET MAGNUS", "fed": "INTERCONTINENTAL", "fecha": "04/10/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "CAMPEONATO SULAMERICANO", "fed": "OBQ", "fecha": "20/09/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "ECSTASIS CUP", "fed": "INTERCONTINENTAL", "fecha": "19/09/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "GOLDEN GOAL", "fed": "OBQ", "fecha": "18/09/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "SUPER COPA", "fed": "FIEM", "fecha": "13/09/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "ELEMENTRIX", "fed": "OBQ", "fecha": "04/09/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "ANUBIS 3X3", "fed": "OBQ", "fecha": "04/09/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "COPA FÉNIX", "fed": "OBQ", "fecha": "17/08/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "PRIMERA DIVISIÓN ROAR LEAGUE", "fed": "AKL FEDERATIONS", "fecha": "29/07/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "STAR CUP", "fed": "BEST EFOOTBALL", "fecha": "28/07/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "TORNEO ÉPICO", "fed": "FIEM", "fecha": "16/07/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "KRYSTAL CUP", "fed": "INTERCONTINENTAL", "fecha": "03/07/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "THE ROOM OF LEGENDS", "fed": "INTERCONTINENTAL", "fecha": "03/07/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "ECSTASIS CUP", "fed": "INTERCONTINENTAL", "fecha": "03/07/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "THE DREAM TEAM", "fed": "INTERCONTINENTAL", "fecha": "26/06/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "ROAR LEAGUE S7 APERTURA", "fed": "AKL FEDERATIONS", "fecha": "26/05/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "PHOENIX CUP", "fed": "INTERCONTINENTAL", "fecha": "14/05/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "COPA FORTIS ET MAGNUS", "fed": "INTERCONTINENTAL", "fecha": "25/03/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "LEAGUE CUP", "fed": "FIEM", "fecha": "23/03/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "COPA SANTANDER", "fed": "INTERCONTINENTAL", "fecha": "22/03/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "TORNEO ÉPICO", "fed": "FIEM", "fecha": "22/03/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "TORNEO HORROCRUX", "fed": "OBQ", "fecha": "18/03/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "THE ROOM OF LEGENDS", "fed": "INTERCONTINENTAL", "fecha": "17/03/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "DEVILS CUP", "fed": "INTERCONTINENTAL", "fecha": "15/03/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "TORNEO ARRIVVALL", "fed": "BEST EFOOTBALL", "fecha": "18/02/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "COPA ELITE PLUS", "fed": "ELITE PLUS", "fecha": "04/02/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "SUPER LIGA", "fed": "FIEM", "fecha": "26/01/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "COPA KRYPTON", "fed": "FIEM", "fecha": "25/01/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "TORNEO DREAM TEAM", "fed": "INTERCONTINENTAL", "fecha": "21/01/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "TORNEO LA 27", "fed": "FIEM", "fecha": "21/01/2026", "anio": 2026, "era": "eFootball"},
+    {"torneo": "COPA LIVE CLANS", "fed": "VIKINGS LEAGUE", "fecha": "20/12/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "BATTLE OF CHAMPIONS", "fed": "W.E", "fecha": "14/12/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "ROAR LEAGUE APERTURA", "fed": "AKL FEDERATIONS", "fecha": "12/12/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "KRYSTAL CUP", "fed": "INTERCONTINENTAL", "fecha": "12/12/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "EVOLUTION SOCCER", "fed": "OBQ", "fecha": "12/12/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "DREAM TEAM", "fed": "INTERCONTINENTAL", "fecha": "07/12/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA ELEMENTRIX", "fed": "OBQ", "fecha": "29/11/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "PRIMERA DIVISIÓN", "fed": "FIEM", "fecha": "18/11/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "SUPER CUP", "fed": "VIKINGS LEAGUE", "fecha": "14/11/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA FÉNIX", "fed": "OBQ", "fecha": "10/11/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO LA 27", "fed": "FIEM", "fecha": "07/11/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "OKUMA MUSTANG", "fed": "BEST EFOOTBALL", "fecha": "04/11/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA E.M.M.A", "fed": "OBQ", "fecha": "31/10/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA MAYA", "fed": "OBQ", "fecha": "09/10/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "MUNDIAL DE CLANES", "fed": "ELITE PLUS", "fecha": "06/10/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "BALLON D'OR", "fed": "FEDELATAM", "fecha": "29/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "SHHAMANS", "fed": "FEDELATAM", "fecha": "28/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "LIGA A", "fed": "MERCOSUL", "fecha": "28/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "THE ROOM OF LEGENDS", "fed": "INTERCONTINENTAL", "fecha": "26/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "SAMURAI CUP", "fed": "OBQ", "fecha": "24/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "AIRMALL", "fed": "BEST EFOOTBALL", "fecha": "23/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "FOATBALL", "fed": "BEST EFOOTBALL", "fecha": "22/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "OKUMA MUSTANG", "fed": "BEST EFOOTBALL", "fecha": "13/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "INFINITY CUP", "fed": "W.E", "fecha": "07/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "KRYSTAL CUP", "fed": "INTERCONTINENTAL", "fecha": "06/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "ECSTASIS CUP", "fed": "INTERCONTINENTAL", "fecha": "03/09/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "THE MESSI EXPERIENCE", "fed": "FEDELATAM", "fecha": "26/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "MUNDIAL DE CLANES", "fed": "ELITE PLUS", "fecha": "22/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO SLEGULS", "fed": "BEST EFOOTBALL", "fecha": "18/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "SULAMERICANO", "fed": "OBQ", "fecha": "18/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "BALLON D'OR", "fed": "FEDELATAM", "fecha": "18/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA FÉNIX", "fed": "OBQ", "fecha": "15/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "2DA DIVISIÓN", "fed": "W.E", "fecha": "15/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA CLANDESTINOS", "fed": "FED CLANDESTINOS", "fecha": "15/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "STAR CUP", "fed": "BEST EFOOTBALL", "fecha": "15/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "ONE SHOOT", "fed": "BEST EFOOTBALL", "fecha": "11/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "CHAMPIONS SOCCER", "fed": "BEST EFOOTBALL", "fecha": "11/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA THE BEST", "fed": "W.E", "fecha": "10/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "CUP SERIES", "fed": "BEST EFOOTBALL", "fecha": "10/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "CHAMPIONS LEAGUE", "fed": "OBQ", "fecha": "09/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO VOLTDIWA", "fed": "BEST EFOOTBALL", "fecha": "07/08/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "LIGA A", "fed": "MERCOSUL", "fecha": "28/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "FENTANILO CUP", "fed": "INTERCONTINENTAL", "fecha": "18/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "EVOLUTION SOCCER", "fed": "OBQ", "fecha": "18/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA CASH", "fed": "INTERCONTINENTAL", "fecha": "16/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "ECSTASIS CUP", "fed": "INTERCONTINENTAL", "fecha": "16/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA AZTECA", "fed": "OBQ", "fecha": "14/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "GOLDEN GOAL", "fed": "OBQ", "fecha": "12/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "THE DREAM TEAM", "fed": "INTERCONTINENTAL", "fecha": "12/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "WARRIORS CUP", "fed": "FED CLANDESTINOS", "fecha": "11/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA FORTIS ET MAGNUS", "fed": "INTERCONTINENTAL", "fecha": "11/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "KRYSTAL CUP", "fed": "INTERCONTINENTAL", "fecha": "09/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "FANTASY GOLD", "fed": "INTERCONTINENTAL", "fecha": "09/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO VOLTDIWA", "fed": "BEST EFOOTBALL", "fecha": "08/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "3RA DIVISIÓN", "fed": "W.E", "fecha": "08/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO SOCCER", "fed": "BEST EFOOTBALL", "fecha": "06/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO EL COMANDANTE", "fed": "FEDELATAM", "fecha": "06/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "XTETRME SOCCER", "fed": "BEST EFOOTBALL", "fecha": "05/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "THE MESSI EXPERIENCE", "fed": "FEDELATAM", "fecha": "02/07/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "FOTBALL MOBILE CLUB", "fed": "BEST EFOOTBALL", "fecha": "28/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "GUARDIANS OF THE LEGACY", "fed": "FEDELATAM", "fecha": "27/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "DEVILS CUP", "fed": "INTERCONTINENTAL", "fecha": "25/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "THE CHAMPS", "fed": "INTERCONTINENTAL", "fecha": "24/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "ECSTASIS CUP", "fed": "INTERCONTINENTAL", "fecha": "23/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO SHISHIGANG", "fed": "FEDELATAM", "fecha": "22/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "SAMURAI CUP", "fed": "OBQ", "fecha": "05/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "PISTON CUP", "fed": "INTERCONTINENTAL", "fecha": "03/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO TITANS", "fed": "BEST EFOOTBALL", "fecha": "02/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA MAYA", "fed": "OBQ", "fecha": "02/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "THE DREAM TEAM", "fed": "INTERCONTINENTAL", "fecha": "02/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA CLAN-DESTINOS", "fed": "FED CLANDESTINOS", "fecha": "01/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "KRYSTAL CUP", "fed": "INTERCONTINENTAL", "fecha": "26/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "GOLDEN GOAL", "fed": "OBQ", "fecha": "20/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO EL COMANDANTE", "fed": "FEDELATAM", "fecha": "17/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA UNIÓN", "fed": "OBQ", "fecha": "16/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "FOTTBALL ONLINE", "fed": "BEST EFOOTBALL", "fecha": "15/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "FANTASY GOLD", "fed": "INTERCONTINENTAL", "fecha": "15/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO SLEGULS", "fed": "BEST EFOOTBALL", "fecha": "14/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA SANTANDER", "fed": "INTERCONTINENTAL", "fecha": "13/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "SULAMERICANA", "fed": "MERCOSUL", "fecha": "13/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "PLAY PRO GAMER", "fed": "BEST EFOOTBALL", "fecha": "08/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "THE CHAMPS", "fed": "INTERCONTINENTAL", "fecha": "05/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "GOLDEN PLIUS GAMER", "fed": "BEST EFOOTBALL", "fecha": "05/05/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "CAMPEONATO SULAMERICANO", "fed": "OBQ", "fecha": "29/04/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "CUP HEROINA", "fed": "INTERCONTINENTAL", "fecha": "29/04/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO FOATBALL", "fed": "BEST EFOOTBALL", "fecha": "27/04/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "SOCCER SPORT CLUB", "fed": "OBQ", "fecha": "22/04/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "OLIMPO CUP", "fed": "FEDELATAM", "fecha": "21/04/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "FOOTBAL LAGLINE", "fed": "BEST EFOOTBALL", "fecha": "30/03/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "ALIANZA", "fed": "FIEM", "fecha": "17/03/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "5TA EDICIÓN MUNDIAL DE CLUBES", "fed": "MERCOSUL", "fecha": "14/03/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "CHAMPIONS", "fed": "ELITE PLUS", "fecha": "23/02/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "EFOOTBALL CHAMPIONSHIP LEAGUE", "fed": "FBPM", "fecha": "18/02/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "OLIMPO CUP", "fed": "FEDELATAM", "fecha": "14/02/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "LEONES LATINOS T4", "fed": "CONCAF", "fecha": "08/02/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA E.M.M.A", "fed": "OBQ", "fecha": "05/02/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "TORNEO HORROCRUX", "fed": "OBQ", "fecha": "02/02/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA STARS", "fed": "FIEM", "fecha": "02/02/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "ALIANZA", "fed": "FIEM", "fecha": "02/02/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "COPA AZTECA", "fed": "OBQ", "fecha": "26/01/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "SUPER COPA", "fed": "FIEM", "fecha": "24/01/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "LEONES LATINOS T3", "fed": "CONCAF", "fecha": "29/12/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "ALIANZA", "fed": "ELITE PLUS", "fecha": "17/12/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "LATIN SOCCER", "fed": "", "fecha": "13/12/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "NEW TROCKLER", "fed": "BEST EFOOTBALL", "fecha": "30/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "LEONES LATINOS T2", "fed": "CONCAF", "fecha": "18/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO CHAMPAGNE", "fed": "ELITE PLUS", "fecha": "17/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "COPA DA LIGA", "fed": "MERCOSUL", "fecha": "16/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "COPA KRYPTON", "fed": "FIEM", "fecha": "06/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "PRIMERA DIVISIÓN", "fed": "FIEM", "fecha": "06/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "COPA E.M.M.A", "fed": "OBQ", "fecha": "04/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "EUROCOPA", "fed": "ELITE PLUS", "fecha": "01/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "GESELLSCHAFT", "fed": "ELITE PLUS", "fecha": "01/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "COPA ORO", "fed": "ELITE PLUS", "fecha": "01/11/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "COPA UNIÓN", "fed": "OBQ", "fecha": "26/10/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "ECG FLASH CUP", "fed": "MDA BLAST", "fecha": "12/10/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "SOCCER SPORTS CLUB", "fed": "OBQ", "fecha": "06/10/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "WORLD CUP", "fed": "ELITE PLUS", "fecha": "04/10/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "FOOTBALL MOBILE CLUB", "fed": "BEST EFOOTBALL", "fecha": "02/10/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "GESELLSCHAFT", "fed": "ELITE PLUS", "fecha": "27/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "MILENIO", "fed": "ELITE PLUS", "fecha": "24/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO JOGA BONITO", "fed": "FED 94", "fecha": "21/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "EGC GUERRA DE CLANES", "fed": "MDA BLAST", "fecha": "21/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO ARRIVVALL", "fed": "BEST EFOOTBALL", "fecha": "19/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO FOTBALL ONLINE", "fed": "BEST EFOOTBALL", "fecha": "18/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO APOKALYPSE", "fed": "BEST EFOOTBALL", "fecha": "16/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "BRIDGESTONE PRO", "fed": "BEST EFOOTBALL", "fecha": "15/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "ECLASH CUP", "fed": "FIEM", "fecha": "03/09/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "OLIMPIADAS PARÍS 2024", "fed": "", "fecha": "30/08/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO TITANS", "fed": "BEST EFOOTBALL", "fecha": "29/08/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO SHISHIGANG", "fed": "FEDELATAM", "fecha": "29/08/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO SHHAMANS", "fed": "FEDELATAM", "fecha": "26/08/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "EFOOTBALL COMUNITY CUP", "fed": "", "fecha": "20/08/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "CHAMPIONS", "fed": "ELITE PLUS", "fecha": "17/08/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "WORLD CUP", "fed": "ELITE PLUS", "fecha": "01/08/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "1RA DIVISIÓN", "fed": "W.E", "fecha": "26/07/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO AIR MALL", "fed": "BEST EFOOTBALL", "fecha": "25/07/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "FOOTBALL LAGLINE", "fed": "BEST EFOOTBALL", "fecha": "22/07/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "BALLON D'OR", "fed": "FEDELATAM", "fecha": "21/07/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "COPA KRYPTON", "fed": "FIEM", "fecha": "15/07/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "2DA DIVISIÓN", "fed": "W.E", "fecha": "06/07/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "COPA DA LIGA", "fed": "MERCOSUL", "fecha": "22/06/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "ALIANZA", "fed": "FIEM", "fecha": "07/06/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "1RA DIVISIÓN", "fed": "ELITE PLUS", "fecha": "06/06/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "LATAM LEAGUE", "fed": "", "fecha": "29/05/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "ECLASH CUP", "fed": "FIEM", "fecha": "29/05/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "LIGA \"D\"", "fed": "FIEM", "fecha": "14/05/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "THE MESSI EXPERIENCE", "fed": "FEDELATAM", "fecha": "11/04/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "LATIN SOCCER", "fed": "", "fecha": "04/04/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "CBE SOCCER", "fed": "BEST EFOOTBALL", "fecha": "30/03/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "SULAMERICANA", "fed": "MERCOSUL", "fecha": "22/03/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "AFFIP LEAGUE", "fed": "AFFIP", "fecha": "29/02/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "COPA", "fed": "AFFIP", "fecha": "28/02/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "SUPER LIGA", "fed": "FIEM", "fecha": "24/02/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "PRIMERA DIVISIÓN", "fed": "FIEM", "fecha": "17/02/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "RELÁMPAGO DE CLANES", "fed": "", "fecha": "10/01/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "TORNEO ELITE", "fed": "", "fecha": "07/01/2024", "anio": 2024, "era": "eFootball"},
+    {"torneo": "OLYMPUS CUP", "fed": "", "fecha": "13/12/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "1RA DIVISIÓN", "fed": "CLS", "fecha": "06/12/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "3RA DIVISIÓN", "fed": "W.E", "fecha": "05/12/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "SERIE A", "fed": "FIRE", "fecha": "01/12/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "COPA STAR", "fed": "FIEM", "fecha": "27/11/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "LIGA C", "fed": "MERCOSUL", "fecha": "18/10/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "COPA FBPM ED9", "fed": "FBPM", "fecha": "23/09/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "SUPER COPA", "fed": "FIRE", "fecha": "19/09/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "AFFIP LEAGUE", "fed": "AFFIP", "fecha": "17/09/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "BONSAI HOKIDACHI", "fed": "BEST EFOOTBALL", "fecha": "19/08/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "SEGUNDA DIVISIÓN", "fed": "CLS", "fecha": "22/06/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "TORNEO FEDERACIONES", "fed": "FEDEPES - FIEM", "fecha": "20/06/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "CHAMPIONS LEAGUE EFOOTBALL", "fed": "", "fecha": "02/04/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "TORNEO", "fed": "FBPM", "fecha": "26/03/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "TORNEO RELÁMPAGO", "fed": "FBPM", "fecha": "08/02/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "TORNEO RELÁMPAGO", "fed": "FBPM", "fecha": "07/01/2023", "anio": 2023, "era": "eFootball"},
+    {"torneo": "COPA ALIANZA", "fed": "", "fecha": "28/10/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "COPA ALIANZA", "fed": "", "fecha": "04/08/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "SUPER COPA CFE", "fed": "", "fecha": "08/06/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "PRIMERA DIVISIÓN CFE", "fed": "", "fecha": "01/06/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "PES WORLD CLAN GAME", "fed": "", "fecha": "22/05/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "COPA AZUL AL ED1", "fed": "", "fecha": "20/05/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "FEMUNDPES", "fed": "", "fecha": "19/05/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "TORNEO DE MAESTROS", "fed": "", "fecha": "11/05/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "TORNEO THE CRACKS", "fed": "", "fecha": "01/05/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "COPA PLATA", "fed": "", "fecha": "13/04/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "LIGA DE CLANES", "fed": "", "fecha": "04/04/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "GLADIATORS CUP", "fed": "", "fecha": "17/03/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "CEF", "fed": "", "fecha": "25/02/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "SÚPER COPA CFE", "fed": "", "fecha": "09/02/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "SEGUNDA DIVISIÓN ASO-PES", "fed": "", "fecha": "11/01/2022", "anio": 2022, "era": "PES"},
+    {"torneo": "TORNEO ESTRELLA", "fed": "", "fecha": "05/11/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "RELÁMPAGO DE CLANES", "fed": "", "fecha": "05/11/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "COPA FIDP", "fed": "", "fecha": "15/10/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO BLACK PANTHERS", "fed": "", "fecha": "01/10/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "COPA GOP", "fed": "", "fecha": "15/09/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO WAR OF GODS", "fed": "", "fecha": "05/09/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "COPA E-LEGENDS", "fed": "", "fecha": "01/09/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "ELITE CUP ED2", "fed": "", "fecha": "21/08/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO REY DE REYES", "fed": "", "fecha": "18/08/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TERCERA DIVISIÓN ASO-PES", "fed": "", "fecha": "27/07/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "COPA FIDP", "fed": "", "fecha": "15/07/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO BLACK PANTHERS", "fed": "", "fecha": "10/07/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "SUPERCUP", "fed": "", "fecha": "06/07/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "LIGA DE CLANES", "fed": "", "fecha": "18/06/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO FIDP", "fed": "", "fecha": "04/06/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO UNIVERSO 7", "fed": "", "fecha": "29/05/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO WAR OF GODS", "fed": "", "fecha": "26/05/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO DE MAESTROS", "fed": "", "fecha": "16/04/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "GOLD CUP", "fed": "", "fecha": "05/04/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "CUP LATIN CHAMPIONS", "fed": "", "fecha": "04/04/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "CHAMPIONS LEAGUE PES", "fed": "", "fecha": "29/03/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO LIGA DE CLANES FIDP", "fed": "", "fecha": "27/03/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO CHAMPIONS TITANS", "fed": "", "fecha": "22/03/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO THE CRACKS", "fed": "", "fecha": "17/02/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO CUP OF LEGENDS", "fed": "", "fecha": "10/02/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO DE GLADIADORES", "fed": "", "fecha": "15/01/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO ELITE PLAYERS", "fed": "", "fecha": "05/01/2021", "anio": 2021, "era": "PES"},
+    {"torneo": "TORNEO DE MAESTROS", "fed": "", "fecha": "16/12/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "TORNEO DRAGONES NEGROS", "fed": "", "fecha": "01/12/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "COPA DE LAS ESTRELLAS", "fed": "", "fecha": "05/10/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "LIBERTADORES ED2", "fed": "", "fecha": "01/10/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "TORNEO LEGENDS CUP", "fed": "", "fecha": "27/09/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "TORNEO LEGENDARIOS BLACK", "fed": "", "fecha": "26/09/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "TORNEO ÁGUILAS AZTECAS", "fed": "", "fecha": "22/09/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "TORNEO VICTORIOUS DRAGON", "fed": "", "fecha": "11/09/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "COPA ORO", "fed": "", "fecha": "28/08/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "EUROLEAGUE", "fed": "", "fecha": "24/08/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "TORNEO FEDERACIÓN CAP", "fed": "", "fecha": "21/08/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "1RA DIVISIÓN ATLPM", "fed": "", "fecha": "15/06/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "TORNEO LEGENDS CUP", "fed": "", "fecha": "11/05/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "LEAGUE FLPM", "fed": "", "fecha": "02/05/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "TORNEO DRAGONES LEGENDARIOS", "fed": "", "fecha": "24/04/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "GUERRA DE CLANES ASO-PES", "fed": "", "fecha": "14/04/2020", "anio": 2020, "era": "PES"},
+    {"torneo": "INTERNATIONAL CUP 2DA EDICIÓN", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "LEONES LATINOS", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "TORNEO FLPM", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "TORNEO VENOM", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "SEGUNDA DIVISIÓN ASO-PES", "fed": "ED. 2", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "CHAMPIONS LEAGUE UZUMAKI", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "TORNEO JOGA BONITO", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "2DA DIVISIÓN IFP", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "COPA ASCENSO", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "LIGA DE CLANES 2019 ED1", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "MUNDIAL DE CLANES", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "TORNEO UZUMAKI", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "TERCERA DIVISIÓN ASO-PES", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "SEGUNDA DIVISIÓN ASO-PES", "fed": "ED. 1", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "PRIMERA DIVISIÓN ASO-PES", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "CHAMPIONS LEAGUE ASO-PES", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "DÉCIMO-PRIMERA EDICIÓN GUERRA DE CLANES ASO-PES", "fed": "", "fecha": "", "anio": 2019, "era": "PES"},
+    {"torneo": "COPA MUNDIAL PES 18", "fed": "", "fecha": "", "anio": 2018, "era": "PES"},
+    {"torneo": "COPA KONAMI", "fed": "", "fecha": "", "anio": 2018, "era": "PES"},
+    {"torneo": "CAMPEONATO WISP", "fed": "", "fecha": "", "anio": 2018, "era": "PES"},
+    {"torneo": "TORNEO PES2018", "fed": "", "fecha": "", "anio": 2018, "era": "PES"},
+    {"torneo": "LEONES DE AMÉRICA", "fed": "", "fecha": "", "anio": 2018, "era": "PES"},
+    {"torneo": "COPA PES UNITED", "fed": "", "fecha": "", "anio": 2018, "era": "PES"},
+    {"torneo": "COPA LATINOS", "fed": "", "fecha": "", "anio": 2018, "era": "PES"},
+    {"torneo": "TORNEO UZUMAKI", "fed": "", "fecha": "", "anio": 2018, "era": "PES"},
+    {"torneo": "4TA EDICIÓN GUERRA DE CLANES ASO-PES", "fed": "", "fecha": "", "anio": 2018, "era": "PES"}
+  ]
+};
