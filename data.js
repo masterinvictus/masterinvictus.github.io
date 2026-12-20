@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v7 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v8 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -933,7 +933,9 @@ window.MI_DATA = {
     "roles": [
       "Junta Directiva",
       "Jefe de Scouting"
-    ]
+    ],
+    "foto": "assets/players/exe.jpg",
+    "fotoFull": "assets/players/exe-full.jpg"
   },
   {
     "num": 8,
@@ -949,7 +951,9 @@ window.MI_DATA = {
     "code": "CO",
     "pais": "Colombia",
     "flag": "🇨🇴",
-    "roles": []
+    "roles": [],
+    "foto": "assets/players/luis-fernando.jpg",
+    "fotoFull": "assets/players/luis-fernando-full.jpg"
   },
   {
     "num": 10,
@@ -1007,7 +1011,9 @@ window.MI_DATA = {
     "code": "MX",
     "pais": "México",
     "flag": "🇲🇽",
-    "roles": []
+    "roles": [],
+    "foto": "assets/players/belman.jpg",
+    "fotoFull": "assets/players/belman-full.jpg"
   },
   {
     "num": 17,
@@ -1017,7 +1023,9 @@ window.MI_DATA = {
     "flag": "🇵🇪",
     "roles": [
       "Junta Directiva"
-    ]
+    ],
+    "foto": "assets/players/josue.jpg",
+    "fotoFull": "assets/players/josue-full.jpg"
   },
   {
     "num": 18,
@@ -1027,7 +1035,9 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Junta Directiva"
-    ]
+    ],
+    "foto": "assets/players/valentino.jpg",
+    "fotoFull": "assets/players/valentino-full.jpg"
   },
   {
     "num": 19,
@@ -1051,7 +1061,9 @@ window.MI_DATA = {
     "code": "BR",
     "pais": "Brasil",
     "flag": "🇧🇷",
-    "roles": []
+    "roles": [],
+    "foto": "assets/players/carlinhos-br.jpg",
+    "fotoFull": "assets/players/carlinhos-br-full.jpg"
   },
   {
     "num": 22,
@@ -1093,7 +1105,9 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Junta Directiva"
-    ]
+    ],
+    "foto": "assets/players/jessinho.jpg",
+    "fotoFull": "assets/players/jessinho-full.jpg"
   },
   {
     "num": 27,
@@ -1101,7 +1115,9 @@ window.MI_DATA = {
     "code": "CO",
     "pais": "Colombia",
     "flag": "🇨🇴",
-    "roles": []
+    "roles": [],
+    "foto": "assets/players/wilson-reyes.jpg",
+    "fotoFull": "assets/players/wilson-reyes-full.jpg"
   },
   {
     "num": 28,
@@ -1111,7 +1127,9 @@ window.MI_DATA = {
     "flag": "🇲🇽",
     "roles": [
       "Ayudante Técnico"
-    ]
+    ],
+    "foto": "assets/players/jamg.jpg",
+    "fotoFull": "assets/players/jamg-full.jpg"
   },
   {
     "num": 29,
@@ -1146,7 +1164,9 @@ window.MI_DATA = {
     "roles": [
       "Junta Directiva",
       "Analista"
-    ]
+    ],
+    "foto": "assets/players/osorio.jpg",
+    "fotoFull": "assets/players/osorio-full.jpg"
   },
   {
     "num": 33,
