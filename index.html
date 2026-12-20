@@ -10,7 +10,7 @@
   <!-- Open Graph / Vista previa profesional para WhatsApp y Redes -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="MASTER INVICTUS — Museo Oficial y Palmarés (290 Títulos)" />
-  <meta property="og:description" content="El clan más ganador de la historia de PES & eFootball. Explora los 290 títulos oficiales, hazañas #100 y #200, multicampeonatos, plantilla internacional y pruebas oficiales." />
+  <meta property="og:description" content="El clan más ganador de la historia de PES & eFootball. Explora los 290 títulos oficiales, hazañas #100, #150, #200 y #250, multicampeonatos, plantilla internacional y pruebas oficiales." />
   <meta property="og:image" content="https://masterinvictus.github.io/assets/escudo-290.jpg" />
   <meta property="og:url" content="https://masterinvictus.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -144,45 +144,47 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      min-width: 0;
+      flex-shrink: 0;
       cursor: pointer;
     }
     .brand-logo {
-      width: 40px;
-      height: 40px;
+      width: 38px;
+      height: 38px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid var(--red);
       box-shadow: 0 2px 8px rgba(200, 16, 46, 0.2);
       flex-shrink: 0;
     }
-    .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.05; flex-shrink: 0; }
     .brand-title {
       font-family: var(--font-display);
-      font-size: 1.38rem;
+      font-size: 1.28rem;
       font-weight: 800;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       color: var(--ink);
       white-space: nowrap;
     }
     .brand-sub {
-      font-size: 0.68rem;
+      font-size: 0.65rem;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.11em;
       color: var(--red);
       text-transform: uppercase;
+      white-space: nowrap;
     }
 
     .nav-tabs {
       display: flex;
       align-items: center;
-      gap: 3px;
+      gap: 2px;
+      flex-shrink: 1;
     }
     .nav-tab {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 700;
       color: var(--ink-soft);
-      padding: 7px 11px;
+      padding: 7px 10px;
       border-radius: 999px;
       transition: all 0.18s;
       white-space: nowrap;
@@ -1253,7 +1255,7 @@
     }
     .multi-card.top3 .multi-badge { background: var(--red); color: var(--white); }
 
-    .milestones-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .milestones-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .ms-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1270,9 +1272,51 @@
     .ms-meta { font-size: 0.78rem; color: var(--ink-muted); margin-top: 4px; }
     .ms-cta { display: inline-block; margin-top: 8px; font-size: 0.74rem; font-weight: 800; color: var(--red); }
 
-    /* ================= HISTORIA ================= */
-    .history-layout { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: start; }
-    .story-chapters { display: flex; flex-direction: column; gap: 18px; }
+    /* ================= HISTORIA (HOMOGÉNEA) ================= */
+    .res-dot.NJ { background: var(--bg-muted); color: var(--ink-muted); border: 1px solid var(--border); }
+    .duel-row.nj { opacity: 0.72; }
+    .duel-row.nj .duel-score { font-size: 0.86rem; color: var(--ink-muted); }
+
+    .cruyff-banner {
+      background: linear-gradient(130deg, var(--red) 0%, var(--red-dark) 62%, #470813 100%);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-red);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .cruyff-banner blockquote {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: 0.02em;
+    }
+    .cruyff-banner p { font-size: 0.92rem; opacity: 0.92; max-width: 560px; margin-top: 6px; }
+    .cruyff-badge-pill {
+      background: rgba(13, 13, 18, 0.35);
+      border: 1.5px solid var(--gold-bright);
+      color: var(--gold-bright);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    .chapters-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 30px;
+    }
     .chapter-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1280,25 +1324,97 @@
       padding: 24px 26px;
       box-shadow: var(--shadow-sm);
       position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
     }
     .chapter-card::before { content: ''; position: absolute; left: 0; top: 20px; bottom: 20px; width: 4px; background: var(--red); border-radius: 0 4px 4px 0; }
     .chapter-label { font-size: 0.73rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); margin-bottom: 4px; }
-    .chapter-card h3 { font-family: var(--font-display); font-size: 1.58rem; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; color: var(--ink); }
-    .chapter-card p { font-size: 0.93rem; color: var(--ink-soft); margin-bottom: 10px; }
+    .chapter-card h3 { font-family: var(--font-display); font-size: 1.55rem; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; color: var(--ink); line-height: 1.08; }
+    .chapter-card p { font-size: 0.92rem; color: var(--ink-soft); margin-bottom: 10px; }
     .chapter-card p:last-child { margin-bottom: 0; }
     .chapter-card strong { color: var(--ink); }
+    .story-jump {
+      color: var(--red);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+    .story-jump:hover { color: var(--red-dark); }
 
-    .legends-sidebar { display: flex; flex-direction: column; gap: 16px; }
-    .cruyff-manifesto { background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%); color: var(--white); border-radius: var(--radius-md); padding: 24px; box-shadow: var(--shadow-red); }
-    .cruyff-manifesto blockquote { font-family: var(--font-display); font-size: 1.55rem; font-weight: 700; line-height: 1.15; margin-bottom: 10px; }
-    .cruyff-manifesto p { font-size: 0.87rem; opacity: 0.92; }
-
-    .hall-card { background: #101018; color: var(--white); border-radius: var(--radius-md); padding: 24px; border: 1px solid var(--border); border-top: 4px solid var(--red); }
-    .hall-card h3 { font-family: var(--font-display); font-size: 1.5rem; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 12px; }
-    .hall-group { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
-    .hall-group:last-child { border-bottom: none; padding-bottom: 0; }
-    .hall-group-title { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-bright); margin-bottom: 4px; }
-    .hall-names { font-size: 0.86rem; color: #E6E6EE; }
+    .idols-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--red);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .idols-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .idols-head h3 {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--ink);
+      line-height: 1;
+    }
+    .idols-head p { font-size: 0.88rem; color: var(--ink-muted); margin-top: 4px; }
+    .idols-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .idol-group-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 18px;
+    }
+    .idol-group-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--red);
+      margin-bottom: 10px;
+    }
+    .idol-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .idol-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 700;
+    }
+    .idol-chip.gold {
+      border-color: rgba(198, 151, 44, 0.45);
+      background: var(--gold-soft);
+      color: var(--gold-text);
+    }
+    .idols-footnote {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+    .idols-footnote strong { color: var(--ink); }
 
     /* ================= PLANTILLA (ESTILO TRANSFERMARKT) ================= */
     .board-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 20px; margin-bottom: 24px; }
@@ -1475,8 +1591,8 @@
     }
     .role-badge.hist { background: var(--gold-soft); color: var(--gold-text); }
 
-    /* ================= ACADEMIA / RECLUTAMIENTO ================= */
-    .academy-hero {
+    /* ================= PRUEBAS OFICIALES ================= */
+    .pruebas-hero {
       background: linear-gradient(130deg, #0D0D12 0%, #1B1218 55%, #5C0A19 100%);
       color: var(--white);
       border-radius: var(--radius-lg);
@@ -1489,7 +1605,7 @@
       align-items: center;
       margin-bottom: 24px;
     }
-    .academy-pill {
+    .pruebas-pill {
       display: inline-flex;
       align-items: center;
       gap: 7px;
@@ -1504,7 +1620,7 @@
       text-transform: uppercase;
       margin-bottom: 12px;
     }
-    .academy-hero h2 {
+    .pruebas-hero h2 {
       font-family: var(--font-display);
       font-size: clamp(2.1rem, 4.5vw, 3.2rem);
       font-weight: 800;
@@ -1512,8 +1628,8 @@
       text-transform: uppercase;
       margin-bottom: 12px;
     }
-    .academy-hero p { font-size: 0.95rem; color: #D4D4E0; max-width: 600px; margin-bottom: 22px; }
-    .academy-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+    .pruebas-hero p { font-size: 0.95rem; color: #D4D4E0; max-width: 600px; margin-bottom: 22px; }
+    .pruebas-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn-wa-big {
       display: inline-flex;
       align-items: center;
@@ -1542,22 +1658,22 @@
       transition: all 0.2s;
     }
     .btn-ig-ghost:hover { background: var(--white); color: #0D0D12; }
-    .academy-badge-card {
+    .pruebas-badge-card {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: var(--radius-md);
       padding: 22px;
       text-align: center;
     }
-    .academy-badge-card img {
+    .pruebas-badge-card img {
       width: 118px;
       height: 118px;
       border-radius: 50%;
       margin: 0 auto 12px;
       border: 3px solid var(--gold-bright);
     }
-    .academy-badge-card strong { display: block; font-family: var(--font-display); font-size: 1.5rem; letter-spacing: 0.04em; }
-    .academy-badge-card span { font-size: 0.8rem; color: #C4C4D4; }
+    .pruebas-badge-card strong { display: block; font-family: var(--font-display); font-size: 1.5rem; letter-spacing: 0.04em; }
+    .pruebas-badge-card span { font-size: 0.8rem; color: #C4C4D4; }
 
     .req-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
     .req-card {
@@ -1689,10 +1805,10 @@
     .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 18px; font-size: 0.78rem; color: #9393A2; }
 
     /* ================= RESPONSIVE ================= */
-    @media (max-width: 1120px) {
+    @media (max-width: 1180px) {
       .nav-tabs { display: none; }
       .mobile-tabbar { display: flex; }
-      .hero-grid, .stats-grid, .history-layout, .board-grid, .kit-grid, .hazana-content, .academy-hero { grid-template-columns: 1fr; }
+      .hero-grid, .stats-grid, .board-grid, .kit-grid, .hazana-content, .pruebas-hero, .chapters-grid, .idols-grid { grid-template-columns: 1fr; }
       .hero-wrap::before { display: none; }
       .hero-visual { order: -1; }
       .crest-showcase { max-width: 280px; }
@@ -1704,7 +1820,7 @@
     }
     @media (max-width: 768px) {
       .view-section { padding: 24px 0 48px; }
-      .hero-wrap, .academy-hero { padding: 24px 20px; }
+      .hero-wrap, .pruebas-hero { padding: 24px 20px; }
       .featured-hazanas-grid, .trophy-grid, .staff-grid, .palette-list, .hub-grid, .crest-evo-grid, .road-strip { grid-template-columns: 1fr; }
       .filter-row-top { grid-template-columns: 1fr; }
       .scoreboard-bar { grid-template-columns: 1fr; text-align: center; gap: 14px; padding: 18px 16px; }
@@ -1720,7 +1836,7 @@
     }
     @media (max-width: 520px) {
       .kpi-grid, .milestones-grid, .roster-grid, .multi-grid, .req-grid { grid-template-columns: 1fr; }
-      .hero-ctas, .academy-ctas { flex-direction: column; }
+      .hero-ctas, .pruebas-ctas { flex-direction: column; }
       .btn-primary, .btn-secondary, .btn-wa-big, .btn-ig-ghost { justify-content: center; width: 100%; }
       .pres-top { flex-direction: column; align-items: flex-start; }
     }
@@ -1748,7 +1864,7 @@
         <button class="nav-tab" data-tab="estadisticas">Estadísticas</button>
         <button class="nav-tab" data-tab="historia">Historia</button>
         <button class="nav-tab" data-tab="plantilla">Plantilla</button>
-        <button class="nav-tab" data-tab="academia">Academia</button>
+        <button class="nav-tab" data-tab="pruebas">Pruebas</button>
         <button class="nav-tab" data-tab="identidad">Identidad</button>
       </nav>
 
@@ -1773,7 +1889,7 @@
       <button class="nav-tab" data-tab="estadisticas">📊 Estadísticas</button>
       <button class="nav-tab" data-tab="historia">📜 Historia</button>
       <button class="nav-tab" data-tab="plantilla">👥 Plantilla</button>
-      <button class="nav-tab" data-tab="academia">🎯 Academia</button>
+      <button class="nav-tab" data-tab="pruebas">🎯 Pruebas</button>
       <button class="nav-tab" data-tab="identidad">👕 Identidad</button>
     </nav>
   </header>
@@ -1804,10 +1920,10 @@
                   🏆 Explorar los <span class="js-total-count">290</span> Títulos
                 </button>
                 <button class="btn-secondary" data-go-tab="hazanas">
-                  ★ Finales #100 y #200
+                  ★ Finales #100–#250
                 </button>
-                <button class="btn-secondary" data-go-tab="academia">
-                  🎯 Pruebas Oficiales
+                <button class="btn-secondary" data-go-tab="pruebas">
+                  🎯 Pruebas al Clan
                 </button>
               </div>
             </div>
@@ -1868,7 +1984,7 @@
           <button class="hub-card" data-go-tab="hazanas">
             <div class="hub-icon">⚔️</div>
             <h3>Momentos Históricos</h3>
-            <p>Actas oficiales partido a partido, camino a la final y capturas reales de los títulos #100 y #200.</p>
+            <p>Actas oficiales partido a partido, camino a la final y capturas reales de los títulos #100, #150, #200 y #250.</p>
           </button>
           <button class="hub-card" data-go-tab="estadisticas">
             <div class="hub-icon">📊</div>
@@ -1880,10 +1996,10 @@
             <h3>Directiva y Plantilla</h3>
             <p>Retratos oficiales estilo Transfermarkt, Junta Directiva, Cuerpo Técnico y los 58 guerreros del club.</p>
           </button>
-          <button class="hub-card" data-go-tab="academia">
+          <button class="hub-card" data-go-tab="pruebas">
             <div class="hub-icon">🎯</div>
-            <h3>Academia y Pruebas</h3>
-            <p>¿Quieres vestir la franja roja? Conoce nuestros requisitos y únete al grupo oficial de pruebas en WhatsApp.</p>
+            <h3>Pruebas Oficiales</h3>
+            <p>¿Quieres vestir la franja roja? Conoce nuestros requisitos y entra directo al grupo de pruebas del clan en WhatsApp.</p>
           </button>
           <button class="hub-card" data-go-tab="identidad">
             <div class="hub-icon">👕</div>
@@ -1904,7 +2020,7 @@
             <div class="section-kicker">Vitrina Histórica</div>
             <h2 class="section-title">Palmarés Oficial (<span class="js-total-count">290</span> 🏆)</h2>
             <p class="section-desc">
-              Filtra por temporada, federación o era. Pincha los títulos con ficha especial (como el <strong>#100</strong> y el <strong>#200</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
+              Filtra por temporada, federación o era. Pincha los títulos con ficha especial (<strong>#100, #150, #200 y #250</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
             </p>
           </div>
         </div>
@@ -2021,80 +2137,175 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <div class="section-kicker">Identidad e Historia</div>
-            <h2 class="section-title">Más Que Un Club · Desde 2018</h2>
+            <div class="section-kicker">Crónica Oficial · 2018–2026</div>
+            <h2 class="section-title">Nuestra Historia · Más Que Un Club</h2>
             <p class="section-desc">
-              De un origen irreverente en PES 2018 a convertirse en la dinastía más laureada del fútbol virtual latinoamericano, inspirada en el fútbol total de Johan Cruyff.
+              Nueve temporadas de mística, reconstrucción y gloria continental. Desde los primeros torneos de PES 2018 hasta la marca histórica de 290 títulos oficiales, honrando siempre el buen fútbol de Johan Cruyff.
             </p>
           </div>
         </div>
 
-        <div class="history-layout">
-          <div class="story-chapters">
-            <article class="chapter-card">
-              <div class="chapter-label">Capítulo I · 2018</div>
-              <h3>El Nacimiento de una Dinastía</h3>
-              <p>
-                La historia de <strong>Master Invictus</strong> comenzó en <strong>2018</strong> por iniciativa del colombiano <strong>Ryu</strong>. Durante su primer semestre competitivo, el equipo dio sus primeros pasos bajo el irreverente nombre de <em>Fucking Master</em>, hasta que a mediados de ese mismo año adoptó el nombre definitivo que marcaría una época: <strong>MASTER INVICTUS</strong>.
-              </p>
-              <p>
-                Aquel primer año ya dejó <strong>9 títulos oficiales</strong> y un sello inconfundible bajo la conducción de primeros líderes y leyendas del PES como <strong>Brayan C</strong> y <strong>Alan Amarilla</strong>. Desde el primer día quedó claro que el proyecto no nacía para participar, sino para dominar.
-              </p>
-            </article>
+        <div class="cruyff-banner">
+          <div>
+            <blockquote>«MÁS QUE UN CLUB · FÚTBOL TOTAL DESDE 2018»</blockquote>
+            <p>Blanco de pureza, rojo de pasión y negro de jerarquía: una identidad forjada por más de 1.000 jugadores en toda América.</p>
+          </div>
+          <div class="cruyff-badge-pill">★ 290 TÍTULOS OFICIALES ★</div>
+        </div>
 
-            <article class="chapter-card">
-              <div class="chapter-label">Capítulo II · 2019–2026</div>
-              <h3>Cimientos de Hierro y la Era de los Récords</h3>
-              <p>
-                Los años siguientes consolidaron una cultura ganadora sostenida por hombres de la casa. A mediados de 2019 se sumó <strong>David Osorio</strong> y a finales de ese año llegó <strong>Josué</strong>; ambos siguen defendiendo la institución hasta el día de hoy, dejando huella tanto en la cancha como en la mesa directiva.
-              </p>
-              <p>
-                A mediados de 2020 arribó <strong>FelipeMj</strong> procedente de <em>Avengers</em>. Jugador ininterrumpido desde su primer día y <strong>líder principal del clan desde 2023 hasta la actualidad</strong>, ha comandado la transición a eFootball y la era más prolífica del club, convirtiéndose en el líder con el palmarés más amplio de nuestra historia — con hitos inolvidables como el <strong>Trofeo #100 (2023)</strong>, los <strong>101 títulos en 2025</strong> (incluido el <strong>#200</strong>) y la marca histórica de <strong>290 campeonatos oficiales</strong>.
-              </p>
-            </article>
+        <div class="chapters-grid">
+          <article class="chapter-card">
+            <div class="chapter-label">Capítulo I · 2018 – 2019</div>
+            <h3>El Origen de un Gigante (#1)</h3>
+            <p>
+              <strong>Master Invictus</strong> nació en <strong>2018</strong> por iniciativa del colombiano <strong>Ryu</strong>. Durante su primer semestre compitió bajo el irreverente nombre de <em>Fucking Master</em>, hasta que a mediados de ese año adoptó su identidad definitiva: <strong>MASTER INVICTUS</strong>.
+            </p>
+            <p>
+              Aquel año inaugural ya dejó <strong>9 títulos oficiales</strong> —abriendo la vitrina con el <strong>Trofeo #1</strong> (<em>4ta Edición Guerra de Clanes ASO-PES</em>)— junto a primeros líderes y leyendas del PES como <strong>Brayan C</strong> y <strong>Alan A (Alan Amarilla)</strong>. En 2019 llegaron dos pilares que defienden el escudo hasta hoy: <strong>David Osorio</strong> (mediados de año) y <strong>Josué</strong> (finales de 2019), sumando 17 coronas más.
+            </p>
+          </article>
 
-            <article class="chapter-card">
-              <div class="chapter-label">Capítulo III · Identidad Continental</div>
-              <h3>De PES a eFootball: Un Mismo Estilo</h3>
-              <p>
-                El escudo de Master Invictus se forjó en las canchas clásicas de PES gracias a referentes como <strong>Quintero, Obando, Sebas N, Stronda y Bruninho</strong>, y encontró continuidad en la era eFootball con figuras de peso como <strong>Luccas, Diego K, Exe y Pedrinho</strong>.
-              </p>
-              <p>
-                Y por encima del paso del tiempo brillan los históricos de ambas eras: nuestro editor oficial y jugador <strong>Joel Ac</strong>, junto a <strong>Cardona, Gabriel Souza y Blackwhite</strong>, símbolos vivientes de lealtad al club.
-              </p>
-            </article>
+          <article class="chapter-card">
+            <div class="chapter-label">Capítulo II · 2020 – 2022</div>
+            <h3>La Era de Oro del PES Mobile (#50)</h3>
+            <p>
+              Entre 2020 y 2022 se vivió la <strong>época dorada del PES Mobile</strong>: más de <strong>100 clanes</strong> compitiendo en torneos larguísimos que duraban meses y clásicos de máxima tensión frente a rivales históricos como <strong>Black Leyends</strong> y <strong>Ragnarok</strong>.
+            </p>
+            <p>
+              En ese escenario feroz, <strong>Josué</strong> lideró al clan acompañado por <strong>Osorio</strong> y <strong>FelipeMj</strong> (llegado a mediados de 2020 desde <em>Avengers</em>) como colíderes y analistas, diseñando fórmulas para imponerse semana tras semana. Así Master Invictus se consolidó como el equipo más ganador de esos años —superando el <strong>Trofeo #50</strong> (<em>Cup Latin Champions</em>, abril de 2021)— con emblemas de la era PES como <strong>Quintero, Obando, Sebas N, Stronda y Bruninho</strong>.
+            </p>
+          </article>
 
-            <article class="chapter-card">
-              <div class="chapter-label">Capítulo IV · Legado Eterno</div>
-              <h3>Más de 1.000 Jugadores, Una Sola Mística</h3>
-              <p>
-                Es imposible encerrar en un solo texto a los <strong>más de 1.000 jugadores</strong> que han defendido esta camiseta desde 2018. En cada trofeo vive también el recuerdo y la entrega de <strong>Brayan Uruguayo, Paltozo, Pineda, Roney, Jamg, Dhiego N «auuu», Camilo B, Armando, Eduardo, Barbara, Luis Fernando, Seba Perez, Valentino</strong> y tantos otros guerreros que hicieron gigante este escudo.
-              </p>
-              <p>
-                Porque aquí no solo importa ganar: importa <em>cómo</em> se juega. Honrando el fútbol asociativo y valiente de <strong>Johan Cruyff</strong>, somos <strong>MÁS QUE UN CLUB</strong>. Desde 2018 siendo los más grandes. <strong>¡Gracias totales!</strong>
-              </p>
-            </article>
+          <article class="chapter-card">
+            <div class="chapter-label">Capítulo III · 2023</div>
+            <h3>Prueba de Fuego, Fieles y el Centenario (#100)</h3>
+            <p>
+              El 2023 golpeó con un período de declive y recambio donde solo resistieron los verdaderamente fieles a la camiseta. <strong>Josué</strong> cerró su gran ciclo al mando —permaneciendo siempre dentro de la institución— y los socios votaron a <strong>FelipeMj</strong> como nuevo líder del club.
+            </p>
+            <p>
+              Los comienzos fueron cuesta arriba: fue un año de menos conquistas (16 títulos), pero decisivo para reconstruir el vestuario y plantar cimientos de hierro. El premio a la resiliencia llegó el 13 de diciembre, venciendo 6-4 a Ragnarok en la <em>Olympus Cup</em> para conquistar el histórico <span class="story-jump" data-jump-hazana="100">Trofeo #100</span>.
+            </p>
+          </article>
+
+          <article class="chapter-card">
+            <div class="chapter-label">Capítulo IV · 2024</div>
+            <h3>El Resurgir en eFootball (#150)</h3>
+            <p>
+              Con la base consolidada y un plantel hambriento de revancha, 2024 marcó el gran despegue de Master Invictus en la era eFootball. El club dio un salto descomunal hasta cosechar <strong>56 títulos oficiales</strong> en una sola temporada, recuperando la hegemonía continental en las principales federaciones.
+            </p>
+            <p>
+              Aquella escalada alcanzó su punto simbólico el 16 de noviembre en la <em>Copa da Liga Mercosul</em>, donde el equipo aplastó 6-1 a Orion E-Sports para celebrar el <span class="story-jump" data-jump-hazana="150">Trofeo #150</span> y anunciar que lo mejor todavía estaba por venir.
+            </p>
+          </article>
+
+          <article class="chapter-card">
+            <div class="chapter-label">Capítulo V · 2025</div>
+            <h3>El Prime Histórico: 101 Títulos (#200 y #250)</h3>
+            <p>
+              El 2025 quedará grabado como la temporada más dominante jamás vista: <strong>101 títulos oficiales en un solo año</strong>, consolidando a <strong>FelipeMj</strong> como el líder con el palmarés más amplio de nuestra historia, respaldado por figuras de la nueva generación como <strong>Luccas, Diego K, Exe y Pedrinho</strong> y los eternos de ambas eras: <strong>Joel Ac, Cardona, Gabriel Souza y Blackwhite</strong>.
+            </p>
+            <p>
+              Ese año nos regaló noches eternas como el <span class="story-jump" data-jump-hazana="200">Trofeo #200</span> ante Death Attack —con Luccas heroico en el desempate— y el <span class="story-jump" data-jump-hazana="250">Trofeo #250</span> en la Primera División de FIEM frente a PureSkill, donde el exjugador histórico <strong>Nik</strong> firmó una victoria decisiva 3-2 para la historia.
+            </p>
+          </article>
+
+          <article class="chapter-card">
+            <div class="chapter-label">Capítulo VI · 2026 y Legado Eterno</div>
+            <h3>290 Copas y Más de 1.000 Guerreros</h3>
+            <p>
+              Hoy, con <strong>290 títulos oficiales</strong> verificados en nueve temporadas ininterrumpidas, Master Invictus no se conforma con mirar el pasado: sigue compitiendo y renovando su mística cada fin de semana.
+            </p>
+            <p>
+              Más de <strong>1.000 jugadores</strong> han defendido la franja roja desde 2018. Es imposible nombrarlos a todos en unas pocas líneas, pero cada copa lleva la huella de quienes creyeron en nuestro estilo asociativo, valiente y ganador al estilo de <strong>Johan Cruyff</strong>. Somos <strong>MÁS QUE UN CLUB</strong>. <strong>¡Gracias totales!</strong>
+            </p>
+          </article>
+        </div>
+
+        <div class="idols-section">
+          <div class="idols-head">
+            <div>
+              <h3>★ Salón de Ídolos y Referentes</h3>
+              <p>Todos los nombres que construyeron la grandeza de Master Invictus, reunidos bajo un mismo escudo.</p>
+            </div>
           </div>
 
-          <aside class="legends-sidebar">
-            <div class="cruyff-manifesto">
-              <blockquote>«MÁS QUE UN CLUB.<br />FÚTBOL TOTAL DESDE 2018.»</blockquote>
-              <p>Blanco de pureza, rojo de pasión, negro de jerarquía. El ADN del buen fútbol que une a toda América bajo el sello 『M.I』.</p>
+          <div class="idols-grid">
+            <div class="idol-group-card">
+              <div class="idol-group-title">🏛️ Fundadores, Líderes y Pilares</div>
+              <div class="idol-chips">
+                <span class="idol-chip gold">Ryu</span>
+                <span class="idol-chip gold">Brayan C</span>
+                <span class="idol-chip gold">Alan A</span>
+                <span class="idol-chip gold">David Osorio</span>
+                <span class="idol-chip gold">Josué</span>
+                <span class="idol-chip gold">FelipeMj</span>
+                <span class="idol-chip">Joel Ac</span>
+                <span class="idol-chip">Cardona</span>
+                <span class="idol-chip">Gabriel Souza</span>
+                <span class="idol-chip">Blackwhite</span>
+              </div>
             </div>
 
-            <div class="hall-card">
-              <h3>★ Escuelas y Leyendas del Club</h3>
-              <div class="hall-group"><div class="hall-group-title">🇧🇷 Calidad Brasileña</div><div class="hall-names">Eraldinho · Carlinhos</div></div>
-              <div class="hall-group"><div class="hall-group-title">🏆 Jerarquía y Vestuario</div><div class="hall-names">Diego F · Fernandito</div></div>
-              <div class="hall-group"><div class="hall-group-title">🇵🇪 El Toque Peruano</div><div class="hall-names">Jairo C · ReadyForIt</div></div>
-              <div class="hall-group"><div class="hall-group-title">🇲🇽 Fútbol Vertical Mexicano</div><div class="hall-names">Belman · Abdiel</div></div>
-              <div class="hall-group"><div class="hall-group-title">🇨🇱 Tiki-Taka Chileno</div><div class="hall-names">Karlos S · Andres</div></div>
-              <div class="hall-group"><div class="hall-group-title">🇪🇨 Astucia Ecuatoriana</div><div class="hall-names">Ayman · Byron</div></div>
-              <div class="hall-group"><div class="hall-group-title">🇨🇴 Fidelidad Colombiana</div><div class="hall-names">Alejo · Juanma</div></div>
-              <div class="hall-group"><div class="hall-group-title">🇨🇷 Fútbol Champagne Tico</div><div class="hall-names">Jean Franco · David N</div></div>
-              <div class="hall-group"><div class="hall-group-title">⚡ Talentos Generacionales &amp; Táctica</div><div class="hall-names">GG · Victor Allan · Velhinho · CS · Renato Ñandú</div></div>
+            <div class="idol-group-card">
+              <div class="idol-group-title">⚔️ Leyendas PES &amp; eFootball</div>
+              <div class="idol-chips">
+                <span class="idol-chip">Quintero</span>
+                <span class="idol-chip">Obando</span>
+                <span class="idol-chip">Sebas N</span>
+                <span class="idol-chip">Stronda</span>
+                <span class="idol-chip">Bruninho</span>
+                <span class="idol-chip">Luccas</span>
+                <span class="idol-chip">Diego K</span>
+                <span class="idol-chip">Exe</span>
+                <span class="idol-chip">Pedrinho</span>
+                <span class="idol-chip">Nik</span>
+                <span class="idol-chip">Karlos S</span>
+                <span class="idol-chip">Andres</span>
+                <span class="idol-chip">Victor Allan</span>
+                <span class="idol-chip">GG</span>
+              </div>
             </div>
-          </aside>
+
+            <div class="idol-group-card">
+              <div class="idol-group-title">🌎 Talento Continental y Vestuario</div>
+              <div class="idol-chips">
+                <span class="idol-chip">Eraldinho</span>
+                <span class="idol-chip">Carlinhos</span>
+                <span class="idol-chip">Diego F</span>
+                <span class="idol-chip">Fernandito</span>
+                <span class="idol-chip">Jairo C</span>
+                <span class="idol-chip">ReadyForIt</span>
+                <span class="idol-chip">Belman</span>
+                <span class="idol-chip">Abdiel</span>
+                <span class="idol-chip">Ayman</span>
+                <span class="idol-chip">Byron</span>
+                <span class="idol-chip">Alejo</span>
+                <span class="idol-chip">Juanma</span>
+                <span class="idol-chip">Velhinho</span>
+                <span class="idol-chip">CS</span>
+                <span class="idol-chip">Jean Franco</span>
+                <span class="idol-chip">David N</span>
+                <span class="idol-chip">Renato Ñandú</span>
+                <span class="idol-chip">Brayan Uruguayo</span>
+                <span class="idol-chip">Paltozo</span>
+                <span class="idol-chip">Pineda</span>
+                <span class="idol-chip">Roney</span>
+                <span class="idol-chip">Jamg</span>
+                <span class="idol-chip">Dhiego N «auuu»</span>
+                <span class="idol-chip">Camilo B</span>
+                <span class="idol-chip">Armando</span>
+                <span class="idol-chip">Eduardo</span>
+                <span class="idol-chip">Barbara</span>
+                <span class="idol-chip">Luis Fernando</span>
+                <span class="idol-chip">Seba Perez</span>
+                <span class="idol-chip">Valentino</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="idols-footnote">
+            Y en homenaje permanente a los <strong>más de 1.000 jugadores</strong> que alguna vez defendieron esta camiseta desde 2018.
+          </div>
         </div>
       </div>
     </section>
@@ -2148,28 +2359,28 @@
     </section>
 
     <!-- ========================================================= -->
-    <!-- SECCIÓN 7: ACADEMIA Y RECLUTAMIENTO (PRUEBAS OFICIALES)   -->
+    <!-- SECCIÓN 7: PRUEBAS OFICIALES DEL CLAN                     -->
     <!-- ========================================================= -->
-    <section id="view-academia" class="view-section">
+    <section id="view-pruebas" class="view-section">
       <div class="container">
         <div class="section-head">
           <div>
-            <div class="section-kicker">Master Invictus Academy</div>
-            <h2 class="section-title">Reclutamiento y Pruebas Oficiales</h2>
+            <div class="section-kicker">Ingreso Directo al Clan</div>
+            <h2 class="section-title">Pruebas Oficiales de Master Invictus</h2>
             <p class="section-desc">
-              Formamos y reclutamos talento competitivo en toda América. Si juegas buen fútbol y quieres pelear torneos grandes cada semana, este es tu lugar.
+              Reclutamos talento competitivo en toda América para integrar directamente nuestras filas. Si juegas buen fútbol y quieres pelear torneos grandes cada semana, este es tu lugar.
             </p>
           </div>
         </div>
 
-        <div class="academy-hero">
+        <div class="pruebas-hero">
           <div>
-            <div class="academy-pill">🎯 Convocatoria Abierta · M.I Academy</div>
+            <div class="pruebas-pill">🎯 Convocatoria Abierta · Plantilla Oficial</div>
             <h2>¿Tienes el Nivel para Vestir la Franja Roja?</h2>
             <p>
-              Buscamos jugadores con mentalidad ganadora, juego asociativo y disciplina en cancha para integrarse a nuestra academia y proyectarse al primer equipo de <strong>Master Invictus</strong> en las federaciones más exigentes de eFootball™ Mobile.
+              Buscamos jugadores con mentalidad ganadora, juego asociativo y disciplina en cancha para sumarse directamente al primer equipo de <strong>Master Invictus</strong> y competir en las ligas y federaciones más exigentes de eFootball™ Mobile.
             </p>
-            <div class="academy-ctas">
+            <div class="pruebas-ctas">
               <a href="https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z" target="_blank" rel="noopener noreferrer" class="btn-wa-big">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .12 5.35.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.28-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.59 0 11.94-5.35 11.94-11.94 0-3.19-1.24-6.19-3.48-8.4zM12.06 21.8h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.63-.24-.37a9.87 9.87 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.86-9.91 9.86zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
                 Unirme al Grupo Oficial de Pruebas (WhatsApp)
@@ -2180,10 +2391,10 @@
             </div>
           </div>
 
-          <div class="academy-badge-card">
-            <img src="assets/escudo-290.jpg" alt="Master Invictus Academy" />
-            <strong>M.I ACADEMY</strong>
-            <span>Puerta oficial de ingreso al club más ganador de PES &amp; eFootball</span>
+          <div class="pruebas-badge-card">
+            <img src="assets/escudo-290.jpg" alt="Master Invictus Pruebas Oficiales" />
+            <strong>MASTER INVICTUS 『M.I』</strong>
+            <span>Pruebas directas para ingresar al clan más ganador de PES &amp; eFootball</span>
           </div>
         </div>
 
@@ -2206,7 +2417,7 @@
           <div class="req-card">
             <div class="req-num">04</div>
             <h3>Espíritu de Vestuario</h3>
-            <p>Compañerismo, humildad para aprender y hambre de gloria. Aquí el escudo siempre está por encima de los nombres.</p>
+            <p>Compañerismo, humildad para competir y hambre de gloria. Aquí el escudo siempre está por encima de los nombres.</p>
           </div>
         </div>
 
@@ -2214,7 +2425,7 @@
           <div>
             <h3>Área de Scouting y Evaluación</h3>
             <p>
-              Las pruebas oficiales son coordinadas por nuestro Jefe de Scouting (<strong>Exe</strong>), los Ayudantes Técnicos (<strong>Sayan, Jamg y Angel</strong>) y la Dirección Técnica de <strong>FelipeMj</strong>. Al entrar al grupo de WhatsApp, preséntate con tu país, disponibilidad horaria y captura de tu equipo base.
+              Las pruebas oficiales son evaluadas por nuestro Jefe de Scouting (<strong>Exe</strong>), los Ayudantes Técnicos (<strong>Sayan, Jamg y Angel</strong>) y la Dirección Técnica de <strong>FelipeMj</strong>. Al entrar al grupo de WhatsApp, preséntate con tu país, disponibilidad horaria y captura de tu equipo base.
             </p>
           </div>
           <a href="https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z" target="_blank" rel="noopener noreferrer" class="btn-primary">
@@ -2337,7 +2548,7 @@
 
         <div class="footer-actions">
           <a href="https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z" target="_blank" rel="noopener noreferrer" class="footer-wa">
-            🎯 Pruebas M.I Academy
+            🎯 Pruebas Oficiales
           </a>
           <a href="https://www.instagram.com/master_invictus/" target="_blank" rel="noopener noreferrer" class="footer-ig">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
@@ -2354,7 +2565,7 @@
   </footer>
 
   <!-- Base de datos externa -->
-  <script src="data.js"></script>
+  <script src="data.js?v=4"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -2385,7 +2596,7 @@
       });
 
       // ================= CORE DATA SETUP =================
-      const VALID_TABS = ['inicio', 'palmares', 'hazanas', 'estadisticas', 'historia', 'plantilla', 'academia', 'identidad'];
+      const VALID_TABS = ['inicio', 'palmares', 'hazanas', 'estadisticas', 'historia', 'plantilla', 'pruebas', 'identidad'];
       const total = DATA.palmares.length;
 
       // Normalizador de familias para Multicampeonatos (sin tocar el nombre original que se muestra)
@@ -2532,6 +2743,7 @@
           switchTab('hazanas', { skipHash: true, scrollToEl: h ? `hazana-card-${h.id}` : null });
           return;
         }
+        if (raw === 'academia') { switchTab('pruebas', { skipHash: true }); return; }
         switchTab(VALID_TABS.includes(raw) ? raw : 'inicio', { skipHash: true });
       }
 
@@ -2542,6 +2754,9 @@
         el.addEventListener('click', () => switchTab(el.dataset.goTab));
       });
       window.addEventListener('hashchange', applyHashRoute);
+      document.querySelectorAll('[data-jump-hazana]').forEach(el => {
+        el.addEventListener('click', () => goToHazana(Number(el.dataset.jumpHazana)));
+      });
 
       // ================= LIGHTBOX =================
       const lightbox = document.getElementById('lightbox');
@@ -2834,7 +3049,7 @@
 
         const tiebreakHtml = h.desempate
           ? `<div class="sb-tiebreak">Desempate: ${h.desempate.mi} ${h.desempate.gMI}-${h.desempate.gRival} ${h.desempate.rival}</div>`
-          : `<div class="sb-tiebreak">CAMPEÓN · ${h.fecha}</div>`;
+          : `<div class="sb-tiebreak">${h.notaMarcador || ('CAMPEÓN · ' + h.fecha)}</div>`;
 
         const roadHtml = h.camino
           ? `<div class="road-strip">
@@ -2858,14 +3073,17 @@
           : '';
 
         const duelsHtml = h.duelos.map(d => {
-          const cls = d.res === 'W' ? 'win' : (d.res === 'L' ? 'loss' : 'draw');
+          const isNJ = d.res === 'NJ';
+          const cls = d.res === 'W' ? 'win' : (d.res === 'L' ? 'loss' : (isNJ ? 'nj' : 'draw'));
+          const scoreTxt = isNJ ? 'N/J' : `${d.gMI} - ${d.gRival}`;
+          const resTxt = d.res === 'W' ? 'G' : (d.res === 'D' ? 'E' : (isNJ ? '—' : 'P'));
           return `
             <div class="duel-row ${cls}">
               <span class="duel-idx">${d.nro}</span>
               <span class="duel-mi">${d.mi}</span>
-              <span class="duel-score">${d.gMI} - ${d.gRival}</span>
+              <span class="duel-score">${scoreTxt}</span>
               <span class="duel-rival">${d.rival}</span>
-              <span class="res-dot ${d.res}">${d.res === 'W' ? 'G' : (d.res === 'D' ? 'E' : 'P')}</span>
+              <span class="res-dot ${d.res}">${resTxt}</span>
             </div>
           `;
         }).join('');
@@ -2880,6 +3098,8 @@
         const wins = h.duelos.filter(d => d.res === 'W').length;
         const draws = h.duelos.filter(d => d.res === 'D').length;
         const losses = h.duelos.filter(d => d.res === 'L').length;
+        const njCount = h.duelos.filter(d => d.res === 'NJ').length;
+        const summaryActa = njCount > 0 ? `${wins}G · ${draws}E · ${losses}P · ${njCount} N/J` : `${wins}G · ${draws}E · ${losses}P`;
         const protFull = h.protagonista.fotoFull || h.protagonista.foto;
 
         const card = document.createElement('article');
@@ -2946,7 +3166,7 @@
             <div class="acta-panel">
               <div class="acta-head">
                 <span>Acta Oficial del VS (${h.duelos.length} Duelos)</span>
-                <span>${wins}G · ${draws}E · ${losses}P</span>
+                <span>${summaryActa}</span>
               </div>
               <div class="duel-list">${duelsHtml}</div>
               ${tiebreakRowHtml}
@@ -3070,7 +3290,7 @@
       });
 
       const msGrid = document.getElementById('milestonesGrid');
-      [1, 100, 200, total].forEach(n => {
+      [1, 100, 150, 200, 250, total].forEach(n => {
         const m = ALL_TROPHIES.find(t => t.nro === n);
         if (!m) return;
         const haz = HAZANA_BY_NRO.get(n);

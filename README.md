@@ -1,15 +1,10 @@
-# MASTER INVICTUS 『M.I』 — Sitio Web Oficial (v3)
+# MASTER INVICTUS 『M.I』 — Sitio Web Oficial (v4)
 
-Museo digital, palmarés histórico (290 títulos), salón de hazañas, plantilla con retratos estilo Transfermarkt y reclutamiento oficial del clan **Master Invictus** (PES & eFootball, fundado en 2018).
+Museo digital, palmarés histórico (290 títulos), salón de hazañas (#100, #150, #200 y #250), plantilla con retratos estilo Transfermarkt y pruebas oficiales directas del clan **Master Invictus** (PES & eFootball, fundado en 2018).
 
-## Novedades v3
-- **Selector Modo Claro / Modo Noche** en la barra superior (guardado automáticamente).
-- **Banner automático de Último Título Conquistado** en Inicio (se actualiza solo al sumar títulos en `data.js`).
-- **Ranking automático de Multicampeonatos** en Estadísticas (clickeable hacia el Palmarés).
-- **Sección Academia y Pruebas Oficiales** con enlace directo al grupo de pruebas de WhatsApp.
-- **Retratos estilo Transfermarkt** en Plantilla y Directiva (`FelipeMj`, `Diego K`, `Luccas`, `Edson`, `Karlos S`, `Andres`).
-- **Acta completa del Trofeo #200** (Kaio, Patukzn, Boyka) + **Camino a la Final** (COBE, Tutty FC / Ragnarok, Annihilators).
-
-## ¿Cómo agregar la foto de un jugador nuevo?
-1. Sube la imagen a `assets/players/nombre.jpg` en GitHub.
-2. En `data.js`, agrega `"foto": "assets/players/nombre.jpg"` dentro de la ficha de ese jugador en `plantilla`.
+## Novedades v4
+- **Pruebas directas al clan** (sin Academia) con acceso directo al grupo oficial de pruebas en WhatsApp.
+- **8 retratos Transfermarkt en Plantilla** (`FelipeMj`, `Diego K`, `Luccas`, `Edson`, `Alan A`, `Obando`, `Karlos S`, `Andres`) + **Nik** en Hazañas, con `data.js?v=4` para refrescar el caché automáticamente.
+- **4 Hazañas completas** con enlaces bidireccionales desde el Palmarés: **#100** vs Ragnarok (`6-4`), **#150** vs Orion E-Sports (`6-1`), **#200** vs Death Attack (`3-3`, desempate `1-0`) y **#250** vs PureSkill (`2-1`, 3 empates).
+- **Historia renovada en 6 capítulos** (2018 a 2026) y **Salón de Ídolos y Referentes** integrado de forma homogénea.
+- **Barra de navegación ajustada** para evitar superposición + **Modo Claro / Modo Noche**.

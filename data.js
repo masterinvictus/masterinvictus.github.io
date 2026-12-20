@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v3 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v4 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -91,6 +91,7 @@ window.MI_DATA = {
     "rivalLogo": "assets/rival-ragnarok.jpg",
     "marcadorMI": 6,
     "marcadorRival": 4,
+    "notaMarcador": null,
     "desempate": null,
     "camino": null,
     "banner": "assets/banner-100.jpg",
@@ -101,7 +102,7 @@ window.MI_DATA = {
       "foto": "assets/players/felipemj.jpg",
       "fotoFull": "assets/players/felipemj-full.jpg"
     },
-    "resumen": "El título que consagró a Master Invictus en el club de los tres dígitos. En una serie a 11 tableros frente a Ragnarok, el clan sacó toda su jerarquía en el cierre ganando los últimos tres duelos consecutivos (FelipeMj, Karlos S y Alan A) para sellar el 6-4 definitivo y levantar la copa #100.",
+    "resumen": "El título que coronó el año de reconstrucción y metió a Master Invictus en el club de los tres dígitos. En una serie durísima a 11 tableros frente al clásico rival Ragnarok, el equipo sacó la jerarquía en el cierre ganando los últimos tres duelos consecutivos (FelipeMj, Karlos S y Alan A) para sellar el 6-4 definitivo y levantar la copa #100.",
     "datoCurioso": "Joyita histórica del vestuario: aquella noche Luccas y Diego K defendían a Ragnarok; tiempo después ficharían por Master Invictus para convertirse en referentes, Junta Directiva y protagonistas de la era dorada.",
     "duelos": [
       {
@@ -195,6 +196,122 @@ window.MI_DATA = {
     ]
   },
   {
+    "id": "trofeo-150",
+    "trophyNro": 150,
+    "badge": "TROFEO #150 · HISTÓRICO",
+    "torneo": "COPA DA LIGA",
+    "instancia": "GRAN FINAL",
+    "federacion": "MERCOSUL",
+    "fecha": "16/11/2024",
+    "rival": "ORION E-SPORTS",
+    "rivalLogo": "assets/rival-orion.jpg",
+    "marcadorMI": 6,
+    "marcadorRival": 1,
+    "notaMarcador": "SERIE DEFINIDA EN 7 TABLEROS · CAMPEÓN",
+    "desempate": null,
+    "camino": null,
+    "banner": "assets/banner-150.jpg",
+    "captura": "assets/captura-150.jpg",
+    "protagonista": {
+      "nombre": "Karlos S",
+      "rol": "Tiki-Taka Chileno · Victoria clave (2-1 vs Daniel) en la goleada global",
+      "foto": "assets/players/karlos-s.jpg",
+      "fotoFull": "assets/players/karlos-s-full.jpg"
+    },
+    "resumen": "El símbolo del gran resurgir de 2024 (56 títulos en el año). En la Gran Final de la Copa da Liga de Mercosul frente a Orion E-Sports, Master Invictus impuso una superioridad aplastante desde el arranque: victorias contundentes de FelipeMj, Dhiego N, Luis David, GB7, Karlos S y Fernando sellaron el 6-1 inapelable cuando aún quedaban cuatro tableros sin necesidad de disputarse.",
+    "datoCurioso": "Fue una de las finales más dominantes de un hito redondo del club: 6 victorias en los primeros 7 tableros resueltos, con goleadas 3-0 de Dhiego N y Luis David y cierre categórico sin darle respiro a Orion.",
+    "duelos": [
+      {
+        "nro": 1,
+        "mi": "Pedrinho",
+        "gMI": null,
+        "gRival": null,
+        "rival": "Murcia",
+        "res": "NJ"
+      },
+      {
+        "nro": 2,
+        "mi": "FelipeMj",
+        "gMI": 1,
+        "gRival": 0,
+        "rival": "Shaggy",
+        "res": "W"
+      },
+      {
+        "nro": 3,
+        "mi": "Rique",
+        "gMI": 1,
+        "gRival": 3,
+        "rival": "Nicolás",
+        "res": "L"
+      },
+      {
+        "nro": 4,
+        "mi": "Dhiego N",
+        "gMI": 3,
+        "gRival": 0,
+        "rival": "Diego A",
+        "res": "W"
+      },
+      {
+        "nro": 5,
+        "mi": "Luis David",
+        "gMI": 3,
+        "gRival": 0,
+        "rival": "Dudu",
+        "res": "W"
+      },
+      {
+        "nro": 6,
+        "mi": "Jairo C",
+        "gMI": null,
+        "gRival": null,
+        "rival": "Titinho",
+        "res": "NJ"
+      },
+      {
+        "nro": 7,
+        "mi": "GB7",
+        "gMI": 1,
+        "gRival": 0,
+        "rival": "Yonatan",
+        "res": "W"
+      },
+      {
+        "nro": 8,
+        "mi": "Karlos S",
+        "gMI": 2,
+        "gRival": 1,
+        "rival": "Daniel",
+        "res": "W"
+      },
+      {
+        "nro": 9,
+        "mi": "Blackwhite",
+        "gMI": null,
+        "gRival": null,
+        "rival": "Liu",
+        "res": "NJ"
+      },
+      {
+        "nro": 10,
+        "mi": "Fernando",
+        "gMI": 2,
+        "gRival": 1,
+        "rival": "Emmanuel",
+        "res": "W"
+      },
+      {
+        "nro": 11,
+        "mi": "Paltozo",
+        "gMI": null,
+        "gRival": null,
+        "rival": "Diego F",
+        "res": "NJ"
+      }
+    ]
+  },
+  {
     "id": "trofeo-200",
     "trophyNro": 200,
     "badge": "TROFEO #200 · BICENTENARIO",
@@ -206,6 +323,7 @@ window.MI_DATA = {
     "rivalLogo": "assets/rival-death-attack.jpg",
     "marcadorMI": 3,
     "marcadorRival": 3,
+    "notaMarcador": null,
     "desempate": {
       "mi": "Luccas",
       "gMI": 1,
@@ -302,6 +420,82 @@ window.MI_DATA = {
         "res": "W"
       }
     ]
+  },
+  {
+    "id": "trofeo-250",
+    "trophyNro": 250,
+    "badge": "TROFEO #250 · LEYENDA",
+    "torneo": "PRIMERA DIVISIÓN",
+    "instancia": "GRAN FINAL",
+    "federacion": "FIEM",
+    "fecha": "18/11/2025",
+    "rival": "PURESKILL",
+    "rivalLogo": "assets/rival-pureskill.jpg",
+    "marcadorMI": 2,
+    "marcadorRival": 1,
+    "notaMarcador": "3 EMPATES · CAMPEÓN · 18/11/2025",
+    "desempate": null,
+    "camino": null,
+    "banner": "assets/banner-250.jpg",
+    "captura": "assets/captura-250.jpg",
+    "protagonista": {
+      "nombre": "Nik",
+      "rol": "Exjugador Histórico · Triunfo decisivo 3-2 ante Matías J. en la final #250",
+      "foto": "assets/players/nik.jpg",
+      "fotoFull": "assets/players/nik-full.jpg"
+    },
+    "resumen": "A dos meses de cerrar el año más bestial de nuestra historia, Master Invictus alcanzó la barrera legendaria de los 250 títulos levantando la Primera División de FIEM frente a PureSkill. En una serie cerradísima a 6 partidos con tres empates (Cardona, Diego K y Jean Franco), las victorias de Nico (2-1) y de un imparable Nik (3-2 ante Matías J.) inclinaron la balanza 2-1 para desatar otra vuelta olímpica.",
+    "datoCurioso": "Aunque hoy ya no integra la plantilla activa, Nik dejó su nombre grabado para siempre en el museo de Master Invictus con aquella victoria 3-2 que aseguró la histórica corona #250.",
+    "duelos": [
+      {
+        "nro": 1,
+        "mi": "Nico",
+        "gMI": 2,
+        "gRival": 1,
+        "rival": "Gabi",
+        "res": "W"
+      },
+      {
+        "nro": 2,
+        "mi": "Cardona",
+        "gMI": 2,
+        "gRival": 2,
+        "rival": "JV",
+        "res": "D"
+      },
+      {
+        "nro": 3,
+        "mi": "Nik",
+        "gMI": 3,
+        "gRival": 2,
+        "rival": "Matías J.",
+        "res": "W"
+      },
+      {
+        "nro": 4,
+        "mi": "Exe",
+        "gMI": 0,
+        "gRival": 4,
+        "rival": "Twelve",
+        "res": "L"
+      },
+      {
+        "nro": 5,
+        "mi": "Diego K",
+        "gMI": 1,
+        "gRival": 1,
+        "rival": "Pepe",
+        "res": "D"
+      },
+      {
+        "nro": 6,
+        "mi": "Jean Franco",
+        "gMI": 2,
+        "gRival": 2,
+        "rival": "Gustavo",
+        "res": "D"
+      }
+    ]
   }
 ],
 
@@ -362,7 +556,9 @@ window.MI_DATA = {
     "flag": "🇵🇾",
     "roles": [
       "Histórico"
-    ]
+    ],
+    "foto": "assets/players/alan-a.jpg",
+    "fotoFull": "assets/players/alan-a-full.jpg"
   },
   {
     "num": 6,
@@ -639,7 +835,9 @@ window.MI_DATA = {
     "flag": "🇨🇷",
     "roles": [
       "Histórico"
-    ]
+    ],
+    "foto": "assets/players/obando.jpg",
+    "fotoFull": "assets/players/obando-full.jpg"
   },
   {
     "num": 38,
