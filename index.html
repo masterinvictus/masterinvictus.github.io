@@ -1734,6 +1734,205 @@
     .crest-evo-body h4 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; text-transform: uppercase; line-height: 1.1; color: var(--ink); }
     .crest-evo-body p { font-size: 0.82rem; color: var(--ink-muted); margin-top: 6px; }
 
+    
+    /* ================= RADIO MASTER INVICTUS 『M.I』 ================= */
+    .radio-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 800;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .radio-nav-btn:hover { border-color: var(--red); color: var(--red); }
+    .radio-nav-btn.playing {
+      background: var(--red);
+      border-color: var(--red);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(200, 16, 46, 0.32);
+    }
+    .radio-eq {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+    .radio-eq i {
+      display: block;
+      width: 2.5px;
+      height: 4px;
+      background: currentColor;
+      border-radius: 2px;
+    }
+    .radio-nav-btn.playing .radio-eq i:nth-child(1) { animation: eqBar 0.7s ease-in-out infinite alternate; }
+    .radio-nav-btn.playing .radio-eq i:nth-child(2) { animation: eqBar 0.55s ease-in-out 0.15s infinite alternate; }
+    .radio-nav-btn.playing .radio-eq i:nth-child(3) { animation: eqBar 0.65s ease-in-out 0.3s infinite alternate; }
+    @keyframes eqBar { from { height: 3px; } to { height: 12px; } }
+
+    .radio-dock {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 250;
+      width: 340px;
+      max-width: calc(100vw - 24px);
+      background: #101017;
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-top: 3px solid var(--red);
+      border-radius: 16px;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+      display: none;
+      flex-direction: column;
+    }
+    .radio-dock.open { display: flex; animation: fadeView 0.2s ease-out; }
+    .radio-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .radio-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+    .radio-brand span { color: var(--gold-bright); }
+    .radio-head-btns { display: flex; align-items: center; gap: 6px; }
+    .radio-icon-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #D8D8E4;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s, color 0.15s;
+    }
+    .radio-icon-btn:hover, .radio-icon-btn.active { background: var(--red); color: var(--white); }
+
+    .radio-now { padding: 12px 14px 10px; }
+    .radio-track-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--white);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .radio-track-sub {
+      font-size: 0.76rem;
+      color: #A8A8BC;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .radio-status {
+      font-size: 0.72rem;
+      color: var(--gold-bright);
+      margin-top: 5px;
+      min-height: 16px;
+    }
+    .radio-progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 0.69rem;
+      color: #9A9AAE;
+      font-variant-numeric: tabular-nums;
+    }
+    .radio-range {
+      flex: 1;
+      accent-color: var(--red);
+      height: 4px;
+      cursor: pointer;
+    }
+    .radio-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 4px 14px 12px;
+    }
+    .radio-main-btns { display: flex; align-items: center; gap: 8px; }
+    .radio-play-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--red);
+      color: var(--white);
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(200, 16, 46, 0.38);
+      transition: transform 0.15s, background 0.15s;
+    }
+    .radio-play-btn:hover { background: var(--red-dark); transform: scale(1.06); }
+    .radio-vol {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      width: 96px;
+      font-size: 0.8rem;
+    }
+    .radio-vol input { width: 100%; accent-color: var(--gold-bright); cursor: pointer; }
+
+    .radio-playlist-wrap {
+      display: none;
+      max-height: 240px;
+      overflow-y: auto;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      background: #0B0B11;
+    }
+    .radio-playlist-wrap.open { display: block; }
+    .radio-pl-item {
+      width: 100%;
+      text-align: left;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 0.78rem;
+      color: #D4D4E0;
+      transition: background 0.14s;
+    }
+    .radio-pl-item:hover { background: rgba(255, 255, 255, 0.06); }
+    .radio-pl-item.active { background: rgba(200, 16, 46, 0.22); color: var(--white); }
+    .radio-pl-num {
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      min-width: 22px;
+    }
+    .radio-pl-text { min-width: 0; flex: 1; }
+    .radio-pl-t { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .radio-pl-a { font-size: 0.7rem; color: #9A9AAE; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    @media (max-width: 768px) {
+      .radio-nav-btn .radio-label { display: none; }
+      .radio-dock { right: 12px; bottom: 12px; width: calc(100vw - 24px); }
+    }
+
     /* ================= LIGHTBOX MODAL ================= */
     .lightbox {
       position: fixed;
@@ -1869,6 +2068,11 @@
       </nav>
 
       <div class="nav-right">
+                <button class="radio-nav-btn" id="radioNavBtn" aria-label="Abrir Radio Master Invictus" title="Radio 『M.I』 (50 temas)">
+          <span class="radio-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="radio-label">Radio 『M.I』</span>
+        </button>
+
         <button class="theme-toggle" id="themeToggle" aria-label="Cambiar modo claro u oscuro" title="Cambiar entre Modo Claro y Modo Noche">
           <span id="themeIcon">🌙</span>
           <span class="theme-label" id="themeLabel">Noche</span>
@@ -2525,6 +2729,40 @@
 
   </main>
 
+    <!-- ================= RADIO MASTER INVICTUS 『M.I』 ================= -->
+  <aside class="radio-dock" id="radioDock" aria-label="Reproductor Radio Master Invictus">
+    <div class="radio-head">
+      <div class="radio-brand">🎵 RADIO <span>『M.I』</span></div>
+      <div class="radio-head-btns">
+        <button class="radio-icon-btn" id="radioShuffleBtn" title="Modo aleatorio">🔀</button>
+        <button class="radio-icon-btn" id="radioListBtn" title="Ver lista de 50 temas">☰</button>
+        <button class="radio-icon-btn" id="radioCloseBtn" title="Ocultar reproductor">✕</button>
+      </div>
+    </div>
+    <div class="radio-now">
+      <div class="radio-track-title" id="radioTitle">Radio Master Invictus</div>
+      <div class="radio-track-sub" id="radioArtist">50 temas oficiales · Pulsa Play</div>
+      <div class="radio-status" id="radioStatus"></div>
+      <div class="radio-progress-wrap">
+        <span id="radioCurTime">0:00</span>
+        <input type="range" id="radioSeek" class="radio-range" min="0" max="100" value="0" aria-label="Progreso de la canción" />
+        <span id="radioDurTime">0:00</span>
+      </div>
+    </div>
+    <div class="radio-controls">
+      <div class="radio-main-btns">
+        <button class="radio-icon-btn" id="radioPrevBtn" title="Anterior">⏮</button>
+        <button class="radio-play-btn" id="radioPlayBtn" title="Reproducir / Pausar">▶</button>
+        <button class="radio-icon-btn" id="radioNextBtn" title="Siguiente">⏭</button>
+      </div>
+      <div class="radio-vol" title="Volumen">
+        <span>🔊</span>
+        <input type="range" id="radioVol" min="0" max="1" step="0.05" value="0.4" aria-label="Volumen" />
+      </div>
+    </div>
+    <div class="radio-playlist-wrap" id="radioPlaylist"></div>
+  </aside>
+
   <!-- ================= LIGHTBOX MODAL ================= -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen">
     <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">×</button>
@@ -2565,7 +2803,7 @@
   </footer>
 
   <!-- Base de datos externa -->
-  <script src="data.js?v=4"></script>
+  <script src="data.js?v=5"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -3421,6 +3659,162 @@
       renderCountryPills();
       renderRoster();
       applyHashRoute();
+
+      // ================= RADIO MASTER INVICTUS 『M.I』 =================
+      const PLAYLIST = DATA.playlist || [];
+      if (PLAYLIST.length > 0) {
+        const audio = new Audio();
+        audio.preload = 'none';
+        audio.volume = 0.4;
+
+        let curIdx = 0;
+        let isShuffle = false;
+        let consecutiveErrors = 0;
+
+        const dock = document.getElementById('radioDock');
+        const navBtn = document.getElementById('radioNavBtn');
+        const playBtn = document.getElementById('radioPlayBtn');
+        const prevBtn = document.getElementById('radioPrevBtn');
+        const nextBtn = document.getElementById('radioNextBtn');
+        const shuffleBtn = document.getElementById('radioShuffleBtn');
+        const listBtn = document.getElementById('radioListBtn');
+        const closeBtn = document.getElementById('radioCloseBtn');
+        const titleEl = document.getElementById('radioTitle');
+        const artistEl = document.getElementById('radioArtist');
+        const statusEl = document.getElementById('radioStatus');
+        const seekEl = document.getElementById('radioSeek');
+        const curTimeEl = document.getElementById('radioCurTime');
+        const durTimeEl = document.getElementById('radioDurTime');
+        const volEl = document.getElementById('radioVol');
+        const plWrap = document.getElementById('radioPlaylist');
+
+        function fmtTime(sec) {
+          if (!isFinite(sec) || sec < 0) return '0:00';
+          const m = Math.floor(sec / 60);
+          const s = Math.floor(sec % 60);
+          return `${m}:${s < 10 ? '0' : ''}${s}`;
+        }
+
+        function renderPlaylistUI() {
+          plWrap.innerHTML = PLAYLIST.map((t, i) => `
+            <button class="radio-pl-item ${i === curIdx ? 'active' : ''}" data-idx="${i}">
+              <span class="radio-pl-num">${String(t.nro).padStart(2, '0')}</span>
+              <span class="radio-pl-text">
+                <div class="radio-pl-t">${t.titulo}</div>
+                <div class="radio-pl-a">${t.artista} · ${t.bloque}</div>
+              </span>
+            </button>
+          `).join('');
+          plWrap.querySelectorAll('.radio-pl-item').forEach(btn => {
+            btn.addEventListener('click', () => {
+              consecutiveErrors = 0;
+              loadTrack(Number(btn.dataset.idx), true);
+            });
+          });
+        }
+
+        function loadTrack(idx, autoPlay) {
+          curIdx = (idx + PLAYLIST.length) % PLAYLIST.length;
+          const t = PLAYLIST[curIdx];
+          titleEl.textContent = `${String(t.nro).padStart(2, '0')}. ${t.titulo}`;
+          artistEl.textContent = `${t.artista} · ${t.bloque}`;
+          statusEl.textContent = '';
+          seekEl.value = 0;
+          curTimeEl.textContent = '0:00';
+          durTimeEl.textContent = '0:00';
+          audio.src = t.src;
+          renderPlaylistUI();
+          if (autoPlay) {
+            audio.play().catch(() => {
+              statusEl.textContent = 'Pulsa ▶ para iniciar el audio';
+            });
+          }
+        }
+
+        function nextTrack() {
+          if (isShuffle && PLAYLIST.length > 1) {
+            let r = curIdx;
+            while (r === curIdx) r = Math.floor(Math.random() * PLAYLIST.length);
+            loadTrack(r, true);
+          } else {
+            loadTrack(curIdx + 1, true);
+          }
+        }
+
+        audio.addEventListener('play', () => {
+          consecutiveErrors = 0;
+          playBtn.textContent = '⏸';
+          navBtn.classList.add('playing');
+          statusEl.textContent = '';
+        });
+        audio.addEventListener('pause', () => {
+          playBtn.textContent = '▶';
+          navBtn.classList.remove('playing');
+        });
+        audio.addEventListener('ended', () => {
+          consecutiveErrors = 0;
+          nextTrack();
+        });
+        audio.addEventListener('timeupdate', () => {
+          if (audio.duration) {
+            seekEl.value = (audio.currentTime / audio.duration) * 100;
+            curTimeEl.textContent = fmtTime(audio.currentTime);
+            durTimeEl.textContent = fmtTime(audio.duration);
+          }
+        });
+        audio.addEventListener('error', () => {
+          consecutiveErrors++;
+          if (consecutiveErrors < PLAYLIST.length) {
+            statusEl.textContent = 'Pista pendiente de subir — probando siguiente...';
+            setTimeout(() => nextTrack(), 450);
+          } else {
+            playBtn.textContent = '▶';
+            navBtn.classList.remove('playing');
+            statusEl.textContent = 'Sube tus .mp3 a assets/music/ en GitHub para activar la radio.';
+          }
+        });
+
+        navBtn.addEventListener('click', () => {
+          dock.classList.toggle('open');
+        });
+        closeBtn.addEventListener('click', () => {
+          dock.classList.remove('open');
+        });
+        playBtn.addEventListener('click', () => {
+          if (!audio.src) {
+            loadTrack(curIdx, true);
+          } else if (audio.paused) {
+            consecutiveErrors = 0;
+            audio.play().catch(() => {});
+          } else {
+            audio.pause();
+          }
+        });
+        prevBtn.addEventListener('click', () => {
+          consecutiveErrors = 0;
+          loadTrack(curIdx - 1, true);
+        });
+        nextBtn.addEventListener('click', () => {
+          consecutiveErrors = 0;
+          nextTrack();
+        });
+        shuffleBtn.addEventListener('click', () => {
+          isShuffle = !isShuffle;
+          shuffleBtn.classList.toggle('active', isShuffle);
+        });
+        listBtn.addEventListener('click', () => {
+          plWrap.classList.toggle('open');
+          listBtn.classList.toggle('active', plWrap.classList.contains('open'));
+        });
+        seekEl.addEventListener('input', () => {
+          if (audio.duration) audio.currentTime = (seekEl.value / 100) * audio.duration;
+        });
+        volEl.addEventListener('input', () => {
+          audio.volume = Number(volEl.value);
+        });
+
+        loadTrack(0, false);
+      }
     })();
   </script>
 </body>

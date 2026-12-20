@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v4 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v5 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -22,6 +22,359 @@ window.MI_DATA = {
   "instagramHandle": "@master_invictus",
   "pruebasWhatsapp": "https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z"
 },
+
+  playlist: [
+  {
+    "nro": 1,
+    "titulo": "Himno UEFA Champions League",
+    "artista": "UEFA",
+    "bloque": "Entrada al Estadio",
+    "src": "assets/music/01-himno-champions.mp3"
+  },
+  {
+    "nro": 2,
+    "titulo": "Sirius",
+    "artista": "The Alan Parsons Project",
+    "bloque": "Entrada al Estadio",
+    "src": "assets/music/02-sirius.mp3"
+  },
+  {
+    "nro": 3,
+    "titulo": "Viva La Vida",
+    "artista": "Coldplay",
+    "bloque": "Entrada al Estadio",
+    "src": "assets/music/03-viva-la-vida.mp3"
+  },
+  {
+    "nro": 4,
+    "titulo": "We Will Rock You",
+    "artista": "Queen",
+    "bloque": "Entrada al Estadio",
+    "src": "assets/music/04-we-will-rock-you.mp3"
+  },
+  {
+    "nro": 5,
+    "titulo": "Seven Nation Army",
+    "artista": "The White Stripes",
+    "bloque": "Entrada al Estadio",
+    "src": "assets/music/05-seven-nation-army.mp3"
+  },
+  {
+    "nro": 6,
+    "titulo": "They Don't Care About Us",
+    "artista": "Michael Jackson",
+    "bloque": "Entrada al Estadio",
+    "src": "assets/music/06-they-dont-care-about-us.mp3"
+  },
+  {
+    "nro": 7,
+    "titulo": "Bitter Sweet Symphony",
+    "artista": "The Verve",
+    "bloque": "Entrada al Estadio",
+    "src": "assets/music/07-bitter-sweet-symphony.mp3"
+  },
+  {
+    "nro": 8,
+    "titulo": "Main Menu Theme",
+    "artista": "PES 6",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/08-pes6-main-menu.mp3"
+  },
+  {
+    "nro": 9,
+    "titulo": "Main Menu (Spiral 2005)",
+    "artista": "PES 5",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/09-pes5-main-menu.mp3"
+  },
+  {
+    "nro": 10,
+    "titulo": "Edit Funk Jam",
+    "artista": "PES 5, 6 & 2008",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/10-pes-edit-funk-jam.mp3"
+  },
+  {
+    "nro": 11,
+    "titulo": "Song 2",
+    "artista": "Blur",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/11-song-2.mp3"
+  },
+  {
+    "nro": 12,
+    "titulo": "Ruby",
+    "artista": "Kaiser Chiefs",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/12-ruby.mp3"
+  },
+  {
+    "nro": 13,
+    "titulo": "Pompeii",
+    "artista": "Bastille",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/13-pompeii.mp3"
+  },
+  {
+    "nro": 14,
+    "titulo": "On Top Of The World",
+    "artista": "Imagine Dragons",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/14-on-top-of-the-world.mp3"
+  },
+  {
+    "nro": 15,
+    "titulo": "Wake Me Up",
+    "artista": "Avicii",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/15-wake-me-up.mp3"
+  },
+  {
+    "nro": 16,
+    "titulo": "Symphony",
+    "artista": "Clean Bandit ft. Zara Larsson",
+    "bloque": "Nostalgia PES & FIFA",
+    "src": "assets/music/16-symphony.mp3"
+  },
+  {
+    "nro": 17,
+    "titulo": "La Copa de la Vida",
+    "artista": "Ricky Martin",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/17-la-copa-de-la-vida.mp3"
+  },
+  {
+    "nro": 18,
+    "titulo": "Waka Waka (Esto es África)",
+    "artista": "Shakira",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/18-waka-waka.mp3"
+  },
+  {
+    "nro": 19,
+    "titulo": "Wavin' Flag",
+    "artista": "K'naan & David Bisbal",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/19-wavin-flag.mp3"
+  },
+  {
+    "nro": 20,
+    "titulo": "Santa Maradona",
+    "artista": "Mano Negra",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/20-santa-maradona.mp3"
+  },
+  {
+    "nro": 21,
+    "titulo": "La Mano de Dios",
+    "artista": "Rodrigo",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/21-la-mano-de-dios.mp3"
+  },
+  {
+    "nro": 22,
+    "titulo": "Joga Bonito (Mas Que Nada)",
+    "artista": "Sérgio Mendes",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/22-joga-bonito.mp3"
+  },
+  {
+    "nro": 23,
+    "titulo": "Magalenha",
+    "artista": "Sérgio Mendes",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/23-magalenha.mp3"
+  },
+  {
+    "nro": 24,
+    "titulo": "La Cumbia de los Trapos",
+    "artista": "Yerba Brava",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/24-la-cumbia-de-los-trapos.mp3"
+  },
+  {
+    "nro": 25,
+    "titulo": "Danza Kuduro",
+    "artista": "Don Omar",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/25-danza-kuduro.mp3"
+  },
+  {
+    "nro": 26,
+    "titulo": "Ai Se Eu Te Pego",
+    "artista": "Michel Teló",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/26-ai-se-eu-te-pego.mp3"
+  },
+  {
+    "nro": 27,
+    "titulo": "Tu Pai",
+    "artista": "Vakero",
+    "bloque": "Mundiales y Fiesta Latina",
+    "src": "assets/music/27-tu-pai.mp3"
+  },
+  {
+    "nro": 28,
+    "titulo": "Sweet Child O' Mine",
+    "artista": "Guns N' Roses",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/28-sweet-child-o-mine.mp3"
+  },
+  {
+    "nro": 29,
+    "titulo": "Smells Like Teen Spirit",
+    "artista": "Nirvana",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/29-smells-like-teen-spirit.mp3"
+  },
+  {
+    "nro": 30,
+    "titulo": "Can't Stop",
+    "artista": "Red Hot Chili Peppers",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/30-cant-stop.mp3"
+  },
+  {
+    "nro": 31,
+    "titulo": "Dirty Little Secret",
+    "artista": "The All-American Rejects",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/31-dirty-little-secret.mp3"
+  },
+  {
+    "nro": 32,
+    "titulo": "Reptilia",
+    "artista": "The Strokes",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/32-reptilia.mp3"
+  },
+  {
+    "nro": 33,
+    "titulo": "Even Flow",
+    "artista": "Pearl Jam",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/33-even-flow.mp3"
+  },
+  {
+    "nro": 34,
+    "titulo": "Under Pressure",
+    "artista": "Queen & David Bowie",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/34-under-pressure.mp3"
+  },
+  {
+    "nro": 35,
+    "titulo": "Pride (In the Name of Love)",
+    "artista": "U2",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/35-pride.mp3"
+  },
+  {
+    "nro": 36,
+    "titulo": "Boulevard of Broken Dreams",
+    "artista": "Green Day",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/36-boulevard-of-broken-dreams.mp3"
+  },
+  {
+    "nro": 37,
+    "titulo": "Wonderwall",
+    "artista": "Oasis",
+    "bloque": "Rock de Estadio",
+    "src": "assets/music/37-wonderwall.mp3"
+  },
+  {
+    "nro": 38,
+    "titulo": "De Música Ligera",
+    "artista": "Soda Stereo",
+    "bloque": "Clásicos en Español",
+    "src": "assets/music/38-de-musica-ligera.mp3"
+  },
+  {
+    "nro": 39,
+    "titulo": "Matador",
+    "artista": "Los Fabulosos Cadillacs",
+    "bloque": "Clásicos en Español",
+    "src": "assets/music/39-matador.mp3"
+  },
+  {
+    "nro": 40,
+    "titulo": "No Voy en Tren",
+    "artista": "Charly García",
+    "bloque": "Clásicos en Español",
+    "src": "assets/music/40-no-voy-en-tren.mp3"
+  },
+  {
+    "nro": 41,
+    "titulo": "Tren al Sur",
+    "artista": "Los Prisioneros",
+    "bloque": "Clásicos en Español",
+    "src": "assets/music/41-tren-al-sur.mp3"
+  },
+  {
+    "nro": 42,
+    "titulo": "ARRANCARMELO",
+    "artista": "WOS",
+    "bloque": "Clásicos en Español",
+    "src": "assets/music/42-arrancarmelo.mp3"
+  },
+  {
+    "nro": 43,
+    "titulo": "1977",
+    "artista": "Ana Tijoux",
+    "bloque": "Clásicos en Español",
+    "src": "assets/music/43-1977.mp3"
+  },
+  {
+    "nro": 44,
+    "titulo": "Best Day Of My Life",
+    "artista": "American Authors",
+    "bloque": "Groove & Flow de Menú",
+    "src": "assets/music/44-best-day-of-my-life.mp3"
+  },
+  {
+    "nro": 45,
+    "titulo": "Rather Be",
+    "artista": "Clean Bandit ft. Jess Glynne",
+    "bloque": "Groove & Flow de Menú",
+    "src": "assets/music/45-rather-be.mp3"
+  },
+  {
+    "nro": 46,
+    "titulo": "24K Magic",
+    "artista": "Bruno Mars",
+    "bloque": "Groove & Flow de Menú",
+    "src": "assets/music/46-24k-magic.mp3"
+  },
+  {
+    "nro": 47,
+    "titulo": "My Type",
+    "artista": "Saint Motel",
+    "bloque": "Groove & Flow de Menú",
+    "src": "assets/music/47-my-type.mp3"
+  },
+  {
+    "nro": 48,
+    "titulo": "Dreamers",
+    "artista": "Savoir Adore",
+    "bloque": "Groove & Flow de Menú",
+    "src": "assets/music/48-dreamers.mp3"
+  },
+  {
+    "nro": 49,
+    "titulo": "Still Want UUU",
+    "artista": "Zak Abel",
+    "bloque": "Groove & Flow de Menú",
+    "src": "assets/music/49-still-want-uuu.mp3"
+  },
+  {
+    "nro": 50,
+    "titulo": "you should see me in a crown",
+    "artista": "Billie Eilish",
+    "bloque": "Groove & Flow de Menú",
+    "src": "assets/music/50-you-should-see-me-in-a-crown.mp3"
+  }
+],
 
   directiva: {
   "presidente": {
