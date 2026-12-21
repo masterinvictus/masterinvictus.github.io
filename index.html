@@ -10,7 +10,7 @@
   <!-- Open Graph / Vista previa profesional para WhatsApp y Redes -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="MASTER INVICTUS — Museo Oficial y Palmarés (290 Títulos)" />
-  <meta property="og:description" content="El clan más ganador de la historia de PES & eFootball. Explora los 290 títulos oficiales, hazañas #100, #150, #200, #231 y #250, multicampeonatos, plantilla internacional y pruebas oficiales." />
+  <meta property="og:description" content="El clan más ganador de la historia de PES & eFootball. Explora los 290 títulos oficiales, hazañas #70, #100, #150, #200, #231 y #250, multicampeonatos, plantilla internacional y pruebas oficiales." />
   <meta property="og:image" content="https://masterinvictus.github.io/assets/escudo-290.jpg" />
   <meta property="og:url" content="https://masterinvictus.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -917,6 +917,49 @@
     }
     .hazana-jump-btn:hover { border-color: var(--red); color: var(--red); transform: translateY(-1px); }
 
+    /* Distinción visual Era PES Clásico vs Era eFootball */
+    .hazana-card.era-pes {
+      border: 2px solid rgba(198, 151, 44, 0.65);
+      box-shadow: 0 14px 36px rgba(90, 12, 22, 0.22);
+    }
+    .hazana-card.era-pes .scoreboard-bar {
+      background: linear-gradient(120deg, #160609 0%, #3A0A12 52%, #18130D 100%);
+      border-top-color: var(--gold-bright);
+      border-bottom-color: var(--gold);
+    }
+    .hazana-card.era-pes .acta-head {
+      background: #23090E;
+    }
+    .feat-match-card.era-pes {
+      border: 1.5px solid rgba(198, 151, 44, 0.55);
+      background: #160A0D;
+    }
+    .era-pill-mini {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.64rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      vertical-align: middle;
+    }
+    .era-pill-mini.pes {
+      background: rgba(245, 206, 98, 0.2);
+      color: var(--gold-bright);
+      border: 1px solid rgba(245, 206, 98, 0.5);
+    }
+    .era-pill-mini.ef {
+      background: rgba(200, 16, 46, 0.28);
+      color: #FFD2DA;
+      border: 1px solid rgba(255, 130, 150, 0.35);
+    }
+    .rivalry-card.era-pes-card .riv-head {
+      background: linear-gradient(125deg, #160609 0%, #330910 52%, #18130D 100%);
+      border-bottom-color: var(--gold);
+    }
+
     .hazana-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1029,6 +1072,7 @@
       height: 68px;
       border-radius: 12px;
       object-fit: cover;
+      object-position: top center;
       background: #000;
       border: 2px solid var(--red);
       flex-shrink: 0;
@@ -2610,7 +2654,7 @@
                   🏆 Explorar los <span class="js-total-count">290</span> Títulos
                 </button>
                 <button class="btn-secondary" data-go-tab="hazanas">
-                  ★ Finales #100–#250
+                  ★ Finales #70–#250
                 </button>
                 <button class="btn-secondary" data-go-tab="pruebas">
                   🎯 Pruebas al Clan
@@ -2674,7 +2718,7 @@
           <button class="hub-card" data-go-tab="hazanas">
             <div class="hub-icon">⚔️</div>
             <h3>Momentos Históricos</h3>
-            <p>Actas oficiales partido a partido, camino a la final y capturas reales de los títulos #100, #150, #200, #231 y #250.</p>
+            <p>Actas oficiales partido a partido, camino a la final y capturas reales de los títulos #70, #100, #150, #200, #231 y #250.</p>
           </button>
           <button class="hub-card" data-go-tab="estadisticas">
             <div class="hub-icon">📊</div>
@@ -2720,7 +2764,7 @@
             <div class="section-kicker">Vitrina Histórica</div>
             <h2 class="section-title">Palmarés Oficial (<span class="js-total-count">290</span> 🏆)</h2>
             <p class="section-desc">
-              Filtra por temporada, federación o era. Pincha los títulos con ficha especial (<strong>#100, #150, #200, #231 y #250</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
+              Filtra por temporada, federación o era. Pincha los títulos con ficha especial (<strong>#70, #100, #150, #200, #231 y #250</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
             </p>
           </div>
         </div>
@@ -3372,7 +3416,7 @@
   </footer>
 
   <!-- Base de datos externa -->
-  <script src="data.js?v=12"></script>
+  <script src="data.js?v=13"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -3838,8 +3882,13 @@
       const hazanasListEl = document.getElementById('hazanasList');
 
       (DATA.hazanas || []).forEach(h => {
+        const isPES = h.era === 'PES';
+        const miCrest = h.miLogo || 'assets/escudo-290.jpg';
+        const eraPill = isPES
+          ? '<span class="era-pill-mini pes">PES Clásico</span>'
+          : '<span class="era-pill-mini ef">eFootball</span>';
         const prev = document.createElement('article');
-        prev.className = 'feat-match-card';
+        prev.className = 'feat-match-card' + (isPES ? ' era-pes' : '');
         const scoreStr = h.desempate
           ? `${h.marcadorMI}-${h.marcadorRival} (Desempate ${h.desempate.gMI}-${h.desempate.gRival})`
           : `${h.marcadorMI}-${h.marcadorRival}`;
@@ -3847,7 +3896,7 @@
           <div class="feat-match-img"><img src="${h.banner}" alt="${h.badge} — ${h.torneo}" /></div>
           <div class="feat-match-body">
             <div>
-              <div class="feat-match-badge">★ ${h.badge}</div>
+              <div class="feat-match-badge">★ ${h.badge}${eraPill}</div>
               <div class="feat-match-title">${h.torneo} · M.I ${scoreStr} ${h.rival}</div>
               <div class="feat-match-sub">${h.fecha} · Protagonista: ${h.protagonista.nombre}</div>
             </div>
@@ -3922,7 +3971,7 @@
         const protFull = h.protagonista.fotoFull || h.protagonista.foto;
 
         const card = document.createElement('article');
-        card.className = 'hazana-card';
+        card.className = 'hazana-card' + (isPES ? ' era-pes' : '');
         card.id = `hazana-card-${h.id}`;
         card.innerHTML = `
           <div class="hazana-banner-wrap js-zoom" data-src="${h.banner}" data-caption="${h.badge} — ${h.torneo} (${h.fecha})">
@@ -3932,10 +3981,10 @@
 
           <div class="scoreboard-bar">
             <div class="sb-team left">
-              <img src="assets/escudo-290.jpg" alt="Master Invictus" class="sb-crest" />
+              <img src="${miCrest}" alt="Master Invictus" class="sb-crest" />
               <div>
                 <div class="sb-team-name">MASTER INVICTUS</div>
-                <div class="sb-team-tag">★ CAMPEÓN · TROFEO #${h.trophyNro}</div>
+                <div class="sb-team-tag">★ CAMPEÓN · TROFEO #${h.trophyNro}${eraPill}</div>
               </div>
             </div>
             <div class="sb-center">
@@ -4000,7 +4049,7 @@
       });
 
       const timelineEl = document.getElementById('hazanasTimeline');
-      [1, 50, 100, 150, 200, 250, total].forEach(n => {
+      [1, 50, 70, 100, 150, 200, 231, 250, total].forEach(n => {
         const t = ALL_TROPHIES.find(x => x.nro === n);
         if (!t) return;
         const haz = HAZANA_BY_NRO.get(n);
@@ -4419,15 +4468,17 @@
                <div class="riv-chips">${r.dobleCamiseta.map(n => `<span class="riv-player-chip gold">${n}</span>`).join('')}</div>`
             : '';
 
+          const isPesRiv = r.era === 'Era PES Clásico';
+          const rivMiCrest = r.miLogo || 'assets/escudo-290.jpg';
           const card = document.createElement('article');
-          card.className = 'rivalry-card' + (r.etiquetaEspecial ? ' top-rivalry' : '');
+          card.className = 'rivalry-card' + (r.etiquetaEspecial ? ' top-rivalry' : '') + (isPesRiv ? ' era-pes-card' : '');
           const topBadgeHtml = r.etiquetaEspecial
             ? `<div class="riv-rank-pill">★ ${r.etiquetaEspecial}</div>`
             : `<div class="riv-cat-pill">${r.categoria}</div>`;
           card.innerHTML = `
             <div class="riv-head">
               <div class="riv-team left">
-                <img src="assets/escudo-290.jpg" alt="Master Invictus" class="riv-crest" />
+                <img src="${rivMiCrest}" alt="Master Invictus" class="riv-crest" />
                 <div>
                   <div class="riv-team-name">MASTER INVICTUS</div>
                   <div class="riv-team-meta">『M.I』 · ${r.era}</div>

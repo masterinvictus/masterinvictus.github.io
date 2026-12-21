@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v12 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v13 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -445,6 +445,124 @@ window.MI_DATA = {
 },
 
   hazanas: [
+    {
+      "id": "trofeo-70",
+      "trophyNro": 70,
+      "era": "PES",
+      "miLogo": "assets/escudo-mi-pes.jpg",
+      "badge": "TROFEO #70 · ERA PES CLÁSICO",
+      "torneo": "SEGUNDA DIVISIÓN",
+      "instancia": "FINAL",
+      "federacion": "ASO-PES",
+      "fecha": "11/01/2022",
+      "rival": "LCDP",
+      "rivalLogo": "assets/rival-lcdp.jpg",
+      "marcadorMI": 6,
+      "marcadorRival": 2,
+      "notaMarcador": "SERIE DEFINIDA EN 8 TABLEROS · ERA PES CLÁSICO",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-70.jpg",
+      "captura": "assets/captura-70.jpg",
+      "protagonista": {
+        "nombre": "Stronda",
+        "rol": "Leyenda Era PES · Goleada imparable 4-0 ante Jhonny en su prime total",
+        "foto": "assets/players/stronda.jpg",
+        "fotoFull": "assets/players/stronda-full.jpg"
+      },
+      "resumen": "Uno de los capítulos de revancha más gloriosos de nuestra era PES Clásico. Durante casi un año, Master Invictus sufrió el veto impuesto por la administración de ASO-PES (encabezada por Anthony), que nos impidió disputar la Primera División —el torneo más importante de la historia de PES Mobile— y frenó temporalmente una hegemonía que ya era incontestable. Cuando finalmente nos permitieron regresar, el clan respondió en la cancha de la forma más contundente posible: conquistó al instante Tercera, Segunda y Primera División en campeonatos maratónicos de meses y más de 20 fechas contra los clanes en su mejor nivel. Esta Gran Final de Segunda División frente a LCDP (La Crew Del Pes) —uno de los gigantes más fuertes y ganadores de finales de aquella época— se definió con autoridad por 6-2 cuando aún quedaban tres tableros sin jugar, comandados por los dos mejores jugadores del mundo en ese momento en su prime total: Stronda (4-0) y FelipeMj (3-2).",
+      "datoCurioso": "La victoria 6-2 sobre LCDP se cerró con 23 goles a favor en los 8 tableros resueltos, con Stronda elegido figura oficial de la final tras su contundente 4-0 y con triunfos clave de Josué V., Joel Ac, Max, FelipeMj y Byron antes de que Alejo, Juanma C y David O. siquiera necesitaran disputar sus cruces.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Josué V.",
+          "gMI": 4,
+          "gRival": 2,
+          "rival": "David N",
+          "res": "W"
+        },
+        {
+          "nro": 2,
+          "mi": "Renato",
+          "gMI": 2,
+          "gRival": 3,
+          "rival": "Sebas G.",
+          "res": "L"
+        },
+        {
+          "nro": 3,
+          "mi": "Stronda",
+          "gMI": 4,
+          "gRival": 0,
+          "rival": "Jhonny",
+          "res": "W"
+        },
+        {
+          "nro": 4,
+          "mi": "Joel Ac",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Daniel C.",
+          "res": "W"
+        },
+        {
+          "nro": 5,
+          "mi": "Alejo",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Villanueva",
+          "res": "NJ"
+        },
+        {
+          "nro": 6,
+          "mi": "Juanma C",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Jean Carlos",
+          "res": "NJ"
+        },
+        {
+          "nro": 7,
+          "mi": "David O.",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Franco21",
+          "res": "NJ"
+        },
+        {
+          "nro": 8,
+          "mi": "Max",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Steban",
+          "res": "W"
+        },
+        {
+          "nro": 9,
+          "mi": "FelipeMj",
+          "gMI": 3,
+          "gRival": 2,
+          "rival": "Dereck",
+          "res": "W"
+        },
+        {
+          "nro": 10,
+          "mi": "Byron",
+          "gMI": 4,
+          "gRival": 3,
+          "rival": "Cristhian R",
+          "res": "W"
+        },
+        {
+          "nro": 11,
+          "mi": "LV7",
+          "gMI": 2,
+          "gRival": 3,
+          "rival": "Waan",
+          "res": "L"
+        }
+      ]
+    },
     {
       "id": "trofeo-100",
       "trophyNro": 100,
@@ -1011,6 +1129,53 @@ window.MI_DATA = {
         "Juan Jimenez",
         "Kelly",
         "Guiguiba"
+      ],
+      "dobleCamiseta": []
+    },
+    {
+      "id": "lcdp",
+      "nombre": "LCDP",
+      "sigla": "LCDP",
+      "logo": "assets/rival-lcdp.jpg",
+      "miLogo": "assets/escudo-mi-pes.jpg",
+      "categoria": "Clásico Histórico",
+      "era": "Era PES Clásico",
+      "g": 31,
+      "e": 6,
+      "p": 19,
+      "finales": {
+        "mi": 7,
+        "rival": 5
+      },
+      "resumen": "La Crew Del Pes fue uno de los clanes más grandes y peligrosos de la época dorada de PES Mobile: un rival temible en instancias decisivas que cada vez que alcanzaba una final solía ganarla. Pese a la exigencia de sus planteles, Master Invictus marcó superioridad tanto en el historial global (31G · 6E · 19P) como en finales directas por el título (7–5), incluyendo el inolvidable 6-2 del Trofeo #70 en nuestro regreso a ASO-PES.",
+      "duelosClave": [
+        {
+          "torneo": "Segunda División ASO-PES · Final (Trofeo #70)",
+          "fecha": "11/01/2022",
+          "marcador": "6 - 2",
+          "res": "W",
+          "hazanaNro": 70
+        }
+      ],
+      "figurasMI": [
+        "Gabriel Souza",
+        "Obando",
+        "ReadyForIt",
+        "Belman",
+        "Karlos S",
+        "Josué",
+        "Joel Ac",
+        "FelipeMj"
+      ],
+      "figurasRival": [
+        "Andrespg",
+        "Jhonny",
+        "Edu",
+        "Diegby",
+        "Criss",
+        "Stiven R",
+        "David N",
+        "Yester"
       ],
       "dobleCamiseta": []
     },
