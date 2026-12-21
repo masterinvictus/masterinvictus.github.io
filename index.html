@@ -1848,7 +1848,22 @@
       margin-bottom: 10px;
     }
     .idol-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .idol-group-count {
+      display: inline-block;
+      margin-left: 6px;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--red-soft);
+      color: var(--red);
+      vertical-align: middle;
+    }
     .idol-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--ink);
@@ -1856,6 +1871,42 @@
       border-radius: 999px;
       font-size: 0.79rem;
       font-weight: 700;
+      transition: border-color 0.16s, transform 0.16s;
+    }
+    .idol-chip.with-pic { padding-left: 4px; cursor: zoom-in; }
+    .idol-chip.with-pic:hover { border-color: var(--red); transform: translateY(-1px); }
+    .idol-chip img {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      background: #000;
+      border: 1px solid var(--red);
+      flex-shrink: 0;
+    }
+    .roster-status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+    .roster-status-bar strong { color: var(--ink); }
+    .roster-photo-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--red-soft);
+      color: var(--red);
+      font-size: 0.76rem;
+      font-weight: 800;
+      border: 1px solid rgba(200, 16, 46, 0.22);
     }
     .idol-chip.gold {
       border-color: rgba(198, 151, 44, 0.45);
@@ -3113,6 +3164,9 @@
                 <span class="idol-chip">Steven E</span>
                 <span class="idol-chip">AndresPg</span>
                 <span class="idol-chip">Lautaro</span>
+                <span class="idol-chip">Lalo</span>
+                <span class="idol-chip">Penayo</span>
+                <span class="idol-chip">Luigi</span>
               </div>
             </div>
           </div>
@@ -3168,6 +3222,7 @@
           </div>
         </div>
 
+        <div class="roster-status-bar" id="rosterStatusBar"></div>
         <div class="roster-grid" id="rosterGrid"></div>
       </div>
     </section>
@@ -3416,7 +3471,7 @@
   </footer>
 
   <!-- Base de datos externa -->
-  <script src="data.js?v=13"></script>
+  <script src="data.js?v=14"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -3498,12 +3553,32 @@
       const HAZANA_BY_NRO = new Map();
       (DATA.hazanas || []).forEach(h => HAZANA_BY_NRO.set(h.trophyNro, h));
 
-      // Lookup rápido de jugador por nombre (para mostrar avatares en Directiva)
+      // Lookup rápido de jugador por nombre (sin tildes, con alias y leyendas de Hazañas)
       const PLAYER_BY_NAME = new Map();
+      function registerPlayerLookup(key, obj) {
+        const k = normText(key);
+        if (!k) return;
+        const prev = PLAYER_BY_NAME.get(k);
+        if (!prev || (!prev.foto && obj.foto)) PLAYER_BY_NAME.set(k, obj);
+      }
       DATA.plantilla.forEach(p => {
-        PLAYER_BY_NAME.set(p.nombre.toLowerCase(), p);
-        if (p.nombre === 'Josue') PLAYER_BY_NAME.set('josué', p);
+        registerPlayerLookup(p.nombre, p);
+        if (normText(p.nombre) === 'osorio') registerPlayerLookup('David Osorio', p);
+        if (normText(p.nombre) === 'carlinhos' && p.code === 'BR') registerPlayerLookup('Carlinhos (BR)', p);
+        if (normText(p.nombre) === 'carlinhos' && p.code === 'BO') registerPlayerLookup('Carlinhos (BO)', p);
       });
+      (DATA.hazanas || []).forEach(h => {
+        if (h.protagonista && h.protagonista.foto) {
+          registerPlayerLookup(h.protagonista.nombre, {
+            nombre: h.protagonista.nombre,
+            foto: h.protagonista.foto,
+            fotoFull: h.protagonista.fotoFull || h.protagonista.foto
+          });
+        }
+      });
+      function getPlayerByName(name) {
+        return PLAYER_BY_NAME.get(normText(name));
+      }
 
       document.querySelectorAll('.js-total-count').forEach(el => { el.textContent = total; });
 
@@ -3553,8 +3628,10 @@
           </div>
           <span class="latest-cta">Ver en el Palmarés →</span>
         `;
-        latestBannerEl.addEventListener('click', () => {
-          jumpToPalmaresFilter({ year: latestT.anio, highlightNro: latestT.nro });
+        const openLatest = () => jumpToPalmaresFilter({ year: latestT.anio, highlightNro: latestT.nro });
+        latestBannerEl.addEventListener('click', openLatest);
+        latestBannerEl.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLatest(); }
         });
       }
 
@@ -3615,6 +3692,11 @@
       });
       document.querySelectorAll('[data-go-tab]').forEach(el => {
         el.addEventListener('click', () => switchTab(el.dataset.goTab));
+        if (el.getAttribute('role') === 'button') {
+          el.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); switchTab(el.dataset.goTab); }
+          });
+        }
       });
       window.addEventListener('hashchange', applyHashRoute);
       document.querySelectorAll('[data-jump-hazana]').forEach(el => {
@@ -4180,7 +4262,7 @@
       // ================= DIRECTIVA Y PLANTILLA (ESTILO TRANSFERMARKT) =================
       const juntaChips = document.getElementById('juntaChips');
       DATA.directiva.juntaDirectiva.forEach(name => {
-        const pl = PLAYER_BY_NAME.get(name.toLowerCase());
+        const pl = getPlayerByName(name);
         const chip = document.createElement('span');
         if (pl && pl.foto) {
           chip.className = 'junta-chip with-pic js-zoom';
@@ -4199,7 +4281,7 @@
         const card = document.createElement('div');
         card.className = 'staff-card';
         const membersHtml = item.miembros.map(name => {
-          const pl = PLAYER_BY_NAME.get(name.toLowerCase());
+          const pl = getPlayerByName(name);
           if (pl && pl.foto) {
             return `<span class="staff-pill"><img src="${pl.foto}" alt="${name}" class="js-zoom" data-src="${pl.fotoFull || pl.foto}" data-caption="${pl.nombre} — ${item.cargo}" />${name}</span>`;
           }
@@ -4249,6 +4331,22 @@
           return true;
         });
 
+        const statusBarEl = document.getElementById('rosterStatusBar');
+        if (statusBarEl) {
+          const totalWithPhoto = DATA.plantilla.filter(x => x.foto).length;
+          statusBarEl.innerHTML = `
+            <span>Mostrando <strong>${list.length}</strong> de <strong>${DATA.plantilla.length}</strong> jugadores</span>
+            <span class="roster-photo-pill">📸 ${totalWithPhoto} / ${DATA.plantilla.length} retratos oficiales</span>
+          `;
+        }
+        if (!list.length) {
+          rosterGrid.innerHTML = `
+            <div class="empty-state" style="grid-column: 1 / -1;">
+              <p style="font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:6px;">No se encontraron jugadores con ese filtro</p>
+              <p>Prueba limpiando el buscador o seleccionando "Todos".</p>
+            </div>`;
+          return;
+        }
         rosterGrid.innerHTML = list.map(p => {
           const isLeader = p.roles.some(r => r.includes('Presidente') || r.includes('Junta') || r.includes('Ayudante'));
           const numStr = String(p.num).padStart(2, '0');
@@ -4451,7 +4549,7 @@
 
           const figMIHtml = (r.figurasMI && r.figurasMI.length)
             ? r.figurasMI.map(name => {
-                const pl = PLAYER_BY_NAME.get(name.toLowerCase());
+                const pl = getPlayerByName(name);
                 if (pl && pl.foto) {
                   return `<span class="riv-player-chip with-pic js-zoom" data-src="${pl.fotoFull || pl.foto}" data-caption="${pl.nombre} — Figura en el clásico vs ${r.nombre}"><img src="${pl.foto}" alt="${name}" />${name}</span>`;
                 }
@@ -4465,7 +4563,13 @@
 
           const dobleHtml = (r.dobleCamiseta && r.dobleCamiseta.length)
             ? `<div class="riv-sublabel both">★ Jugaron en ambos clanes</div>
-               <div class="riv-chips">${r.dobleCamiseta.map(n => `<span class="riv-player-chip gold">${n}</span>`).join('')}</div>`
+               <div class="riv-chips">${r.dobleCamiseta.map(n => {
+                 const pl = getPlayerByName(n);
+                 if (pl && pl.foto) {
+                   return `<span class="riv-player-chip gold with-pic js-zoom" data-src="${pl.fotoFull || pl.foto}" data-caption="${pl.nombre} — Jugó en ambos clanes (${r.nombre} / M.I)"><img src="${pl.foto}" alt="${n}" />${n}</span>`;
+                 }
+                 return `<span class="riv-player-chip gold">${n}</span>`;
+               }).join('')}</div>`
             : '';
 
           const isPesRiv = r.era === 'Era PES Clásico';
@@ -4543,7 +4647,41 @@
         });
       }
 
+
+      // ================= SALÓN DE LA FAMA: AVATARES Y CONTADORES =================
+      function enhanceHallOfFame() {
+        let totalHof = 0;
+        document.querySelectorAll('#view-historia .idol-group-card').forEach(card => {
+          const chips = card.querySelectorAll('.idol-chip');
+          totalHof += chips.length;
+          const titleEl = card.querySelector('.idol-group-title');
+          if (titleEl && !titleEl.querySelector('.idol-group-count')) {
+            const badge = document.createElement('span');
+            badge.className = 'idol-group-count';
+            badge.textContent = chips.length;
+            titleEl.appendChild(badge);
+          }
+          chips.forEach(chip => {
+            if (chip.dataset.hofEnhanced) return;
+            chip.dataset.hofEnhanced = '1';
+            const rawName = chip.textContent.trim();
+            const pl = getPlayerByName(rawName);
+            if (pl && pl.foto) {
+              chip.classList.add('with-pic', 'js-zoom');
+              chip.dataset.src = pl.fotoFull || pl.foto;
+              chip.dataset.caption = `${rawName} — ★ Salón de la Fama Master Invictus`;
+              chip.innerHTML = `<img src="${pl.foto}" alt="${rawName}" loading="lazy" />${rawName}`;
+            }
+          });
+        });
+        const hofSub = document.querySelector('#view-historia .idols-head p');
+        if (hofSub && totalHof > 0) {
+          hofSub.textContent = `${totalHof} nombres que construyeron la grandeza de Master Invictus, reunidos bajo un mismo escudo. Pincha los retratos para ampliarlos.`;
+        }
+      }
+
       // Render inicial
+      enhanceHallOfFame();
       renderRivKpis();
       renderRivalidades();
       renderYearPills();

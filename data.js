@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v13 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v14 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1407,7 +1407,9 @@ window.MI_DATA = {
       "Junta Directiva",
       "Diseño Gráfico",
       "★ Histórico"
-    ]
+    ],
+    "foto": "assets/players/joel-ac.jpg",
+    "fotoFull": "assets/players/joel-ac-full.jpg"
   },
   {
     "num": 5,
@@ -1581,7 +1583,9 @@ window.MI_DATA = {
     "flag": "🇲🇽",
     "roles": [
       "★ Histórico"
-    ]
+    ],
+    "foto": "assets/players/pineda.jpg",
+    "fotoFull": "assets/players/pineda-full.jpg"
   },
   {
     "num": 19,
