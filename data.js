@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v14 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v15 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -796,6 +796,74 @@ window.MI_DATA = {
       ]
     },
     {
+      "id": "trofeo-174",
+      "trophyNro": 174,
+      "badge": "TROFEO #174 · HISTÓRICO",
+      "torneo": "CAMPEONATO SULAMERICANO",
+      "instancia": "GRAN FINAL",
+      "federacion": "OBQ",
+      "fecha": "29/04/2025",
+      "rival": "DARKNESS SPARTANS",
+      "rivalLogo": "assets/rival-darkness-spartans.jpg",
+      "marcadorMI": 2,
+      "marcadorRival": 1,
+      "notaMarcador": "2 EMPATES · CAMPEÓN · 29/04/2025",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-174.jpg",
+      "captura": "assets/captura-174.jpg",
+      "protagonista": {
+        "nombre": "Diego K",
+        "rol": "Analista & Figura de la Final · Victoria clave 3-1 ante Navas para inclinar la serie",
+        "foto": "assets/players/diego-k.jpg",
+        "fotoFull": "assets/players/diego-k-full.jpg"
+      },
+      "resumen": "En plena temporada récord de 2025 —el año más prolífico y arrollador de nuestra historia, con 101 títulos oficiales—, Master Invictus construyó una racha memorable de victorias frente a Darkness Spartans (DAS), uno de los rivales más duros y con mayor respaldo económico del circuito. En esta Gran Final del Campeonato Sulamericano de la federación OBQ, el equipo respondió con templanza y oficio en una serie cerradísima a cinco tableros: tras ceder el primer punto, Exe igualó el cruce venciendo 2-1 a Juanca, Nik (2-2) y Luccas (2-2) sostuvieron el pulso en duelos de máxima tensión, y Diego K firmó la actuación decisiva de la noche al superar 3-1 a Navas para sellar el 2-1 definitivo y levantar otra corona continental.",
+      "datoCurioso": "En una final de margen mínimo (2-1 con dos empates 2-2 de Nik y Luccas), los tres goles de Diego K frente a Navas inclinaron definitivamente la serie y consolidaron el dominio de Master Invictus sobre DAS en pleno 2025 histórico.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Alan A",
+          "gMI": 0,
+          "gRival": 2,
+          "rival": "Juan",
+          "res": "L"
+        },
+        {
+          "nro": 2,
+          "mi": "Exe",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Juanca",
+          "res": "W"
+        },
+        {
+          "nro": 3,
+          "mi": "Nik",
+          "gMI": 2,
+          "gRival": 2,
+          "rival": "Jason",
+          "res": "D"
+        },
+        {
+          "nro": 4,
+          "mi": "Diego K",
+          "gMI": 3,
+          "gRival": 1,
+          "rival": "Navas",
+          "res": "W"
+        },
+        {
+          "nro": 5,
+          "mi": "Luccas",
+          "gMI": 2,
+          "gRival": 2,
+          "rival": "Theylor",
+          "res": "D"
+        }
+      ]
+    },
+    {
       "id": "trofeo-200",
       "trophyNro": 200,
       "badge": "TROFEO #200 · BICENTENARIO",
@@ -1129,6 +1197,52 @@ window.MI_DATA = {
         "Juan Jimenez",
         "Kelly",
         "Guiguiba"
+      ],
+      "dobleCamiseta": []
+    },
+    {
+      "id": "darkness-spartans",
+      "nombre": "DARKNESS SPARTANS",
+      "sigla": "DAS",
+      "logo": "assets/rival-darkness-spartans.jpg",
+      "categoria": "Choque de Titanes",
+      "era": "Era eFootball",
+      "g": 49,
+      "e": 9,
+      "p": 35,
+      "finales": {
+        "mi": 15,
+        "rival": 13
+      },
+      "resumen": "Nacido en 2023 y convertido rápidamente en uno de los gigantes de la era eFootball, Darkness Spartans (DAS) se consolidó como uno de nuestros mayores rivales: un proyecto con una gran estructura de administradores y fuerte respaldo económico, protagonista de varios conflictos por tentar y llevarse jugadores mediante ofertas de dinero. Frente a esa billetera, Master Invictus nunca renunció a sus convicciones: esto no es solo un clan, es un sentimiento. Incluso sin competir en igualdad de condiciones económicas y frente a un rival muy fuerte en su mejor momento, la camiseta y el vestuario se impusieron tanto en el historial global (49G · 9E · 35P) como en finales directas por el título (15–13).",
+      "duelosClave": [
+        {
+          "torneo": "Campeonato Sulamericano OBQ · Gran Final (Trofeo #174)",
+          "fecha": "29/04/2025",
+          "marcador": "2 - 1",
+          "res": "W",
+          "hazanaNro": 174
+        }
+      ],
+      "figurasMI": [
+        "Exe",
+        "Luccas",
+        "Diego K",
+        "Edson",
+        "Jean Franco",
+        "Alan A",
+        "Cardona",
+        "Joel Ac"
+      ],
+      "figurasRival": [
+        "Juan",
+        "Nicocavs",
+        "Luckz",
+        "Navas",
+        "Kaio",
+        "Patukzn",
+        "Jeffry",
+        "Theylor"
       ],
       "dobleCamiseta": []
     },
