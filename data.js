@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v24 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v25 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -586,7 +586,7 @@ window.MI_DATA = {
         "foto": "assets/players/felipemj.jpg",
         "fotoFull": "assets/players/felipemj-full.jpg"
       },
-      "resumen": "El título que coronó el año de reconstrucción y metió a Master Invictus en el club de los tres dígitos. En una serie durísima a 11 tableros frente al clásico rival Ragnarok, el equipo sacó la jerarquía en el cierre ganando los últimos tres duelos consecutivos (FelipeMj, Karlos S y Alan A) para sellar el 6-4 definitivo y levantar la copa #100.",
+      "resumen": "El título que coronó el año de reconstrucción y metió para siempre a Master Invictus en el club de los tres dígitos. En una serie durísima a 11 tableros frente al clásico rival Ragnarok, cuando la presión apretaba y el cruce estaba al límite, emergió la figura del presidente y líder eterno: FelipeMj. Aunque ya se encontraba semi-retirado y sabía que sus mejores años de plenitud habían quedado atrás, nunca le escapó a las etapas decisivas; allí donde a muchos les pesaba el escenario o sentían miedo, él tenía la convicción intacta de que todavía podía marcar diferencias. Y frente a Ragnarok siempre encontraba ese porcentaje extra que separa a los buenos jugadores de los ídolos eternos. Su victoria crucial encendió el cierre perfecto del equipo —rematado luego por Karlos S y Alan A con tres triunfos consecutivos— para sellar el 6-4 definitivo y levantar la inolvidable copa #100.",
       "datoCurioso": "Joyita histórica del vestuario: aquella noche Luccas y Diego K defendían a Ragnarok; tiempo después ficharían por Master Invictus para convertirse en referentes, Junta Directiva y protagonistas de la era dorada.",
       "duelos": [
         {
@@ -1000,7 +1000,7 @@ window.MI_DATA = {
         "foto": "assets/players/karlos-s.jpg",
         "fotoFull": "assets/players/karlos-s-full.jpg"
       },
-      "resumen": "El símbolo del gran resurgir de 2024 (56 títulos en el año). En la Gran Final de la Copa da Liga de Mercosul frente a Orion E-Sports, Master Invictus impuso una superioridad aplastante desde el arranque: victorias contundentes de FelipeMj, Dhiego N, Luis David, GB7, Karlos S y Fernando sellaron el 6-1 inapelable cuando aún quedaban cuatro tableros sin necesidad de disputarse.",
+      "resumen": "El símbolo del gran resurgir de 2024 —un año bisagra de 56 títulos que devolvió al club a lo más alto— llevó el sello inconfundible de Karlos S. En plena etapa de reconstrucción y alza competitiva, el chileno firmó uno de los primes individuales más impresionantes que se hayan visto jamás en la escena: fue el jugador más decisivo de Master Invictus durante toda la temporada, superando la barrera de las 100 victorias en el año y entregando hasta la última gota de fútbol por la franja roja. En esta Gran Final de la Copa da Liga de Mercosul frente a Orion E-Sports, el equipo impuso una superioridad aplastante desde el arranque: victorias contundentes de FelipeMj, Dhiego N, Luis David, GB7, el propio Karlos S y Fernando sellaron un 6-1 inapelable cuando aún quedaban cuatro tableros sin necesidad de disputarse, coronando la gesta de un referente que cargó con el renacimiento del clan.",
       "datoCurioso": "Fue una de las finales más dominantes de un hito redondo del club: 6 victorias en los primeros 7 tableros resueltos, con goleadas 3-0 de Dhiego N y Luis David y cierre categórico sin darle respiro a Orion.",
       "duelos": [
         {
@@ -1116,7 +1116,7 @@ window.MI_DATA = {
         "foto": "assets/players/diego-k.jpg",
         "fotoFull": "assets/players/diego-k-full.jpg"
       },
-      "resumen": "En plena temporada récord de 2025 —el año más prolífico y arrollador de nuestra historia, con 102 títulos oficiales—, Master Invictus construyó una racha memorable de victorias frente a Darkness Spartans (DAS), uno de los rivales más duros y con mayor respaldo económico del circuito. En esta Gran Final del Campeonato Sulamericano de la federación OBQ, el equipo respondió con templanza y oficio en una serie cerradísima a cinco tableros: tras ceder el primer punto, Exe igualó el cruce venciendo 2-1 a Juanca, Nik (2-2) y Luccas (2-2) sostuvieron el pulso en duelos de máxima tensión, y Diego K firmó la actuación decisiva de la noche al superar 3-1 a Navas para sellar el 2-1 definitivo y levantar otra corona continental.",
+      "resumen": "En plena temporada récord de 2025 —el año más prolífico y arrollador de nuestra historia, con 102 títulos oficiales—, Master Invictus construyó una racha memorable frente a Darkness Spartans (DAS), uno de los rivales más duros y con mayor respaldo económico del circuito. En esta Gran Final del Campeonato Sulamericano de la federación OBQ, el equipo respondió con templanza y oficio en una serie cerradísima a cinco tableros: tras ceder el primer punto, Exe igualó el cruce venciendo 2-1 a Juanca, mientras Nik (2-2) y Luccas (2-2) sostuvieron el pulso en duelos de máxima tensión. Todo quedó servido para Diego K, ya consagrado como uno de los mejores latinoamericanos de la historia y uno de los mayores dominadores de Neymar in-game. Titular inamovible durante un 2025 consagratorio, Diego se lució en el momento cumbre y superó con autoridad 3-1 a Navas para sellar el 2-1 definitivo y levantar otra corona continental.",
       "datoCurioso": "En una final de margen mínimo (2-1 con dos empates 2-2 de Nik y Luccas), los tres goles de Diego K frente a Navas inclinaron definitivamente la serie y consolidaron el dominio de Master Invictus sobre DAS en pleno 2025 histórico.",
       "duelos": [
         {
@@ -1278,7 +1278,7 @@ window.MI_DATA = {
         "foto": "assets/players/luccas.jpg",
         "fotoFull": "assets/players/luccas-full.jpg"
       },
-      "resumen": "En pleno 2025 récord (102 títulos en un año), Master Invictus superó a COBE en cuartos y a Tutty FC en semifinales para llegar a una Gran Final de infarto ante un Death Attack que venía de eliminar a Ragnarok y Annihilators. Luccas dio el golpe inicial venciendo 2-0 a Kaio —la máxima figura rival—, Joel Ac y VP sumaron puntos clave para igualar 3-3 el global, y en el desempate a partido único Luccas venció 1-0 a Sotto para sellar la copa #201.",
+      "resumen": "En pleno 2025 récord (102 títulos en un año), Master Invictus superó a COBE en cuartos y a Tutty FC en semifinales para citarse en una Gran Final de infarto ante un Death Attack que llegaba encendido tras eliminar a Ragnarok y Annihilators. Era una noche hecha a la medida de Luccas: considerado por muchos el mejor o segundo mejor chileno de todos los tiempos, demostró en cada balón por qué es una de las piezas más cotizadas de la escena mundial y brasileña. Dueño de una de las mayores regularidades vistas en toda la era eFootball —capaz de volver normal lo anormal semana tras semana—, dio el golpe inicial venciendo 2-0 a Kaio, la máxima figura rival. Luego, Joel Ac y VP sumaron puntos clave para igualar 3-3 el global, y en el desempate a partido único Luccas impuso toda su jerarquía para derrotar 1-0 a Sotto y sellar la inolvidable copa #201.",
       "datoCurioso": "El destino cerró el círculo perfecto: Luccas, quien había estado en la vereda rival en la final del Trofeo #100, venció al mejor jugador de Death Attack (Kaio) y luego definió el desempate con la franja roja para darle a Master Invictus su histórico Trofeo #201.",
       "duelos": [
         {
@@ -1362,7 +1362,7 @@ window.MI_DATA = {
         "foto": "assets/players/exe.jpg",
         "fotoFull": "assets/players/exe-full.jpg"
       },
-      "resumen": "TM Forze era el clan del momento: un proyecto armado a base de fuerte inversión económica y reforzado con nombres de peso como Coringa, Eugenio (nuestro querido Velhinho, quien había vestido la franja antes de partir por una mejora económica) y cracks profesionales del otro lado del mundo como Kayyoum y Tubako. Enfrente, Master Invictus salió con equipo de casa, solidez y camiseta. Pese a sufrir las duras derrotas de sus dos estrellas del momento —César (2-3) y Nik (1-3)—, el resto del plantel sacó la serie adelante a pura garra: Pastrana rescató un empate clave, Cardona, Nico y Luccas golpearon con autoridad, un FelipeMj ya en el tramo final de su carrera dio una lección de oficio goleando 3-0 a Tubako, y en el último duelo en disputarse Exe se vistió de figura venciendo 1-0 a Kayyoum para firmar el 5-4 definitivo. Aquella noche, la historia venció a la chequera.",
+      "resumen": "TM Forze era el clan del momento: un proyecto armado a base de fuerte inversión económica y reforzado con nombres de peso como Coringa, Eugenio (nuestro querido Velhinho, quien había vestido la franja antes de partir) y cracks internacionales como Kayyoum y Tubako. Enfrente, Master Invictus salió con equipo de casa, solidez y camiseta. Pese a sufrir las duras derrotas de sus dos estrellas del momento —César (2-3) y Nik (1-3)—, el plantel sacó la serie adelante a pura garra: Pastrana rescató un empate clave, Cardona, Nico y Luccas golpearon con autoridad, y un FelipeMj en el tramo final de su carrera dio una lección de oficio goleando 3-0 a Tubako. Todo se definió en el último tablero, donde un joven Exe —que apenas comenzaba a foguearse en la élite y a tallar su nombre en el plano internacional— irrumpió como un Messi de 18 años en su noche de consagración: venció 1-0 a Kayyoum para firmar el 5-4 definitivo, cruzando para siempre el umbral que separa a la promesa de la realidad. Aquella noche, la historia venció a la chequera.",
       "datoCurioso": "Dos de los golpes más recordados de la final llegaron justamente frente a los fichajes internacionales del otro lado del mundo: el 3-0 a puro oficio de FelipeMj sobre Tubako y el 1-0 decisivo de Exe ante Kayyoum en el último encuentro de la serie. En la vereda rival también estuvo Eugenio (Velhinho), recordado exjugador de Master Invictus.",
       "duelos": [
         {
@@ -1936,543 +1936,552 @@ window.MI_DATA = {
   ],
 
   plantilla: [
-  {
-    "num": 1,
-    "nombre": "FelipeMj",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Presidente",
-      "Director Técnico"
-    ],
-    "foto": "assets/players/felipemj.jpg",
-    "fotoFull": "assets/players/felipemj-full.jpg",
-    "salonFama": "leyenda"
-  },
-  {
-    "num": 2,
-    "nombre": "Josue",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": [
-      "Junta Directiva"
-    ],
-    "foto": "assets/players/josue.jpg",
-    "fotoFull": "assets/players/josue-full.jpg",
-    "salonFama": "leyenda"
-  },
-  {
-    "num": 3,
-    "nombre": "Osorio",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": [
-      "Junta Directiva",
-      "Analista"
-    ],
-    "foto": "assets/players/osorio.jpg",
-    "fotoFull": "assets/players/osorio-full.jpg",
-    "salonFama": "leyenda"
-  },
-  {
-    "num": 4,
-    "nombre": "Joel Ac",
-    "code": "EC",
-    "pais": "Ecuador",
-    "flag": "🇪🇨",
-    "roles": [
-      "Junta Directiva",
-      "Diseño Gráfico"
-    ],
-    "foto": "assets/players/joel-ac.jpg",
-    "fotoFull": "assets/players/joel-ac-full.jpg",
-    "salonFama": "leyenda"
-  },
-  {
-    "num": 5,
-    "nombre": "Luccas",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Junta Directiva"
-    ],
-    "foto": "assets/players/luccas.jpg",
-    "fotoFull": "assets/players/luccas-full.jpg",
-    "salonFama": "idolo"
-  },
-  {
-    "num": 6,
-    "nombre": "Diego K",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Junta Directiva",
-      "Analista"
-    ],
-    "foto": "assets/players/diego-k.jpg",
-    "fotoFull": "assets/players/diego-k-full.jpg",
-    "salonFama": "idolo"
-  },
-  {
-    "num": 7,
-    "nombre": "Exe",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Junta Directiva",
-      "Jefe de Scouting"
-    ],
-    "foto": "assets/players/exe.jpg",
-    "fotoFull": "assets/players/exe-full.jpg",
-    "salonFama": "idolo"
-  },
-  {
-    "num": 8,
-    "nombre": "Valentino",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Junta Directiva"
-    ],
-    "foto": "assets/players/valentino.jpg",
-    "fotoFull": "assets/players/valentino-full.jpg",
-    "salonFama": "historico"
-  },
-  {
-    "num": 9,
-    "nombre": "Andres",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Junta Directiva"
-    ],
-    "foto": "assets/players/andres.jpg",
-    "fotoFull": "assets/players/andres-full.jpg",
-    "salonFama": "historico"
-  },
-  {
-    "num": 10,
-    "nombre": "Sayan",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Junta Directiva",
-      "Ayudante Técnico"
-    ],
-    "foto": "assets/players/sayan.jpg",
-    "salonFama": "referente"
-  },
-  {
-    "num": 11,
-    "nombre": "Richard",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": [
-      "Junta Directiva"
-    ],
-    "salonFama": "historico"
-  },
-  {
-    "num": 12,
-    "nombre": "Jamg",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
-    "roles": [
-      "Junta Directiva",
-      "Ayudante Técnico"
-    ],
-    "foto": "assets/players/jamg.jpg",
-    "fotoFull": "assets/players/jamg-full.jpg",
-    "salonFama": "historico"
-  },
-  {
-    "num": 13,
-    "nombre": "Angel",
-    "code": "HN",
-    "pais": "Honduras",
-    "flag": "🇭🇳",
-    "roles": [
-      "Junta Directiva",
-      "Ayudante Técnico",
-      "Scouting"
-    ],
-    "salonFama": "referente"
-  },
-  {
-    "num": 14,
-    "nombre": "Jessinho",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [
-      "Junta Directiva"
-    ],
-    "foto": "assets/players/jessinho.jpg",
-    "fotoFull": "assets/players/jessinho-full.jpg",
-    "salonFama": "referente"
-  },
-  {
-    "num": 15,
-    "nombre": "Alan A",
-    "code": "PY",
-    "pais": "Paraguay",
-    "flag": "🇵🇾",
-    "roles": [],
-    "foto": "assets/players/alan-a.jpg",
-    "fotoFull": "assets/players/alan-a-full.jpg",
-    "salonFama": "idolo"
-  },
-  {
-    "num": 16,
-    "nombre": "Edson",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": [],
-    "foto": "assets/players/edson.jpg",
-    "fotoFull": "assets/players/edson-full.jpg",
-    "salonFama": "idolo"
-  },
-  {
-    "num": 17,
-    "nombre": "Obando",
-    "code": "CR",
-    "pais": "Costa Rica",
-    "flag": "🇨🇷",
-    "roles": [],
-    "foto": "assets/players/obando.jpg",
-    "fotoFull": "assets/players/obando-full.jpg",
-    "salonFama": "idolo"
-  },
-  {
-    "num": 18,
-    "nombre": "Pineda",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
-    "roles": [],
-    "foto": "assets/players/pineda.jpg",
-    "fotoFull": "assets/players/pineda-full.jpg",
-    "salonFama": "historico"
-  },
-  {
-    "num": 19,
-    "nombre": "Belman",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
-    "roles": [],
-    "foto": "assets/players/belman.jpg",
-    "fotoFull": "assets/players/belman-full.jpg",
-    "salonFama": "idolo"
-  },
-  {
-    "num": 20,
-    "nombre": "Karlos S",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [],
-    "foto": "assets/players/karlos-s.jpg",
-    "fotoFull": "assets/players/karlos-s-full.jpg",
-    "salonFama": "idolo"
-  },
-  {
-    "num": 21,
-    "nombre": "Luis Fernando",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": [],
-    "foto": "assets/players/luis-fernando.jpg",
-    "fotoFull": "assets/players/luis-fernando-full.jpg",
-    "salonFama": "historico"
-  },
-  {
-    "num": 22,
-    "nombre": "Kev",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": []
-  },
-  {
-    "num": 23,
-    "nombre": "Panda",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": []
-  },
-  {
-    "num": 24,
-    "nombre": "Roney",
-    "code": "CR",
-    "pais": "Costa Rica",
-    "flag": "🇨🇷",
-    "roles": [],
-    "foto": "assets/players/roney.jpg",
-    "fotoFull": "assets/players/roney-full.jpg",
-    "salonFama": "referente"
-  },
-  {
-    "num": 25,
-    "nombre": "Carlinhos",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": [],
-    "foto": "assets/players/carlinhos-br.jpg",
-    "fotoFull": "assets/players/carlinhos-br-full.jpg",
-    "salonFama": "historico"
-  },
-  {
-    "num": 26,
-    "nombre": "Braigton",
-    "code": "EC",
-    "pais": "Ecuador",
-    "flag": "🇪🇨",
-    "roles": []
-  },
-  {
-    "num": 27,
-    "nombre": "Wilson Reyes",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": [],
-    "foto": "assets/players/wilson-reyes.jpg",
-    "fotoFull": "assets/players/wilson-reyes-full.jpg",
-    "salonFama": "referente"
-  },
-  {
-    "num": 28,
-    "nombre": "Alejo",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": [],
-    "salonFama": "historico"
-  },
-  {
-    "num": 29,
-    "nombre": "Camilo B",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": [],
-    "salonFama": "referente"
-  },
-  {
-    "num": 30,
-    "nombre": "Nelson",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": []
-  },
-  {
-    "num": 31,
-    "nombre": "Villa",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [],
-    "salonFama": "referente"
-  },
-  {
-    "num": 32,
-    "nombre": "Carlinhos",
-    "code": "BO",
-    "pais": "Bolivia",
-    "flag": "🇧🇴",
-    "roles": [],
-    "salonFama": "referente"
-  },
-  {
-    "num": 33,
-    "nombre": "Orlando",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [],
-    "salonFama": "referente"
-  },
-  {
-    "num": 34,
-    "nombre": "Axel",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [],
-    "salonFama": "referente"
-  },
-  {
-    "num": 35,
-    "nombre": "Joao Guilherme",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 36,
-    "nombre": "Caio",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 37,
-    "nombre": "Vinizinn",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 38,
-    "nombre": "D.Saloto",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 39,
-    "nombre": "Mike",
-    "code": "CO",
-    "pais": "Colombia",
-    "flag": "🇨🇴",
-    "roles": []
-  },
-  {
-    "num": 40,
-    "nombre": "Ronald",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
-    "roles": []
-  },
-  {
-    "num": 41,
-    "nombre": "Choutinho",
-    "code": "HT",
-    "pais": "Haití",
-    "flag": "🇭🇹",
-    "roles": []
-  },
-  {
-    "num": 42,
-    "nombre": "Andres Tm",
-    "code": "EC",
-    "pais": "Ecuador",
-    "flag": "🇪🇨",
-    "roles": []
-  },
-  {
-    "num": 43,
-    "nombre": "René",
-    "code": "EC",
-    "pais": "Ecuador",
-    "flag": "🇪🇨",
-    "roles": []
-  },
-  {
-    "num": 44,
-    "nombre": "Saxofonista",
-    "code": "DO",
-    "pais": "Rep. Dominicana",
-    "flag": "🇩🇴",
-    "roles": []
-  },
-  {
-    "num": 45,
-    "nombre": "Enos",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 46,
-    "nombre": "SV Kratos",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 47,
-    "nombre": "Farrell Dias",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": []
-  },
-  {
-    "num": 48,
-    "nombre": "Jfc",
-    "code": "HN",
-    "pais": "Honduras",
-    "flag": "🇭🇳",
-    "roles": []
-  },
-  {
-    "num": 49,
-    "nombre": "Leonardo",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": []
-  },
-  {
-    "num": 50,
-    "nombre": "Gabriel Souza",
-    "code": "BR",
-    "pais": "Brasil",
-    "flag": "🇧🇷",
-    "roles": [],
-    "salonFama": "idolo"
-  },
-  {
-    "num": 51,
-    "nombre": "Barbara",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": [],
-    "salonFama": "referente"
-  },
-  {
-    "num": 52,
-    "nombre": "Charles Arturo",
-    "code": "CL",
-    "pais": "Chile",
-    "flag": "🇨🇱",
-    "roles": []
-  },
-  {
-    "num": 53,
-    "nombre": "Mateo",
-    "code": "MX",
-    "pais": "México",
-    "flag": "🇲🇽",
-    "roles": []
-  }
-],
+    {
+      "num": 1,
+      "nombre": "FelipeMj",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [
+        "Presidente",
+        "Director Técnico"
+      ],
+      "foto": "assets/players/felipemj.jpg",
+      "fotoFull": "assets/players/felipemj-full.jpg",
+      "salonFama": "leyenda"
+    },
+    {
+      "num": 2,
+      "nombre": "Josue",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "roles": [
+        "Junta Directiva"
+      ],
+      "foto": "assets/players/josue.jpg",
+      "fotoFull": "assets/players/josue-full.jpg",
+      "salonFama": "leyenda"
+    },
+    {
+      "num": 3,
+      "nombre": "Osorio",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "roles": [
+        "Junta Directiva",
+        "Analista"
+      ],
+      "foto": "assets/players/osorio.jpg",
+      "fotoFull": "assets/players/osorio-full.jpg",
+      "salonFama": "leyenda"
+    },
+    {
+      "num": 4,
+      "nombre": "Joel Ac",
+      "code": "EC",
+      "pais": "Ecuador",
+      "flag": "🇪🇨",
+      "roles": [
+        "Junta Directiva",
+        "Diseño Gráfico"
+      ],
+      "foto": "assets/players/joel-ac.jpg",
+      "fotoFull": "assets/players/joel-ac-full.jpg",
+      "salonFama": "leyenda"
+    },
+    {
+      "num": 5,
+      "nombre": "Luccas",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [
+        "Junta Directiva"
+      ],
+      "foto": "assets/players/luccas.jpg",
+      "fotoFull": "assets/players/luccas-full.jpg",
+      "salonFama": "idolo"
+    },
+    {
+      "num": 6,
+      "nombre": "Diego K",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [
+        "Junta Directiva",
+        "Analista"
+      ],
+      "foto": "assets/players/diego-k.jpg",
+      "fotoFull": "assets/players/diego-k-full.jpg",
+      "salonFama": "idolo"
+    },
+    {
+      "num": 7,
+      "nombre": "Exe",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [
+        "Junta Directiva",
+        "Jefe de Scouting"
+      ],
+      "foto": "assets/players/exe.jpg",
+      "fotoFull": "assets/players/exe-full.jpg",
+      "salonFama": "idolo"
+    },
+    {
+      "num": 8,
+      "nombre": "Valentino",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [
+        "Junta Directiva"
+      ],
+      "foto": "assets/players/valentino.jpg",
+      "fotoFull": "assets/players/valentino-full.jpg",
+      "salonFama": "historico"
+    },
+    {
+      "num": 9,
+      "nombre": "Andres",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [
+        "Junta Directiva"
+      ],
+      "foto": "assets/players/andres.jpg",
+      "fotoFull": "assets/players/andres-full.jpg",
+      "salonFama": "historico"
+    },
+    {
+      "num": 10,
+      "nombre": "Sayan",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [
+        "Junta Directiva",
+        "Ayudante Técnico"
+      ],
+      "foto": "assets/players/sayan.jpg",
+      "salonFama": "referente"
+    },
+    {
+      "num": 11,
+      "nombre": "Richard",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "roles": [
+        "Junta Directiva"
+      ],
+      "salonFama": "historico"
+    },
+    {
+      "num": 12,
+      "nombre": "Jamg",
+      "code": "MX",
+      "pais": "México",
+      "flag": "🇲🇽",
+      "roles": [
+        "Junta Directiva",
+        "Ayudante Técnico"
+      ],
+      "foto": "assets/players/jamg.jpg",
+      "fotoFull": "assets/players/jamg-full.jpg",
+      "salonFama": "historico"
+    },
+    {
+      "num": 13,
+      "nombre": "Angel",
+      "code": "HN",
+      "pais": "Honduras",
+      "flag": "🇭🇳",
+      "roles": [
+        "Junta Directiva",
+        "Ayudante Técnico",
+        "Scouting"
+      ],
+      "salonFama": "referente"
+    },
+    {
+      "num": 14,
+      "nombre": "Jessinho",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [
+        "Junta Directiva"
+      ],
+      "foto": "assets/players/jessinho.jpg",
+      "fotoFull": "assets/players/jessinho-full.jpg",
+      "salonFama": "referente"
+    },
+    {
+      "num": 15,
+      "nombre": "Alan A",
+      "code": "PY",
+      "pais": "Paraguay",
+      "flag": "🇵🇾",
+      "roles": [],
+      "foto": "assets/players/alan-a.jpg",
+      "fotoFull": "assets/players/alan-a-full.jpg",
+      "salonFama": "idolo"
+    },
+    {
+      "num": 16,
+      "nombre": "Edson",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": [],
+      "foto": "assets/players/edson.jpg",
+      "fotoFull": "assets/players/edson-full.jpg",
+      "salonFama": "idolo"
+    },
+    {
+      "num": 17,
+      "nombre": "Obando",
+      "code": "CR",
+      "pais": "Costa Rica",
+      "flag": "🇨🇷",
+      "roles": [],
+      "foto": "assets/players/obando.jpg",
+      "fotoFull": "assets/players/obando-full.jpg",
+      "salonFama": "idolo"
+    },
+    {
+      "num": 18,
+      "nombre": "Pineda",
+      "code": "MX",
+      "pais": "México",
+      "flag": "🇲🇽",
+      "roles": [],
+      "foto": "assets/players/pineda.jpg",
+      "fotoFull": "assets/players/pineda-full.jpg",
+      "salonFama": "historico"
+    },
+    {
+      "num": 19,
+      "nombre": "Belman",
+      "code": "MX",
+      "pais": "México",
+      "flag": "🇲🇽",
+      "roles": [],
+      "foto": "assets/players/belman.jpg",
+      "fotoFull": "assets/players/belman-full.jpg",
+      "salonFama": "idolo"
+    },
+    {
+      "num": 20,
+      "nombre": "Karlos S",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [],
+      "foto": "assets/players/karlos-s.jpg",
+      "fotoFull": "assets/players/karlos-s-full.jpg",
+      "salonFama": "idolo"
+    },
+    {
+      "num": 21,
+      "nombre": "Luis Fernando",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "roles": [],
+      "foto": "assets/players/luis-fernando.jpg",
+      "fotoFull": "assets/players/luis-fernando-full.jpg",
+      "salonFama": "historico"
+    },
+    {
+      "num": 22,
+      "nombre": "Kev",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "roles": []
+    },
+    {
+      "num": 23,
+      "nombre": "Panda",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "roles": []
+    },
+    {
+      "num": 24,
+      "nombre": "Roney",
+      "code": "CR",
+      "pais": "Costa Rica",
+      "flag": "🇨🇷",
+      "roles": [],
+      "foto": "assets/players/roney.jpg",
+      "fotoFull": "assets/players/roney-full.jpg",
+      "salonFama": "referente"
+    },
+    {
+      "num": 25,
+      "nombre": "Carlinhos",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": [],
+      "foto": "assets/players/carlinhos-br.jpg",
+      "fotoFull": "assets/players/carlinhos-br-full.jpg",
+      "salonFama": "historico"
+    },
+    {
+      "num": 26,
+      "nombre": "Braigton",
+      "code": "EC",
+      "pais": "Ecuador",
+      "flag": "🇪🇨",
+      "roles": []
+    },
+    {
+      "num": 27,
+      "nombre": "Wilson Reyes",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "roles": [],
+      "foto": "assets/players/wilson-reyes.jpg",
+      "fotoFull": "assets/players/wilson-reyes-full.jpg",
+      "salonFama": "referente"
+    },
+    {
+      "num": 28,
+      "nombre": "Alejo",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "roles": [],
+      "salonFama": "historico"
+    },
+    {
+      "num": 29,
+      "nombre": "Camilo B",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "roles": [],
+      "salonFama": "referente"
+    },
+    {
+      "num": 30,
+      "nombre": "Nelson",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "roles": []
+    },
+    {
+      "num": 31,
+      "nombre": "Villa",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [],
+      "salonFama": "referente"
+    },
+    {
+      "num": 32,
+      "nombre": "Carlinhos",
+      "code": "BO",
+      "pais": "Bolivia",
+      "flag": "🇧🇴",
+      "roles": [],
+      "salonFama": "referente"
+    },
+    {
+      "num": 33,
+      "nombre": "Orlando",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [],
+      "salonFama": "referente"
+    },
+    {
+      "num": 34,
+      "nombre": "Axel",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [],
+      "salonFama": "referente"
+    },
+    {
+      "num": 35,
+      "nombre": "Joao Guilherme",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": []
+    },
+    {
+      "num": 36,
+      "nombre": "Caio",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": []
+    },
+    {
+      "num": 37,
+      "nombre": "Vinizinn",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": []
+    },
+    {
+      "num": 38,
+      "nombre": "D.Saloto",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": []
+    },
+    {
+      "num": 39,
+      "nombre": "Mike",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "roles": []
+    },
+    {
+      "num": 40,
+      "nombre": "Ronald",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "roles": []
+    },
+    {
+      "num": 41,
+      "nombre": "Choutinho",
+      "code": "HT",
+      "pais": "Haití",
+      "flag": "🇭🇹",
+      "roles": []
+    },
+    {
+      "num": 42,
+      "nombre": "Andres Tm",
+      "code": "EC",
+      "pais": "Ecuador",
+      "flag": "🇪🇨",
+      "roles": []
+    },
+    {
+      "num": 43,
+      "nombre": "René",
+      "code": "EC",
+      "pais": "Ecuador",
+      "flag": "🇪🇨",
+      "roles": []
+    },
+    {
+      "num": 44,
+      "nombre": "Saxofonista",
+      "code": "DO",
+      "pais": "Rep. Dominicana",
+      "flag": "🇩🇴",
+      "roles": []
+    },
+    {
+      "num": 45,
+      "nombre": "Enos",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": []
+    },
+    {
+      "num": 46,
+      "nombre": "SV Kratos",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": []
+    },
+    {
+      "num": 47,
+      "nombre": "Farrell Dias",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": []
+    },
+    {
+      "num": 48,
+      "nombre": "Jfc",
+      "code": "HN",
+      "pais": "Honduras",
+      "flag": "🇭🇳",
+      "roles": []
+    },
+    {
+      "num": 49,
+      "nombre": "Gustavo",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": [],
+      "foto": "assets/players/gustavo.jpg"
+    },
+    {
+      "num": 50,
+      "nombre": "Leonardo",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": []
+    },
+    {
+      "num": 51,
+      "nombre": "Gabriel Souza",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "roles": [],
+      "salonFama": "idolo"
+    },
+    {
+      "num": 52,
+      "nombre": "Barbara",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": [],
+      "salonFama": "referente"
+    },
+    {
+      "num": 53,
+      "nombre": "Charles Arturo",
+      "code": "CL",
+      "pais": "Chile",
+      "flag": "🇨🇱",
+      "roles": []
+    },
+    {
+      "num": 54,
+      "nombre": "Mateo",
+      "code": "MX",
+      "pais": "México",
+      "flag": "🇲🇽",
+      "roles": []
+    }
+  ],
 
   // Ordenados del más reciente (#291) al más antiguo (#1)
   palmares: [
