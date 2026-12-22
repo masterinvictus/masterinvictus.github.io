@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v22 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v23 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1271,7 +1271,7 @@ window.MI_DATA = {
         ]
       },
       "banner": "assets/banner-201.jpg",
-      "captura": "assets/captura-200.jpg",
+      "captura": "assets/captura-201.jpg",
       "protagonista": {
         "nombre": "Luccas",
         "rol": "Héroe de la Final · Derrotó a Kaio (2-0) y ganó el desempate decisivo (1-0 vs Sotto)",
@@ -1355,7 +1355,7 @@ window.MI_DATA = {
       "desempate": null,
       "camino": null,
       "banner": "assets/banner-232.jpg",
-      "captura": "assets/captura-231.jpg",
+      "captura": "assets/captura-232.jpg",
       "protagonista": {
         "nombre": "Exe",
         "rol": "Figura Decisiva · Venció 1-0 a Kayyoum en el último VS para sellar el título #232",
@@ -1463,7 +1463,7 @@ window.MI_DATA = {
       "desempate": null,
       "camino": null,
       "banner": "assets/banner-251.jpg",
-      "captura": "assets/captura-250.jpg",
+      "captura": "assets/captura-251.jpg",
       "protagonista": {
         "nombre": "Nik",
         "rol": "Exjugador Histórico · Triunfo decisivo 3-2 ante Matías J. en la final #251",
