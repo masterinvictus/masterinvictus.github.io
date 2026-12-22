@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v27 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v28 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2070,7 +2070,6 @@ window.MI_DATA = {
       "fotoFull": "assets/players/exe-full.jpg",
       "salonFama": "idolo",
       "perfil": {
-        "nombreReal": "Exquiel",
         "estado": "Activo",
         "etapa": "2 años en M.I",
         "apodo": "Exeren",
@@ -2253,7 +2252,43 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/karlos-s.jpg",
       "fotoFull": "assets/players/karlos-s-full.jpg",
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2023 – 2026",
+        "apodo": "Karlanga",
+        "estilo": "Posesión Vertical",
+        "formacion": "4-3-1-2",
+        "fetiche": "Messi",
+        "rolVS": "Abridor de Serie",
+        "prime": {
+          "ATQ": 91,
+          "PAS": 93,
+          "REG": 88,
+          "DEF": 93,
+          "TAC": 90,
+          "CLU": 94
+        },
+        "actual": {
+          "ATQ": 84,
+          "PAS": 83,
+          "REG": 79,
+          "DEF": 84,
+          "TAC": 86,
+          "CLU": 79
+        },
+        "habilidades": [
+          "⚡ Ping-Pong al Primer Toque",
+          "🛡️ Muralla en Marca Manual",
+          "✂️ Cazador de Líneas de Pase",
+          "❄️ Efecto Bola de Nieve",
+          "🏆 Bicampeón de Eras",
+          "🤝 Pilar de Vestuario"
+        ],
+        "clanes": "Nemesis → TLM → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Forjó su prime histórico en la transición entre PES y eFootball hasta alcanzar su punto más alto defendiendo la franja roja. A base de esfuerzo, constancia y disciplina inquebrantable, se consagró como el mejor jugador de Master Invictus en 2024 y dejó una huella imborrable en una de las épocas más gloriosas de la institución."
+      }
     },
     {
       "num": 21,

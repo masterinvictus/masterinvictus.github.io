@@ -1066,6 +1066,13 @@
       border-left: 4px solid var(--red);
       border-radius: 12px;
       margin-bottom: 16px;
+      cursor: pointer;
+      transition: border-color 0.16s, transform 0.15s, box-shadow 0.16s;
+    }
+    .mvp-box:hover {
+      border-color: var(--red);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
     }
     .mvp-box img {
       width: 68px;
@@ -1593,8 +1600,9 @@
       font-size: 0.78rem;
       font-weight: 700;
     }
-    .riv-player-chip.with-pic { padding-left: 4px; cursor: zoom-in; }
-    .riv-player-chip.with-pic:hover { border-color: var(--red); }
+    .riv-player-chip.with-pic { padding-left: 4px; }
+    .riv-player-chip.clickable-mi { cursor: pointer; transition: border-color 0.16s, transform 0.15s; }
+    .riv-player-chip.clickable-mi:hover { border-color: var(--red); transform: translateY(-1px); }
     .riv-player-chip img {
       width: 22px;
       height: 22px;
@@ -1983,9 +1991,15 @@
       border-radius: 999px;
       font-size: 0.79rem;
       font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.16s, background 0.16s, transform 0.15s;
     }
-    .junta-chip.with-pic { padding-left: 4px; cursor: zoom-in; transition: border-color 0.15s; }
-    .junta-chip.with-pic:hover { border-color: var(--red); }
+    .junta-chip:hover {
+      border-color: var(--gold-bright);
+      background: rgba(200, 16, 46, 0.25);
+      transform: translateY(-1px);
+    }
+    .junta-chip.with-pic { padding-left: 4px; }
     .junta-chip img {
       width: 24px;
       height: 24px;
@@ -2009,6 +2023,15 @@
       font-weight: 700;
       color: var(--ink);
       line-height: 1.1;
+      padding: 3px 8px 3px 4px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.16s, color 0.16s, transform 0.15s;
+    }
+    .staff-pill:hover {
+      background: var(--red-soft);
+      color: var(--red);
+      transform: translateY(-1px);
     }
     .staff-pill img {
       width: 30px;
@@ -2018,7 +2041,6 @@
       object-position: top center;
       background: #000;
       border: 1.5px solid var(--red);
-      cursor: zoom-in;
     }
 
     .roster-controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin: 24px 0 18px; }
@@ -4327,8 +4349,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v27) -->
-  <script src="data.js?v=27"></script>
+  <!-- Base de datos externa (v28) -->
+  <script src="data.js?v=28"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4961,10 +4983,10 @@
               <h3>Crónica del Título #${h.trophyNro}</h3>
               <p>${h.resumen}</p>
 
-              <div class="mvp-box">
-                <img src="${h.protagonista.foto}" alt="${h.protagonista.nombre}" class="js-zoom" data-src="${protFull}" data-caption="${h.protagonista.nombre} — ${h.badge}" />
+              <div class="mvp-box" data-open-mvp="${h.protagonista.nombre}" title="Pincha para abrir la ficha oficial de ${h.protagonista.nombre}">
+                <img src="${h.protagonista.foto}" alt="${h.protagonista.nombre}" />
                 <div>
-                  <div class="mvp-kicker">★ Protagonista de la Jornada</div>
+                  <div class="mvp-kicker">★ Protagonista de la Jornada · Ver ficha →</div>
                   <div class="mvp-name">${h.protagonista.nombre}</div>
                   <div class="mvp-role">${h.protagonista.rol}</div>
                 </div>
@@ -4998,6 +5020,23 @@
           const tro = ALL_TROPHIES.find(x => x.nro === h.trophyNro);
           jumpToPalmaresFilter({ year: tro ? tro.anio : 'ALL', highlightNro: h.trophyNro });
         });
+        const mvpBoxEl = card.querySelector('[data-open-mvp]');
+        if (mvpBoxEl) {
+          mvpBoxEl.addEventListener('click', () => {
+            const nm = mvpBoxEl.dataset.openMvp;
+            const pl = getPlayerByName(nm);
+            if (pl && pl.num) {
+              openPlayerModal(pl);
+            } else {
+              openPlayerModal({
+                nombre: nm,
+                foto: h.protagonista.foto,
+                fotoFull: protFull,
+                isHistoric: true
+              });
+            }
+          });
+        }
         hazanasListEl.appendChild(card);
       });
 
@@ -5134,16 +5173,19 @@
       const juntaChips = document.getElementById('juntaChips');
       DATA.directiva.juntaDirectiva.forEach(name => {
         const pl = getPlayerByName(name);
-        const chip = document.createElement('span');
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.title = `Abrir ficha oficial de ${name}`;
         if (pl && pl.foto) {
-          chip.className = 'junta-chip with-pic js-zoom';
-          chip.dataset.src = pl.fotoFull || pl.foto;
-          chip.dataset.caption = `${pl.nombre} — Junta Directiva Master Invictus`;
+          chip.className = 'junta-chip with-pic';
           chip.innerHTML = `<img src="${pl.foto}" alt="${name}" />${name}`;
         } else {
           chip.className = 'junta-chip';
           chip.textContent = name;
         }
+        chip.addEventListener('click', () => {
+          openPlayerModal(pl || { nombre: name, isHistoric: false });
+        });
         juntaChips.appendChild(chip);
       });
 
@@ -5153,15 +5195,23 @@
         card.className = 'staff-card';
         const membersHtml = item.miembros.map(name => {
           const pl = getPlayerByName(name);
+          const safeName = name.replace(/"/g, '&quot;');
           if (pl && pl.foto) {
-            return `<span class="staff-pill"><img src="${pl.foto}" alt="${name}" class="js-zoom" data-src="${pl.fotoFull || pl.foto}" data-caption="${pl.nombre} — ${item.cargo}" />${name}</span>`;
+            return `<button type="button" class="staff-pill" data-open-staff="${safeName}" title="Abrir ficha oficial de ${safeName}"><img src="${pl.foto}" alt="${safeName}" />${name}</button>`;
           }
-          return `<span class="staff-pill">${name}</span>`;
+          return `<button type="button" class="staff-pill" data-open-staff="${safeName}" title="Abrir ficha oficial de ${safeName}">${name}</button>`;
         }).join('<span style="color:var(--ink-muted);font-weight:700;">·</span>');
         card.innerHTML = `
           <div class="staff-role">${item.cargo}</div>
           <div class="staff-member-list">${membersHtml}</div>
         `;
+        card.querySelectorAll('[data-open-staff]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const nm = btn.dataset.openStaff;
+            const pl = getPlayerByName(nm);
+            openPlayerModal(pl || { nombre: nm, isHistoric: false });
+          });
+        });
         staffGrid.appendChild(card);
       });
 
@@ -5541,10 +5591,11 @@
           const figMIHtml = (r.figurasMI && r.figurasMI.length)
             ? r.figurasMI.map(name => {
                 const pl = getPlayerByName(name);
+                const safeName = name.replace(/"/g, '&quot;');
                 if (pl && pl.foto) {
-                  return `<span class="riv-player-chip with-pic js-zoom" data-src="${pl.fotoFull || pl.foto}" data-caption="${pl.nombre} — Figura en el clásico vs ${r.nombre}"><img src="${pl.foto}" alt="${name}" />${name}</span>`;
+                  return `<button type="button" class="riv-player-chip with-pic clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}"><img src="${pl.foto}" alt="${safeName}" />${name}</button>`;
                 }
-                return `<span class="riv-player-chip">${name}</span>`;
+                return `<button type="button" class="riv-player-chip clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}">${name}</button>`;
               }).join('')
             : `<span class="riv-empty-mini">Por cargar</span>`;
 
@@ -5556,10 +5607,11 @@
             ? `<div class="riv-sublabel both">★ Jugaron en ambos clanes</div>
                <div class="riv-chips">${r.dobleCamiseta.map(n => {
                  const pl = getPlayerByName(n);
+                 const safeName = n.replace(/"/g, '&quot;');
                  if (pl && pl.foto) {
-                   return `<span class="riv-player-chip gold with-pic js-zoom" data-src="${pl.fotoFull || pl.foto}" data-caption="${pl.nombre} — Jugó en ambos clanes (${r.nombre} / M.I)"><img src="${pl.foto}" alt="${n}" />${n}</span>`;
+                   return `<button type="button" class="riv-player-chip gold with-pic clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}"><img src="${pl.foto}" alt="${safeName}" />${n}</button>`;
                  }
-                 return `<span class="riv-player-chip gold">${n}</span>`;
+                 return `<button type="button" class="riv-player-chip gold clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}">${n}</button>`;
                }).join('')}</div>`
             : '';
 
@@ -5615,6 +5667,15 @@
           card.querySelectorAll('[data-riv-hazana]').forEach(el => {
             el.addEventListener('click', () => goToHazana(Number(el.dataset.rivHazana)));
           });
+          card.querySelectorAll('[data-open-riv-player]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              const rawNm = btn.dataset.openRivPlayer;
+              const canonical = rawNm === 'ReadyForIt (Luis David)' ? 'ReadyForIt'
+                : (rawNm === 'Eugenio (Velhinho)' ? 'Velhinho' : rawNm);
+              const pl = getPlayerByName(canonical);
+              openPlayerModal(pl || { nombre: canonical, isHistoric: true });
+            });
+          });
           listEl.appendChild(card);
         });
       }
@@ -5640,6 +5701,7 @@
 
 
       // ================= SALÓN DE LA FAMA: AVATARES Y CONTADORES =================
+      const HOF_TIER_BY_NAME = new Map();
       function enhanceHallOfFame() {
         let totalHof = 0;
         document.querySelectorAll('#view-historia .idol-group-card').forEach(card => {
@@ -5662,6 +5724,7 @@
             if (chip.dataset.hofEnhanced) return;
             chip.dataset.hofEnhanced = '1';
             const rawName = chip.textContent.trim();
+            HOF_TIER_BY_NAME.set(normText(rawName), hofTierKey);
             const pl = getPlayerByName(rawName);
             chip.classList.add('clickable-hof');
             chip.title = `Abrir ficha oficial de ${rawName}`;
@@ -6105,10 +6168,14 @@
       }
 
       function openPlayerModal(rawObj) {
-        let p = rawObj;
+        let p = { ...rawObj };
         if (!p.perfil && DATA.perfilesHistoricos && DATA.perfilesHistoricos[p.nombre]) {
-          p = { ...p, perfil: DATA.perfilesHistoricos[p.nombre] };
+          p.perfil = DATA.perfilesHistoricos[p.nombre];
         }
+        if (!p.salonFama && HOF_TIER_BY_NAME.has(normText(p.nombre))) {
+          p.salonFama = HOF_TIER_BY_NAME.get(normText(p.nombre));
+        }
+        if (p.num === undefined) p.isHistoric = true;
         const perfil = p.perfil || null;
         const activeRoles = p.roles ? getPlayerActiveRoles(p) : [];
         const hof = p.salonFama ? HOF_META[p.salonFama] : null;
