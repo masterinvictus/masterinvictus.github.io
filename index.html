@@ -3220,6 +3220,117 @@
       .pm-dna-grid, .pm-axes-legend, .pm-compare-header { grid-template-columns: 1fr; }
     }
 
+
+    /* Mini-modal centrado de definiciones (Opción C) */
+    .pm-info-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 980;
+      background: rgba(6, 6, 11, 0.72);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .pm-info-modal.open { display: flex; animation: fadeView 0.16s ease-out; }
+    .pm-info-card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-top: 4px solid var(--red);
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pm-info-kicker {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+    .pm-info-counter {
+      background: var(--red-soft);
+      color: var(--red);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 800;
+    }
+    .pm-info-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+    .pm-info-body {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+    .pm-info-axes-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.83rem;
+      color: var(--ink-soft);
+      max-height: 52vh;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .pm-info-axes-item {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      line-height: 1.4;
+    }
+    .pm-info-axes-item strong { color: var(--red); }
+    .pm-info-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .pm-info-nav-btn {
+      padding: 9px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      border: 1.5px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--ink);
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+    .pm-info-nav-btn:hover { border-color: var(--red); color: var(--red); }
+    .pm-info-close-btn {
+      flex: 1;
+      max-width: 190px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      background: var(--red);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(200, 16, 46, 0.28);
+      transition: background 0.15s, transform 0.15s;
+    }
+    .pm-info-close-btn:hover { background: var(--red-dark); transform: translateY(-1px); }
+
     /* ================= LIGHTBOX MODAL ================= */
     .lightbox {
       position: fixed;
@@ -3928,7 +4039,7 @@
                 <p class="pres-sub">
                   En el club desde 2020 · Líder desde 2023 · Comandante de la era más laureada de nuestra historia.
                 </p>
-                <button class="pres-profile-btn" id="openPresidentProfileBtn">📊 Ver Ficha Scouting &amp; Radar</button>
+                <button class="pres-profile-btn" id="openPresidentProfileBtn">📊 Ver Ficha y Radar</button>
               </div>
             </div>
             <div class="junta-box">
@@ -4167,6 +4278,16 @@
     </div>
   </div>
 
+  <!-- ================= MINI-MODAL DE DEFINICIONES (OPCIÓN C) ================= -->
+  <div class="pm-info-modal" id="pmInfoModal" role="dialog" aria-modal="true" aria-label="Detalle de atributo o habilidad">
+    <div class="pm-info-card" id="pmInfoCard">
+      <div class="pm-info-kicker" id="pmInfoKicker"></div>
+      <div class="pm-info-title" id="pmInfoTitle"></div>
+      <div class="pm-info-body" id="pmInfoBody"></div>
+      <div class="pm-info-actions" id="pmInfoActions"></div>
+    </div>
+  </div>
+
   <!-- ================= LIGHTBOX MODAL ================= -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen">
     <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">×</button>
@@ -4206,8 +4327,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v26) -->
-  <script src="data.js?v=26"></script>
+  <!-- Base de datos externa (v27) -->
+  <script src="data.js?v=27"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4460,7 +4581,10 @@
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
           if (lightbox.classList.contains('open')) closeLightbox();
+          else if (typeof isPmInfoOpen === 'function' && isPmInfoOpen()) closePmInfo();
           else if (typeof closePlayerModal === 'function') closePlayerModal();
+        } else if (typeof handlePmInfoKey === 'function' && isPmInfoOpen()) {
+          handlePmInfoKey(e.key);
         }
       });
       document.addEventListener('click', e => {
@@ -5204,7 +5328,7 @@
 
           const ovrVal = p.perfil ? getPrimaryOvr(p.perfil) : null;
           const scoutingBadge = ovrVal
-            ? `<span class="tm-scouting-pill" title="Abrir Ficha Scouting y Radar">📊 ${ovrVal} · Ficha</span>`
+            ? `<span class="tm-scouting-pill" title="Abrir Ficha y Radar">📊 ${ovrVal} · Ficha</span>`
             : '';
 
           const avatarHtml = p.foto
@@ -5573,6 +5697,7 @@
         'Posesión Vertical': 'Toque rápido y progresivo buscando romper líneas sin pasear de más la pelota.',
         'Posesión Asfixiante': 'Paciencia extrema para proteger el balón bajo presión, desgastar al rival y dormir el partido.',
         'Contraataque Rápido (Gegenpressing)': 'Presión alta tras pérdida para ahogar la salida rival y atacar en segundos.',
+        'Contraataque Rápido': 'Presión alta tras pérdida para ahogar la salida rival y atacar en segundos.',
         'Fútbol Rock & Roll (Ida y Vuelta)': 'Ritmo frenético, transiciones eléctricas y partidos de muchos goles.',
         'Presión Escalonada y Robo Alto': 'No regala la espalda, pero muerde en tres cuartos para castigar errores en salida.',
         'Contraataque Largo (Bloque Bajo y Latigazo)': 'Defensa muy cerrada en campo propio y salida explosiva al espacio.',
@@ -5658,10 +5783,14 @@
         return String(str || '').replace(/^[^\p{L}\p{N}]+/u, '').trim();
       }
       function lookupScoutingDef(label) {
-        const clean = normText(stripLeadingEmoji(label));
+        const stripped = stripLeadingEmoji(label);
+        const clean = normText(stripped);
         if (SCOUTING_DICT.has(clean)) return SCOUTING_DICT.get(clean);
         if (clean.startsWith('dominio de ')) {
-          return 'Saca un rendimiento fuera de serie con su carta fetiche in-game.';
+          const cardName = stripped.slice(11).trim();
+          return cardName
+            ? `Saca un rendimiento fuera de serie con ${cardName}, su carta fetiche in-game.`
+            : 'Saca un rendimiento fuera de serie con su carta fetiche in-game.';
         }
         return 'Rasgo distintivo certificado por el cuerpo técnico de Master Invictus.';
       }
@@ -5771,15 +5900,23 @@
 
       function getAllProfiledPlayers() {
         const list = [];
-        DATA.plantilla.forEach(p => {
-          if (p.perfil && (p.perfil.prime || p.perfil.actual)) {
-            list.push({ id: `pl-${p.num}`, label: p.nombre, obj: p });
+        const addEntries = (prefix, pObj, suffix) => {
+          const pf = pObj.perfil;
+          if (!pf) return;
+          const hasP = !!pf.prime;
+          const hasA = !!pf.actual;
+          if (hasP && hasA) {
+            list.push({ id: `${prefix}-prime`, playerKey: normText(pObj.nombre), label: `${pObj.nombre}${suffix} · Prime (${calcOvr(pf.prime)})`, shortName: `${pObj.nombre} (Prime · ${calcOvr(pf.prime)})`, stats: pf.prime, obj: pObj });
+            list.push({ id: `${prefix}-actual`, playerKey: normText(pObj.nombre), label: `${pObj.nombre}${suffix} · Actual (${calcOvr(pf.actual)})`, shortName: `${pObj.nombre} (Actual · ${calcOvr(pf.actual)})`, stats: pf.actual, obj: pObj });
+          } else if (hasP) {
+            list.push({ id: `${prefix}-prime`, playerKey: normText(pObj.nombre), label: `${pObj.nombre}${suffix} (${calcOvr(pf.prime)})`, shortName: `${pObj.nombre} (${calcOvr(pf.prime)})`, stats: pf.prime, obj: pObj });
+          } else if (hasA) {
+            list.push({ id: `${prefix}-actual`, playerKey: normText(pObj.nombre), label: `${pObj.nombre}${suffix} (${calcOvr(pf.actual)})`, shortName: `${pObj.nombre} (${calcOvr(pf.actual)})`, stats: pf.actual, obj: pObj });
           }
-        });
+        };
+        DATA.plantilla.forEach(p => { if (p.perfil) addEntries(`pl-${p.num}`, p, ''); });
         Object.entries(DATA.perfilesHistoricos || {}).forEach(([name, perfil]) => {
-          if (perfil && (perfil.prime || perfil.actual)) {
-            list.push({ id: `hist-${normText(name)}`, label: `${name} (Histórico)`, obj: { nombre: name, perfil, isHistoric: true } });
-          }
+          if (perfil) addEntries(`hist-${normText(name)}`, { nombre: name, perfil, isHistoric: true }, ' [Hist.]');
         });
         return list;
       }
@@ -5892,7 +6029,69 @@
       const pmHeader = document.getElementById('pmHeader');
       const pmBody = document.getElementById('pmBody');
 
+      // Mini-modal centrado de definiciones (Opción C)
+      const pmInfoModal = document.getElementById('pmInfoModal');
+      const pmInfoKicker = document.getElementById('pmInfoKicker');
+      const pmInfoTitle = document.getElementById('pmInfoTitle');
+      const pmInfoBody = document.getElementById('pmInfoBody');
+      const pmInfoActions = document.getElementById('pmInfoActions');
+      let pmInfoNavState = null;
+
+      function isPmInfoOpen() {
+        return !!(pmInfoModal && pmInfoModal.classList.contains('open'));
+      }
+      function closePmInfo() {
+        if (!pmInfoModal) return;
+        pmInfoModal.classList.remove('open');
+        pmInfoNavState = null;
+      }
+      function renderPmInfoContent() {
+        if (!pmInfoNavState) return;
+        const { items, index } = pmInfoNavState;
+        const cur = items[index];
+        const hasNav = items.length > 1;
+        pmInfoKicker.innerHTML = `<span>${cur.kicker}</span>${hasNav ? `<span class="pm-info-counter">${index + 1} / ${items.length}</span>` : ''}`;
+        pmInfoTitle.textContent = cur.title;
+        if (cur.html) pmInfoBody.innerHTML = cur.html;
+        else pmInfoBody.textContent = cur.body;
+
+        pmInfoActions.innerHTML = hasNav
+          ? `<button type="button" class="pm-info-nav-btn" id="pmInfoPrev">‹ Anterior</button>
+             <button type="button" class="pm-info-close-btn" id="pmInfoCloseBtn">Cerrar</button>
+             <button type="button" class="pm-info-nav-btn" id="pmInfoNext">Siguiente ›</button>`
+          : `<button type="button" class="pm-info-close-btn" id="pmInfoCloseBtn">Cerrar</button>`;
+
+        document.getElementById('pmInfoCloseBtn').addEventListener('click', closePmInfo);
+        if (hasNav) {
+          document.getElementById('pmInfoPrev').addEventListener('click', () => {
+            pmInfoNavState.index = (pmInfoNavState.index - 1 + items.length) % items.length;
+            renderPmInfoContent();
+          });
+          document.getElementById('pmInfoNext').addEventListener('click', () => {
+            pmInfoNavState.index = (pmInfoNavState.index + 1) % items.length;
+            renderPmInfoContent();
+          });
+        }
+      }
+      function openPmInfo(items, startIndex = 0) {
+        pmInfoNavState = { items, index: startIndex };
+        renderPmInfoContent();
+        pmInfoModal.classList.add('open');
+      }
+      function handlePmInfoKey(key) {
+        if (!pmInfoNavState || pmInfoNavState.items.length <= 1) return;
+        if (key === 'ArrowLeft') {
+          pmInfoNavState.index = (pmInfoNavState.index - 1 + pmInfoNavState.items.length) % pmInfoNavState.items.length;
+          renderPmInfoContent();
+        } else if (key === 'ArrowRight') {
+          pmInfoNavState.index = (pmInfoNavState.index + 1) % pmInfoNavState.items.length;
+          renderPmInfoContent();
+        }
+      }
+      pmInfoModal.addEventListener('click', e => { if (e.target === pmInfoModal) closePmInfo(); });
+
       function closePlayerModal() {
+        closePmInfo();
         if (!playerModal) return;
         playerModal.classList.remove('open');
         if (!lightbox.classList.contains('open')) document.body.style.overflow = '';
@@ -5922,12 +6121,16 @@
         let compareTargetId = '';
 
         function renderModalHeader() {
-          const ovrStats = radarMode === 'actual' ? perfil.actual : (perfil ? (perfil.prime || perfil.actual) : null);
+          const ovrStats = (radarMode === 'actual' && hasActual)
+            ? perfil.actual
+            : (perfil ? (perfil.prime || perfil.actual) : null);
           const ovr = calcOvr(ovrStats);
-          const ovrTag = radarMode === 'actual' ? 'MEDIA ACTUAL' : (radarMode === 'vs' ? 'PRIME / ACTUAL' : 'MEDIA PRIME');
+          const ovrTag = (!hasPrime && hasActual) || radarMode === 'actual'
+            ? 'MEDIA ACTUAL'
+            : (radarMode === 'vs' ? 'PRIME / ACTUAL' : 'MEDIA PRIME');
           const ovrSub = (radarMode === 'vs' && hasPrime && hasActual)
             ? `${calcOvr(perfil.prime)} vs ${calcOvr(perfil.actual)}`
-            : 'Scouting M.I';
+            : '';
 
           const avatarHtml = p.foto
             ? `<div class="pm-avatar zoomable js-zoom" data-src="${p.fotoFull || p.foto}" data-caption="${p.nombre} — Master Invictus">
@@ -5947,9 +6150,18 @@
             ? `<div class="pm-ovr-box">
                  <div class="pm-ovr-label">${ovrTag}</div>
                  <div class="pm-ovr-val">${ovr}</div>
-                 <div class="pm-ovr-sub">${ovrSub}</div>
+                 ${ovrSub ? `<div class="pm-ovr-sub">${ovrSub}</div>` : ''}
                </div>`
             : '';
+
+          let subNameLine = '';
+          if (perfil && perfil.nombreReal && perfil.apodo) {
+            subNameLine = `<div class="pm-apodo">${perfil.nombreReal} · «${perfil.apodo}»</div>`;
+          } else if (perfil && perfil.apodo) {
+            subNameLine = `<div class="pm-apodo">«${perfil.apodo}»</div>`;
+          } else if (perfil && perfil.nombreReal) {
+            subNameLine = `<div class="pm-apodo">${perfil.nombreReal}</div>`;
+          }
 
           pmHeader.innerHTML = `
             <div class="pm-head-left">
@@ -5961,7 +6173,7 @@
                   ${statusHtml}
                 </div>
                 <div class="pm-name">${p.nombre}${flagStr}</div>
-                ${perfil && perfil.apodo ? `<div class="pm-apodo">«${perfil.apodo}»</div>` : ''}
+                ${subNameLine}
                 ${perfil && perfil.etapa ? `<div class="pm-etapa">📅 ${perfil.etapa}</div>` : (p.pais ? `<div class="pm-etapa">${p.flag} ${p.pais}</div>` : '')}
                 ${rolesHtml}
               </div>
@@ -5974,19 +6186,19 @@
           const sections = [];
 
           if (perfil && (hasPrime || hasActual)) {
-            const others = getAllProfiledPlayers().filter(x => normText(x.obj.nombre) !== normText(p.nombre));
+            const others = getAllProfiledPlayers().filter(x => x.playerKey !== normText(p.nombre));
             const cmpObj = others.find(x => x.id === compareTargetId);
 
-            let primaryStats = radarMode === 'actual' ? perfil.actual : (perfil.prime || perfil.actual);
+            let primaryStats = (radarMode === 'actual' && hasActual) ? perfil.actual : (perfil.prime || perfil.actual);
             let secondaryStats = null;
-            let primaryName = radarMode === 'actual' ? `${p.nombre} (Actual · ${calcOvr(perfil.actual)})` : `${p.nombre} (Prime · ${calcOvr(perfil.prime || perfil.actual)})`;
+            let primaryName = (radarMode === 'actual' && hasActual)
+              ? `${p.nombre} (Actual · ${calcOvr(perfil.actual)})`
+              : `${p.nombre} (${hasPrime ? 'Prime' : 'Actual'} · ${calcOvr(primaryStats)})`;
             let secondaryName = '';
 
             if (cmpObj) {
-              primaryStats = perfil.prime || perfil.actual;
-              secondaryStats = cmpObj.obj.perfil.prime || cmpObj.obj.perfil.actual;
-              primaryName = `${p.nombre} (${calcOvr(primaryStats)})`;
-              secondaryName = `${cmpObj.obj.nombre} (${calcOvr(secondaryStats)})`;
+              secondaryStats = cmpObj.stats;
+              secondaryName = cmpObj.shortName;
             } else if (radarMode === 'vs' && hasPrime && hasActual) {
               primaryStats = perfil.prime;
               secondaryStats = perfil.actual;
@@ -6019,9 +6231,6 @@
                   <div class="pm-sec-title">📊 Resumen de Atributos</div>
                   <button class="pm-info-btn" id="pmAxesInfoBtn" title="Qué significa cada sigla del hexágono">i</button>
                 </div>
-                <div class="pm-axes-legend" id="pmAxesLegend">
-                  ${RADAR_AXES.map(a => `<div><strong>${a.key}</strong> (${a.name}): ${a.desc}</div>`).join('')}
-                </div>
                 ${(modePillsHtml || cmpSelectHtml) ? `<div class="pm-radar-controls">${modePillsHtml}${cmpSelectHtml}</div>` : ''}
                 <div class="pm-radar-card">
                   ${cmpHeaderHtml}
@@ -6037,10 +6246,10 @@
               <div class="pm-section">
                 <div class="pm-sec-head">
                   <div class="pm-sec-title">🧠 ADN Táctico eFootball</div>
-                  <span class="pm-skill-hint">Toca Estilo o Rol para ver su definición</span>
+                  <span class="pm-skill-hint">Toca Estilo o Rol para ver su detalle</span>
                 </div>
                 <div class="pm-dna-grid">
-                  <div class="pm-dna-item has-def" data-dna-key="${perfil.estilo || ''}">
+                  <div class="pm-dna-item has-def" data-dna-kicker="🎯 Estilo de Juego" data-dna-key="${perfil.estilo || ''}">
                     <div class="pm-dna-lbl"><span>🎯 Estilo de Juego</span><span>ⓘ</span></div>
                     <div class="pm-dna-val">${perfil.estilo || '—'}</div>
                   </div>
@@ -6052,12 +6261,11 @@
                     <div class="pm-dna-lbl"><span>⭐ Carta Fetiche</span></div>
                     <div class="pm-dna-val">${perfil.fetiche || '—'}</div>
                   </div>
-                  <div class="pm-dna-item has-def" data-dna-key="${perfil.rolVS || ''}">
+                  <div class="pm-dna-item has-def" data-dna-kicker="⚔️ Rol en Series VS" data-dna-key="${perfil.rolVS || ''}">
                     <div class="pm-dna-lbl"><span>⚔️ Rol en Series VS</span><span>ⓘ</span></div>
                     <div class="pm-dna-val">${perfil.rolVS || '—'}</div>
                   </div>
                 </div>
-                <div class="pm-def-bar" id="pmDnaDefBar"></div>
               </div>
             `);
 
@@ -6071,7 +6279,6 @@
                   <div class="pm-skills-wrap" id="pmSkillsWrap">
                     ${perfil.habilidades.map((sk, idx) => `<button type="button" class="pm-skill-chip" data-skill-idx="${idx}">${sk}</button>`).join('')}
                   </div>
-                  <div class="pm-def-bar" id="pmSkillDefBar"></div>
                 </div>
               `);
             }
@@ -6091,7 +6298,7 @@
           } else {
             sections.push(`
               <div class="pm-pending-box">
-                <strong>📊 Informe de Scouting en Preparación</strong>
+                <strong>📊 Ficha de Atributos en Preparación</strong>
                 El radar hexagonal, ADN táctico y habilidades especiales de ${p.nombre} se cargarán próximamente. Mientras tanto puedes explorar su huella verificada en el museo abajo.
               </div>
             `);
@@ -6146,12 +6353,12 @@
 
           pmBody.innerHTML = sections.join('');
 
+          // Botón i del radar -> abre ventanita centrada con los 6 ejes
           const axesBtn = document.getElementById('pmAxesInfoBtn');
-          const axesLeg = document.getElementById('pmAxesLegend');
-          if (axesBtn && axesLeg) {
+          if (axesBtn) {
             axesBtn.addEventListener('click', () => {
-              axesBtn.classList.toggle('active');
-              axesLeg.classList.toggle('open');
+              const axesHtml = `<div class="pm-info-axes-list">${RADAR_AXES.map(a => `<div class="pm-info-axes-item"><strong>${a.key} · ${a.name}:</strong> ${a.desc}</div>`).join('')}</div>`;
+              openPmInfo([{ kicker: '📊 GUÍA DEL HEXÁGONO', title: '¿Qué mide cada atributo?', html: axesHtml }], 0);
             });
           }
 
@@ -6168,41 +6375,34 @@
           if (cmpSel) {
             cmpSel.addEventListener('change', () => {
               compareTargetId = cmpSel.value;
-              if (compareTargetId) radarMode = 'prime';
+              if (compareTargetId && radarMode === 'vs') {
+                radarMode = hasPrime ? 'prime' : 'actual';
+              }
               renderModalHeader();
               renderModalBody();
             });
           }
 
-          const dnaDefBar = document.getElementById('pmDnaDefBar');
+          // ADN Táctico -> abre ventanita centrada con Cerrar
           pmBody.querySelectorAll('.pm-dna-item.has-def').forEach(item => {
             item.addEventListener('click', () => {
               const key = item.dataset.dnaKey;
-              const wasActive = item.classList.contains('active');
-              pmBody.querySelectorAll('.pm-dna-item.has-def').forEach(x => x.classList.remove('active'));
-              if (wasActive || !key) {
-                dnaDefBar.classList.remove('open');
-              } else {
-                item.classList.add('active');
-                dnaDefBar.innerHTML = `<strong>${key}:</strong> ${lookupScoutingDef(key)}`;
-                dnaDefBar.classList.add('open');
-              }
+              const kicker = item.dataset.dnaKicker || '🧠 ADN TÁCTICO';
+              if (!key) return;
+              openPmInfo([{ kicker, title: key, body: lookupScoutingDef(key) }], 0);
             });
           });
 
-          const skillDefBar = document.getElementById('pmSkillDefBar');
+          // Habilidades Especiales -> abre ventanita centrada con ‹ Anterior / Cerrar / Siguiente ›
           pmBody.querySelectorAll('.pm-skill-chip').forEach(chip => {
             chip.addEventListener('click', () => {
-              const sk = perfil.habilidades[Number(chip.dataset.skillIdx)];
-              const wasActive = chip.classList.contains('active');
-              pmBody.querySelectorAll('.pm-skill-chip').forEach(x => x.classList.remove('active'));
-              if (wasActive) {
-                skillDefBar.classList.remove('open');
-              } else {
-                chip.classList.add('active');
-                skillDefBar.innerHTML = `<strong>${sk}:</strong> ${lookupScoutingDef(sk)}`;
-                skillDefBar.classList.add('open');
-              }
+              const startIdx = Number(chip.dataset.skillIdx);
+              const items = (perfil.habilidades || []).map(sk => ({
+                kicker: '⚡ HABILIDAD ESPECIAL',
+                title: sk,
+                body: lookupScoutingDef(sk)
+              }));
+              if (items.length) openPmInfo(items, startIdx);
             });
           });
 

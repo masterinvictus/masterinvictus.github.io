@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v26 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v27 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1466,11 +1466,11 @@ window.MI_DATA = {
       "captura": "assets/captura-251.jpg",
       "protagonista": {
         "nombre": "Nik",
-        "rol": "Exjugador Histórico · Triunfo decisivo 3-2 ante Matías J. en la final #251",
+        "rol": "El mejor peruano de la era eFootball · Triunfo decisivo 3-2 ante Matías J. en la final #251",
         "foto": "assets/players/nik.jpg",
         "fotoFull": "assets/players/nik-full.jpg"
       },
-      "resumen": "A dos meses de cerrar el año más bestial de nuestra historia, Master Invictus superó la barrera legendaria de los 250 títulos (Trofeo #251) levantando la Primera División de FIEM frente a PureSkill. En una serie cerradísima a 6 partidos con tres empates (Cardona, Diego K y Jean Franco), las victorias de Nico (2-1) y de un imparable Nik (3-2 ante Matías J.) inclinaron la balanza 2-1 para desatar otra vuelta olímpica.",
+      "resumen": "A dos meses de cerrar el año más bestial de nuestra historia —un 2025 irrepetible de 102 títulos oficiales—, Master Invictus superó la barrera legendaria de los 250 campeonatos (Trofeo #251) conquistando la Primera División de FIEM frente a PureSkill. En una serie cerradísima a seis tableros donde cada gol valía oro, Cardona (2-2), Diego K (1-1) y Jean Franco (2-2) sostuvieron el pulso en duelos de máxima tensión y Nico sumó un triunfo vital (2-1 ante Gabi) para mantener vivo el cruce. Pero la noche llevó la firma indiscutible de Nik: considerado el mejor jugador peruano de todos los tiempos en la era eFootball, demostró en el momento más caliente por qué su nombre está grabado en la élite continental. En un partidazo electrizante, doblegó 3-2 a Matías J. para inclinar la balanza 2-1 y desatar otra vuelta olímpica inmortal para la franja roja.",
       "datoCurioso": "Aunque hoy ya no integra la plantilla activa, Nik dejó su nombre grabado para siempre en el museo de Master Invictus con aquella victoria 3-2 que aseguró la histórica corona #251.",
       "duelos": [
         {
@@ -2068,7 +2068,36 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/exe.jpg",
       "fotoFull": "assets/players/exe-full.jpg",
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "nombreReal": "Exquiel",
+        "estado": "Activo",
+        "etapa": "2 años en M.I",
+        "apodo": "Exeren",
+        "estilo": "Contraataque Rápido",
+        "formacion": "4-2-2-2",
+        "fetiche": "Gullit",
+        "rolVS": "Todoterreno",
+        "actual": {
+          "ATQ": 94,
+          "PAS": 92,
+          "REG": 92,
+          "DEF": 93,
+          "TAC": 87,
+          "CLU": 89
+        },
+        "habilidades": [
+          "🔥 Gegenpressing Asfixiante",
+          "✂️ Cazador de Líneas de Pase",
+          "✨ Dominio de Gullit",
+          "💥 Bombardero (Disparo Impresionante)",
+          "⚡ Contragolpe Relámpago",
+          "🦅 Salto a la Élite"
+        ],
+        "clanes": "The Crushers → Master Invictus → Forze → Red Devils → Vicious X → Darkness Spartans → Master Invictus",
+        "eras": "eFootball",
+        "resena": "Forjado en el cierre de la era PES y consolidado en eFootball junto a The Crushers, dio el salto a Master Invictus para explotar como uno de los jugadores más temibles de la comunidad. Tras sumar rodaje en distintas instituciones de élite y aún con un margen de mejora enorme, hoy es un pilar fundamental del presente y futuro de la franja roja."
+      }
     },
     {
       "num": 8,
@@ -2521,7 +2550,7 @@ window.MI_DATA = {
     }
   ],
 
-  // Fichas de scouting para leyendas / exjugadores históricos (se abren desde el Salón de la Fama)
+  // Fichas de perfil y radar para leyendas / exjugadores históricos (se abren desde el Salón de la Fama)
   perfilesHistoricos: {},
 
   // Ordenados del más reciente (#291) al más antiguo (#1)
