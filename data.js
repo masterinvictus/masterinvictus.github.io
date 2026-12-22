@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v16 FINAL (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v19 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -9,7 +9,7 @@
 //
 // ¿QUIERES AGREGAR LA FOTO DE OTRO JUGADOR?
 // Sube su foto a `assets/players/nombre.jpg` y agrega `"foto": "assets/players/nombre.jpg"`
-// dentro de su ficha en `plantilla`.
+// dentro de su ficha en `plantilla`. Para Salón de la Fama usa `"salonFama": "leyenda" | "historico" | "entrega"`.
 //
 // ¿QUIERES CARGAR UN HISTORIAL VS (G/E/P)?
 // En `rivalidades`, cambia `g`, `e`, `p` de `null` a los números reales (ej. "g": 12, "e": 2, "p": 4)
@@ -1603,6 +1603,49 @@ window.MI_DATA = {
       "dobleCamiseta": []
     },
     {
+      "id": "pureskill",
+      "nombre": "PURESKILL",
+      "sigla": "PSK",
+      "logo": "assets/rival-pureskill.jpg",
+      "categoria": "Rival de Élite",
+      "era": "Era eFootball",
+      "g": 45,
+      "e": 7,
+      "p": 14,
+      "resumen": "Uno de los rivales más enfrentados en nuestra historia (66 cruces oficiales), donde Master Invictus impuso una amplia paternidad tanto en el historial global (45G · 7E · 14P) como en finales directas por el título (7–3). Entre sus capítulos más recordados destaca la cerradísima Gran Final de Primera División de FIEM que nos llevó a la barrera histórica de los 250 títulos (2–1).",
+      "duelosClave": [
+        {
+          "torneo": "Primera División FIEM · Gran Final (Trofeo #250)",
+          "fecha": "18/11/2025",
+          "marcador": "2 - 1",
+          "res": "W",
+          "hazanaNro": 250
+        }
+      ],
+      "figurasMI": [
+        "FelipeMj",
+        "Sebas N",
+        "Diego F",
+        "Fernando",
+        "Josué",
+        "Nico",
+        "Quintero",
+        "Nik"
+      ],
+      "figurasRival": [
+        "Ilians",
+        "Mathias",
+        "Dionisio",
+        "Biel",
+        "Gabriel"
+      ],
+      "dobleCamiseta": [],
+      "finales": {
+        "mi": 7,
+        "rival": 3
+      }
+    },
+    {
       "id": "lcdp",
       "nombre": "LCDP",
       "sigla": "LCDP",
@@ -1656,10 +1699,10 @@ window.MI_DATA = {
       "logo": "assets/rival-forze.jpg",
       "categoria": "Choque de Titanes",
       "era": "Era eFootball",
-      "g": null,
-      "e": null,
-      "p": null,
-      "resumen": "La historia contra la chequera: el proyecto de mayor inversión económica del momento, reforzado con estrellas internacionales, frente a la garra y solidez de Master Invictus.",
+      "g": 15,
+      "e": 0,
+      "p": 14,
+      "resumen": "La historia contra la chequera: el proyecto de mayor inversión económica del momento, reforzado con estrellas internacionales, frente a la garra y solidez de Master Invictus. Un pulso parejísimo en el historial global (15G · 0E · 14P) y favorable para la franja roja en finales directas (2–1), inmortalizado en la épica victoria 5–4 de The Messi Experience (Trofeo #231).",
       "duelosClave": [
         {
           "torneo": "The Messi Experience · Gran Final (Trofeo #231)",
@@ -1670,21 +1713,30 @@ window.MI_DATA = {
         }
       ],
       "figurasMI": [
-        "Exe",
-        "FelipeMj",
         "Luccas",
-        "Nico",
-        "Cardona"
+        "Joel Ac",
+        "Pedrinho",
+        "Cesar",
+        "Pastrana",
+        "Abdiel"
       ],
       "figurasRival": [
+        "Calcina",
+        "Meriño",
+        "Mago",
+        "Akon",
         "Coringa",
-        "Eugenio (Velhinho)",
-        "Kayyoum",
-        "Tubako"
+        "Eugenio"
       ],
       "dobleCamiseta": [
+        "Luccas",
+        "Exe",
         "Eugenio (Velhinho)"
-      ]
+      ],
+      "finales": {
+        "mi": 2,
+        "rival": 1
+      }
     },
     {
       "id": "death-attack",
@@ -1693,10 +1745,10 @@ window.MI_DATA = {
       "logo": "assets/rival-death-attack.jpg",
       "categoria": "Rival de Élite",
       "era": "Era eFootball",
-      "g": null,
-      "e": null,
-      "p": null,
-      "resumen": "Protagonistas de una de las finales más vibrantes de 2025: serie empatada 3-3 y definida en partido único de desempate para sellar nuestro Bicentenario (#200).",
+      "g": 15,
+      "e": 1,
+      "p": 7,
+      "resumen": "Rival de élite ante el cual Master Invictus sostiene una ventaja categórica en el historial global (15G · 1E · 7P) y eficacia perfecta en finales directas (1–0), protagonizando una de las noches más vibrantes de 2025: la Gran Final de Xtetrme Soccer empatada 3–3 y definida en desempate 1–0 por Luccas para sellar nuestro Bicentenario (Trofeo #200).",
       "duelosClave": [
         {
           "torneo": "Xtetrme Soccer · Gran Final (Trofeo #200)",
@@ -1709,15 +1761,24 @@ window.MI_DATA = {
       "figurasMI": [
         "Luccas",
         "Joel Ac",
-        "VP"
+        "VP",
+        "Luiz Nub",
+        "Criss Castro",
+        "Ariel N"
       ],
       "figurasRival": [
         "Kaio",
         "Sotto",
         "Mendonca",
-        "Titinho"
+        "Titinho",
+        "Gabriel P",
+        "Will"
       ],
-      "dobleCamiseta": []
+      "dobleCamiseta": [],
+      "finales": {
+        "mi": 1,
+        "rival": 0
+      }
     },
     {
       "id": "orion-esports",
@@ -1726,10 +1787,10 @@ window.MI_DATA = {
       "logo": "assets/rival-orion.jpg",
       "categoria": "Rival de Élite",
       "era": "Era eFootball",
-      "g": null,
-      "e": null,
-      "p": null,
-      "resumen": "Rival directo en la gran explosión de 2024, recordado por la contundente goleada 6-1 en la Gran Final de la Copa da Liga Mercosul que marcó nuestro Trofeo #150.",
+      "g": 1,
+      "e": 1,
+      "p": 1,
+      "resumen": "Historial corto e igualado en el global (1G · 1E · 1P), pero inclinado a favor de Master Invictus en el partido más importante (1–0 en finales directas): la contundente goleada 6–1 en la Gran Final de la Copa da Liga Mercosul que marcó nuestro histórico Trofeo #150.",
       "duelosClave": [
         {
           "torneo": "Copa da Liga Mercosul · Gran Final (Trofeo #150)",
@@ -1740,52 +1801,21 @@ window.MI_DATA = {
         }
       ],
       "figurasMI": [
-        "Karlos S",
-        "FelipeMj",
         "Dhiego N",
-        "Luis David",
-        "Fernando"
+        "Fernando",
+        "ReadyForIt (Luis David)",
+        "Karlos S"
       ],
       "figurasRival": [
-        "Nicolás",
-        "Shaggy",
-        "Daniel"
+        "Kevin Ríos",
+        "Emmanuel",
+        "Nicolás"
       ],
-      "dobleCamiseta": []
-    },
-    {
-      "id": "pureskill",
-      "nombre": "PURESKILL",
-      "sigla": "PSK",
-      "logo": "assets/rival-pureskill.jpg",
-      "categoria": "Rival de Élite",
-      "era": "Era eFootball",
-      "g": null,
-      "e": null,
-      "p": null,
-      "resumen": "Duelo cerradísimo de máxima exigencia táctica, inmortalizado en la final de Primera División de FIEM que nos llevó a la barrera histórica de los 250 títulos.",
-      "duelosClave": [
-        {
-          "torneo": "Primera División FIEM · Gran Final (Trofeo #250)",
-          "fecha": "18/11/2025",
-          "marcador": "2 - 1",
-          "res": "W",
-          "hazanaNro": 250
-        }
-      ],
-      "figurasMI": [
-        "Nik",
-        "Nico",
-        "Cardona",
-        "Diego K",
-        "Jean Franco"
-      ],
-      "figurasRival": [
-        "Matías J.",
-        "Twelve",
-        "JV"
-      ],
-      "dobleCamiseta": []
+      "dobleCamiseta": [],
+      "finales": {
+        "mi": 1,
+        "rival": 0
+      }
     }
   ],
 
@@ -1798,11 +1828,11 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Presidente",
-      "Director Técnico",
-      "★ Histórico"
+      "Director Técnico"
     ],
     "foto": "assets/players/felipemj.jpg",
-    "fotoFull": "assets/players/felipemj-full.jpg"
+    "fotoFull": "assets/players/felipemj-full.jpg",
+    "salonFama": "leyenda"
   },
   {
     "num": 2,
@@ -1811,11 +1841,11 @@ window.MI_DATA = {
     "pais": "Perú",
     "flag": "🇵🇪",
     "roles": [
-      "Junta Directiva",
-      "★ Histórico"
+      "Junta Directiva"
     ],
     "foto": "assets/players/josue.jpg",
-    "fotoFull": "assets/players/josue-full.jpg"
+    "fotoFull": "assets/players/josue-full.jpg",
+    "salonFama": "leyenda"
   },
   {
     "num": 3,
@@ -1825,11 +1855,11 @@ window.MI_DATA = {
     "flag": "🇨🇴",
     "roles": [
       "Junta Directiva",
-      "Analista",
-      "★ Histórico"
+      "Analista"
     ],
     "foto": "assets/players/osorio.jpg",
-    "fotoFull": "assets/players/osorio-full.jpg"
+    "fotoFull": "assets/players/osorio-full.jpg",
+    "salonFama": "leyenda"
   },
   {
     "num": 4,
@@ -1839,11 +1869,11 @@ window.MI_DATA = {
     "flag": "🇪🇨",
     "roles": [
       "Junta Directiva",
-      "Diseño Gráfico",
-      "★ Histórico"
+      "Diseño Gráfico"
     ],
     "foto": "assets/players/joel-ac.jpg",
-    "fotoFull": "assets/players/joel-ac-full.jpg"
+    "fotoFull": "assets/players/joel-ac-full.jpg",
+    "salonFama": "leyenda"
   },
   {
     "num": 5,
@@ -1852,11 +1882,11 @@ window.MI_DATA = {
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": [
-      "Junta Directiva",
-      "★ Histórico"
+      "Junta Directiva"
     ],
     "foto": "assets/players/luccas.jpg",
-    "fotoFull": "assets/players/luccas-full.jpg"
+    "fotoFull": "assets/players/luccas-full.jpg",
+    "salonFama": "leyenda"
   },
   {
     "num": 6,
@@ -1866,11 +1896,11 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Junta Directiva",
-      "Analista",
-      "★ Histórico"
+      "Analista"
     ],
     "foto": "assets/players/diego-k.jpg",
-    "fotoFull": "assets/players/diego-k-full.jpg"
+    "fotoFull": "assets/players/diego-k-full.jpg",
+    "salonFama": "historico"
   },
   {
     "num": 7,
@@ -1880,11 +1910,11 @@ window.MI_DATA = {
     "flag": "🇨🇱",
     "roles": [
       "Junta Directiva",
-      "Jefe de Scouting",
-      "★ Histórico"
+      "Jefe de Scouting"
     ],
     "foto": "assets/players/exe.jpg",
-    "fotoFull": "assets/players/exe-full.jpg"
+    "fotoFull": "assets/players/exe-full.jpg",
+    "salonFama": "historico"
   },
   {
     "num": 8,
@@ -1893,11 +1923,11 @@ window.MI_DATA = {
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": [
-      "Junta Directiva",
-      "★ Histórico"
+      "Junta Directiva"
     ],
     "foto": "assets/players/valentino.jpg",
-    "fotoFull": "assets/players/valentino-full.jpg"
+    "fotoFull": "assets/players/valentino-full.jpg",
+    "salonFama": "historico"
   },
   {
     "num": 9,
@@ -1906,11 +1936,11 @@ window.MI_DATA = {
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": [
-      "Junta Directiva",
-      "★ Histórico"
+      "Junta Directiva"
     ],
     "foto": "assets/players/andres.jpg",
-    "fotoFull": "assets/players/andres-full.jpg"
+    "fotoFull": "assets/players/andres-full.jpg",
+    "salonFama": "historico"
   },
   {
     "num": 10,
@@ -1931,9 +1961,9 @@ window.MI_DATA = {
     "pais": "Perú",
     "flag": "🇵🇪",
     "roles": [
-      "Junta Directiva",
-      "★ Histórico"
-    ]
+      "Junta Directiva"
+    ],
+    "salonFama": "historico"
   },
   {
     "num": 12,
@@ -1943,11 +1973,11 @@ window.MI_DATA = {
     "flag": "🇲🇽",
     "roles": [
       "Junta Directiva",
-      "Ayudante Técnico",
-      "★ Histórico"
+      "Ayudante Técnico"
     ],
     "foto": "assets/players/jamg.jpg",
-    "fotoFull": "assets/players/jamg-full.jpg"
+    "fotoFull": "assets/players/jamg-full.jpg",
+    "salonFama": "entrega"
   },
   {
     "num": 13,
@@ -1979,11 +2009,10 @@ window.MI_DATA = {
     "code": "PY",
     "pais": "Paraguay",
     "flag": "🇵🇾",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/alan-a.jpg",
-    "fotoFull": "assets/players/alan-a-full.jpg"
+    "fotoFull": "assets/players/alan-a-full.jpg",
+    "salonFama": "leyenda"
   },
   {
     "num": 16,
@@ -1991,11 +2020,10 @@ window.MI_DATA = {
     "code": "BR",
     "pais": "Brasil",
     "flag": "🇧🇷",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/edson.jpg",
-    "fotoFull": "assets/players/edson-full.jpg"
+    "fotoFull": "assets/players/edson-full.jpg",
+    "salonFama": "historico"
   },
   {
     "num": 17,
@@ -2003,11 +2031,10 @@ window.MI_DATA = {
     "code": "CR",
     "pais": "Costa Rica",
     "flag": "🇨🇷",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/obando.jpg",
-    "fotoFull": "assets/players/obando-full.jpg"
+    "fotoFull": "assets/players/obando-full.jpg",
+    "salonFama": "historico"
   },
   {
     "num": 18,
@@ -2015,11 +2042,10 @@ window.MI_DATA = {
     "code": "MX",
     "pais": "México",
     "flag": "🇲🇽",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/pineda.jpg",
-    "fotoFull": "assets/players/pineda-full.jpg"
+    "fotoFull": "assets/players/pineda-full.jpg",
+    "salonFama": "entrega"
   },
   {
     "num": 19,
@@ -2027,11 +2053,10 @@ window.MI_DATA = {
     "code": "MX",
     "pais": "México",
     "flag": "🇲🇽",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/belman.jpg",
-    "fotoFull": "assets/players/belman-full.jpg"
+    "fotoFull": "assets/players/belman-full.jpg",
+    "salonFama": "historico"
   },
   {
     "num": 20,
@@ -2039,11 +2064,10 @@ window.MI_DATA = {
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/karlos-s.jpg",
-    "fotoFull": "assets/players/karlos-s-full.jpg"
+    "fotoFull": "assets/players/karlos-s-full.jpg",
+    "salonFama": "historico"
   },
   {
     "num": 21,
@@ -2051,11 +2075,10 @@ window.MI_DATA = {
     "code": "CO",
     "pais": "Colombia",
     "flag": "🇨🇴",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/luis-fernando.jpg",
-    "fotoFull": "assets/players/luis-fernando-full.jpg"
+    "fotoFull": "assets/players/luis-fernando-full.jpg",
+    "salonFama": "entrega"
   },
   {
     "num": 22,
@@ -2079,11 +2102,10 @@ window.MI_DATA = {
     "code": "CR",
     "pais": "Costa Rica",
     "flag": "🇨🇷",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/roney.jpg",
-    "fotoFull": "assets/players/roney-full.jpg"
+    "fotoFull": "assets/players/roney-full.jpg",
+    "salonFama": "entrega"
   },
   {
     "num": 25,
@@ -2091,11 +2113,10 @@ window.MI_DATA = {
     "code": "BR",
     "pais": "Brasil",
     "flag": "🇧🇷",
-    "roles": [
-      "★ Histórico"
-    ],
+    "roles": [],
     "foto": "assets/players/carlinhos-br.jpg",
-    "fotoFull": "assets/players/carlinhos-br-full.jpg"
+    "fotoFull": "assets/players/carlinhos-br-full.jpg",
+    "salonFama": "entrega"
   },
   {
     "num": 26,
@@ -2113,7 +2134,8 @@ window.MI_DATA = {
     "flag": "🇨🇴",
     "roles": [],
     "foto": "assets/players/wilson-reyes.jpg",
-    "fotoFull": "assets/players/wilson-reyes-full.jpg"
+    "fotoFull": "assets/players/wilson-reyes-full.jpg",
+    "salonFama": "entrega"
   },
   {
     "num": 28,
@@ -2121,9 +2143,8 @@ window.MI_DATA = {
     "code": "CO",
     "pais": "Colombia",
     "flag": "🇨🇴",
-    "roles": [
-      "★ Histórico"
-    ]
+    "roles": [],
+    "salonFama": "entrega"
   },
   {
     "num": 29,
@@ -2131,9 +2152,8 @@ window.MI_DATA = {
     "code": "CO",
     "pais": "Colombia",
     "flag": "🇨🇴",
-    "roles": [
-      "★ Histórico"
-    ]
+    "roles": [],
+    "salonFama": "entrega"
   },
   {
     "num": 30,
@@ -2149,9 +2169,8 @@ window.MI_DATA = {
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
-    "roles": [
-      "★ Histórico"
-    ]
+    "roles": [],
+    "salonFama": "entrega"
   },
   {
     "num": 32,
@@ -2159,9 +2178,8 @@ window.MI_DATA = {
     "code": "BO",
     "pais": "Bolivia",
     "flag": "🇧🇴",
-    "roles": [
-      "★ Histórico"
-    ]
+    "roles": [],
+    "salonFama": "entrega"
   },
   {
     "num": 33,
@@ -2169,9 +2187,8 @@ window.MI_DATA = {
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
-    "roles": [
-      "★ Histórico"
-    ]
+    "roles": [],
+    "salonFama": "entrega"
   },
   {
     "num": 34,
@@ -2179,9 +2196,8 @@ window.MI_DATA = {
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
-    "roles": [
-      "★ Histórico"
-    ]
+    "roles": [],
+    "salonFama": "entrega"
   },
   {
     "num": 35,
@@ -2218,9 +2234,9 @@ window.MI_DATA = {
   {
     "num": 39,
     "nombre": "Mike",
-    "code": "PE",
-    "pais": "Perú",
-    "flag": "🇵🇪",
+    "code": "CO",
+    "pais": "Colombia",
+    "flag": "🇨🇴",
     "roles": []
   },
   {
@@ -2309,9 +2325,8 @@ window.MI_DATA = {
     "code": "BR",
     "pais": "Brasil",
     "flag": "🇧🇷",
-    "roles": [
-      "★ Histórico"
-    ]
+    "roles": [],
+    "salonFama": "historico"
   },
   {
     "num": 51,
@@ -2319,9 +2334,8 @@ window.MI_DATA = {
     "code": "CL",
     "pais": "Chile",
     "flag": "🇨🇱",
-    "roles": [
-      "★ Histórico"
-    ]
+    "roles": [],
+    "salonFama": "entrega"
   },
   {
     "num": 52,
