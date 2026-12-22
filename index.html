@@ -2037,6 +2037,60 @@
     .country-pill.active { background: var(--ink); border-color: var(--ink); color: var(--bg-page); }
 
     .roster-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    /* Barra compacta de filtros / leyenda de rangos (PC & Celu) */
+    .rank-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin: -4px 0 16px;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .rank-filter-sep {
+      width: 1px;
+      height: 20px;
+      background: var(--border);
+      margin: 0 3px;
+      flex-shrink: 0;
+    }
+    .rank-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--ink-soft);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.16s;
+    }
+    .rank-pill span { opacity: 0.72; font-weight: 700; }
+    .rank-pill:hover { transform: translateY(-1px); border-color: var(--ink-muted); color: var(--ink); }
+    .rank-pill.active { box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16); }
+    .rank-pill.rf-all.active { background: var(--ink); border-color: var(--ink); color: var(--bg-page); }
+    .rank-pill.rf-pres { border-color: rgba(198, 151, 44, 0.45); color: var(--gold-text); }
+    .rank-pill.rf-pres.active { background: #0D0D12; border-color: var(--gold); color: #F5CE62; }
+    .rank-pill.rf-junta { border-color: rgba(200, 16, 46, 0.35); color: var(--red); }
+    .rank-pill.rf-junta.active { background: var(--red); border-color: var(--red); color: var(--white); }
+    .rank-pill.rf-staff { border-color: rgba(100, 116, 139, 0.4); color: var(--ink-soft); }
+    .rank-pill.rf-staff.active { background: #334155; border-color: #334155; color: #FFFFFF; }
+    .rank-pill.rf-leyenda { border-color: rgba(198, 151, 44, 0.5); color: var(--gold-text); }
+    .rank-pill.rf-leyenda.active { background: linear-gradient(135deg, #E5B946 0%, #C6972C 100%); border-color: #C6972C; color: #0D0D12; }
+    .rank-pill.rf-historico { border-color: rgba(148, 163, 184, 0.55); color: var(--ink-soft); }
+    .rank-pill.rf-historico.active { background: #475569; border-color: #94A3B8; color: #FFFFFF; }
+    .rank-pill.rf-entrega { border-color: rgba(184, 115, 51, 0.48); color: #8A4A16; }
+    [data-theme="dark"] .rank-pill.rf-entrega { color: #EAB07A; }
+    .rank-pill.rf-entrega.active { background: #9A5520; border-color: #C97D3D; color: #FFFFFF; }
+
     .player-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -2048,8 +2102,17 @@
       transition: all 0.18s;
       box-shadow: var(--shadow-sm);
     }
-    .player-card:hover { border-color: var(--red); transform: translateY(-2px); box-shadow: var(--shadow-md); }
-    .player-card.has-photo { border-color: rgba(200, 16, 46, 0.28); }
+    .player-card:hover { border-color: var(--ink-muted); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    /* Borde institucional solo por cargo dominante (nunca solo por tener foto) */
+    .player-card.tier-pres {
+      border: 1.5px solid rgba(198, 151, 44, 0.72);
+      box-shadow: 0 4px 16px rgba(198, 151, 44, 0.13);
+    }
+    .player-card.tier-pres:hover { border-color: var(--gold); }
+    .player-card.tier-junta { border: 1.5px solid rgba(200, 16, 46, 0.34); }
+    .player-card.tier-junta:hover { border-color: var(--red); }
+    .player-card.tier-staff { border: 1.5px solid rgba(100, 116, 139, 0.42); }
+    .player-card.tier-staff:hover { border-color: #64748B; }
 
     /* Transfermarkt-style Headshot Box */
     .tm-avatar-wrap {
@@ -2065,12 +2128,16 @@
       align-items: center;
       justify-content: center;
     }
-    .player-card.leader .tm-avatar-wrap { border-color: var(--red); }
-    .player-card.has-photo .tm-avatar-wrap {
-      border-color: var(--red);
-      cursor: zoom-in;
-      box-shadow: 0 4px 12px rgba(200, 16, 46, 0.22);
+    .player-card.has-photo .tm-avatar-wrap { cursor: zoom-in; }
+    .player-card.tier-pres .tm-avatar-wrap {
+      border-color: var(--gold);
+      box-shadow: 0 4px 12px rgba(198, 151, 44, 0.28);
     }
+    .player-card.tier-junta .tm-avatar-wrap {
+      border-color: var(--red);
+      box-shadow: 0 4px 12px rgba(200, 16, 46, 0.2);
+    }
+    .player-card.tier-staff .tm-avatar-wrap { border-color: #64748B; }
     .tm-avatar-wrap img {
       width: 100%;
       height: 100%;
@@ -2100,23 +2167,119 @@
       color: #E2E2EC;
       letter-spacing: 0.02em;
     }
-    .player-card.leader .tm-num-fallback { color: var(--gold-bright); }
+    .player-card.tier-pres .tm-num-fallback,
+    .player-card.tier-junta .tm-num-fallback { color: var(--gold-bright); }
 
     .player-info { min-width: 0; flex: 1; }
-    .player-name { font-size: 0.96rem; font-weight: 800; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .player-country { font-size: 0.77rem; color: var(--ink-muted); font-weight: 600; margin-top: 1px; }
-    .player-roles { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+    .player-head-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .player-name { font-size: 0.95rem; font-weight: 800; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+    .player-country { font-size: 0.77rem; color: var(--ink-muted); font-weight: 600; margin-top: 2px; }
+    .player-roles { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+
+    /* Medalla Salón de la Fama — Esquina Superior Derecha (Opción B) */
+    .hof-medal {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      flex-shrink: 0;
+      font-size: 0.61rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 999px;
+      line-height: 1.3;
+      cursor: pointer;
+      transition: transform 0.15s, filter 0.15s;
+      white-space: nowrap;
+    }
+    .hof-medal:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .hof-medal.hof-leyenda {
+      background: linear-gradient(135deg, #FFF7DC 0%, #F7DF9B 100%);
+      color: #6E4E07;
+      border: 1px solid #C6972C;
+    }
+    .hof-medal.hof-historico {
+      background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
+      color: #334155;
+      border: 1px solid #94A3B8;
+    }
+    .hof-medal.hof-entrega {
+      background: linear-gradient(135deg, #FDF2E9 0%, #F4D5BC 100%);
+      color: #7C4312;
+      border: 1px solid #B87333;
+    }
+    [data-theme="dark"] .hof-medal.hof-leyenda {
+      background: rgba(245, 206, 98, 0.16);
+      color: #F7D46E;
+      border-color: rgba(245, 206, 98, 0.55);
+    }
+    [data-theme="dark"] .hof-medal.hof-historico {
+      background: rgba(203, 213, 225, 0.13);
+      color: #E2E8F0;
+      border-color: rgba(203, 213, 225, 0.42);
+    }
+    [data-theme="dark"] .hof-medal.hof-entrega {
+      background: rgba(205, 127, 50, 0.18);
+      color: #EAB07A;
+      border-color: rgba(217, 147, 79, 0.5);
+    }
+
+    /* Insignias de Cargos Activos — 3 Familias Institucionales */
     .role-badge {
-      font-size: 0.64rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 0.62rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 2px 6px;
-      border-radius: 4px;
-      background: var(--red-soft);
-      color: var(--red);
+      letter-spacing: 0.03em;
+      padding: 2px 7px;
+      border-radius: 5px;
+      line-height: 1.3;
+      white-space: nowrap;
     }
-    .role-badge.hist { background: var(--gold-soft); color: var(--gold-text); border: 1px solid rgba(198, 151, 44, 0.35); }
+    .role-badge.role-pres {
+      background: #0D0D12;
+      color: #F5CE62;
+      border: 1px solid rgba(198, 151, 44, 0.62);
+    }
+    [data-theme="dark"] .role-badge.role-pres {
+      background: #1E1A0F;
+      color: #F7D46E;
+      border-color: rgba(245, 206, 98, 0.55);
+    }
+    .role-badge.role-junta {
+      background: var(--red);
+      color: #FFFFFF;
+      border: 1px solid var(--red-dark);
+    }
+    .role-badge.role-staff {
+      background: #EEF1F6;
+      color: #334155;
+      border: 1px solid #CBD5E1;
+    }
+    [data-theme="dark"] .role-badge.role-staff {
+      background: rgba(148, 163, 184, 0.14);
+      color: #CBD5E1;
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+    @media (max-width: 768px) {
+      .rank-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+        padding: 9px 10px;
+      }
+      .rank-filter-bar::-webkit-scrollbar { display: none; }
+      .hof-medal { font-size: 0.59rem; padding: 2px 6px; }
+    }
 
     /* ================= PRUEBAS OFICIALES ================= */
     .pruebas-hero {
@@ -3069,7 +3232,7 @@
           </article>
         </div>
 
-        <div class="idols-section">
+        <div class="idols-section" id="salonFamaSection">
           <div class="idols-head">
             <div>
               <h3>★ SALÓN DE LA FAMA</h3>
@@ -3182,6 +3345,9 @@
                 <span class="idol-chip">Lalo</span>
                 <span class="idol-chip">Penayo</span>
                 <span class="idol-chip">Luigi</span>
+                <span class="idol-chip">Ariel N</span>
+                <span class="idol-chip">Alvaro</span>
+                <span class="idol-chip">Wilson Reyes</span>
               </div>
             </div>
           </div>
@@ -3213,7 +3379,7 @@
             <div class="pres-top">
               <img src="assets/players/felipemj.jpg" alt="FelipeMj — Presidente y Director Técnico" class="pres-avatar js-zoom" data-src="assets/players/felipemj-full.jpg" data-caption="FelipeMj — Presidente y Director Técnico de Master Invictus" />
               <div>
-                <div class="pres-badges-row"><span class="pres-badge">Presidente &amp; Director Técnico</span><span class="pres-badge hist" data-go-tab="historia" title="Miembro del ★ Salón de la Fama">★ Histórico</span></div>
+                <div class="pres-badges-row"><span class="pres-badge" style="background:#0D0D12;color:#F5CE62;border:1px solid rgba(245,206,98,0.55);">👑 Presidente &amp; DT</span><span class="pres-badge hist js-go-hof" title="Ídolos &amp; Leyendas · Salón de la Fama">🏛️ Leyenda</span></div>
                 <div class="pres-name">FelipeMj 🇨🇱</div>
                 <p class="pres-sub">
                   En el club desde 2020 · Líder desde 2023 · Comandante de la era más laureada de nuestra historia.
@@ -3233,10 +3399,11 @@
           <div class="country-pills" id="countryPills"></div>
           <div class="search-wrap" style="min-width: 230px; flex: 0 1 290px;">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="text" id="playerSearch" class="input-field" placeholder="Buscar jugador o país..." />
+            <input type="text" id="playerSearch" class="input-field" placeholder="Buscar jugador, país o rango..." />
           </div>
         </div>
 
+        <div class="rank-filter-bar" id="rankFilterBar" aria-label="Filtrar por rango o insignia"></div>
         <div class="roster-status-bar" id="rosterStatusBar"></div>
         <div class="roster-grid" id="rosterGrid"></div>
       </div>
@@ -3485,8 +3652,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v16 final) -->
-  <script src="data.js?v=16"></script>
+  <!-- Base de datos externa (v19) -->
+  <script src="data.js?v=19"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4315,7 +4482,50 @@
         staffGrid.appendChild(card);
       });
 
+      // Sistema de Rangos e Insignias (Opción B: Cargos Activos abajo + Medalla Salón de la Fama arriba)
+      const ROLE_META = {
+        'presidente': { label: '👑 Presidente', cls: 'role-pres', prio: 1, group: 'pres' },
+        'director tecnico': { label: '🎯 DT', cls: 'role-pres', prio: 2, group: 'pres' },
+        'junta directiva': { label: '🛡️ Junta Directiva', cls: 'role-junta', prio: 3, group: 'junta' },
+        'ayudante tecnico': { label: '📋 Ayudante DT', cls: 'role-staff', prio: 4, group: 'staff' },
+        'jefe de scouting': { label: '🔎 Jefe Scouting', cls: 'role-staff', prio: 5, group: 'staff' },
+        'scouting': { label: '🔎 Scouting', cls: 'role-staff', prio: 6, group: 'staff' },
+        'analista': { label: '📊 Analista', cls: 'role-staff', prio: 7, group: 'staff' },
+        'diseno grafico': { label: '🎨 Diseño Gráfico', cls: 'role-staff', prio: 8, group: 'staff' }
+      };
+      const HOF_META = {
+        'leyenda': { label: '🏛️ Leyenda', cls: 'hof-leyenda', title: '🏛️ Ídolos & Leyendas · Ver Salón de la Fama', search: 'leyenda idolo salon fama oro' },
+        'historico': { label: '⚔️ Histórico', cls: 'hof-historico', title: '⚔️ Históricos & Referentes · Ver Salón de la Fama', search: 'historico referente salon fama plata' },
+        'entrega': { label: '🌎 Entrega', cls: 'hof-entrega', title: '🌎 Talento & Entrega · Ver Salón de la Fama', search: 'talento entrega salon fama bronce' }
+      };
+
+      function getRoleInfo(rawRole) {
+        const k = normText(rawRole);
+        if (ROLE_META[k]) return ROLE_META[k];
+        return { label: rawRole, cls: 'role-staff', prio: 9, group: 'staff' };
+      }
+      function getPlayerActiveRoles(p) {
+        return (p.roles || [])
+          .filter(r => !normText(r).includes('historico'))
+          .map(getRoleInfo)
+          .sort((a, b) => a.prio - b.prio);
+      }
+      function getPlayerDominantTier(activeRoles) {
+        if (activeRoles.some(r => r.group === 'pres')) return 'tier-pres';
+        if (activeRoles.some(r => r.group === 'junta')) return 'tier-junta';
+        if (activeRoles.some(r => r.group === 'staff')) return 'tier-staff';
+        return 'tier-player';
+      }
+
+      document.addEventListener('click', e => {
+        if (e.target.closest('.js-go-hof')) {
+          e.stopPropagation();
+          switchTab('historia', { scrollToEl: 'salonFamaSection' });
+        }
+      });
+
       let selectedCountry = 'ALL';
+      let selectedRank = 'ALL';
       let playerQuery = '';
       const countryCounts = {};
       DATA.plantilla.forEach(p => {
@@ -4342,13 +4552,62 @@
         });
       }
 
+      const rankFilterBarEl = document.getElementById('rankFilterBar');
+      function playerMatchesRank(p, rankKey) {
+        if (rankKey === 'ALL') return true;
+        const active = getPlayerActiveRoles(p);
+        if (rankKey === 'pres') return active.some(r => r.group === 'pres');
+        if (rankKey === 'junta') return active.some(r => r.group === 'junta');
+        if (rankKey === 'staff') return active.some(r => r.group === 'staff');
+        return p.salonFama === rankKey;
+      }
+
+      function renderRankFilterBar() {
+        if (!rankFilterBarEl) return;
+        const defs = [
+          { key: 'ALL', label: 'Todos los rangos', cls: 'rf-all' },
+          { key: 'pres', label: '👑 Presidencia', cls: 'rf-pres' },
+          { key: 'junta', label: '🛡️ Junta Directiva', cls: 'rf-junta' },
+          { key: 'staff', label: '📋 Staff', cls: 'rf-staff' },
+          { sep: true },
+          { key: 'leyenda', label: '🏛️ Leyenda', cls: 'rf-leyenda' },
+          { key: 'historico', label: '⚔️ Histórico', cls: 'rf-historico' },
+          { key: 'entrega', label: '🌎 Entrega', cls: 'rf-entrega' }
+        ];
+        rankFilterBarEl.innerHTML = '';
+        defs.forEach(item => {
+          if (item.sep) {
+            const sep = document.createElement('span');
+            sep.className = 'rank-filter-sep';
+            sep.setAttribute('aria-hidden', 'true');
+            rankFilterBarEl.appendChild(sep);
+            return;
+          }
+          const cnt = DATA.plantilla.filter(p => playerMatchesRank(p, item.key)).length;
+          const btn = document.createElement('button');
+          btn.className = `rank-pill ${item.cls}` + (selectedRank === item.key ? ' active' : '');
+          btn.innerHTML = item.key === 'ALL' ? item.label : `${item.label} <span>(${cnt})</span>`;
+          btn.onclick = () => {
+            selectedRank = (selectedRank === item.key && item.key !== 'ALL') ? 'ALL' : item.key;
+            renderRankFilterBar();
+            renderRoster();
+          };
+          rankFilterBarEl.appendChild(btn);
+        });
+      }
+
       const rosterGrid = document.getElementById('rosterGrid');
       function renderRoster() {
         const q = normText(playerQuery);
         const list = DATA.plantilla.filter(p => {
           const label = `${p.flag} ${p.pais}`;
           if (selectedCountry !== 'ALL' && label !== selectedCountry) return false;
-          if (q && !normText(`${p.nombre} ${p.pais} ${p.roles.join(' ')} #${p.num}`).includes(q)) return false;
+          if (!playerMatchesRank(p, selectedRank)) return false;
+          if (q) {
+            const hofInfo = p.salonFama ? HOF_META[p.salonFama] : null;
+            const hay = normText(`${p.nombre} ${p.pais} ${(p.roles || []).join(' ')} ${hofInfo ? hofInfo.search : ''} #${p.num}`);
+            if (!hay.includes(q)) return false;
+          }
           return true;
         });
 
@@ -4369,10 +4628,17 @@
           return;
         }
         rosterGrid.innerHTML = list.map(p => {
-          const isLeader = p.roles.some(r => r.includes('Presidente') || r.includes('Junta') || r.includes('Ayudante'));
+          const activeRoles = getPlayerActiveRoles(p);
+          const tierCls = getPlayerDominantTier(activeRoles);
+          const hof = p.salonFama ? HOF_META[p.salonFama] : null;
           const numStr = String(p.num).padStart(2, '0');
-          const rolesHtml = p.roles.length
-            ? `<div class="player-roles">${p.roles.map(r => `<span class="role-badge ${r.includes('Histórico') ? 'hist' : ''}" ${r.includes('Histórico') ? 'title="Miembro del ★ Salón de la Fama"' : ''}>${r}</span>`).join('')}</div>`
+
+          const hofMedalHtml = hof
+            ? `<span class="hof-medal ${hof.cls} js-go-hof" title="${hof.title}">${hof.label}</span>`
+            : '';
+
+          const rolesHtml = activeRoles.length
+            ? `<div class="player-roles">${activeRoles.map(r => `<span class="role-badge ${r.cls}">${r.label}</span>`).join('')}</div>`
             : '';
 
           const avatarHtml = p.foto
@@ -4385,10 +4651,13 @@
                </div>`;
 
           return `
-            <div class="player-card ${isLeader ? 'leader' : ''} ${p.foto ? 'has-photo' : ''}">
+            <div class="player-card ${tierCls} ${p.foto ? 'has-photo' : ''}">
               ${avatarHtml}
               <div class="player-info">
-                <div class="player-name">${p.nombre}</div>
+                <div class="player-head-row">
+                  <div class="player-name">${p.nombre}</div>
+                  ${hofMedalHtml}
+                </div>
                 <div class="player-country">${p.flag} ${p.pais}</div>
                 ${rolesHtml}
               </div>
@@ -4708,6 +4977,7 @@
       renderYearPills();
       renderPalmares();
       renderCountryPills();
+      renderRankFilterBar();
       renderRoster();
       applyHashRoute();
 
