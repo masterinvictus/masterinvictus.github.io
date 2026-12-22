@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v21 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v22 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1270,7 +1270,7 @@ window.MI_DATA = {
           }
         ]
       },
-      "banner": "assets/banner-200.jpg",
+      "banner": "assets/banner-201.jpg",
       "captura": "assets/captura-200.jpg",
       "protagonista": {
         "nombre": "Luccas",
@@ -1354,7 +1354,7 @@ window.MI_DATA = {
       "notaMarcador": "1 EMPATE · CAMPEÓN · 26/08/2025",
       "desempate": null,
       "camino": null,
-      "banner": "assets/banner-231.jpg",
+      "banner": "assets/banner-232.jpg",
       "captura": "assets/captura-231.jpg",
       "protagonista": {
         "nombre": "Exe",
@@ -1462,7 +1462,7 @@ window.MI_DATA = {
       "notaMarcador": "3 EMPATES · CAMPEÓN · 18/11/2025",
       "desempate": null,
       "camino": null,
-      "banner": "assets/banner-250.jpg",
+      "banner": "assets/banner-251.jpg",
       "captura": "assets/captura-250.jpg",
       "protagonista": {
         "nombre": "Nik",
