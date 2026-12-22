@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v20 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v21 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1116,7 +1116,7 @@ window.MI_DATA = {
         "foto": "assets/players/diego-k.jpg",
         "fotoFull": "assets/players/diego-k-full.jpg"
       },
-      "resumen": "En plena temporada récord de 2025 —el año más prolífico y arrollador de nuestra historia, con 101 títulos oficiales—, Master Invictus construyó una racha memorable de victorias frente a Darkness Spartans (DAS), uno de los rivales más duros y con mayor respaldo económico del circuito. En esta Gran Final del Campeonato Sulamericano de la federación OBQ, el equipo respondió con templanza y oficio en una serie cerradísima a cinco tableros: tras ceder el primer punto, Exe igualó el cruce venciendo 2-1 a Juanca, Nik (2-2) y Luccas (2-2) sostuvieron el pulso en duelos de máxima tensión, y Diego K firmó la actuación decisiva de la noche al superar 3-1 a Navas para sellar el 2-1 definitivo y levantar otra corona continental.",
+      "resumen": "En plena temporada récord de 2025 —el año más prolífico y arrollador de nuestra historia, con 102 títulos oficiales—, Master Invictus construyó una racha memorable de victorias frente a Darkness Spartans (DAS), uno de los rivales más duros y con mayor respaldo económico del circuito. En esta Gran Final del Campeonato Sulamericano de la federación OBQ, el equipo respondió con templanza y oficio en una serie cerradísima a cinco tableros: tras ceder el primer punto, Exe igualó el cruce venciendo 2-1 a Juanca, Nik (2-2) y Luccas (2-2) sostuvieron el pulso en duelos de máxima tensión, y Diego K firmó la actuación decisiva de la noche al superar 3-1 a Navas para sellar el 2-1 definitivo y levantar otra corona continental.",
       "datoCurioso": "En una final de margen mínimo (2-1 con dos empates 2-2 de Nik y Luccas), los tres goles de Diego K frente a Navas inclinaron definitivamente la serie y consolidaron el dominio de Master Invictus sobre DAS en pleno 2025 histórico.",
       "duelos": [
         {
@@ -1162,9 +1162,77 @@ window.MI_DATA = {
       ]
     },
     {
-      "id": "trofeo-200",
-      "trophyNro": 200,
-      "badge": "TROFEO #200 · BICENTENARIO",
+      "id": "trofeo-193",
+      "trophyNro": 193,
+      "badge": "TROFEO #193 · HISTÓRICO",
+      "torneo": "CUP SERIES",
+      "instancia": "GRAN FINAL",
+      "federacion": "FED BEST EFOOTBALL",
+      "fecha": "14/06/2025",
+      "rival": "SHELBY",
+      "rivalLogo": "assets/rival-shelby.jpg",
+      "marcadorMI": 3,
+      "marcadorRival": 2,
+      "notaMarcador": "CAMPEÓN · 14/06/2025",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-193.jpg",
+      "captura": "assets/captura-193.jpg",
+      "protagonista": {
+        "nombre": "Joel Ac",
+        "rol": "MVP de la Final · El ecuatoriano más ganador de la historia · Selló el 2-1 clave ante Picado",
+        "foto": "assets/players/joel-ac.jpg",
+        "fotoFull": "assets/players/joel-ac-full.jpg"
+      },
+      "resumen": "Dicen que lo más difícil es empezar, pero a Joel Ac nunca le tembló el pulso. En una Gran Final de máxima tensión frente al clásico rival Shelby por la Cup Series de FED BEST EFOOTBALL, Master Invictus impuso oficio y camiseta para sellar el 3-2 definitivo en plena temporada récord de 102 títulos. Tras el vibrante 4-3 de César ante Alberto y el triunfo quirúrgico 1-0 de Nik frente a Vadio, apareció la magia y el tiki-taka inconfundible de Joel Ac para doblegar 2-1 a Picado y asegurar la copa. El mejor ecuatoriano en la historia de PES y eFootball —figura en Black Leyends durante la era PES y baluarte de nuestra franja roja desde 2023— acumula más de seis años ininterrumpidos en la élite: muchas veces infravalorado frente a compatriotas con mayor paso por Brasil o su selección, pero sin rival en calidad, juego asociativo ni vitrina como el ecuatoriano más ganador de todos los tiempos.",
+      "datoCurioso": "En una serie 5vs5 cerradísima ante Shelby —donde las dos caídas de Master Invictus fueron apenas por un gol—, la victoria 2-1 de Joel Ac sobre Picado inclinó definitivamente la final y sumó otra noche gloriosa al historial del clásico.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Cesar",
+          "gMI": 4,
+          "gRival": 3,
+          "rival": "Alberto",
+          "res": "W"
+        },
+        {
+          "nro": 2,
+          "mi": "Nik",
+          "gMI": 1,
+          "gRival": 0,
+          "rival": "Vadio",
+          "res": "W"
+        },
+        {
+          "nro": 3,
+          "mi": "Luccas",
+          "gMI": 1,
+          "gRival": 2,
+          "rival": "Tismey",
+          "res": "L"
+        },
+        {
+          "nro": 4,
+          "mi": "Joel Ac",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Picado",
+          "res": "W"
+        },
+        {
+          "nro": 5,
+          "mi": "Pastrana",
+          "gMI": 0,
+          "gRival": 1,
+          "rival": "Andrés G",
+          "res": "L"
+        }
+      ]
+    },
+    {
+      "id": "trofeo-201",
+      "trophyNro": 201,
+      "badge": "TROFEO #201 · HISTÓRICO",
       "torneo": "XTETRME SOCCER",
       "instancia": "GRAN FINAL",
       "federacion": "FED BEST EFOOTBALL",
@@ -1206,12 +1274,12 @@ window.MI_DATA = {
       "captura": "assets/captura-200.jpg",
       "protagonista": {
         "nombre": "Luccas",
-        "rol": "Héroe Bicentenario · Derrotó a Kaio (2-0) y ganó el desempate decisivo (1-0 vs Sotto)",
+        "rol": "Héroe de la Final · Derrotó a Kaio (2-0) y ganó el desempate decisivo (1-0 vs Sotto)",
         "foto": "assets/players/luccas.jpg",
         "fotoFull": "assets/players/luccas-full.jpg"
       },
-      "resumen": "En pleno 2025 récord (101 títulos en un año), Master Invictus superó a COBE en cuartos y a Tutty FC en semifinales para llegar a una Gran Final de infarto ante un Death Attack que venía de eliminar a Ragnarok y Annihilators. Luccas dio el golpe inicial venciendo 2-0 a Kaio —la máxima figura rival—, Joel Ac y VP sumaron puntos clave para igualar 3-3 el global, y en el desempate a partido único Luccas venció 1-0 a Sotto para sellar la copa #200.",
-      "datoCurioso": "El destino cerró el círculo perfecto: Luccas, quien había estado en la vereda rival en la final del Trofeo #100, venció al mejor jugador de Death Attack (Kaio) y luego definió el desempate con la franja roja para darle a Master Invictus su histórico Trofeo #200.",
+      "resumen": "En pleno 2025 récord (102 títulos en un año), Master Invictus superó a COBE en cuartos y a Tutty FC en semifinales para llegar a una Gran Final de infarto ante un Death Attack que venía de eliminar a Ragnarok y Annihilators. Luccas dio el golpe inicial venciendo 2-0 a Kaio —la máxima figura rival—, Joel Ac y VP sumaron puntos clave para igualar 3-3 el global, y en el desempate a partido único Luccas venció 1-0 a Sotto para sellar la copa #201.",
+      "datoCurioso": "El destino cerró el círculo perfecto: Luccas, quien había estado en la vereda rival en la final del Trofeo #100, venció al mejor jugador de Death Attack (Kaio) y luego definió el desempate con la franja roja para darle a Master Invictus su histórico Trofeo #201.",
       "duelos": [
         {
           "nro": 1,
@@ -1272,9 +1340,9 @@ window.MI_DATA = {
       ]
     },
     {
-      "id": "trofeo-231",
-      "trophyNro": 231,
-      "badge": "TROFEO #231 · HISTÓRICO",
+      "id": "trofeo-232",
+      "trophyNro": 232,
+      "badge": "TROFEO #232 · HISTÓRICO",
       "torneo": "THE MESSI EXPERIENCE",
       "instancia": "GRAN FINAL",
       "federacion": "FEDELATAM",
@@ -1290,7 +1358,7 @@ window.MI_DATA = {
       "captura": "assets/captura-231.jpg",
       "protagonista": {
         "nombre": "Exe",
-        "rol": "Figura Decisiva · Venció 1-0 a Kayyoum en el último VS para sellar el título #231",
+        "rol": "Figura Decisiva · Venció 1-0 a Kayyoum en el último VS para sellar el título #232",
         "foto": "assets/players/exe.jpg",
         "fotoFull": "assets/players/exe-full.jpg"
       },
@@ -1380,9 +1448,9 @@ window.MI_DATA = {
       ]
     },
     {
-      "id": "trofeo-250",
-      "trophyNro": 250,
-      "badge": "TROFEO #250 · LEYENDA",
+      "id": "trofeo-251",
+      "trophyNro": 251,
+      "badge": "TROFEO #251 · LEYENDA",
       "torneo": "PRIMERA DIVISIÓN",
       "instancia": "GRAN FINAL",
       "federacion": "FIEM",
@@ -1398,12 +1466,12 @@ window.MI_DATA = {
       "captura": "assets/captura-250.jpg",
       "protagonista": {
         "nombre": "Nik",
-        "rol": "Exjugador Histórico · Triunfo decisivo 3-2 ante Matías J. en la final #250",
+        "rol": "Exjugador Histórico · Triunfo decisivo 3-2 ante Matías J. en la final #251",
         "foto": "assets/players/nik.jpg",
         "fotoFull": "assets/players/nik-full.jpg"
       },
-      "resumen": "A dos meses de cerrar el año más bestial de nuestra historia, Master Invictus alcanzó la barrera legendaria de los 250 títulos levantando la Primera División de FIEM frente a PureSkill. En una serie cerradísima a 6 partidos con tres empates (Cardona, Diego K y Jean Franco), las victorias de Nico (2-1) y de un imparable Nik (3-2 ante Matías J.) inclinaron la balanza 2-1 para desatar otra vuelta olímpica.",
-      "datoCurioso": "Aunque hoy ya no integra la plantilla activa, Nik dejó su nombre grabado para siempre en el museo de Master Invictus con aquella victoria 3-2 que aseguró la histórica corona #250.",
+      "resumen": "A dos meses de cerrar el año más bestial de nuestra historia, Master Invictus superó la barrera legendaria de los 250 títulos (Trofeo #251) levantando la Primera División de FIEM frente a PureSkill. En una serie cerradísima a 6 partidos con tres empates (Cardona, Diego K y Jean Franco), las victorias de Nico (2-1) y de un imparable Nik (3-2 ante Matías J.) inclinaron la balanza 2-1 para desatar otra vuelta olímpica.",
+      "datoCurioso": "Aunque hoy ya no integra la plantilla activa, Nik dejó su nombre grabado para siempre en el museo de Master Invictus con aquella victoria 3-2 que aseguró la histórica corona #251.",
       "duelos": [
         {
           "nro": 1,
@@ -1616,8 +1684,16 @@ window.MI_DATA = {
         "mi": 4,
         "rival": 5
       },
-      "resumen": "Nacido en 2022 en el cierre de la era PES y vigente hasta hoy en eFootball, Shelby se consolidó como uno de los clásicos más tensos y exigentes de nuestra historia. En sus primeros años Master Invictus marcó la diferencia en cruces eliminatorios —forjando la ventaja en el historial global (44G · 5E · 32P)—, mientras que a partir de 2023 su fuerte salto competitivo, respaldado por inversión económica y fichajes de alto calibre, les permitió competir de igual a igual durante nuestra reconstrucción y sacar ventaja mínima en finales directas (4–5). Entre polémicas por captación de jugadores y series de máxima fricción, esta rivalidad nos exigió siempre al límite y nos hizo más fuertes.",
-      "duelosClave": [],
+      "resumen": "Nacido en 2022 en el cierre de la era PES y vigente hasta hoy en eFootball, Shelby se consolidó como uno de los clásicos más tensos y exigentes de nuestra historia. En sus primeros años Master Invictus marcó la diferencia en cruces eliminatorios —forjando la ventaja en el historial global (44G · 5E · 32P)—, mientras que a partir de 2023 su fuerte salto competitivo, respaldado por inversión económica y fichajes de alto calibre, les permitió competir de igual a igual durante nuestra reconstrucción y sacar ventaja mínima en finales directas (4–5). Entre polémicas por captación de jugadores y series de máxima fricción, esta rivalidad nos exigió siempre al límite y nos hizo más fuertes —dejando triunfos imborrables como la Gran Final de la Cup Series 2025 (3–2 · Trofeo #193) con Joel Ac como figura.",
+      "duelosClave": [
+        {
+          "torneo": "Cup Series (FED BEST EFOOTBALL) · Gran Final (Trofeo #193)",
+          "fecha": "14/06/2025",
+          "marcador": "3 - 2",
+          "res": "W",
+          "hazanaNro": 193
+        }
+      ],
       "figurasMI": [
         "Karlos S",
         "Obando",
@@ -1648,18 +1724,18 @@ window.MI_DATA = {
       "sigla": "PSK",
       "logo": "assets/rival-pureskill.jpg",
       "categoria": "Rival de Élite",
-      "era": "Era eFootball",
+      "era": "PES & eFootball",
       "g": 45,
       "e": 7,
       "p": 14,
-      "resumen": "Uno de los rivales más enfrentados en nuestra historia (66 cruces oficiales), donde Master Invictus impuso una amplia paternidad tanto en el historial global (45G · 7E · 14P) como en finales directas por el título (7–3). Entre sus capítulos más recordados destaca la cerradísima Gran Final de Primera División de FIEM que nos llevó a la barrera histórica de los 250 títulos (2–1).",
+      "resumen": "Uno de los rivales más enfrentados en nuestra historia (66 cruces oficiales), donde Master Invictus impuso una amplia paternidad tanto en el historial global (45G · 7E · 14P) como en finales directas por el título (7–3). Entre sus capítulos más recordados destaca la cerradísima Gran Final de Primera División de FIEM que nos consolidó por encima de la barrera histórica de los 250 títulos (Trofeo #251 · 2–1).",
       "duelosClave": [
         {
-          "torneo": "Primera División FIEM · Gran Final (Trofeo #250)",
+          "torneo": "Primera División FIEM · Gran Final (Trofeo #251)",
           "fecha": "18/11/2025",
           "marcador": "2 - 1",
           "res": "W",
-          "hazanaNro": 250
+          "hazanaNro": 251
         }
       ],
       "figurasMI": [
@@ -1742,14 +1818,14 @@ window.MI_DATA = {
       "g": 15,
       "e": 0,
       "p": 14,
-      "resumen": "La historia contra la chequera: el proyecto de mayor inversión económica del momento, reforzado con estrellas internacionales, frente a la garra y solidez de Master Invictus. Un pulso parejísimo en el historial global (15G · 0E · 14P) y favorable para la franja roja en finales directas (2–1), inmortalizado en la épica victoria 5–4 de The Messi Experience (Trofeo #231).",
+      "resumen": "La historia contra la chequera: el proyecto de mayor inversión económica del momento, reforzado con estrellas internacionales, frente a la garra y solidez de Master Invictus. Un pulso parejísimo en el historial global (15G · 0E · 14P) y favorable para la franja roja en finales directas (2–1), inmortalizado en la épica victoria 5–4 de The Messi Experience (Trofeo #232).",
       "duelosClave": [
         {
-          "torneo": "The Messi Experience · Gran Final (Trofeo #231)",
+          "torneo": "The Messi Experience · Gran Final (Trofeo #232)",
           "fecha": "26/08/2025",
           "marcador": "5 - 4",
           "res": "W",
-          "hazanaNro": 231
+          "hazanaNro": 232
         }
       ],
       "figurasMI": [
@@ -1788,14 +1864,14 @@ window.MI_DATA = {
       "g": 15,
       "e": 1,
       "p": 7,
-      "resumen": "Rival de élite ante el cual Master Invictus sostiene una ventaja categórica en el historial global (15G · 1E · 7P) y eficacia perfecta en finales directas (1–0), protagonizando una de las noches más vibrantes de 2025: la Gran Final de Xtetrme Soccer empatada 3–3 y definida en desempate 1–0 por Luccas para sellar nuestro Bicentenario (Trofeo #200).",
+      "resumen": "Rival de élite ante el cual Master Invictus sostiene una ventaja categórica en el historial global (15G · 1E · 7P) y eficacia perfecta en finales directas (1–0), protagonizando una de las noches más vibrantes de 2025: la Gran Final de Xtetrme Soccer empatada 3–3 y definida en desempate 1–0 por Luccas para conquistar el histórico Trofeo #201.",
       "duelosClave": [
         {
-          "torneo": "Xtetrme Soccer · Gran Final (Trofeo #200)",
+          "torneo": "Xtetrme Soccer · Gran Final (Trofeo #201)",
           "fecha": "05/07/2025",
           "marcador": "3 - 3 (1-0 Des.)",
           "res": "W",
-          "hazanaNro": 200
+          "hazanaNro": 201
         }
       ],
       "figurasMI": [
@@ -2395,7 +2471,7 @@ window.MI_DATA = {
   }
 ],
 
-  // Ordenados del más reciente (#290) al más antiguo (#1)
+  // Ordenados del más reciente (#291) al más antiguo (#1)
   palmares: [
     {"torneo": "COPA ANUBIS", "fed": "OBQ", "fecha": "08/11/2026", "anio": 2026, "era": "eFootball"},
     {"torneo": "SUPER CUP", "fed": "AKL FEDERATIONS", "fecha": "30/10/2026", "anio": 2026, "era": "eFootball"},
@@ -2495,6 +2571,7 @@ window.MI_DATA = {
     {"torneo": "THE CHAMPS", "fed": "INTERCONTINENTAL", "fecha": "24/06/2025", "anio": 2025, "era": "eFootball"},
     {"torneo": "ECSTASIS CUP", "fed": "INTERCONTINENTAL", "fecha": "23/06/2025", "anio": 2025, "era": "eFootball"},
     {"torneo": "TORNEO SHISHIGANG", "fed": "FEDELATAM", "fecha": "22/06/2025", "anio": 2025, "era": "eFootball"},
+    {"torneo": "CUP SERIES", "fed": "BEST EFOOTBALL", "fecha": "14/06/2025", "anio": 2025, "era": "eFootball"},
     {"torneo": "SAMURAI CUP", "fed": "OBQ", "fecha": "05/06/2025", "anio": 2025, "era": "eFootball"},
     {"torneo": "PISTON CUP", "fed": "INTERCONTINENTAL", "fecha": "03/06/2025", "anio": 2025, "era": "eFootball"},
     {"torneo": "TORNEO TITANS", "fed": "BEST EFOOTBALL", "fecha": "02/06/2025", "anio": 2025, "era": "eFootball"},
