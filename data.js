@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v15 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v16 FINAL (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -680,6 +680,304 @@ window.MI_DATA = {
       ]
     },
     {
+      "id": "trofeo-118",
+      "trophyNro": 118,
+      "badge": "TROFEO #118 · REMONTADA HISTÓRICA",
+      "torneo": "COPA KRYPTON",
+      "instancia": "GRAN FINAL (IDA Y VUELTA)",
+      "federacion": "FIEM",
+      "fecha": "15/07/2024",
+      "rival": "RAGNAROK",
+      "rivalLogo": "assets/rival-ragnarok.jpg",
+      "marcadorMI": 6,
+      "marcadorRival": 5,
+      "notaMarcador": "IDA 1-3 · VUELTA 5-2 · 5 TRIUNFOS AL HILO",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-118.jpg",
+      "captura": "assets/captura-118.jpg",
+      "protagonista": {
+        "nombre": "Belman",
+        "rol": "Héroe de la Remontada · Selló el 3-1 ante Alexandre en el último duelo para el 6-5 global",
+        "foto": "assets/players/belman.jpg",
+        "fotoFull": "assets/players/belman-full.jpg"
+      },
+      "resumen": "David venció a Goliat en la remontada más épica de nuestra era eFootball. Ragnarok llegaba en su punto más alto y en su torneo fetiche: había conquistado 6 de las últimas 7 ediciones de la Copa Krypton de FIEM, aunque nunca se había cruzado con Master Invictus en una final. El proyecto encabezado por Lplace —administrador del poderoso esports brasileño AKT— reunía mediante presupuestos astronómicos a las máximas figuras de Brasil junto a los dos mejores chilenos del momento (Luccas y Diego K). En la serie 8vs8, Ragnarok impuso su poderío ganando la Ida 3-1 y arrancando la Vuelta 2-0 arriba para ponerse 5-1 en el global con apenas unos cruces por disputar. Contra todo pronóstico, un Master Invictus renovado —que había apostado por jóvenes promesas como Eraldinho y Pedrinho antes de consolidarse en la élite mundial, respaldados por Nik (el mejor peruano de eFootball) y Belman (uno de los mejores mexicanos de la historia)— sacó mística pura e hiló cinco victorias consecutivas inolvidables: TioSam (2-1), Nik (4-0), Pedrinho (4-0), Eraldinho (4-3) y el golpe final de Belman (3-1 ante Alexandre) en el último VS del cruce para dar vuelta la serie 6-5 y quebrar para siempre la hegemonía rival.",
+      "datoCurioso": "Estando 1-5 abajo en el global y a un solo punto de perder la final, Master Invictus ganó los últimos 5 duelos de manera consecutiva con un parcial demoledor de 17 goles a favor y apenas 5 en contra, poniendo fin al reinado de Ragnarok en la Copa Krypton (6 de las últimas 7 ediciones).",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Velhinho",
+          "gMI": 0,
+          "gRival": 0,
+          "rival": "Oigrespro",
+          "res": "D"
+        },
+        {
+          "nro": 2,
+          "mi": "TioSam",
+          "gMI": 0,
+          "gRival": 0,
+          "rival": "Juninho",
+          "res": "D"
+        },
+        {
+          "nro": 3,
+          "mi": "Yester",
+          "gMI": 0,
+          "gRival": 1,
+          "rival": "Luccas",
+          "res": "L"
+        },
+        {
+          "nro": 4,
+          "mi": "Belman",
+          "gMI": 2,
+          "gRival": 2,
+          "rival": "Alexandre",
+          "res": "D"
+        },
+        {
+          "nro": 5,
+          "mi": "Nik",
+          "gMI": 1,
+          "gRival": 1,
+          "rival": "Diego K",
+          "res": "D"
+        },
+        {
+          "nro": 6,
+          "mi": "Josué",
+          "gMI": 0,
+          "gRival": 4,
+          "rival": "Shem",
+          "res": "L"
+        },
+        {
+          "nro": 7,
+          "mi": "Poder",
+          "gMI": 1,
+          "gRival": 0,
+          "rival": "Nicolas H",
+          "res": "W"
+        },
+        {
+          "nro": 8,
+          "mi": "Pedrinho",
+          "gMI": 0,
+          "gRival": 1,
+          "rival": "Vitor",
+          "res": "L"
+        },
+        {
+          "nro": 1,
+          "mi": "Velhinho",
+          "gMI": 1,
+          "gRival": 1,
+          "rival": "Oigrespro",
+          "res": "D"
+        },
+        {
+          "nro": 2,
+          "mi": "TioSam",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Juninho",
+          "res": "W"
+        },
+        {
+          "nro": 3,
+          "mi": "Luis David",
+          "gMI": 1,
+          "gRival": 3,
+          "rival": "Luccas",
+          "res": "L"
+        },
+        {
+          "nro": 4,
+          "mi": "Belman",
+          "gMI": 3,
+          "gRival": 1,
+          "rival": "Alexandre",
+          "res": "W"
+        },
+        {
+          "nro": 5,
+          "mi": "Nik",
+          "gMI": 4,
+          "gRival": 0,
+          "rival": "Diego K",
+          "res": "W"
+        },
+        {
+          "nro": 6,
+          "mi": "Josué",
+          "gMI": 0,
+          "gRival": 1,
+          "rival": "Shem",
+          "res": "L"
+        },
+        {
+          "nro": 7,
+          "mi": "Pedrinho",
+          "gMI": 4,
+          "gRival": 0,
+          "rival": "Vitor",
+          "res": "W"
+        },
+        {
+          "nro": 8,
+          "mi": "Eraldinho",
+          "gMI": 4,
+          "gRival": 3,
+          "rival": "Rayo",
+          "res": "W"
+        }
+      ],
+      "fasesActa": [
+        {
+          "titulo": "FINAL · IDA (8vs8)",
+          "marcador": "M.I 1 - 3 RAGNAROK",
+          "duelos": [
+            {
+              "nro": 1,
+              "mi": "Velhinho",
+              "gMI": 0,
+              "gRival": 0,
+              "rival": "Oigrespro",
+              "res": "D"
+            },
+            {
+              "nro": 2,
+              "mi": "TioSam",
+              "gMI": 0,
+              "gRival": 0,
+              "rival": "Juninho",
+              "res": "D"
+            },
+            {
+              "nro": 3,
+              "mi": "Yester",
+              "gMI": 0,
+              "gRival": 1,
+              "rival": "Luccas",
+              "res": "L"
+            },
+            {
+              "nro": 4,
+              "mi": "Belman",
+              "gMI": 2,
+              "gRival": 2,
+              "rival": "Alexandre",
+              "res": "D"
+            },
+            {
+              "nro": 5,
+              "mi": "Nik",
+              "gMI": 1,
+              "gRival": 1,
+              "rival": "Diego K",
+              "res": "D"
+            },
+            {
+              "nro": 6,
+              "mi": "Josué",
+              "gMI": 0,
+              "gRival": 4,
+              "rival": "Shem",
+              "res": "L"
+            },
+            {
+              "nro": 7,
+              "mi": "Poder",
+              "gMI": 1,
+              "gRival": 0,
+              "rival": "Nicolas H",
+              "res": "W"
+            },
+            {
+              "nro": 8,
+              "mi": "Pedrinho",
+              "gMI": 0,
+              "gRival": 1,
+              "rival": "Vitor",
+              "res": "L"
+            }
+          ]
+        },
+        {
+          "titulo": "FINAL · VUELTA (8vs8 · REMONTADA)",
+          "marcador": "M.I 5 - 2 RAGNAROK",
+          "duelos": [
+            {
+              "nro": 1,
+              "mi": "Velhinho",
+              "gMI": 1,
+              "gRival": 1,
+              "rival": "Oigrespro",
+              "res": "D"
+            },
+            {
+              "nro": 2,
+              "mi": "TioSam",
+              "gMI": 2,
+              "gRival": 1,
+              "rival": "Juninho",
+              "res": "W"
+            },
+            {
+              "nro": 3,
+              "mi": "Luis David",
+              "gMI": 1,
+              "gRival": 3,
+              "rival": "Luccas",
+              "res": "L"
+            },
+            {
+              "nro": 4,
+              "mi": "Belman",
+              "gMI": 3,
+              "gRival": 1,
+              "rival": "Alexandre",
+              "res": "W"
+            },
+            {
+              "nro": 5,
+              "mi": "Nik",
+              "gMI": 4,
+              "gRival": 0,
+              "rival": "Diego K",
+              "res": "W"
+            },
+            {
+              "nro": 6,
+              "mi": "Josué",
+              "gMI": 0,
+              "gRival": 1,
+              "rival": "Shem",
+              "res": "L"
+            },
+            {
+              "nro": 7,
+              "mi": "Pedrinho",
+              "gMI": 4,
+              "gRival": 0,
+              "rival": "Vitor",
+              "res": "W"
+            },
+            {
+              "nro": 8,
+              "mi": "Eraldinho",
+              "gMI": 4,
+              "gRival": 3,
+              "rival": "Rayo",
+              "res": "W"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "trofeo-150",
       "trophyNro": 150,
       "badge": "TROFEO #150 · HISTÓRICO",
@@ -1201,6 +1499,64 @@ window.MI_DATA = {
       "dobleCamiseta": []
     },
     {
+      "id": "ragnarok",
+      "nombre": "RAGNAROK",
+      "sigla": "RGK",
+      "logo": "assets/rival-ragnarok.jpg",
+      "categoria": "Clásico Histórico",
+      "era": "PES & eFootball",
+      "g": 56,
+      "e": 7,
+      "p": 56,
+      "finales": {
+        "mi": 15,
+        "rival": 12
+      },
+      "resumen": "Uno de los clásicos más electrizantes y parejos desde la era dorada del PES Mobile hasta eFootball: 119 enfrentamientos oficiales saldados con igualdad absoluta en el historial global (56G · 7E · 56P), pero con jerarquía de Master Invictus a la hora de levantar copas (15–12 en finales directas). Frente a un gigante impulsado por la estructura de Lplace (AKT) y fichajes estelares de Brasil y Chile, este clásico dejó dos noches inmortales en nuestro museo: el Trofeo #100 en la Olympus Cup (6-4) y la remontada imposible del Trofeo #118 en la Copa Krypton FIEM (de 1-5 abajo a 6-5 global).",
+      "duelosClave": [
+        {
+          "torneo": "Copa Krypton FIEM · Gran Final Ida y Vuelta (Trofeo #118)",
+          "fecha": "15/07/2024",
+          "marcador": "6 - 5 (Ida 1-3 · Vta 5-2)",
+          "res": "W",
+          "hazanaNro": 118
+        },
+        {
+          "torneo": "Olympus Cup · Final (Trofeo #100)",
+          "fecha": "13/12/2023",
+          "marcador": "6 - 4",
+          "res": "W",
+          "hazanaNro": 100
+        }
+      ],
+      "figurasMI": [
+        "Cardona",
+        "FelipeMj",
+        "Quintero",
+        "Blackwhite",
+        "Eraldinho",
+        "Pedrinho",
+        "Belman",
+        "Joel Ac"
+      ],
+      "figurasRival": [
+        "Juninho",
+        "Oigres",
+        "Medrado",
+        "Alexandre",
+        "Liu",
+        "Jairo C",
+        "Nicolas H",
+        "Pedro"
+      ],
+      "dobleCamiseta": [
+        "Luccas",
+        "Diego K",
+        "Shem",
+        "Carlinhos (BR)"
+      ]
+    },
+    {
       "id": "darkness-spartans",
       "nombre": "DARKNESS SPARTANS",
       "sigla": "DAS",
@@ -1292,42 +1648,6 @@ window.MI_DATA = {
         "Yester"
       ],
       "dobleCamiseta": []
-    },
-    {
-      "id": "ragnarok",
-      "nombre": "RAGNAROK",
-      "sigla": "RGK",
-      "logo": "assets/rival-ragnarok.jpg",
-      "categoria": "Clásico Histórico",
-      "era": "PES & eFootball",
-      "g": null,
-      "e": null,
-      "p": null,
-      "resumen": "Uno de los grandes clásicos desde la era dorada del PES Mobile hasta eFootball. Cruces de máxima tensión que incluyeron la inolvidable final del Trofeo #100.",
-      "duelosClave": [
-        {
-          "torneo": "Olympus Cup · Final (Trofeo #100)",
-          "fecha": "13/12/2023",
-          "marcador": "6 - 4",
-          "res": "W",
-          "hazanaNro": 100
-        }
-      ],
-      "figurasMI": [
-        "FelipeMj",
-        "Karlos S",
-        "Alan A",
-        "Eraldinho"
-      ],
-      "figurasRival": [
-        "Luccas (ex)",
-        "Diego K (ex)",
-        "Juninho"
-      ],
-      "dobleCamiseta": [
-        "Luccas",
-        "Diego K"
-      ]
     },
     {
       "id": "tm-forze",
