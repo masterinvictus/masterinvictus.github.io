@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v23 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v24 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -9,7 +9,7 @@
 //
 // ¿QUIERES AGREGAR LA FOTO DE OTRO JUGADOR?
 // Sube su foto a `assets/players/nombre.jpg` y agrega `"foto": "assets/players/nombre.jpg"`
-// dentro de su ficha en `plantilla`. Para Salón de la Fama usa `"salonFama": "leyenda" | "historico" | "entrega"`.
+// dentro de su ficha en `plantilla`. Para Salón de la Fama usa `"salonFama": "leyenda" | "idolo" | "historico" | "referente"`.
 //
 // ¿QUIERES CARGAR UN HISTORIAL VS (G/E/P)?
 // En `rivalidades`, cambia `g`, `e`, `p` de `null` a los números reales (ej. "g": 12, "e": 2, "p": 4)
@@ -2002,7 +2002,7 @@ window.MI_DATA = {
     ],
     "foto": "assets/players/luccas.jpg",
     "fotoFull": "assets/players/luccas-full.jpg",
-    "salonFama": "leyenda"
+    "salonFama": "idolo"
   },
   {
     "num": 6,
@@ -2016,7 +2016,7 @@ window.MI_DATA = {
     ],
     "foto": "assets/players/diego-k.jpg",
     "fotoFull": "assets/players/diego-k-full.jpg",
-    "salonFama": "historico"
+    "salonFama": "idolo"
   },
   {
     "num": 7,
@@ -2030,7 +2030,7 @@ window.MI_DATA = {
     ],
     "foto": "assets/players/exe.jpg",
     "fotoFull": "assets/players/exe-full.jpg",
-    "salonFama": "historico"
+    "salonFama": "idolo"
   },
   {
     "num": 8,
@@ -2068,7 +2068,8 @@ window.MI_DATA = {
       "Junta Directiva",
       "Ayudante Técnico"
     ],
-    "foto": "assets/players/sayan.jpg"
+    "foto": "assets/players/sayan.jpg",
+    "salonFama": "referente"
   },
   {
     "num": 11,
@@ -2093,7 +2094,7 @@ window.MI_DATA = {
     ],
     "foto": "assets/players/jamg.jpg",
     "fotoFull": "assets/players/jamg-full.jpg",
-    "salonFama": "entrega"
+    "salonFama": "historico"
   },
   {
     "num": 13,
@@ -2105,7 +2106,8 @@ window.MI_DATA = {
       "Junta Directiva",
       "Ayudante Técnico",
       "Scouting"
-    ]
+    ],
+    "salonFama": "referente"
   },
   {
     "num": 14,
@@ -2117,7 +2119,8 @@ window.MI_DATA = {
       "Junta Directiva"
     ],
     "foto": "assets/players/jessinho.jpg",
-    "fotoFull": "assets/players/jessinho-full.jpg"
+    "fotoFull": "assets/players/jessinho-full.jpg",
+    "salonFama": "referente"
   },
   {
     "num": 15,
@@ -2128,7 +2131,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/alan-a.jpg",
     "fotoFull": "assets/players/alan-a-full.jpg",
-    "salonFama": "leyenda"
+    "salonFama": "idolo"
   },
   {
     "num": 16,
@@ -2139,7 +2142,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/edson.jpg",
     "fotoFull": "assets/players/edson-full.jpg",
-    "salonFama": "historico"
+    "salonFama": "idolo"
   },
   {
     "num": 17,
@@ -2150,7 +2153,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/obando.jpg",
     "fotoFull": "assets/players/obando-full.jpg",
-    "salonFama": "historico"
+    "salonFama": "idolo"
   },
   {
     "num": 18,
@@ -2161,7 +2164,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/pineda.jpg",
     "fotoFull": "assets/players/pineda-full.jpg",
-    "salonFama": "entrega"
+    "salonFama": "historico"
   },
   {
     "num": 19,
@@ -2172,7 +2175,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/belman.jpg",
     "fotoFull": "assets/players/belman-full.jpg",
-    "salonFama": "historico"
+    "salonFama": "idolo"
   },
   {
     "num": 20,
@@ -2183,7 +2186,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/karlos-s.jpg",
     "fotoFull": "assets/players/karlos-s-full.jpg",
-    "salonFama": "historico"
+    "salonFama": "idolo"
   },
   {
     "num": 21,
@@ -2194,7 +2197,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/luis-fernando.jpg",
     "fotoFull": "assets/players/luis-fernando-full.jpg",
-    "salonFama": "entrega"
+    "salonFama": "historico"
   },
   {
     "num": 22,
@@ -2221,7 +2224,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/roney.jpg",
     "fotoFull": "assets/players/roney-full.jpg",
-    "salonFama": "entrega"
+    "salonFama": "referente"
   },
   {
     "num": 25,
@@ -2232,7 +2235,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/carlinhos-br.jpg",
     "fotoFull": "assets/players/carlinhos-br-full.jpg",
-    "salonFama": "entrega"
+    "salonFama": "historico"
   },
   {
     "num": 26,
@@ -2251,7 +2254,7 @@ window.MI_DATA = {
     "roles": [],
     "foto": "assets/players/wilson-reyes.jpg",
     "fotoFull": "assets/players/wilson-reyes-full.jpg",
-    "salonFama": "entrega"
+    "salonFama": "referente"
   },
   {
     "num": 28,
@@ -2260,7 +2263,7 @@ window.MI_DATA = {
     "pais": "Colombia",
     "flag": "🇨🇴",
     "roles": [],
-    "salonFama": "entrega"
+    "salonFama": "historico"
   },
   {
     "num": 29,
@@ -2269,7 +2272,7 @@ window.MI_DATA = {
     "pais": "Colombia",
     "flag": "🇨🇴",
     "roles": [],
-    "salonFama": "entrega"
+    "salonFama": "referente"
   },
   {
     "num": 30,
@@ -2286,7 +2289,7 @@ window.MI_DATA = {
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": [],
-    "salonFama": "entrega"
+    "salonFama": "referente"
   },
   {
     "num": 32,
@@ -2295,7 +2298,7 @@ window.MI_DATA = {
     "pais": "Bolivia",
     "flag": "🇧🇴",
     "roles": [],
-    "salonFama": "entrega"
+    "salonFama": "referente"
   },
   {
     "num": 33,
@@ -2304,7 +2307,7 @@ window.MI_DATA = {
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": [],
-    "salonFama": "entrega"
+    "salonFama": "referente"
   },
   {
     "num": 34,
@@ -2313,7 +2316,7 @@ window.MI_DATA = {
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": [],
-    "salonFama": "entrega"
+    "salonFama": "referente"
   },
   {
     "num": 35,
@@ -2442,7 +2445,7 @@ window.MI_DATA = {
     "pais": "Brasil",
     "flag": "🇧🇷",
     "roles": [],
-    "salonFama": "historico"
+    "salonFama": "idolo"
   },
   {
     "num": 51,
@@ -2451,7 +2454,7 @@ window.MI_DATA = {
     "pais": "Chile",
     "flag": "🇨🇱",
     "roles": [],
-    "salonFama": "entrega"
+    "salonFama": "referente"
   },
   {
     "num": 52,

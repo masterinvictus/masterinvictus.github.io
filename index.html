@@ -1844,7 +1844,7 @@
     .idols-head p { font-size: 0.88rem; color: var(--ink-muted); margin-top: 4px; }
     .idols-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 16px;
     }
     .idol-group-card {
@@ -2085,11 +2085,13 @@
     .rank-pill.rf-staff.active { background: #334155; border-color: #334155; color: #FFFFFF; }
     .rank-pill.rf-leyenda { border-color: rgba(198, 151, 44, 0.5); color: var(--gold-text); }
     .rank-pill.rf-leyenda.active { background: linear-gradient(135deg, #E5B946 0%, #C6972C 100%); border-color: #C6972C; color: #0D0D12; }
+    .rank-pill.rf-idolo { border-color: rgba(200, 16, 46, 0.45); color: var(--red); }
+    .rank-pill.rf-idolo.active { background: linear-gradient(135deg, #D91434 0%, #9B0B23 100%); border-color: var(--red); color: #FFFFFF; }
     .rank-pill.rf-historico { border-color: rgba(148, 163, 184, 0.55); color: var(--ink-soft); }
     .rank-pill.rf-historico.active { background: #475569; border-color: #94A3B8; color: #FFFFFF; }
-    .rank-pill.rf-entrega { border-color: rgba(184, 115, 51, 0.48); color: #8A4A16; }
-    [data-theme="dark"] .rank-pill.rf-entrega { color: #EAB07A; }
-    .rank-pill.rf-entrega.active { background: #9A5520; border-color: #C97D3D; color: #FFFFFF; }
+    .rank-pill.rf-referente { border-color: rgba(184, 115, 51, 0.48); color: #8A4A16; }
+    [data-theme="dark"] .rank-pill.rf-referente { color: #EAB07A; }
+    .rank-pill.rf-referente.active { background: #9A5520; border-color: #C97D3D; color: #FFFFFF; }
 
     .player-card {
       background: var(--surface);
@@ -2204,12 +2206,17 @@
       color: #6E4E07;
       border: 1px solid #C6972C;
     }
+    .hof-medal.hof-idolo {
+      background: linear-gradient(135deg, #FFE4E8 0%, #FECDD3 100%);
+      color: #9B0B23;
+      border: 1px solid #E11D3E;
+    }
     .hof-medal.hof-historico {
       background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
       color: #334155;
       border: 1px solid #94A3B8;
     }
-    .hof-medal.hof-entrega {
+    .hof-medal.hof-referente {
       background: linear-gradient(135deg, #FDF2E9 0%, #F4D5BC 100%);
       color: #7C4312;
       border: 1px solid #B87333;
@@ -2219,12 +2226,17 @@
       color: #F7D46E;
       border-color: rgba(245, 206, 98, 0.55);
     }
+    [data-theme="dark"] .hof-medal.hof-idolo {
+      background: rgba(225, 29, 62, 0.2);
+      color: #FDA4AF;
+      border-color: rgba(225, 29, 62, 0.55);
+    }
     [data-theme="dark"] .hof-medal.hof-historico {
       background: rgba(203, 213, 225, 0.13);
       color: #E2E8F0;
       border-color: rgba(203, 213, 225, 0.42);
     }
-    [data-theme="dark"] .hof-medal.hof-entrega {
+    [data-theme="dark"] .hof-medal.hof-referente {
       background: rgba(205, 127, 50, 0.18);
       color: #EAB07A;
       border-color: rgba(217, 147, 79, 0.5);
@@ -3242,26 +3254,25 @@
 
           <div class="idols-grid">
             <div class="idol-group-card">
-              <div class="idol-group-title">🏛️ ÍDOLOS &amp; LEYENDAS</div>
+              <div class="idol-group-title">🏛️ LEYENDAS</div>
               <div class="idol-chips">
                 <span class="idol-chip gold">Ryu</span>
-                <span class="idol-chip gold">Alan A</span>
-                <span class="idol-chip gold">David Osorio</span>
-                <span class="idol-chip gold">Josué</span>
                 <span class="idol-chip gold">FelipeMj</span>
-                <span class="idol-chip">Joel Ac</span>
-                <span class="idol-chip">Blackwhite</span>
-                <span class="idol-chip">Luccas</span>
+                <span class="idol-chip gold">Josué</span>
+                <span class="idol-chip gold">David Osorio</span>
+                <span class="idol-chip gold">Joel Ac</span>
               </div>
             </div>
 
             <div class="idol-group-card">
-              <div class="idol-group-title">⚔️ HISTÓRICOS &amp; REFERENTES</div>
+              <div class="idol-group-title">⭐ ÍDOLOS</div>
               <div class="idol-chips">
+                <span class="idol-chip">Alan A</span>
+                <span class="idol-chip">Blackwhite</span>
+                <span class="idol-chip">Luccas</span>
+                <span class="idol-chip">Cardona</span>
                 <span class="idol-chip">Brayan C</span>
-                <span class="idol-chip">Quintero</span>
                 <span class="idol-chip">Obando</span>
-                <span class="idol-chip">Sebas N</span>
                 <span class="idol-chip">Stronda</span>
                 <span class="idol-chip">Bruninho</span>
                 <span class="idol-chip">Diego K</span>
@@ -3269,58 +3280,68 @@
                 <span class="idol-chip">Pedrinho</span>
                 <span class="idol-chip">Nik</span>
                 <span class="idol-chip">Karlos S</span>
-                <span class="idol-chip">Andres</span>
-                <span class="idol-chip">Gabriel Souza</span>
-                <span class="idol-chip">Cardona</span>
                 <span class="idol-chip">ReadyForIt</span>
                 <span class="idol-chip">Belman</span>
+                <span class="idol-chip">Gabriel Souza</span>
+                <span class="idol-chip">Ayman</span>
+                <span class="idol-chip">Edson</span>
+                <span class="idol-chip">Armando</span>
+                <span class="idol-chip">Eraldinho</span>
+              </div>
+            </div>
+
+            <div class="idol-group-card">
+              <div class="idol-group-title">⚔️ HISTÓRICOS</div>
+              <div class="idol-chips">
+                <span class="idol-chip">Andryck</span>
+                <span class="idol-chip">Andres</span>
                 <span class="idol-chip">Byron</span>
                 <span class="idol-chip">Jean Franco</span>
                 <span class="idol-chip">Valentino</span>
-                <span class="idol-chip">Ayman</span>
                 <span class="idol-chip">Rique</span>
-                <span class="idol-chip">Mauro</span>
-                <span class="idol-chip">Andryck</span>
                 <span class="idol-chip">MF</span>
                 <span class="idol-chip">Jes</span>
                 <span class="idol-chip">Richard</span>
                 <span class="idol-chip">Raffles</span>
                 <span class="idol-chip">Nico</span>
-                <span class="idol-chip">Kevin Fuentes</span>
-                <span class="idol-chip">Armando</span>
                 <span class="idol-chip">Aldair</span>
-                <span class="idol-chip">Edson</span>
+                <span class="idol-chip">Quintero</span>
+                <span class="idol-chip">Sebas N</span>
+                <span class="idol-chip">Velhinho</span>
+                <span class="idol-chip">Carlinhos (BR)</span>
+                <span class="idol-chip">Fernandito</span>
+                <span class="idol-chip">Abdiel</span>
+                <span class="idol-chip">Pineda</span>
+                <span class="idol-chip">Jamg</span>
+                <span class="idol-chip">Luis Fernando</span>
+                <span class="idol-chip">Seba Perez</span>
+                <span class="idol-chip">Victor Allan</span>
+                <span class="idol-chip">Seat</span>
+                <span class="idol-chip">Steven E</span>
+                <span class="idol-chip">Diego F</span>
+                <span class="idol-chip">Jairo C</span>
+                <span class="idol-chip">Alejo</span>
               </div>
             </div>
 
             <div class="idol-group-card">
-              <div class="idol-group-title">🌎 TALENTO &amp; ENTREGA</div>
+              <div class="idol-group-title">🌎 REFERENTES</div>
               <div class="idol-chips">
-                <span class="idol-chip">Eraldinho</span>
-                <span class="idol-chip">Carlinhos (BR)</span>
+                <span class="idol-chip">Mauro</span>
+                <span class="idol-chip">Kevin Fuentes</span>
                 <span class="idol-chip">Carlinhos (BO)</span>
-                <span class="idol-chip">Diego F</span>
-                <span class="idol-chip">Fernandito</span>
-                <span class="idol-chip">Jairo C</span>
-                <span class="idol-chip">Abdiel</span>
-                <span class="idol-chip">Alejo</span>
                 <span class="idol-chip">Juanma</span>
-                <span class="idol-chip">Velhinho</span>
                 <span class="idol-chip">CS</span>
                 <span class="idol-chip">David N</span>
-                <span class="idol-chip">Renato Ñandú</span>
+                <span class="idol-chip">Renato</span>
                 <span class="idol-chip">Brayan Uruguayo</span>
                 <span class="idol-chip">Paltozo</span>
-                <span class="idol-chip">Pineda</span>
                 <span class="idol-chip">Roney</span>
-                <span class="idol-chip">Jamg</span>
-                <span class="idol-chip">Dhiego N «auuu»</span>
+                <span class="idol-chip">Dhiego N</span>
                 <span class="idol-chip">Camilo B</span>
                 <span class="idol-chip">Eduardo</span>
                 <span class="idol-chip">Barbara</span>
-                <span class="idol-chip">Luis Fernando</span>
-                <span class="idol-chip">Seba Perez</span>
-                <span class="idol-chip">Victor Allan</span>
+                <span class="idol-chip">Emanuel</span>
                 <span class="idol-chip">GG</span>
                 <span class="idol-chip">Pato</span>
                 <span class="idol-chip">Japa</span>
@@ -3338,13 +3359,14 @@
                 <span class="idol-chip">Orlando</span>
                 <span class="idol-chip">Axel</span>
                 <span class="idol-chip">WL</span>
-                <span class="idol-chip">Seat</span>
-                <span class="idol-chip">Steven E</span>
                 <span class="idol-chip">AndresPg</span>
                 <span class="idol-chip">Lautaro</span>
                 <span class="idol-chip">Lalo</span>
                 <span class="idol-chip">Penayo</span>
                 <span class="idol-chip">Luigi</span>
+                <span class="idol-chip">Jessinho</span>
+                <span class="idol-chip">Sayan</span>
+                <span class="idol-chip">Angel</span>
                 <span class="idol-chip">Ariel N</span>
                 <span class="idol-chip">Alvaro</span>
                 <span class="idol-chip">Wilson Reyes</span>
@@ -3379,7 +3401,7 @@
             <div class="pres-top">
               <img src="assets/players/felipemj.jpg" alt="FelipeMj — Presidente y Director Técnico" class="pres-avatar js-zoom" data-src="assets/players/felipemj-full.jpg" data-caption="FelipeMj — Presidente y Director Técnico de Master Invictus" />
               <div>
-                <div class="pres-badges-row"><span class="pres-badge" style="background:#0D0D12;color:#F5CE62;border:1px solid rgba(245,206,98,0.55);">👑 Presidente &amp; DT</span><span class="pres-badge hist js-go-hof" title="Ídolos &amp; Leyendas · Salón de la Fama">🏛️ Leyenda</span></div>
+                <div class="pres-badges-row"><span class="pres-badge" style="background:#0D0D12;color:#F5CE62;border:1px solid rgba(245,206,98,0.55);">👑 Presidente &amp; DT</span><span class="pres-badge hist js-go-hof" title="🏛️ Leyendas · Salón de la Fama">🏛️ Leyenda</span></div>
                 <div class="pres-name">FelipeMj 🇨🇱</div>
                 <p class="pres-sub">
                   En el club desde 2020 · Líder desde 2023 · Comandante de la era más laureada de nuestra historia.
@@ -3652,8 +3674,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v23) -->
-  <script src="data.js?v=23"></script>
+  <!-- Base de datos externa (v24) -->
+  <script src="data.js?v=24"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4494,9 +4516,10 @@
         'diseno grafico': { label: '🎨 Diseño Gráfico', cls: 'role-staff', prio: 8, group: 'staff' }
       };
       const HOF_META = {
-        'leyenda': { label: '🏛️ Leyenda', cls: 'hof-leyenda', title: '🏛️ Ídolos & Leyendas · Ver Salón de la Fama', search: 'leyenda idolo salon fama oro' },
-        'historico': { label: '⚔️ Histórico', cls: 'hof-historico', title: '⚔️ Históricos & Referentes · Ver Salón de la Fama', search: 'historico referente salon fama plata' },
-        'entrega': { label: '🌎 Entrega', cls: 'hof-entrega', title: '🌎 Talento & Entrega · Ver Salón de la Fama', search: 'talento entrega salon fama bronce' }
+        'leyenda': { label: '🏛️ Leyenda', cls: 'hof-leyenda', title: '🏛️ Leyendas · Ver Salón de la Fama', search: 'leyenda salon fama oro' },
+        'idolo': { label: '⭐ Ídolo', cls: 'hof-idolo', title: '⭐ Ídolos · Ver Salón de la Fama', search: 'idolo salon fama rubi carmesi' },
+        'historico': { label: '⚔️ Histórico', cls: 'hof-historico', title: '⚔️ Históricos · Ver Salón de la Fama', search: 'historico salon fama plata' },
+        'referente': { label: '🌎 Referente', cls: 'hof-referente', title: '🌎 Referentes · Ver Salón de la Fama', search: 'referente salon fama bronce' }
       };
 
       function getRoleInfo(rawRole) {
@@ -4571,8 +4594,9 @@
           { key: 'staff', label: '📋 Staff', cls: 'rf-staff' },
           { sep: true },
           { key: 'leyenda', label: '🏛️ Leyenda', cls: 'rf-leyenda' },
+          { key: 'idolo', label: '⭐ Ídolo', cls: 'rf-idolo' },
           { key: 'historico', label: '⚔️ Histórico', cls: 'rf-historico' },
-          { key: 'entrega', label: '🌎 Entrega', cls: 'rf-entrega' }
+          { key: 'referente', label: '🌎 Referente', cls: 'rf-referente' }
         ];
         rankFilterBarEl.innerHTML = '';
         defs.forEach(item => {
