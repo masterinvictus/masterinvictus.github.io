@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v19 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v20 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1601,6 +1601,46 @@ window.MI_DATA = {
         "Theylor"
       ],
       "dobleCamiseta": []
+    },
+    {
+      "id": "shelby",
+      "nombre": "SHELBY",
+      "sigla": "SHB",
+      "logo": "assets/rival-shelby.jpg",
+      "categoria": "Clásico Histórico",
+      "era": "PES & eFootball",
+      "g": 44,
+      "e": 5,
+      "p": 32,
+      "finales": {
+        "mi": 4,
+        "rival": 5
+      },
+      "resumen": "Nacido en 2022 en el cierre de la era PES y vigente hasta hoy en eFootball, Shelby se consolidó como uno de los clásicos más tensos y exigentes de nuestra historia. En sus primeros años Master Invictus marcó la diferencia en cruces eliminatorios —forjando la ventaja en el historial global (44G · 5E · 32P)—, mientras que a partir de 2023 su fuerte salto competitivo, respaldado por inversión económica y fichajes de alto calibre, les permitió competir de igual a igual durante nuestra reconstrucción y sacar ventaja mínima en finales directas (4–5). Entre polémicas por captación de jugadores y series de máxima fricción, esta rivalidad nos exigió siempre al límite y nos hizo más fuertes.",
+      "duelosClave": [],
+      "figurasMI": [
+        "Karlos S",
+        "Obando",
+        "ReadyForIt",
+        "FelipeMj",
+        "Blackwhite",
+        "Osorio",
+        "Exe",
+        "Bruninho"
+      ],
+      "figurasRival": [
+        "Mago",
+        "Diego Muniz",
+        "Roney",
+        "One",
+        "Leo",
+        "Mayorquin",
+        "Andrés G",
+        "Luckz"
+      ],
+      "dobleCamiseta": [
+        "Roney"
+      ]
     },
     {
       "id": "pureskill",
