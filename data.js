@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v28 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v29 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2040,7 +2040,45 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/luccas.jpg",
       "fotoFull": "assets/players/luccas-full.jpg",
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Activo",
+        "etapa": "2023 – 2027",
+        "apodo": "LM",
+        "estilo": "Posesión Total (Tiki-Taka)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Cruyff",
+        "rolVS": "Cerrador / Desempates",
+        "prime": {
+          "ATQ": 96,
+          "PAS": 98,
+          "REG": 94,
+          "DEF": 94,
+          "TAC": 96,
+          "CLU": 99
+        },
+        "actual": {
+          "ATQ": 92,
+          "PAS": 94,
+          "REG": 94,
+          "DEF": 87,
+          "TAC": 90,
+          "CLU": 92
+        },
+        "habilidades": [
+          "🪄 ADN Fútbol Total",
+          "🎼 Director de Orquesta",
+          "🧊 Posesión Asfixiante",
+          "🕺 Maestro del Doble Toque",
+          "🎮 Domador del Super-Cancel",
+          "⏱️ Enfriador de Partidos",
+          "⚡ Especialista en Desempates",
+          "📈 Regularidad de Hierro"
+        ],
+        "clanes": "Ragnarok → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Iniciado en el cierre de la era PES, se consagró como el mejor jugador chileno de eFootball tras brillar en Ragnarok y llevar su jerarquía a la cima en Master Invictus. Dueño de un fútbol reconocible, pulcro y ganador —con más de cuatro años en la élite absoluta—, LM es la constancia hecha jugador."
+      }
     },
     {
       "num": 6,
@@ -2054,7 +2092,45 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/diego-k.jpg",
       "fotoFull": "assets/players/diego-k-full.jpg",
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Activo",
+        "etapa": "2024 – 2026",
+        "apodo": "DK, Koren",
+        "estilo": "Posesión Asfixiante",
+        "formacion": "4-2-2-2",
+        "fetiche": "Neymar",
+        "rolVS": "Especialista en Ida y Vuelta",
+        "prime": {
+          "ATQ": 96,
+          "PAS": 99,
+          "REG": 98,
+          "DEF": 93,
+          "TAC": 96,
+          "CLU": 94
+        },
+        "actual": {
+          "ATQ": 90,
+          "PAS": 95,
+          "REG": 94,
+          "DEF": 85,
+          "TAC": 90,
+          "CLU": 87
+        },
+        "habilidades": [
+          "🪄 ADN Fútbol Total",
+          "🎼 Director de Orquesta",
+          "🧊 Posesión Asfixiante",
+          "🧭 Salida Limpia desde el Fondo",
+          "🕺 Maestro del Doble Toque",
+          "✨ Dominio de Neymar",
+          "⏱️ Enfriador de Partidos",
+          "⚔️ Cazador de Clásicos"
+        ],
+        "clanes": "TLM → Shelby → Ragnarok → Master Invictus",
+        "eras": "eFootball",
+        "resena": "El mejor jugador chileno del bienio 2023–2024. Explotó su máximo potencial en los albores de eFootball de la mano de Neymar y un doble toque demoledor, dejando huella en tres de los clanes más grandes de la comunidad. Desde mediados de 2024 amplía su legado mundial en Master Invictus como uno de los mayores especialistas del fútbol cruyffista."
+      }
     },
     {
       "num": 7,
@@ -2091,7 +2167,8 @@ window.MI_DATA = {
           "✨ Dominio de Gullit",
           "💥 Bombardero (Disparo Impresionante)",
           "⚡ Contragolpe Relámpago",
-          "🦅 Salto a la Élite"
+          "🦅 Salto a la Élite",
+          "📋 Experto en Instrucciones"
         ],
         "clanes": "The Crushers → Master Invictus → Forze → Red Devils → Vicious X → Darkness Spartans → Master Invictus",
         "eras": "eFootball",
@@ -2109,7 +2186,40 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/valentino.jpg",
       "fotoFull": "assets/players/valentino-full.jpg",
-      "salonFama": "historico"
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2022 – 2026",
+        "apodo": "Monito",
+        "estilo": "Posesión Vertical",
+        "formacion": "4-3-1-2",
+        "fetiche": "Gullit",
+        "rolVS": "Cazagigantes",
+        "prime": {
+          "ATQ": 90,
+          "PAS": 82,
+          "REG": 75,
+          "DEF": 92,
+          "TAC": 83,
+          "CLU": 92
+        },
+        "actual": {
+          "ATQ": 88,
+          "PAS": 86,
+          "REG": 77,
+          "DEF": 89,
+          "TAC": 87,
+          "CLU": 89
+        },
+        "habilidades": [
+          "🔒 Secador de Cracks",
+          "💎 Antifrágil",
+          "🤝 Pilar de Vestuario"
+        ],
+        "clanes": "Instinct Soccer → TDA → Templarios → Avengers → TLM → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Nunca necesitó reflectores ni el cartel de estrella para hacerse gigante en la cancha. Conocido como el Matagigantes, a base de garra, oficio y un fútbol rústico sin complejos rescataba puntos y tumbaba a los máximos referentes rivales. Con los años pulió su estilo hasta forjar un juego híbrido —estético y combativo— que lo consagró como pilar del vestuario."
+      }
     },
     {
       "num": 9,
@@ -2252,7 +2362,7 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/karlos-s.jpg",
       "fotoFull": "assets/players/karlos-s-full.jpg",
-      "salonFama": "idolo",
+      "salonFama": "leyenda",
       "perfil": {
         "estado": "Semi-retirado",
         "etapa": "2023 – 2026",
