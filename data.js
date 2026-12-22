@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v25 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v26 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1948,7 +1948,45 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/felipemj.jpg",
       "fotoFull": "assets/players/felipemj-full.jpg",
-      "salonFama": "leyenda"
+      "salonFama": "leyenda",
+      "perfil": {
+        "estado": "DT Activo - Semi-retirado",
+        "etapa": "2020 – Presente (Líder desde 2023)",
+        "apodo": "Top one, MJ",
+        "estilo": "Posesión Asfixiante",
+        "formacion": "4-2-2-2",
+        "fetiche": "Johan Cruyff",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 94,
+          "PAS": 99,
+          "REG": 92,
+          "DEF": 97,
+          "TAC": 98,
+          "CLU": 97
+        },
+        "actual": {
+          "ATQ": 84,
+          "PAS": 91,
+          "REG": 85,
+          "DEF": 79,
+          "TAC": 88,
+          "CLU": 86
+        },
+        "habilidades": [
+          "🧊 Posesión Asfixiante",
+          "👟 Especialista en Pase de la Muerte",
+          "🌪️ Gambeta en Baldosa",
+          "⏱️ Enfriador de Partidos",
+          "⚔️ Cazador de Clásicos",
+          "📈 Regularidad de Hierro",
+          "👑 Líder de Era",
+          "🔴 Camiseta y Oficio"
+        ],
+        "clanes": "Avengers → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Comandante de la era más laureada de Master Invictus y fiel defensor de la identidad inspirada en el Fútbol Total. Campeón en PES Clásico y eFootball, forjó su estatus tanto en su prime dentro de la cancha como desde la pizarra en las noches más calientes del club."
+      }
     },
     {
       "num": 2,
@@ -2482,6 +2520,9 @@ window.MI_DATA = {
       "roles": []
     }
   ],
+
+  // Fichas de scouting para leyendas / exjugadores históricos (se abren desde el Salón de la Fama)
+  perfilesHistoricos: {},
 
   // Ordenados del más reciente (#291) al más antiguo (#1)
   palmares: [

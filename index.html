@@ -2698,6 +2698,528 @@
       .scroll-top-btn { left: 12px; bottom: 14px; width: 38px; height: 38px; }
     }
 
+    
+    /* ================= FICHA DE JUGADOR (MODAL SOFASCORE / EFHUB) ================= */
+    .pres-profile-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 12px;
+      background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%);
+      color: var(--white);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      border: 1px solid rgba(245, 206, 98, 0.45);
+      box-shadow: 0 6px 18px rgba(200, 16, 46, 0.32);
+      transition: transform 0.16s, filter 0.16s;
+    }
+    .pres-profile-btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+
+    .player-card { cursor: pointer; }
+    .player-country-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .player-country-row .player-country { margin-top: 0; }
+    .tm-scouting-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.64rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #0D0D12 0%, #261017 100%);
+      color: var(--gold-bright);
+      border: 1px solid rgba(200, 16, 46, 0.45);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    [data-theme="dark"] .tm-scouting-pill {
+      background: rgba(225, 29, 62, 0.22);
+      color: #F7D46E;
+      border-color: rgba(245, 206, 98, 0.45);
+    }
+    .idol-chip.clickable-hof { cursor: pointer; }
+    .idol-chip.clickable-hof:hover { border-color: var(--red); transform: translateY(-1px); }
+
+    .player-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 950;
+      background: rgba(8, 8, 13, 0.84);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+    .player-modal.open { display: flex; animation: fadeView 0.2s ease-out; }
+    .pm-dialog {
+      position: relative;
+      width: 100%;
+      max-width: 780px;
+      max-height: 92vh;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .pm-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 10;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.48);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 1.35rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.16s, transform 0.15s;
+    }
+    .pm-close:hover { background: var(--red); transform: scale(1.06); }
+
+    .pm-header {
+      background: linear-gradient(130deg, #0D0D14 0%, #1C131B 52%, #590B19 100%);
+      color: #FFFFFF;
+      padding: 22px 54px 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      border-bottom: 3px solid var(--gold);
+      flex-shrink: 0;
+    }
+    .pm-head-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-width: 0;
+    }
+    .pm-avatar {
+      position: relative;
+      width: 86px;
+      height: 86px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: linear-gradient(160deg, #1A1A26 0%, #09090D 100%);
+      border: 2.5px solid var(--gold-bright);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+    }
+    .pm-avatar.zoomable { cursor: zoom-in; }
+    .pm-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .pm-avatar-num { font-family: var(--font-display); font-size: 2.1rem; font-weight: 800; color: var(--gold-bright); }
+    .pm-zoom-tag {
+      position: absolute;
+      bottom: 3px;
+      right: 3px;
+      background: rgba(0,0,0,0.75);
+      color: #FFF;
+      font-size: 0.62rem;
+      padding: 2px 5px;
+      border-radius: 5px;
+    }
+    .pm-meta-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 4px; }
+    .pm-dorsal-pill {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(255,255,255,0.14);
+      color: #FFF;
+      letter-spacing: 0.04em;
+    }
+    .pm-status-pill {
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.18);
+      color: #6EE7B7;
+      border: 1px solid rgba(52, 211, 153, 0.4);
+    }
+    .pm-name {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3.6vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: 0.02em;
+      color: #FFFFFF;
+    }
+    .pm-apodo {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+      margin-top: 3px;
+    }
+    .pm-etapa {
+      font-size: 0.77rem;
+      color: #CFCFDA;
+      margin-top: 2px;
+    }
+    .pm-roles-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+
+    .pm-ovr-box {
+      min-width: 78px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: rgba(10, 10, 16, 0.72);
+      border: 2px solid var(--gold-bright);
+      text-align: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    }
+    .pm-ovr-label {
+      font-size: 0.58rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      line-height: 1.1;
+    }
+    .pm-ovr-val {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 1;
+      color: #FFFFFF;
+      margin-top: 2px;
+    }
+    .pm-ovr-sub {
+      font-size: 0.62rem;
+      font-weight: 700;
+      color: #B8B8C8;
+      margin-top: 2px;
+    }
+
+    .pm-body {
+      padding: 20px 24px 26px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .pm-section {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .pm-sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .pm-sec-title {
+      font-family: var(--font-display);
+      font-size: 1.28rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .pm-info-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+    .pm-info-btn:hover, .pm-info-btn.active { border-color: var(--red); background: var(--red); color: #FFF; }
+
+    /* Radar Controls & SofaScore Overlay */
+    .pm-radar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .pm-mode-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pm-mode-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-soft);
+      transition: all 0.16s;
+    }
+    .pm-mode-btn:hover { border-color: var(--red); color: var(--red); }
+    .pm-mode-btn.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(200, 16, 46, 0.25);
+    }
+    .pm-compare-select {
+      height: 32px;
+      padding: 0 10px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .pm-axes-legend {
+      display: none;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px 12px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      font-size: 0.75rem;
+      color: var(--ink-soft);
+    }
+    .pm-axes-legend.open { display: grid; }
+    .pm-axes-legend strong { color: var(--red); }
+
+    .pm-radar-card {
+      background: #111119;
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 16px 14px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .pm-compare-header {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .pm-cmp-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+    .pm-cmp-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+    .pm-radar-svg { width: 100%; max-width: 390px; height: auto; overflow: visible; }
+    .pm-radar-foot {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.72rem;
+      color: #A6A6BA;
+    }
+    .pm-ref-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #9CA3AF;
+      margin-right: 5px;
+    }
+
+    /* ADN Táctico */
+    .pm-dna-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .pm-dna-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 13px;
+      transition: border-color 0.16s, transform 0.15s;
+    }
+    .pm-dna-item.has-def { cursor: pointer; }
+    .pm-dna-item.has-def:hover, .pm-dna-item.active { border-color: var(--red); transform: translateY(-1px); }
+    .pm-dna-lbl {
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .pm-dna-val {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-top: 3px;
+      line-height: 1.25;
+    }
+    .pm-def-bar {
+      display: none;
+      margin-top: 11px;
+      padding: 10px 13px;
+      border-radius: 10px;
+      background: var(--red-soft);
+      border: 1px solid rgba(200, 16, 46, 0.28);
+      font-size: 0.81rem;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+    .pm-def-bar.open { display: block; animation: fadeView 0.16s ease-out; }
+    .pm-def-bar strong { color: var(--red); }
+
+    /* Habilidades Especiales */
+    .pm-skills-wrap { display: flex; flex-wrap: wrap; gap: 7px; }
+    .pm-skill-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.16s;
+    }
+    .pm-skill-chip:hover { border-color: var(--red); color: var(--red); transform: translateY(-1px); }
+    .pm-skill-chip.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(200, 16, 46, 0.25);
+    }
+    .pm-skill-hint { font-size: 0.73rem; color: var(--ink-muted); font-weight: 600; }
+
+    /* Trayectoria y Reseña */
+    .pm-career-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 11px; }
+    .pm-career-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 9px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .pm-career-pill span { color: var(--ink-muted); font-weight: 600; }
+    .pm-bio {
+      font-size: 0.89rem;
+      color: var(--ink-soft);
+      border-left: 3px solid var(--red);
+      padding-left: 13px;
+      line-height: 1.55;
+    }
+
+    /* Huella Automática en el Museo */
+    .pm-museum-kpis {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .pm-mkpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 6px 11px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .pm-mkpi strong { color: var(--red); }
+    .pm-duel-mini-list { display: flex; flex-direction: column; gap: 7px; margin-bottom: 12px; }
+    .pm-duel-mini {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .pm-duel-mini:hover { border-color: var(--red); transform: translateY(-1px); }
+    .pm-duel-mini-left { font-size: 0.81rem; font-weight: 700; color: var(--ink); }
+    .pm-duel-mini-sub { font-size: 0.72rem; color: var(--ink-muted); margin-top: 1px; }
+    .pm-duel-mini-right { display: flex; align-items: center; gap: 7px; }
+
+    .pm-pending-box {
+      text-align: center;
+      padding: 18px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      color: var(--ink-muted);
+      font-size: 0.83rem;
+    }
+    .pm-pending-box strong { color: var(--ink); display: block; margin-bottom: 3px; }
+
+    @media (max-width: 640px) {
+      .player-modal { padding: 8px; }
+      .pm-header { flex-direction: column; align-items: flex-start; padding: 18px 46px 16px 16px; gap: 12px; }
+      .pm-head-left { width: 100%; }
+      .pm-avatar { width: 68px; height: 68px; }
+      .pm-ovr-box { align-self: flex-start; display: flex; align-items: center; gap: 10px; padding: 7px 14px; }
+      .pm-ovr-val { font-size: 1.8rem; margin-top: 0; }
+      .pm-body { padding: 14px 14px 20px; gap: 14px; }
+      .pm-section { padding: 13px 13px; }
+      .pm-dna-grid, .pm-axes-legend, .pm-compare-header { grid-template-columns: 1fr; }
+    }
+
     /* ================= LIGHTBOX MODAL ================= */
     .lightbox {
       position: fixed;
@@ -3406,6 +3928,7 @@
                 <p class="pres-sub">
                   En el club desde 2020 · Líder desde 2023 · Comandante de la era más laureada de nuestra historia.
                 </p>
+                <button class="pres-profile-btn" id="openPresidentProfileBtn">📊 Ver Ficha Scouting &amp; Radar</button>
               </div>
             </div>
             <div class="junta-box">
@@ -3635,6 +4158,15 @@
     <div class="radio-playlist-wrap" id="radioPlaylist"></div>
   </aside>
 
+  <!-- ================= FICHA DE JUGADOR MODAL (SOFASCORE / EFHUB) ================= -->
+  <div class="player-modal" id="playerModal" role="dialog" aria-modal="true" aria-label="Ficha oficial de jugador">
+    <div class="pm-dialog" id="pmDialog">
+      <button class="pm-close" id="pmClose" aria-label="Cerrar ficha">×</button>
+      <div class="pm-header" id="pmHeader"></div>
+      <div class="pm-body" id="pmBody"></div>
+    </div>
+  </div>
+
   <!-- ================= LIGHTBOX MODAL ================= -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen">
     <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">×</button>
@@ -3674,8 +4206,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v24) -->
-  <script src="data.js?v=25"></script>
+  <!-- Base de datos externa (v26) -->
+  <script src="data.js?v=26"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -3925,7 +4457,12 @@
       }
       document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
       lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
-      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          if (lightbox.classList.contains('open')) closeLightbox();
+          else if (typeof closePlayerModal === 'function') closePlayerModal();
+        }
+      });
       document.addEventListener('click', e => {
         const z = e.target.closest('.js-zoom');
         if (z) {
@@ -4665,8 +5202,13 @@
             ? `<div class="player-roles">${activeRoles.map(r => `<span class="role-badge ${r.cls}">${r.label}</span>`).join('')}</div>`
             : '';
 
+          const ovrVal = p.perfil ? getPrimaryOvr(p.perfil) : null;
+          const scoutingBadge = ovrVal
+            ? `<span class="tm-scouting-pill" title="Abrir Ficha Scouting y Radar">📊 ${ovrVal} · Ficha</span>`
+            : '';
+
           const avatarHtml = p.foto
-            ? `<div class="tm-avatar-wrap js-zoom" data-src="${p.fotoFull || p.foto}" data-caption="#${numStr} ${p.nombre} (${p.flag} ${p.pais}) — Master Invictus">
+            ? `<div class="tm-avatar-wrap">
                  <img src="${p.foto}" alt="${p.nombre}" loading="lazy" />
                  <span class="tm-dorsal-corner">#${numStr}</span>
                </div>`
@@ -4675,19 +5217,30 @@
                </div>`;
 
           return `
-            <div class="player-card ${tierCls} ${p.foto ? 'has-photo' : ''}">
+            <div class="player-card ${tierCls} ${p.foto ? 'has-photo' : ''}" data-open-player-num="${p.num}" title="Pincha para abrir la ficha oficial de ${p.nombre}">
               ${avatarHtml}
               <div class="player-info">
                 <div class="player-head-row">
                   <div class="player-name">${p.nombre}</div>
                   ${hofMedalHtml}
                 </div>
-                <div class="player-country">${p.flag} ${p.pais}</div>
+                <div class="player-country-row">
+                  <div class="player-country">${p.flag} ${p.pais}</div>
+                  ${scoutingBadge}
+                </div>
                 ${rolesHtml}
               </div>
             </div>
           `;
         }).join('');
+
+        rosterGrid.querySelectorAll('.player-card[data-open-player-num]').forEach(card => {
+          card.addEventListener('click', () => {
+            const num = Number(card.dataset.openPlayerNum);
+            const pl = DATA.plantilla.find(x => x.num === num);
+            if (pl) openPlayerModal(pl);
+          });
+        });
       }
 
       document.getElementById('playerSearch').addEventListener('input', e => {
@@ -4975,23 +5528,704 @@
             badge.textContent = chips.length;
             titleEl.appendChild(badge);
           }
+          const tierTitleTxt = titleEl ? titleEl.textContent : '';
+          let hofTierKey = 'referente';
+          if (tierTitleTxt.includes('LEYENDAS')) hofTierKey = 'leyenda';
+          else if (tierTitleTxt.includes('ÍDOLOS')) hofTierKey = 'idolo';
+          else if (tierTitleTxt.includes('HISTÓRICOS')) hofTierKey = 'historico';
+
           chips.forEach(chip => {
             if (chip.dataset.hofEnhanced) return;
             chip.dataset.hofEnhanced = '1';
             const rawName = chip.textContent.trim();
             const pl = getPlayerByName(rawName);
+            chip.classList.add('clickable-hof');
+            chip.title = `Abrir ficha oficial de ${rawName}`;
             if (pl && pl.foto) {
-              chip.classList.add('with-pic', 'js-zoom');
-              chip.dataset.src = pl.fotoFull || pl.foto;
-              chip.dataset.caption = `${rawName} — ★ Salón de la Fama Master Invictus`;
+              chip.classList.add('with-pic');
               chip.innerHTML = `<img src="${pl.foto}" alt="${rawName}" loading="lazy" />${rawName}`;
             }
+            chip.addEventListener('click', () => {
+              openPlayerModal(pl || { nombre: rawName, salonFama: hofTierKey, isHistoric: true });
+            });
           });
         });
         const hofSub = document.querySelector('#view-historia .idols-head p');
         if (hofSub && totalHof > 0) {
-          hofSub.textContent = `${totalHof} nombres que construyeron la grandeza de Master Invictus, reunidos bajo un mismo escudo. Pincha los retratos para ampliarlos.`;
+          hofSub.textContent = `${totalHof} nombres que construyeron la grandeza de Master Invictus, reunidos bajo un mismo escudo. Pincha cualquier nombre para abrir su ficha oficial.`;
         }
+      }
+
+
+      // ================= MOTOR DE FICHAS SCOUTING, RADAR SVG Y DICCIONARIO =================
+      const RADAR_AXES = [
+        { key: 'ATQ', name: 'Ataque / Definición', desc: 'Eficacia frente al arco, remates clave y capacidad goleadora.' },
+        { key: 'PAS', name: 'Juego Asociativo', desc: 'Tiki-taka, triangulaciones, paciencia y precisión en pases.' },
+        { key: 'REG', name: 'Regate / 1vs1', desc: 'Manejo de skills, amagues, fintas y desequilibrio individual.' },
+        { key: 'DEF', name: 'Defensa / Presión', desc: 'Marca manual, anticipación, orden táctico y solidez atrás.' },
+        { key: 'TAC', name: 'Táctica / IQ', desc: 'Lectura del rival, ajustes de entretiempo y manejo del ritmo.' },
+        { key: 'CLU', name: 'Clutch / Jerarquía', desc: 'Sangre fría en finales, desempates y cruces contra clanes grandes.' }
+      ];
+
+      const SCOUTING_DICT_RAW = {
+        'Posesión Total (Tiki-Taka)': 'Juego asociativo puro, triangulaciones cortas y dominio absoluto del balón.',
+        'Posesión por Bandas y Bloque Ordenado': 'Control pensante abriendo la cancha hasta el desborde, con bloque medio compacto atrás y contra oportuna.',
+        'Posesión Vertical': 'Toque rápido y progresivo buscando romper líneas sin pasear de más la pelota.',
+        'Posesión Asfixiante': 'Paciencia extrema para proteger el balón bajo presión, desgastar al rival y dormir el partido.',
+        'Contraataque Rápido (Gegenpressing)': 'Presión alta tras pérdida para ahogar la salida rival y atacar en segundos.',
+        'Fútbol Rock & Roll (Ida y Vuelta)': 'Ritmo frenético, transiciones eléctricas y partidos de muchos goles.',
+        'Presión Escalonada y Robo Alto': 'No regala la espalda, pero muerde en tres cuartos para castigar errores en salida.',
+        'Contraataque Largo (Bloque Bajo y Latigazo)': 'Defensa muy cerrada en campo propio y salida explosiva al espacio.',
+        'Bloque Medio y Transición Directa': 'Defensa estructurada en zona media que sale disparada apenas recupera.',
+        'Catenaccio Moderno': 'Prioridad absoluta al arco en cero; gana partidos cerrados por la mínima.',
+        'Por las Bandas (Desborde y Centro)': 'Amplitud total con extremos y laterales buscando centros o pase atrás.',
+        'Balón Largo y Segunda Jugada': 'Envíos largos a la espalda de la defensa o al pivote para atacar el rebote.',
+        'Ping-Pong Vertical': 'Paredes constantes al primer toque por el carril central a máxima velocidad.',
+        'Camaleónico (Sub-Táctica)': 'Alterna estilos y formaciones durante el mismo partido según el marcador y el rival.',
+        'Equilibrado / Control Total': 'Sin extremos rígidos; adapta ritmo, altura defensiva y ataques a cada cruce.',
+        'Abridor de Serie': 'Entra en los primeros tableros para golpear primero y marcar el tono del VS.',
+        'Cerrador / Desempates': 'Guardado para definir la serie bajo máxima presión o disputar muerte súbita.',
+        'Cazagigantes': 'Emparejado directamente contra la máxima figura del clan rival.',
+        'Seguro de Vida': 'Garantiza solidez; muy difícil de vencer, clave para sumar o sostener la serie.',
+        'As Bajo la Manga': 'Entra cuando la serie está cuesta arriba para destrabar el marcador.',
+        'Rompe-Rachas': 'Especialista en cortar enviones rivales cuando el contrario viene ganando tableros.',
+        'Estratega en Cancha': 'Compite y además lee el cruce para guiar tácticamente al vestuario.',
+        'Especialista en Ida y Vuelta': 'Maneja como nadie las ventajas, diferencias de gol y series largas.',
+        'Especialista en Relámpagos': 'Rinde al máximo en torneos rápidos, cortos y de eliminación directa.',
+        'Todoterreno': 'Cumple en cualquier tablero, federación o rival sin importar el contexto.',
+        'Comodín de Emergencia': 'Siempre listo para entrar a última hora y responder sin excusas.',
+        'ADN Fútbol Total': 'Prioriza la posesión, las triangulaciones y el juego asociativo limpio.',
+        'Maestro del Pase Largo': 'Cambios de frente y envíos teledirigidos a la espalda de la defensa.',
+        'Pase Puñalada': 'Encuentra pases filtrados imposibles entre los centrales rivales.',
+        'Ping-Pong al Primer Toque': 'Paredes vertiginosas a un toque que desarman cualquier presión.',
+        'Director de Orquesta': 'Controla los tiempos del partido; acelera o pausa a su antojo.',
+        'Maestro del Pase Impresionante': 'Domina el Stunning Pass raso o bombeado para romper líneas cerradas.',
+        'Salida Limpia desde el Fondo': 'Supera la presión alta rival tocando con calma desde el arquero.',
+        'Maestro de las Bandas': 'Construye por fuera hasta generar superioridad numérica y desborde.',
+        'Especialista en Pase de la Muerte': 'Llega a línea de fondo y habilita atrás para empujarla al gol.',
+        'Centrador Quirúrgico': 'Saca centros medidos y con rosca (Edge Crossing) imposibles de cortar.',
+        'Rey del Juego Aéreo': 'Domina el cabezazo ofensivo y la bajada de balón con delanteros tanque.',
+        'Recorte hacia Adentro': 'Arranca por banda y engancha al medio para buscar el tiro colocado.',
+        'Gegenpressing Asfixiante': 'Presiona al instante tras perder la pelota para recuperar en campo rival.',
+        'Bloque Compacto': 'Defiende ordenado en bloque medio sin desarmarse ni regalar la espalda.',
+        'Muralla en Marca Manual': 'Domina el emparejamiento (Match-Up) y corta líneas de pase sin regalarse.',
+        'Cazador de Líneas de Pase': 'Anticipa el pase rival antes de que salga del pie.',
+        'Antídoto Anti-Saque': 'Neutraliza con oficio los saques rápidos (Kick-Off) y jugadas de laboratorio.',
+        'Secador de Cracks': 'Experto en anular a la principal figura del clan rival en duelos directos.',
+        'Control Manual de Arquero': 'Mueve al portero en el instante exacto para tapar tiros cantados.',
+        'Maestro del Achique': 'Maneja la línea defensiva y deja en fuera de juego a delanteros veloces.',
+        'Destructor de Contras': 'Repliega con inteligencia y corta transiciones rivales sin regalar espacios.',
+        'Super-Cancel Defensivo': 'Corrige recorridos en carrera con Super-Cancel para ganar anticipos imposibles.',
+        'Maestro del Doble Toque': 'Ejecuta el Double Touch en el tiempo exacto para abrirse ángulo de tiro.',
+        'Domador del Super-Cancel': 'Engaña al rival cancelando pases y remates en décimas de segundo.',
+        'Gambeta en Baldosa': 'Desequilibra en espacios mínimos usando puro giro con joystick izquierdo.',
+        'Amague Letal': 'Deja rivales y arqueros en el suelo con fintas de tiro y recortes secos.',
+        'Protección de Balón': 'Usa el cuerpo para aguantar marcas feroces de espaldas al arco.',
+        'Improvisación Pura': 'Resuelve partidos cerrados con recursos inesperados fuera de libreto.',
+        'Definición Letal': 'Efectividad altísima frente al arquero; necesita media ocasión para marcar.',
+        'Bombardero (Disparo Impresionante)': 'Castiga desde fuera del área con Stunning Shots imparables.',
+        'Especialista en Rosca': 'Clava tiros colocados y disparos con efecto (Blitz Curler) al ángulo.',
+        'Contragolpe Relámpago': 'Letal en transiciones; liquida en tres pases apenas recupera.',
+        'Olfato de Área': 'Siempre ataca el rebote, el segundo palo y el espacio libre en el área chica.',
+        'Efecto Bola de Nieve': 'Si anota el primero, impone un ritmo demoledor y suele golear.',
+        'Definición de Lujo': 'Sangre fría para picarla de vaselina o definir cruzado al ras.',
+        'Amo de la Pelota Parada': 'Peligro constante en tiros libres directos y córners preparados.',
+        'Ajedrecista en Cancha': 'Adapta formación, ritmo y plan de juego según el estilo del oponente.',
+        'Lectura de Entretiempo': 'Detecta fallas rivales en el primer tiempo y da vuelta el partido en el segundo.',
+        'Camaleón de Sub-Táctica': 'Cambia de esquema en pleno partido sin pausar para descolocar al rival.',
+        'Maestro de los Revulsivos': 'Exprime al máximo los Súper Refuerzos en el segundo tiempo.',
+        'Experto en Instrucciones': 'Anula piezas rivales usando marcaje estrecho, defensivo o delantero liberado.',
+        'Enfriador de Partidos': 'Sabe manejar los últimos 15 minutos con oficio para asegurar el resultado.',
+        'Sangre Fría en Finales': 'Sube su rendimiento cuando quema el partido y hay una copa en juego.',
+        'Especialista en Desempates': 'Fiabilidad máxima en partidos únicos a muerte súbita.',
+        'Cazador de Clásicos': 'Entrega un porcentaje extra frente a los rivales históricos del club.',
+        'Espíritu de Remontada': 'Jamás se desconecta; especialista en levantar resultados adversos.',
+        'Regularidad de Hierro': 'Rendimiento parejo semana tras semana sin bajones competitivos.',
+        'Antifrágil': 'Cuanto más difícil el rival o el contexto, mejor juega.',
+        'Líder de Era': 'Condujo al club dentro y fuera de la cancha en una etapa histórica.',
+        'Camiseta y Oficio': 'Impone jerarquía en partidos grandes incluso lejos de su prime competitivo.',
+        'Bicampeón de Eras': 'Protagonista y campeón tanto en la era PES Clásico como en eFootball.',
+        'Salto a la Élite': 'Joven talento que rompió el techo y se consolidó ante rivales top.',
+        'Pilar de Vestuario': 'Aporte constante en grupo, disponibilidad y compromiso por el escudo.'
+      };
+
+      const SCOUTING_DICT = new Map();
+      Object.entries(SCOUTING_DICT_RAW).forEach(([k, v]) => {
+        SCOUTING_DICT.set(normText(k), v);
+      });
+
+      function stripLeadingEmoji(str) {
+        return String(str || '').replace(/^[^\p{L}\p{N}]+/u, '').trim();
+      }
+      function lookupScoutingDef(label) {
+        const clean = normText(stripLeadingEmoji(label));
+        if (SCOUTING_DICT.has(clean)) return SCOUTING_DICT.get(clean);
+        if (clean.startsWith('dominio de ')) {
+          return 'Saca un rendimiento fuera de serie con su carta fetiche in-game.';
+        }
+        return 'Rasgo distintivo certificado por el cuerpo técnico de Master Invictus.';
+      }
+
+      function calcOvr(stats) {
+        if (!stats) return null;
+        const vals = RADAR_AXES.map(a => Number(stats[a.key])).filter(v => isFinite(v));
+        if (!vals.length) return null;
+        return Math.round(vals.reduce((s, v) => s + v, 0) / vals.length);
+      }
+      function getPrimaryOvr(perfil) {
+        if (!perfil) return null;
+        return calcOvr(perfil.prime || perfil.actual);
+      }
+
+      function getPlayerAliases(pObj) {
+        const set = new Set();
+        const base = normText(pObj.nombre || '');
+        if (base) set.add(base);
+        if (base === 'osorio' || base === 'david osorio') {
+          ['osorio', 'david osorio', 'david o.', 'david o'].forEach(x => set.add(x));
+        }
+        if (base === 'josue') {
+          ['josue', 'josue v', 'josue v.'].forEach(x => set.add(x));
+        }
+        if (base === 'readyforit') {
+          ['readyforit', 'luis david', 'readyforit (luis david)'].forEach(x => set.add(x));
+        }
+        if (base === 'juanma') {
+          ['juanma', 'juanma c'].forEach(x => set.add(x));
+        }
+        if (base === 'dhiego n') {
+          ['dhiego n', 'dhiego n «auuu»'].forEach(x => set.add(x));
+        }
+        if (base === 'renato') {
+          ['renato', 'renato nandu'].forEach(x => set.add(x));
+        }
+        if (base === 'velhinho') {
+          ['velhinho', 'eugenio (velhinho)'].forEach(x => set.add(x));
+        }
+        if (base === 'carlinhos' && pObj.code === 'BR') {
+          set.delete('carlinhos');
+          set.add('carlinhos (br)');
+        }
+        if (base === 'carlinhos' && pObj.code === 'BO') {
+          set.delete('carlinhos');
+          set.add('carlinhos (bo)');
+        }
+        return set;
+      }
+
+      function getPlayerMuseumFootprint(pObj) {
+        const aliases = getPlayerAliases(pObj);
+        const matches = [];
+        let g = 0, e = 0, p = 0, goalsFor = 0;
+
+        (DATA.hazanas || []).forEach(h => {
+          (h.duelos || []).forEach(d => {
+            if (aliases.has(normText(d.mi))) {
+              matches.push({
+                nro: h.trophyNro,
+                torneo: h.torneo,
+                rivalClan: h.rival,
+                rivalPlayer: d.rival,
+                gMI: d.gMI,
+                gRival: d.gRival,
+                res: d.res,
+                fecha: h.fecha,
+                isTiebreak: false
+              });
+              if (d.res === 'W') g++;
+              else if (d.res === 'D') e++;
+              else if (d.res === 'L') p++;
+              if (typeof d.gMI === 'number') goalsFor += d.gMI;
+            }
+          });
+          if (h.desempate && aliases.has(normText(h.desempate.mi))) {
+            const d = h.desempate;
+            const res = d.gMI > d.gRival ? 'W' : (d.gMI < d.gRival ? 'L' : 'D');
+            matches.push({
+              nro: h.trophyNro,
+              torneo: h.torneo + ' (Desempate)',
+              rivalClan: h.rival,
+              rivalPlayer: d.rival,
+              gMI: d.gMI,
+              gRival: d.gRival,
+              res,
+              fecha: h.fecha,
+              isTiebreak: true
+            });
+            if (res === 'W') g++; else if (res === 'D') e++; else p++;
+            if (typeof d.gMI === 'number') goalsFor += d.gMI;
+          }
+        });
+
+        const classics = [];
+        (DATA.rivalidades || []).forEach(r => {
+          const inFig = (r.figurasMI || []).some(n => aliases.has(normText(n)));
+          const inDoble = (r.dobleCamiseta || []).some(n => aliases.has(normText(n)));
+          if (inFig || inDoble) {
+            classics.push({ nombre: r.nombre, categoria: r.categoria, doble: inDoble && !inFig });
+          }
+        });
+
+        return { matches, g, e, p, goalsFor, classics };
+      }
+
+      function getAllProfiledPlayers() {
+        const list = [];
+        DATA.plantilla.forEach(p => {
+          if (p.perfil && (p.perfil.prime || p.perfil.actual)) {
+            list.push({ id: `pl-${p.num}`, label: p.nombre, obj: p });
+          }
+        });
+        Object.entries(DATA.perfilesHistoricos || {}).forEach(([name, perfil]) => {
+          if (perfil && (perfil.prime || perfil.actual)) {
+            list.push({ id: `hist-${normText(name)}`, label: `${name} (Histórico)`, obj: { nombre: name, perfil, isHistoric: true } });
+          }
+        });
+        return list;
+      }
+
+      function statColor(v) {
+        if (v >= 95) return '#F5CE62';
+        if (v >= 88) return '#22C55E';
+        if (v >= 80) return '#38BDF8';
+        return '#9CA3AF';
+      }
+
+      function renderRadarSVG(primaryStats, secondaryStats) {
+        const cx = 190, cy = 152, R = 94;
+        const minV = 55, maxV = 100;
+        const angles = [-90, -30, 30, 90, 150, 210].map(deg => deg * Math.PI / 180);
+
+        const pt = (val, idx) => {
+          const clamped = Math.max(minV, Math.min(maxV, Number(val) || minV));
+          const r = ((clamped - minV) / (maxV - minV)) * R;
+          return [cx + r * Math.cos(angles[idx]), cy + r * Math.sin(angles[idx])];
+        };
+        const polyPts = vals => vals.map((v, i) => pt(v, i).map(n => n.toFixed(1)).join(',')).join(' ');
+
+        const rings = [65, 75, 85, 95, 100].map(lvl => {
+          const pts = polyPts([lvl, lvl, lvl, lvl, lvl, lvl]);
+          const isOuter = lvl === 100;
+          return `<polygon points="${pts}" fill="${isOuter ? 'rgba(255,255,255,0.03)' : 'none'}" stroke="rgba(255,255,255,${isOuter ? '0.18' : '0.09'})" stroke-width="${isOuter ? '1.3' : '1'}" />`;
+        }).join('');
+
+        const spokes = angles.map(a => {
+          const x2 = (cx + R * Math.cos(a)).toFixed(1);
+          const y2 = (cy + R * Math.sin(a)).toFixed(1);
+          return `<line x1="${cx}" y1="${cy}" x2="${x2}" y2="${y2}" stroke="rgba(255,255,255,0.1)" stroke-width="1" />`;
+        }).join('');
+
+        const refPts = polyPts([85, 85, 85, 85, 85, 85]);
+        const refPoly = `<polygon points="${refPts}" fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="1.2" stroke-dasharray="4 3" />`;
+
+        const pVals = RADAR_AXES.map(a => Number(primaryStats[a.key]) || 70);
+        const pPts = polyPts(pVals);
+        const pColor = '#22C55E';
+        const pFill = 'rgba(34, 197, 94, 0.24)';
+
+        let secLayer = '';
+        let sVals = null;
+        if (secondaryStats) {
+          sVals = RADAR_AXES.map(a => Number(secondaryStats[a.key]) || 70);
+          const sPts = polyPts(sVals);
+          const sDots = sVals.map((v, i) => {
+            const [x, y] = pt(v, i);
+            return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.4" fill="#60A5FA" stroke="#111119" stroke-width="1.2" />`;
+          }).join('');
+          secLayer = `<polygon points="${sPts}" fill="rgba(96, 165, 250, 0.22)" stroke="#60A5FA" stroke-width="2" stroke-linejoin="round" />${sDots}`;
+        }
+
+        const pDots = pVals.map((v, i) => {
+          const [x, y] = pt(v, i);
+          return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.8" fill="${pColor}" stroke="#111119" stroke-width="1.3" />`;
+        }).join('');
+
+        const labelOffsets = [
+          { x: cx, y: 20 },
+          { x: 325, y: 92 },
+          { x: 325, y: 212 },
+          { x: cx, y: 284 },
+          { x: 55, y: 212 },
+          { x: 55, y: 92 }
+        ];
+
+        const labelsHtml = RADAR_AXES.map((ax, i) => {
+          const pos = labelOffsets[i];
+          const v1 = pVals[i];
+          if (sVals) {
+            const v2 = sVals[i];
+            return `
+              <g>
+                <text x="${pos.x}" y="${pos.y}" text-anchor="middle" fill="#B8B8CC" font-size="11" font-weight="800" font-family="Inter, sans-serif" letter-spacing="0.06em">${ax.key}</text>
+                <rect x="${pos.x - 31}" y="${pos.y + 5}" width="28" height="18" rx="4" fill="rgba(34,197,94,0.22)" stroke="rgba(34,197,94,0.55)" stroke-width="1" />
+                <text x="${pos.x - 17}" y="${pos.y + 18}" text-anchor="middle" fill="#4ADE80" font-size="11.5" font-weight="800" font-family="Inter, sans-serif">${v1}</text>
+                <rect x="${pos.x + 3}" y="${pos.y + 5}" width="28" height="18" rx="4" fill="rgba(96,165,250,0.22)" stroke="rgba(96,165,250,0.55)" stroke-width="1" />
+                <text x="${pos.x + 17}" y="${pos.y + 18}" text-anchor="middle" fill="#93C5FD" font-size="11.5" font-weight="800" font-family="Inter, sans-serif">${v2}</text>
+              </g>
+            `;
+          } else {
+            const col = statColor(v1);
+            return `
+              <g>
+                <text x="${pos.x}" y="${pos.y}" text-anchor="middle" fill="#B8B8CC" font-size="11" font-weight="800" font-family="Inter, sans-serif" letter-spacing="0.06em">${ax.key}</text>
+                <rect x="${pos.x - 17}" y="${pos.y + 5}" width="34" height="19" rx="5" fill="rgba(255,255,255,0.08)" stroke="${col}" stroke-width="1.1" />
+                <text x="${pos.x}" y="${pos.y + 18.5}" text-anchor="middle" fill="${col}" font-size="12" font-weight="800" font-family="Inter, sans-serif">${v1}</text>
+              </g>
+            `;
+          }
+        }).join('');
+
+        return `
+          <svg viewBox="0 0 380 315" class="pm-radar-svg" role="img" aria-label="Gráfico hexagonal de atributos">
+            ${rings}
+            ${spokes}
+            ${refPoly}
+            ${secLayer}
+            <polygon points="${pPts}" fill="${pFill}" stroke="${pColor}" stroke-width="2.2" stroke-linejoin="round" />
+            ${pDots}
+            ${labelsHtml}
+          </svg>
+        `;
+      }
+
+      const playerModal = document.getElementById('playerModal');
+      const pmHeader = document.getElementById('pmHeader');
+      const pmBody = document.getElementById('pmBody');
+
+      function closePlayerModal() {
+        if (!playerModal) return;
+        playerModal.classList.remove('open');
+        if (!lightbox.classList.contains('open')) document.body.style.overflow = '';
+      }
+      document.getElementById('pmClose').addEventListener('click', closePlayerModal);
+      playerModal.addEventListener('click', e => { if (e.target === playerModal) closePlayerModal(); });
+
+      const openPresBtn = document.getElementById('openPresidentProfileBtn');
+      if (openPresBtn && DATA.plantilla[0]) {
+        openPresBtn.addEventListener('click', () => openPlayerModal(DATA.plantilla[0]));
+      }
+
+      function openPlayerModal(rawObj) {
+        let p = rawObj;
+        if (!p.perfil && DATA.perfilesHistoricos && DATA.perfilesHistoricos[p.nombre]) {
+          p = { ...p, perfil: DATA.perfilesHistoricos[p.nombre] };
+        }
+        const perfil = p.perfil || null;
+        const activeRoles = p.roles ? getPlayerActiveRoles(p) : [];
+        const hof = p.salonFama ? HOF_META[p.salonFama] : null;
+        const numStr = p.num ? `#${String(p.num).padStart(2, '0')}` : 'HISTÓRICO';
+        const flagStr = p.flag ? ` ${p.flag}` : '';
+
+        const hasPrime = !!(perfil && perfil.prime);
+        const hasActual = !!(perfil && perfil.actual);
+        let radarMode = hasPrime ? 'prime' : (hasActual ? 'actual' : null);
+        let compareTargetId = '';
+
+        function renderModalHeader() {
+          const ovrStats = radarMode === 'actual' ? perfil.actual : (perfil ? (perfil.prime || perfil.actual) : null);
+          const ovr = calcOvr(ovrStats);
+          const ovrTag = radarMode === 'actual' ? 'MEDIA ACTUAL' : (radarMode === 'vs' ? 'PRIME / ACTUAL' : 'MEDIA PRIME');
+          const ovrSub = (radarMode === 'vs' && hasPrime && hasActual)
+            ? `${calcOvr(perfil.prime)} vs ${calcOvr(perfil.actual)}`
+            : 'Scouting M.I';
+
+          const avatarHtml = p.foto
+            ? `<div class="pm-avatar zoomable js-zoom" data-src="${p.fotoFull || p.foto}" data-caption="${p.nombre} — Master Invictus">
+                 <img src="${p.foto}" alt="${p.nombre}" />
+                 <span class="pm-zoom-tag">🔍</span>
+               </div>`
+            : `<div class="pm-avatar"><span class="pm-avatar-num">${p.num ? String(p.num).padStart(2, '0') : '★'}</span></div>`;
+
+          const hofHtml = hof ? `<span class="hof-medal ${hof.cls}">${hof.label}</span>` : '';
+          const statusHtml = perfil && perfil.estado
+            ? `<span class="pm-status-pill">${perfil.estado}</span>`
+            : (p.isHistoric ? `<span class="pm-status-pill" style="background:rgba(245,206,98,0.16);color:#F5CE62;border-color:rgba(245,206,98,0.4);">Exjugador / Leyenda</span>` : `<span class="pm-status-pill">Plantilla Activa</span>`);
+          const rolesHtml = activeRoles.length
+            ? `<div class="pm-roles-row">${activeRoles.map(r => `<span class="role-badge ${r.cls}">${r.label}</span>`).join('')}</div>`
+            : '';
+          const ovrHtml = ovr
+            ? `<div class="pm-ovr-box">
+                 <div class="pm-ovr-label">${ovrTag}</div>
+                 <div class="pm-ovr-val">${ovr}</div>
+                 <div class="pm-ovr-sub">${ovrSub}</div>
+               </div>`
+            : '';
+
+          pmHeader.innerHTML = `
+            <div class="pm-head-left">
+              ${avatarHtml}
+              <div style="min-width:0;">
+                <div class="pm-meta-top">
+                  <span class="pm-dorsal-pill">${numStr}</span>
+                  ${hofHtml}
+                  ${statusHtml}
+                </div>
+                <div class="pm-name">${p.nombre}${flagStr}</div>
+                ${perfil && perfil.apodo ? `<div class="pm-apodo">«${perfil.apodo}»</div>` : ''}
+                ${perfil && perfil.etapa ? `<div class="pm-etapa">📅 ${perfil.etapa}</div>` : (p.pais ? `<div class="pm-etapa">${p.flag} ${p.pais}</div>` : '')}
+                ${rolesHtml}
+              </div>
+            </div>
+            ${ovrHtml}
+          `;
+        }
+
+        function renderModalBody() {
+          const sections = [];
+
+          if (perfil && (hasPrime || hasActual)) {
+            const others = getAllProfiledPlayers().filter(x => normText(x.obj.nombre) !== normText(p.nombre));
+            const cmpObj = others.find(x => x.id === compareTargetId);
+
+            let primaryStats = radarMode === 'actual' ? perfil.actual : (perfil.prime || perfil.actual);
+            let secondaryStats = null;
+            let primaryName = radarMode === 'actual' ? `${p.nombre} (Actual · ${calcOvr(perfil.actual)})` : `${p.nombre} (Prime · ${calcOvr(perfil.prime || perfil.actual)})`;
+            let secondaryName = '';
+
+            if (cmpObj) {
+              primaryStats = perfil.prime || perfil.actual;
+              secondaryStats = cmpObj.obj.perfil.prime || cmpObj.obj.perfil.actual;
+              primaryName = `${p.nombre} (${calcOvr(primaryStats)})`;
+              secondaryName = `${cmpObj.obj.nombre} (${calcOvr(secondaryStats)})`;
+            } else if (radarMode === 'vs' && hasPrime && hasActual) {
+              primaryStats = perfil.prime;
+              secondaryStats = perfil.actual;
+              primaryName = `Prime (${calcOvr(perfil.prime)})`;
+              secondaryName = `Actual (${calcOvr(perfil.actual)})`;
+            }
+
+            const modePillsHtml = (hasPrime && hasActual) ? `
+              <div class="pm-mode-pills">
+                <button class="pm-mode-btn ${!cmpObj && radarMode === 'prime' ? 'active' : ''}" data-pm-mode="prime">★ Prime (${calcOvr(perfil.prime)})</button>
+                <button class="pm-mode-btn ${!cmpObj && radarMode === 'actual' ? 'active' : ''}" data-pm-mode="actual">⚡ Actual (${calcOvr(perfil.actual)})</button>
+                <button class="pm-mode-btn ${!cmpObj && radarMode === 'vs' ? 'active' : ''}" data-pm-mode="vs">⚔️ Prime vs Actual</button>
+              </div>` : '';
+
+            const cmpSelectHtml = others.length ? `
+              <select class="pm-compare-select" id="pmCompareSelect" aria-label="Comparar con otro jugador">
+                <option value="">⚔️ Comparar con...</option>
+                ${others.map(o => `<option value="${o.id}" ${o.id === compareTargetId ? 'selected' : ''}>vs ${o.label}</option>`).join('')}
+              </select>` : '';
+
+            const cmpHeaderHtml = secondaryStats ? `
+              <div class="pm-compare-header">
+                <div class="pm-cmp-pill"><span class="pm-cmp-dot" style="background:#22C55E;"></span>${primaryName}</div>
+                <div class="pm-cmp-pill"><span class="pm-cmp-dot" style="background:#60A5FA;"></span>${secondaryName}</div>
+              </div>` : '';
+
+            sections.push(`
+              <div class="pm-section">
+                <div class="pm-sec-head">
+                  <div class="pm-sec-title">📊 Resumen de Atributos</div>
+                  <button class="pm-info-btn" id="pmAxesInfoBtn" title="Qué significa cada sigla del hexágono">i</button>
+                </div>
+                <div class="pm-axes-legend" id="pmAxesLegend">
+                  ${RADAR_AXES.map(a => `<div><strong>${a.key}</strong> (${a.name}): ${a.desc}</div>`).join('')}
+                </div>
+                ${(modePillsHtml || cmpSelectHtml) ? `<div class="pm-radar-controls">${modePillsHtml}${cmpSelectHtml}</div>` : ''}
+                <div class="pm-radar-card">
+                  ${cmpHeaderHtml}
+                  ${renderRadarSVG(primaryStats, secondaryStats)}
+                  <div class="pm-radar-foot">
+                    <span><span class="pm-ref-dot"></span>Línea punteada: Promedio élite M.I (85)</span>
+                  </div>
+                </div>
+              </div>
+            `);
+
+            sections.push(`
+              <div class="pm-section">
+                <div class="pm-sec-head">
+                  <div class="pm-sec-title">🧠 ADN Táctico eFootball</div>
+                  <span class="pm-skill-hint">Toca Estilo o Rol para ver su definición</span>
+                </div>
+                <div class="pm-dna-grid">
+                  <div class="pm-dna-item has-def" data-dna-key="${perfil.estilo || ''}">
+                    <div class="pm-dna-lbl"><span>🎯 Estilo de Juego</span><span>ⓘ</span></div>
+                    <div class="pm-dna-val">${perfil.estilo || '—'}</div>
+                  </div>
+                  <div class="pm-dna-item">
+                    <div class="pm-dna-lbl"><span>📐 Formación Favorita</span></div>
+                    <div class="pm-dna-val">${perfil.formacion || '—'}</div>
+                  </div>
+                  <div class="pm-dna-item">
+                    <div class="pm-dna-lbl"><span>⭐ Carta Fetiche</span></div>
+                    <div class="pm-dna-val">${perfil.fetiche || '—'}</div>
+                  </div>
+                  <div class="pm-dna-item has-def" data-dna-key="${perfil.rolVS || ''}">
+                    <div class="pm-dna-lbl"><span>⚔️ Rol en Series VS</span><span>ⓘ</span></div>
+                    <div class="pm-dna-val">${perfil.rolVS || '—'}</div>
+                  </div>
+                </div>
+                <div class="pm-def-bar" id="pmDnaDefBar"></div>
+              </div>
+            `);
+
+            if (perfil.habilidades && perfil.habilidades.length) {
+              sections.push(`
+                <div class="pm-section">
+                  <div class="pm-sec-head">
+                    <div class="pm-sec-title">⚡ Habilidades Especiales (${perfil.habilidades.length})</div>
+                    <span class="pm-skill-hint">Toca una habilidad para ver qué significa</span>
+                  </div>
+                  <div class="pm-skills-wrap" id="pmSkillsWrap">
+                    ${perfil.habilidades.map((sk, idx) => `<button type="button" class="pm-skill-chip" data-skill-idx="${idx}">${sk}</button>`).join('')}
+                  </div>
+                  <div class="pm-def-bar" id="pmSkillDefBar"></div>
+                </div>
+              `);
+            }
+
+            sections.push(`
+              <div class="pm-section">
+                <div class="pm-sec-head">
+                  <div class="pm-sec-title">📜 Trayectoria y Perfil</div>
+                </div>
+                <div class="pm-career-pills">
+                  ${perfil.clanes ? `<span class="pm-career-pill"><span>🔁 Clanes:</span> ${perfil.clanes}</span>` : ''}
+                  ${perfil.eras ? `<span class="pm-career-pill"><span>🏆 Eras:</span> ${perfil.eras}</span>` : ''}
+                </div>
+                ${perfil.resena ? `<p class="pm-bio">${perfil.resena}</p>` : ''}
+              </div>
+            `);
+          } else {
+            sections.push(`
+              <div class="pm-pending-box">
+                <strong>📊 Informe de Scouting en Preparación</strong>
+                El radar hexagonal, ADN táctico y habilidades especiales de ${p.nombre} se cargarán próximamente. Mientras tanto puedes explorar su huella verificada en el museo abajo.
+              </div>
+            `);
+          }
+
+          const fp = getPlayerMuseumFootprint(p);
+          if (fp.matches.length || fp.classics.length) {
+            const kpisHtml = fp.matches.length ? `
+              <div class="pm-museum-kpis">
+                <span class="pm-mkpi">⚔️ Finales en actas: <strong>${fp.matches.length}</strong></span>
+                <span class="pm-mkpi">✅ Marca: <strong>${fp.g}G · ${fp.e}E · ${fp.p}P</strong></span>
+                <span class="pm-mkpi">⚽ Goles anotados: <strong>${fp.goalsFor}</strong></span>
+              </div>` : '';
+
+            const matchesHtml = fp.matches.length ? `
+              <div class="pm-duel-mini-list">
+                ${fp.matches.map(m => {
+                  const scoreTxt = m.res === 'NJ' ? 'N/J' : `${m.gMI} - ${m.gRival}`;
+                  const resTxt = m.res === 'W' ? 'G' : (m.res === 'D' ? 'E' : (m.res === 'NJ' ? '—' : 'P'));
+                  return `
+                    <div class="pm-duel-mini" data-pm-jump-hazana="${m.nro}">
+                      <div>
+                        <div class="pm-duel-mini-left">🏆 Trofeo #${m.nro} · ${m.torneo}</div>
+                        <div class="pm-duel-mini-sub">vs ${m.rivalPlayer} (${m.rivalClan}) · ${m.fecha}</div>
+                      </div>
+                      <div class="pm-duel-mini-right">
+                        <span class="riv-duel-score ${m.res}">${scoreTxt}</span>
+                        <span class="res-dot ${m.res}">${resTxt}</span>
+                      </div>
+                    </div>`;
+                }).join('')}
+              </div>` : '';
+
+            const classicsHtml = fp.classics.length ? `
+              <div class="riv-sublabel" style="margin-bottom:6px;">🔥 Figura destacada en Clásicos (${fp.classics.length})</div>
+              <div class="riv-chips">
+                ${fp.classics.map(c => `<button type="button" class="riv-player-chip ${c.doble ? 'gold' : ''}" data-pm-jump-riv="1" style="cursor:pointer;">⚔️ ${c.nombre}${c.doble ? ' (Doble camiseta)' : ''}</button>`).join('')}
+              </div>` : '';
+
+            sections.push(`
+              <div class="pm-section">
+                <div class="pm-sec-head">
+                  <div class="pm-sec-title">🏛️ Huella Verificada en el Museo</div>
+                  <span class="pm-skill-hint">Calculado automáticamente desde las actas</span>
+                </div>
+                ${kpisHtml}
+                ${matchesHtml}
+                ${classicsHtml}
+              </div>
+            `);
+          }
+
+          pmBody.innerHTML = sections.join('');
+
+          const axesBtn = document.getElementById('pmAxesInfoBtn');
+          const axesLeg = document.getElementById('pmAxesLegend');
+          if (axesBtn && axesLeg) {
+            axesBtn.addEventListener('click', () => {
+              axesBtn.classList.toggle('active');
+              axesLeg.classList.toggle('open');
+            });
+          }
+
+          pmBody.querySelectorAll('[data-pm-mode]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              compareTargetId = '';
+              radarMode = btn.dataset.pmMode;
+              renderModalHeader();
+              renderModalBody();
+            });
+          });
+
+          const cmpSel = document.getElementById('pmCompareSelect');
+          if (cmpSel) {
+            cmpSel.addEventListener('change', () => {
+              compareTargetId = cmpSel.value;
+              if (compareTargetId) radarMode = 'prime';
+              renderModalHeader();
+              renderModalBody();
+            });
+          }
+
+          const dnaDefBar = document.getElementById('pmDnaDefBar');
+          pmBody.querySelectorAll('.pm-dna-item.has-def').forEach(item => {
+            item.addEventListener('click', () => {
+              const key = item.dataset.dnaKey;
+              const wasActive = item.classList.contains('active');
+              pmBody.querySelectorAll('.pm-dna-item.has-def').forEach(x => x.classList.remove('active'));
+              if (wasActive || !key) {
+                dnaDefBar.classList.remove('open');
+              } else {
+                item.classList.add('active');
+                dnaDefBar.innerHTML = `<strong>${key}:</strong> ${lookupScoutingDef(key)}`;
+                dnaDefBar.classList.add('open');
+              }
+            });
+          });
+
+          const skillDefBar = document.getElementById('pmSkillDefBar');
+          pmBody.querySelectorAll('.pm-skill-chip').forEach(chip => {
+            chip.addEventListener('click', () => {
+              const sk = perfil.habilidades[Number(chip.dataset.skillIdx)];
+              const wasActive = chip.classList.contains('active');
+              pmBody.querySelectorAll('.pm-skill-chip').forEach(x => x.classList.remove('active'));
+              if (wasActive) {
+                skillDefBar.classList.remove('open');
+              } else {
+                chip.classList.add('active');
+                skillDefBar.innerHTML = `<strong>${sk}:</strong> ${lookupScoutingDef(sk)}`;
+                skillDefBar.classList.add('open');
+              }
+            });
+          });
+
+          pmBody.querySelectorAll('[data-pm-jump-hazana]').forEach(el => {
+            el.addEventListener('click', () => {
+              const nro = Number(el.dataset.pmJumpHazana);
+              closePlayerModal();
+              goToHazana(nro);
+            });
+          });
+
+          pmBody.querySelectorAll('[data-pm-jump-riv]').forEach(el => {
+            el.addEventListener('click', () => {
+              closePlayerModal();
+              switchTab('rivalidades');
+            });
+          });
+        }
+
+        renderModalHeader();
+        renderModalBody();
+        playerModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
       }
 
       // Render inicial
