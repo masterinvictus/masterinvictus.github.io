@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v29 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v30 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1950,7 +1950,7 @@ window.MI_DATA = {
       "fotoFull": "assets/players/felipemj-full.jpg",
       "salonFama": "leyenda",
       "perfil": {
-        "estado": "DT Activo - Semi-retirado",
+        "estado": "DT Activo - Retirado",
         "etapa": "2020 – Presente (Líder desde 2023)",
         "apodo": "Top one, MJ",
         "estilo": "Posesión Asfixiante",
@@ -1960,14 +1960,14 @@ window.MI_DATA = {
         "prime": {
           "ATQ": 94,
           "PAS": 99,
-          "REG": 92,
+          "REG": 93,
           "DEF": 97,
           "TAC": 98,
           "CLU": 97
         },
         "actual": {
           "ATQ": 84,
-          "PAS": 91,
+          "PAS": 90,
           "REG": 85,
           "DEF": 79,
           "TAC": 88,
@@ -2027,7 +2027,44 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/joel-ac.jpg",
       "fotoFull": "assets/players/joel-ac-full.jpg",
-      "salonFama": "leyenda"
+      "salonFama": "leyenda",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2023 – 2027",
+        "estilo": "Posesión Total (Tiki-Taka)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Zico",
+        "rolVS": "Todoterreno",
+        "prime": {
+          "ATQ": 94,
+          "PAS": 99,
+          "REG": 94,
+          "DEF": 92,
+          "TAC": 93,
+          "CLU": 93
+        },
+        "actual": {
+          "ATQ": 88,
+          "PAS": 93,
+          "REG": 89,
+          "DEF": 85,
+          "TAC": 85,
+          "CLU": 86
+        },
+        "habilidades": [
+          "🪄 ADN Fútbol Total",
+          "🎼 Director de Orquesta",
+          "🧭 Salida Limpia desde el Fondo",
+          "🕺 Maestro del Doble Toque",
+          "🌪️ Gambeta en Baldosa",
+          "⏱️ Enfriador de Partidos",
+          "🔄 Espíritu de Remontada",
+          "🏆 Bicampeón de Eras"
+        ],
+        "clanes": "Avengers → Black Leyends → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Considerado por los entendidos como el mejor ecuatoriano de todos los tiempos, brilló con un nivel excelso tanto en la era PES como en eFootball. Con más de tres años defendiendo la franja roja, es sinónimo de fútbol champagne, tiki-taka puro y noches de gloria que engrandecieron la vitrina de Master Invictus."
+      }
     },
     {
       "num": 5,
@@ -2095,7 +2132,7 @@ window.MI_DATA = {
       "salonFama": "idolo",
       "perfil": {
         "estado": "Activo",
-        "etapa": "2024 – 2026",
+        "etapa": "2024 – 2027",
         "apodo": "DK, Koren",
         "estilo": "Posesión Asfixiante",
         "formacion": "4-2-2-2",
@@ -2104,7 +2141,7 @@ window.MI_DATA = {
         "prime": {
           "ATQ": 96,
           "PAS": 99,
-          "REG": 98,
+          "REG": 97,
           "DEF": 93,
           "TAC": 96,
           "CLU": 94
@@ -2189,7 +2226,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2022 – 2026",
+        "etapa": "2022 – 2027",
         "apodo": "Monito",
         "estilo": "Posesión Vertical",
         "formacion": "4-3-1-2",
@@ -2197,10 +2234,10 @@ window.MI_DATA = {
         "rolVS": "Cazagigantes",
         "prime": {
           "ATQ": 90,
-          "PAS": 82,
+          "PAS": 84,
           "REG": 75,
           "DEF": 92,
-          "TAC": 83,
+          "TAC": 84,
           "CLU": 92
         },
         "actual": {
@@ -2365,14 +2402,14 @@ window.MI_DATA = {
       "salonFama": "leyenda",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2023 – 2026",
+        "etapa": "2023 – 2027",
         "apodo": "Karlanga",
         "estilo": "Posesión Vertical",
         "formacion": "4-3-1-2",
         "fetiche": "Messi",
         "rolVS": "Abridor de Serie",
         "prime": {
-          "ATQ": 91,
+          "ATQ": 92,
           "PAS": 93,
           "REG": 88,
           "DEF": 93,
@@ -2409,7 +2446,32 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/luis-fernando.jpg",
       "fotoFull": "assets/players/luis-fernando-full.jpg",
-      "salonFama": "historico"
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Activo",
+        "etapa": "2024 – 2027",
+        "estilo": "Posesión Vertical",
+        "formacion": "4-2-2-2",
+        "fetiche": "Kaká",
+        "rolVS": "Especialista en Ida y Vuelta",
+        "actual": {
+          "ATQ": 90,
+          "PAS": 93,
+          "REG": 91,
+          "DEF": 89,
+          "TAC": 90,
+          "CLU": 88
+        },
+        "habilidades": [
+          "⚡ Ping-Pong al Primer Toque",
+          "❄️ Efecto Bola de Nieve",
+          "🔋 Maestro de los Revulsivos",
+          "🔄 Espíritu de Remontada"
+        ],
+        "clanes": "Infeimus Blood → Olympus → Ragnarok → Niupi → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Forjado desde los albores de PES en 2018, dejó huella en algunos de los clanes más fuertes del circuito antes de desembarcar en Master Invictus. Con un fútbol maduro, pensante y táctico, vive hoy su prime absoluto defendiendo la franja roja y se consagra como una auténtica leyenda colombiana de época."
+      }
     },
     {
       "num": 22,
