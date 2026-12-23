@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v34 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v35 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2065,7 +2065,7 @@ window.MI_DATA = {
           "PAS": 97,
           "REG": 91,
           "DEF": 93,
-          "TAC": 92,
+          "TAC": 93,
           "CLU": 94
         },
         "actual": {
@@ -2398,7 +2398,40 @@ window.MI_DATA = {
       "roles": [
         "Junta Directiva"
       ],
-      "salonFama": "historico"
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Activo",
+        "etapa": "2024 – 2027",
+        "estilo": "Equilibrado / Control Total",
+        "formacion": "4-3-3",
+        "fetiche": "Vieira",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 92,
+          "PAS": 93,
+          "REG": 91,
+          "DEF": 90,
+          "TAC": 91,
+          "CLU": 92
+        },
+        "actual": {
+          "ATQ": 89,
+          "PAS": 90,
+          "REG": 90,
+          "DEF": 88,
+          "TAC": 85,
+          "CLU": 86
+        },
+        "habilidades": [
+          "↩️ Recorte hacia Adentro",
+          "✂️ Cazador de Líneas de Pase",
+          "🌀 Especialista en Rosca",
+          "🤝 Pilar de Vestuario"
+        ],
+        "clanes": "Elite Pes → Elite Jkz → Ragnarok → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Histórico peruano injustamente infravalorado tanto por su juego como por su liderazgo. Siempre cumplidor y dueño de un nivel competitivo a toda prueba, hoy aporta su jerarquía en la Junta Directiva y pelea palmo a palmo la titularidad en los VS más exigentes del club. Un seguro de vida cuya experiencia engrandece a Master Invictus."
+      }
     },
     {
       "num": 12,
@@ -2737,7 +2770,44 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/roney.jpg",
       "fotoFull": "assets/players/roney-full.jpg",
-      "salonFama": "referente"
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Activo",
+        "etapa": "2026 – 2027",
+        "estilo": "Camaleónico (Sub-Táctica)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Haaland",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 92,
+          "PAS": 93,
+          "REG": 92,
+          "DEF": 95,
+          "TAC": 94,
+          "CLU": 93
+        },
+        "actual": {
+          "ATQ": 88,
+          "PAS": 91,
+          "REG": 90,
+          "DEF": 92,
+          "TAC": 94,
+          "CLU": 92
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "👟 Especialista en Pase de la Muerte",
+          "🛡️ Muralla en Marca Manual",
+          "🤼 Protección de Balón",
+          "♟️ Ajedrecista en Cancha",
+          "⏱️ Enfriador de Partidos",
+          "💎 Antifrágil",
+          "🎭 Rey del Teatro"
+        ],
+        "clanes": "Shelby → Ragnarok → Indestructibles → Black Leyends → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Considerado por muchos el mejor costarricense de todos los tiempos y, sin discusión, el más versátil de su generación. Dueño de un palmarés envidiable forjado en los gigantes de la comunidad, llegó a Master Invictus para demostrar de inmediato su jerarquía, sumar nuevos títulos y consolidarse entre los mejores jugadores de la actualidad."
+      }
     },
     {
       "num": 25,
