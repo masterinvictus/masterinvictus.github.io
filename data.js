@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v31 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v32 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2010,10 +2010,10 @@ window.MI_DATA = {
         "rolVS": "Cazagigantes",
         "prime": {
           "ATQ": 96,
-          "PAS": 90,
+          "PAS": 91,
           "REG": 90,
           "DEF": 94,
-          "TAC": 90,
+          "TAC": 91,
           "CLU": 91
         },
         "actual": {
@@ -2065,7 +2065,7 @@ window.MI_DATA = {
           "PAS": 97,
           "REG": 90,
           "DEF": 91,
-          "TAC": 90,
+          "TAC": 92,
           "CLU": 94
         },
         "actual": {
@@ -2117,7 +2117,7 @@ window.MI_DATA = {
           "REG": 94,
           "DEF": 92,
           "TAC": 93,
-          "CLU": 93
+          "CLU": 94
         },
         "actual": {
           "ATQ": 88,
@@ -2271,7 +2271,7 @@ window.MI_DATA = {
           "PAS": 92,
           "REG": 92,
           "DEF": 93,
-          "TAC": 87,
+          "TAC": 89,
           "CLU": 90
         },
         "habilidades": [
@@ -2311,9 +2311,9 @@ window.MI_DATA = {
         "prime": {
           "ATQ": 90,
           "PAS": 84,
-          "REG": 75,
+          "REG": 76,
           "DEF": 92,
-          "TAC": 84,
+          "TAC": 85,
           "CLU": 92
         },
         "actual": {
@@ -2385,7 +2385,41 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/jamg.jpg",
       "fotoFull": "assets/players/jamg-full.jpg",
-      "salonFama": "historico"
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Retirado",
+        "etapa": "2023 – 2027",
+        "apodo": "Gudin",
+        "estilo": "Equilibrado / Control Total",
+        "formacion": "4-3-1-2",
+        "fetiche": "Cristiano Ronaldo",
+        "rolVS": "As Bajo la Manga",
+        "prime": {
+          "ATQ": 92,
+          "PAS": 94,
+          "REG": 88,
+          "DEF": 91,
+          "TAC": 90,
+          "CLU": 90
+        },
+        "actual": {
+          "ATQ": 78,
+          "PAS": 85,
+          "REG": 80,
+          "DEF": 78,
+          "TAC": 81,
+          "CLU": 80
+        },
+        "habilidades": [
+          "🧱 Bloque Compacto",
+          "👑 Líder de Era",
+          "🏆 Bicampeón de Eras",
+          "📶 Domador del Lag"
+        ],
+        "clanes": "Avengers → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Fundador de Avengers, uno de los clanes más temidos de la era PES. Tras cerrar aquel ciclo, dio el salto natural hacia la institución que mejor encarnaba el fútbol cruyffista: Master Invictus. Aunque hoy su huella pesa más desde la dirigencia que dentro del campo, nada borra su estatus como uno de los mejores mexicanos en la historia de PES."
+      }
     },
     {
       "num": 13,
@@ -2433,7 +2467,34 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/edson.jpg",
       "fotoFull": "assets/players/edson-full.jpg",
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Activo",
+        "etapa": "2023 – 2027",
+        "estilo": "Posesión Vertical",
+        "formacion": "3-4-2-1",
+        "fetiche": "Neymar",
+        "rolVS": "Abridor de Serie",
+        "actual": {
+          "ATQ": 93,
+          "PAS": 92,
+          "REG": 92,
+          "DEF": 90,
+          "TAC": 91,
+          "CLU": 92
+        },
+        "habilidades": [
+          "📐 Pase Puñalada",
+          "✂️ Cazador de Líneas de Pase",
+          "🕺 Maestro del Doble Toque",
+          "🌀 Especialista en Rosca",
+          "🦅 Salto a la Élite",
+          "🧊 Inmune al Tilt"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "eFootball",
+        "resena": "Auténtico One Club Man de Master Invictus e infravalorado como pocos en la comunidad. Lejos de los focos, lleva más de tres años regalando fútbol de alto vuelo y consistencia silenciosa por la franja roja. Un talento reservado para los verdaderos conocedores del buen juego, que dicta cátedra semana tras semana defendiendo un solo escudo."
+      }
     },
     {
       "num": 17,
@@ -2534,8 +2595,8 @@ window.MI_DATA = {
         "rolVS": "Especialista en Ida y Vuelta",
         "actual": {
           "ATQ": 88,
-          "PAS": 93,
-          "REG": 91,
+          "PAS": 92,
+          "REG": 90,
           "DEF": 85,
           "TAC": 90,
           "CLU": 91
