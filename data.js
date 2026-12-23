@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v30 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v31 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1999,7 +1999,45 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/josue.jpg",
       "fotoFull": "assets/players/josue-full.jpg",
-      "salonFama": "leyenda"
+      "salonFama": "leyenda",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2019 – 2027",
+        "apodo": "Godsue, Cholo",
+        "estilo": "Fútbol Rock & Roll",
+        "formacion": "4-2-2-2",
+        "fetiche": "Adriano",
+        "rolVS": "Cazagigantes",
+        "prime": {
+          "ATQ": 96,
+          "PAS": 90,
+          "REG": 90,
+          "DEF": 94,
+          "TAC": 90,
+          "CLU": 91
+        },
+        "actual": {
+          "ATQ": 88,
+          "PAS": 88,
+          "REG": 90,
+          "DEF": 84,
+          "TAC": 82,
+          "CLU": 86
+        },
+        "habilidades": [
+          "🏹 Centrador Quirúrgico",
+          "🧤 Control Manual de Arquero",
+          "⚡ Improvisación Pura",
+          "🔄 Camaleón de Sub-Táctica",
+          "🔄 Espíritu de Remontada",
+          "👑 Líder de Era",
+          "🏆 Bicampeón de Eras",
+          "🎲 Factor Caos"
+        ],
+        "clanes": "Infeimus Blood → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Rescatado de un clan al borde de desaparecer, nadie imaginó hasta dónde llegaría aquel peruano que arrancó sin focos ni etiquetas de crack. Sin ser el más estético, a pura garra, fútbol de barrio, improvisación y corazón gigante se ganó un nombre propio en la comunidad con triunfos inolvidables y condujo desde la capitanía al clan más grande de todos los tiempos."
+      }
     },
     {
       "num": 3,
@@ -2013,7 +2051,45 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/osorio.jpg",
       "fotoFull": "assets/players/osorio-full.jpg",
-      "salonFama": "leyenda"
+      "salonFama": "leyenda",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2020 – 2027",
+        "apodo": "Godsorio, Pantoja",
+        "estilo": "Posesión Total (Tiki-Taka)",
+        "formacion": "4-1-2-3",
+        "fetiche": "Cruyff",
+        "rolVS": "Estratega en Cancha",
+        "prime": {
+          "ATQ": 99,
+          "PAS": 97,
+          "REG": 90,
+          "DEF": 91,
+          "TAC": 90,
+          "CLU": 94
+        },
+        "actual": {
+          "ATQ": 88,
+          "PAS": 89,
+          "REG": 82,
+          "DEF": 83,
+          "TAC": 85,
+          "CLU": 80
+        },
+        "habilidades": [
+          "🪄 ADN Fútbol Total",
+          "🧭 Salida Limpia desde el Fondo",
+          "✂️ Cazador de Líneas de Pase",
+          "⚔️ Cazador de Clásicos",
+          "📈 Regularidad de Hierro",
+          "👑 Líder de Era",
+          "🤝 Pilar de Vestuario",
+          "🦚 Ego de Galáctico"
+        ],
+        "clanes": "Winning Eleven → Master Invictus → Elite Jkz → Toronto → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Polémico como pocos y dueño del ego más grande de la comunidad —con justa razón—, fue el mejor colombiano de la historia de PES y máximo exponente de la posesión cafetera. Aunque en eFootball no repitió esa cumbre, sus meses invicto y finales definidas lo hicieron inmortal: lo amas o lo odias, pero en Master Invictus tiene sitial eterno."
+      }
     },
     {
       "num": 4,
@@ -2196,7 +2272,7 @@ window.MI_DATA = {
           "REG": 92,
           "DEF": 93,
           "TAC": 87,
-          "CLU": 89
+          "CLU": 90
         },
         "habilidades": [
           "🔥 Gegenpressing Asfixiante",
@@ -2251,7 +2327,9 @@ window.MI_DATA = {
         "habilidades": [
           "🔒 Secador de Cracks",
           "💎 Antifrágil",
-          "🤝 Pilar de Vestuario"
+          "🤝 Pilar de Vestuario",
+          "📶 Domador del Lag",
+          "🧱 Antifútbol Letal"
         ],
         "clanes": "Instinct Soccer → TDA → Templarios → Avengers → TLM → Master Invictus",
         "eras": "PES Clásico & eFootball",
@@ -2455,12 +2533,12 @@ window.MI_DATA = {
         "fetiche": "Kaká",
         "rolVS": "Especialista en Ida y Vuelta",
         "actual": {
-          "ATQ": 90,
+          "ATQ": 88,
           "PAS": 93,
           "REG": 91,
-          "DEF": 89,
+          "DEF": 85,
           "TAC": 90,
-          "CLU": 88
+          "CLU": 91
         },
         "habilidades": [
           "⚡ Ping-Pong al Primer Toque",
