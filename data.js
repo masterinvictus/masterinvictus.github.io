@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v37 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v38 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1985,7 +1985,7 @@ window.MI_DATA = {
         ],
         "clanes": "Avengers → Master Invictus",
         "eras": "PES Clásico & eFootball",
-        "resena": "Comandante de la era más laureada de Master Invictus y fiel defensor de la identidad inspirada en el Fútbol Total. Campeón en PES Clásico y eFootball, forjó su estatus tanto en su prime dentro de la cancha como desde la pizarra en las noches más calientes del club."
+        "resena": "Considerado el mejor chileno en la historia de PES y parte del top 3 mundial de aquella era dorada, llevó su grandeza de la cancha a la pizarra. Campeón en PES Clásico y eFootball, asumió el mando en 2023 para comandar la etapa más laureada de Master Invictus, defendiendo siempre el Fútbol Total y marcando diferencias en las noches más calientes."
       }
     },
     {
@@ -3185,7 +3185,83 @@ window.MI_DATA = {
   ],
 
   // Fichas de perfil y radar para leyendas / exjugadores históricos (se abren desde el Salón de la Fama)
-  perfilesHistoricos: {},
+  perfilesHistoricos: {
+    "Stronda": {
+      "nombre": "Stronda",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "foto": "assets/players/stronda.jpg",
+      "fotoFull": "assets/players/stronda-full.jpg",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2020 – 2022",
+        "apodo": "Strondapro",
+        "estilo": "Contraataque Rápido (Gegenpressing)",
+        "formacion": "4-3-1-2",
+        "fetiche": "Rummenigge",
+        "rolVS": "Cerrador / Desempates",
+        "prime": {
+          "ATQ": 99,
+          "PAS": 94,
+          "REG": 95,
+          "DEF": 96,
+          "TAC": 96,
+          "CLU": 99
+        },
+        "habilidades": [
+          "📐 Pase Puñalada",
+          "✂️ Cazador de Líneas de Pase",
+          "🎭 Amague Letal",
+          "🎯 Definición Letal",
+          "⚡ Contragolpe Relámpago",
+          "🔋 Maestro de los Revulsivos",
+          "❄️ Sangre Fría en Finales",
+          "📈 Regularidad de Hierro"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico",
+        "resena": "Desembarcó en Master Invictus en la cumbre de su carrera, reconocido en el top 3 mundial y como el jugador más ganador a nivel individual. Sus dos temporadas con la franja roja dejaron incontables triunfos, decenas de títulos y una jerarquía pocas veces vista: para muchos el mejor del mundo en la era PES y el brasileño más ganador de su época."
+      }
+    },
+    "Bruninho": {
+      "nombre": "Bruninho",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2020 – 2022",
+        "estilo": "Posesión por Bandas y Bloque Ordenado",
+        "formacion": "4-2-2-2",
+        "fetiche": "Nedved",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 95,
+          "PAS": 98,
+          "REG": 96,
+          "DEF": 94,
+          "TAC": 99,
+          "CLU": 96
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "🧊 Posesión Asfixiante",
+          "🧭 Salida Limpia desde el Fondo",
+          "👟 Especialista en Pase de la Muerte",
+          "🌪️ Gambeta en Baldosa",
+          "❄️ Efecto Bola de Nieve",
+          "🧠 Lectura de Entretiempo",
+          "🧊 Inmune al Tilt"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico",
+        "resena": "Cuando preguntan por el brasileño más elegante que haya pisado PES, un solo nombre viene a la mente: Bruninho. Quizás no el más mediático ni el más laureado, pero sí el talento más fino y quien mejor encarnó el ADN de Master Invictus dentro de la cancha. Su huella futbolística lo consagró para siempre como ídolo eterno de la institución."
+      }
+    }
+  },
 
   // Ordenados del más reciente (#291) al más antiguo (#1)
   palmares: [

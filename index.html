@@ -2137,6 +2137,73 @@
     .player-card.tier-junta:hover { border-color: var(--red); }
     .player-card.tier-staff { border: 1.5px solid rgba(100, 116, 139, 0.42); }
     .player-card.tier-staff:hover { border-color: #64748B; }
+    .player-card.tier-icono {
+      border: 1.5px solid rgba(198, 151, 44, 0.62);
+      background: linear-gradient(135deg, var(--surface) 0%, var(--gold-soft) 100%);
+      box-shadow: 0 4px 16px rgba(198, 151, 44, 0.12);
+    }
+    [data-theme="dark"] .player-card.tier-icono {
+      background: linear-gradient(135deg, var(--surface) 0%, rgba(217, 169, 56, 0.08) 100%);
+    }
+    .player-card.tier-icono:hover { border-color: var(--gold); }
+    .player-card.tier-icono .tm-avatar-wrap {
+      border-color: var(--gold);
+      box-shadow: 0 4px 12px rgba(198, 151, 44, 0.25);
+    }
+    .player-card.tier-icono .tm-num-fallback { color: var(--gold-bright); }
+    .player-card.tier-icono .tm-dorsal-corner { color: var(--gold-bright); border-color: rgba(245, 206, 98, 0.45); }
+
+    /* Conmutador Plantel Actual | Iconos『M.I』 */
+    .roster-mode-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      padding: 5px;
+      margin: 22px 0 4px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .roster-mode-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--ink-soft);
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+    .roster-mode-tab:hover { color: var(--ink); background: var(--bg-soft); }
+    .roster-mode-tab.active {
+      background: var(--red);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(200, 16, 46, 0.28);
+    }
+    .roster-mode-tab.iconos-tab.active {
+      background: linear-gradient(135deg, #12121A 0%, #3A0A14 100%);
+      color: var(--gold-bright);
+      border: 1px solid rgba(245, 206, 98, 0.5);
+      box-shadow: 0 4px 14px rgba(198, 151, 44, 0.22);
+    }
+    .rm-count {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--bg-muted);
+      color: var(--ink);
+    }
+    .roster-mode-tab.active .rm-count { background: rgba(255, 255, 255, 0.22); color: #FFFFFF; }
+    .roster-mode-tab.iconos-tab.active .rm-count { background: rgba(245, 206, 98, 0.22); color: var(--gold-bright); }
+    @media (max-width: 520px) {
+      .roster-mode-switch { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+      .roster-mode-tab { justify-content: center; padding: 9px 10px; font-size: 0.8rem; gap: 5px; }
+    }
 
     /* Transfermarkt-style Headshot Box */
     .tm-avatar-wrap {
@@ -2795,6 +2862,46 @@
     .roster-ovr-legend .leg-a { color: #4ADE80; }
     .idol-chip.clickable-hof { cursor: pointer; }
     .idol-chip.clickable-hof:hover { border-color: var(--red); transform: translateY(-1px); }
+    .idol-chip.has-profile {
+      border-color: rgba(198, 151, 44, 0.58);
+      box-shadow: 0 2px 8px rgba(198, 151, 44, 0.1);
+    }
+    .chip-ovr {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 1px 5px;
+      border-radius: 999px;
+      background: #101018;
+      color: #F5CE62;
+      border: 1px solid rgba(245, 206, 98, 0.45);
+      line-height: 1.25;
+      margin-left: 1px;
+      font-variant-numeric: tabular-nums;
+    }
+    .hof-filter-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      border: 1.5px solid rgba(198, 151, 44, 0.55);
+      background: var(--gold-soft);
+      color: var(--gold-text);
+      transition: all 0.16s;
+      white-space: nowrap;
+    }
+    .hof-filter-btn:hover { border-color: var(--gold); transform: translateY(-1px); }
+    .hof-filter-btn.active {
+      background: #101018;
+      border-color: var(--gold-bright);
+      color: #F5CE62;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+    .idols-section.hof-only-profiled .idol-chip:not(.has-profile) { display: none; }
 
     .player-modal {
       position: fixed;
@@ -4000,6 +4107,7 @@
                 <span class="idol-chip">Diego F</span>
                 <span class="idol-chip">Jairo C</span>
                 <span class="idol-chip">Alejo</span>
+                <span class="idol-chip">Luiz Nub</span>
               </div>
             </div>
 
@@ -4097,7 +4205,16 @@
           <div class="staff-grid" id="staffGrid"></div>
         </div>
 
-        <div class="roster-controls">
+        <div class="roster-mode-switch" id="rosterModeSwitch" role="tablist" aria-label="Cambiar entre Plantel Actual e Iconos">
+          <button type="button" class="roster-mode-tab active" data-roster-mode="actual" role="tab" aria-selected="true">
+            👥 Plantel Actual <span class="rm-count" id="rmActualCount">55</span>
+          </button>
+          <button type="button" class="roster-mode-tab iconos-tab" data-roster-mode="iconos" role="tab" aria-selected="false">
+            ★ Iconos『M.I』 <span class="rm-count" id="rmIconosCount">0</span>
+          </button>
+        </div>
+
+        <div class="roster-controls" style="margin-top: 14px;">
           <div class="country-pills" id="countryPills"></div>
           <div class="search-wrap" style="min-width: 230px; flex: 0 1 290px;">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -4373,8 +4490,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v37) -->
-  <script src="data.js?v=37"></script>
+  <!-- Base de datos externa (v38) -->
+  <script src="data.js?v=38"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4456,13 +4573,53 @@
       const HAZANA_BY_NRO = new Map();
       (DATA.hazanas || []).forEach(h => HAZANA_BY_NRO.set(h.trophyNro, h));
 
-      // Lookup rápido de jugador por nombre (sin tildes, con alias y leyendas de Hazañas)
+      // Lookup rápido de jugador por nombre (sin tildes, prioridad: Plantilla > Iconos > Hazañas)
+      const PLANTILLA_KEYS = new Set(DATA.plantilla.map(p => normText(p.nombre)));
+      const HAZANA_PHOTO_BY_NAME = new Map();
+      (DATA.hazanas || []).forEach(h => {
+        if (h.protagonista && h.protagonista.foto) {
+          HAZANA_PHOTO_BY_NAME.set(normText(h.protagonista.nombre), {
+            foto: h.protagonista.foto,
+            fotoFull: h.protagonista.fotoFull || h.protagonista.foto
+          });
+        }
+      });
+
+      const HISTORIC_MAP = new Map();
+      const HISTORIC_LIST = [];
+      Object.entries(DATA.perfilesHistoricos || {}).forEach(([rawKey, rawVal]) => {
+        if (!rawVal) return;
+        const displayName = rawVal.nombre || rawKey;
+        const normKey = normText(displayName);
+        if (!normKey || PLANTILLA_KEYS.has(normKey)) return; // Plantilla siempre tiene prioridad (evita duplicados)
+        const isStructured = !!(rawVal.perfil && typeof rawVal.perfil === 'object');
+        const hazPic = HAZANA_PHOTO_BY_NAME.get(normKey);
+        const item = {
+          nombre: displayName,
+          code: rawVal.code || 'INT',
+          pais: rawVal.pais || 'Internacional',
+          flag: rawVal.flag || '🌎',
+          roles: [],
+          foto: rawVal.foto || (hazPic ? hazPic.foto : undefined),
+          fotoFull: rawVal.fotoFull || rawVal.foto || (hazPic ? hazPic.fotoFull : undefined),
+          salonFama: rawVal.salonFama || undefined,
+          perfil: isStructured ? rawVal.perfil : rawVal,
+          isHistoric: true
+        };
+        HISTORIC_MAP.set(normKey, item);
+        HISTORIC_LIST.push(item);
+      });
+
       const PLAYER_BY_NAME = new Map();
       function registerPlayerLookup(key, obj) {
         const k = normText(key);
         if (!k) return;
         const prev = PLAYER_BY_NAME.get(k);
-        if (!prev || (!prev.foto && obj.foto)) PLAYER_BY_NAME.set(k, obj);
+        if (!prev) {
+          PLAYER_BY_NAME.set(k, obj);
+        } else if (!prev.foto && obj.foto) {
+          PLAYER_BY_NAME.set(k, { ...prev, foto: obj.foto, fotoFull: obj.fotoFull || obj.foto });
+        }
       }
       DATA.plantilla.forEach(p => {
         registerPlayerLookup(p.nombre, p);
@@ -4470,12 +4627,16 @@
         if (normText(p.nombre) === 'carlinhos' && p.code === 'BR') registerPlayerLookup('Carlinhos (BR)', p);
         if (normText(p.nombre) === 'carlinhos' && p.code === 'BO') registerPlayerLookup('Carlinhos (BO)', p);
       });
+      HISTORIC_LIST.forEach(item => {
+        registerPlayerLookup(item.nombre, item);
+      });
       (DATA.hazanas || []).forEach(h => {
         if (h.protagonista && h.protagonista.foto) {
           registerPlayerLookup(h.protagonista.nombre, {
             nombre: h.protagonista.nombre,
             foto: h.protagonista.foto,
-            fotoFull: h.protagonista.fotoFull || h.protagonista.foto
+            fotoFull: h.protagonista.fotoFull || h.protagonista.foto,
+            isHistoric: true
           });
         }
       });
@@ -5282,26 +5443,68 @@
         }
       });
 
+      let rosterMode = 'actual'; // 'actual' | 'iconos'
       let selectedCountry = 'ALL';
       let selectedRank = 'ALL';
       let playerQuery = '';
-      const countryCounts = {};
-      DATA.plantilla.forEach(p => {
-        const key = `${p.flag} ${p.pais}`;
-        countryCounts[key] = (countryCounts[key] || 0) + 1;
-      });
-      const countryEntries = Object.entries(countryCounts).sort((a, b) => b[1] - a[1]);
+
+      function getActiveRosterSource() {
+        return rosterMode === 'iconos' ? HISTORIC_LIST : DATA.plantilla;
+      }
+
+      function syncRosterModeUI() {
+        const ac = document.getElementById('rmActualCount');
+        const ic = document.getElementById('rmIconosCount');
+        if (ac) ac.textContent = DATA.plantilla.length;
+        if (ic) ic.textContent = HISTORIC_LIST.length;
+        document.querySelectorAll('#rosterModeSwitch .roster-mode-tab').forEach(btn => {
+          const isAct = btn.dataset.rosterMode === rosterMode;
+          btn.classList.toggle('active', isAct);
+          btn.setAttribute('aria-selected', isAct ? 'true' : 'false');
+        });
+      }
+
+      const rosterModeSwitchEl = document.getElementById('rosterModeSwitch');
+      if (rosterModeSwitchEl) {
+        rosterModeSwitchEl.addEventListener('click', e => {
+          const btn = e.target.closest('.roster-mode-tab');
+          if (!btn || btn.dataset.rosterMode === rosterMode) return;
+          rosterMode = btn.dataset.rosterMode;
+          selectedCountry = 'ALL';
+          selectedRank = 'ALL';
+          playerQuery = '';
+          const ps = document.getElementById('playerSearch');
+          if (ps) {
+            ps.value = '';
+            ps.placeholder = rosterMode === 'iconos'
+              ? 'Buscar icono, país o rango...'
+              : 'Buscar jugador, país o rango...';
+          }
+          syncRosterModeUI();
+          renderCountryPills();
+          renderRankFilterBar();
+          renderRoster();
+        });
+      }
 
       const countryPillsEl = document.getElementById('countryPills');
       function renderCountryPills() {
+        const src = getActiveRosterSource();
+        const cCounts = {};
+        src.forEach(p => {
+          const key = `${p.flag} ${p.pais}`;
+          cCounts[key] = (cCounts[key] || 0) + 1;
+        });
+        const cEntries = Object.entries(cCounts).sort((a, b) => b[1] - a[1]);
+
         countryPillsEl.innerHTML = '';
         const allBtn = document.createElement('button');
         allBtn.className = 'country-pill' + (selectedCountry === 'ALL' ? ' active' : '');
-        allBtn.textContent = `🌎 Todos (${DATA.plantilla.length})`;
+        allBtn.textContent = `🌎 Todos (${src.length})`;
         allBtn.onclick = () => { selectedCountry = 'ALL'; renderCountryPills(); renderRoster(); };
         countryPillsEl.appendChild(allBtn);
 
-        countryEntries.forEach(([label, cnt]) => {
+        cEntries.forEach(([label, cnt]) => {
           const btn = document.createElement('button');
           btn.className = 'country-pill' + (selectedCountry === label ? ' active' : '');
           btn.textContent = `${label} (${cnt})`;
@@ -5317,22 +5520,32 @@
         if (rankKey === 'pres') return active.some(r => r.group === 'pres');
         if (rankKey === 'junta') return active.some(r => r.group === 'junta');
         if (rankKey === 'staff') return active.some(r => r.group === 'staff');
-        return p.salonFama === rankKey;
+        const hofKey = p.salonFama || HOF_TIER_BY_NAME.get(normText(p.nombre));
+        return hofKey === rankKey;
       }
 
       function renderRankFilterBar() {
         if (!rankFilterBarEl) return;
-        const defs = [
-          { key: 'ALL', label: 'Todos los rangos', cls: 'rf-all' },
-          { key: 'pres', label: '👑 Presidencia', cls: 'rf-pres' },
-          { key: 'junta', label: '🛡️ Junta Directiva', cls: 'rf-junta' },
-          { key: 'staff', label: '📋 Staff', cls: 'rf-staff' },
-          { sep: true },
-          { key: 'leyenda', label: '🏛️ Leyenda', cls: 'rf-leyenda' },
-          { key: 'idolo', label: '⭐ Ídolo', cls: 'rf-idolo' },
-          { key: 'historico', label: '⚔️ Histórico', cls: 'rf-historico' },
-          { key: 'referente', label: '🌎 Referente', cls: 'rf-referente' }
-        ];
+        const src = getActiveRosterSource();
+        const defs = rosterMode === 'iconos'
+          ? [
+              { key: 'ALL', label: 'Todos los rangos', cls: 'rf-all' },
+              { key: 'leyenda', label: '🏛️ Leyenda', cls: 'rf-leyenda' },
+              { key: 'idolo', label: '⭐ Ídolo', cls: 'rf-idolo' },
+              { key: 'historico', label: '⚔️ Histórico', cls: 'rf-historico' },
+              { key: 'referente', label: '🌎 Referente', cls: 'rf-referente' }
+            ]
+          : [
+              { key: 'ALL', label: 'Todos los rangos', cls: 'rf-all' },
+              { key: 'pres', label: '👑 Presidencia', cls: 'rf-pres' },
+              { key: 'junta', label: '🛡️ Junta Directiva', cls: 'rf-junta' },
+              { key: 'staff', label: '📋 Staff', cls: 'rf-staff' },
+              { sep: true },
+              { key: 'leyenda', label: '🏛️ Leyenda', cls: 'rf-leyenda' },
+              { key: 'idolo', label: '⭐ Ídolo', cls: 'rf-idolo' },
+              { key: 'historico', label: '⚔️ Histórico', cls: 'rf-historico' },
+              { key: 'referente', label: '🌎 Referente', cls: 'rf-referente' }
+            ];
         rankFilterBarEl.innerHTML = '';
         defs.forEach(item => {
           if (item.sep) {
@@ -5342,7 +5555,8 @@
             rankFilterBarEl.appendChild(sep);
             return;
           }
-          const cnt = DATA.plantilla.filter(p => playerMatchesRank(p, item.key)).length;
+          const cnt = src.filter(p => playerMatchesRank(p, item.key)).length;
+          if (rosterMode === 'iconos' && item.key !== 'ALL' && cnt === 0) return;
           const btn = document.createElement('button');
           btn.className = `rank-pill ${item.cls}` + (selectedRank === item.key ? ' active' : '');
           btn.innerHTML = item.key === 'ALL' ? item.label : `${item.label} <span>(${cnt})</span>`;
@@ -5357,14 +5571,17 @@
 
       const rosterGrid = document.getElementById('rosterGrid');
       function renderRoster() {
+        const src = getActiveRosterSource();
+        const isIconos = rosterMode === 'iconos';
         const q = normText(playerQuery);
-        const list = DATA.plantilla.filter(p => {
+        const list = src.filter(p => {
           const label = `${p.flag} ${p.pais}`;
           if (selectedCountry !== 'ALL' && label !== selectedCountry) return false;
           if (!playerMatchesRank(p, selectedRank)) return false;
           if (q) {
-            const hofInfo = p.salonFama ? HOF_META[p.salonFama] : null;
-            const hay = normText(`${p.nombre} ${p.pais} ${(p.roles || []).join(' ')} ${hofInfo ? hofInfo.search : ''} #${p.num}`);
+            const hofKey = p.salonFama || HOF_TIER_BY_NAME.get(normText(p.nombre));
+            const hofInfo = hofKey ? HOF_META[hofKey] : null;
+            const hay = normText(`${p.nombre} ${p.pais} ${(p.roles || []).join(' ')} ${hofInfo ? hofInfo.search : ''} ${p.num ? '#' + p.num : 'icono'}`);
             if (!hay.includes(q)) return false;
           }
           return true;
@@ -5372,28 +5589,38 @@
 
         const statusBarEl = document.getElementById('rosterStatusBar');
         if (statusBarEl) {
-          const totalWithPhoto = DATA.plantilla.filter(x => x.foto).length;
-          statusBarEl.innerHTML = `
-            <span>Mostrando <strong>${list.length}</strong> de <strong>${DATA.plantilla.length}</strong> jugadores</span>
-            <div class="roster-status-right">
-              <span class="roster-ovr-legend" title="Medias en cada ficha: Estrella = Prime, Rayo = Actual"><span class="leg-p">★ Prime</span> · <span class="leg-a">⚡ Actual</span></span>
-              <span class="roster-photo-pill">📸 ${totalWithPhoto} / ${DATA.plantilla.length} retratos</span>
-            </div>
-          `;
+          if (isIconos) {
+            statusBarEl.innerHTML = `
+              <span>Mostrando <strong>${list.length}</strong> de <strong>${src.length}</strong> Iconos『M.I』</span>
+              <div class="roster-status-right">
+                <span class="roster-ovr-legend" title="Valoración honorífica en versión Prime"><span class="leg-p">★ Versión Prime Honorífica</span></span>
+              </div>
+            `;
+          } else {
+            const totalWithPhoto = DATA.plantilla.filter(x => x.foto).length;
+            statusBarEl.innerHTML = `
+              <span>Mostrando <strong>${list.length}</strong> de <strong>${DATA.plantilla.length}</strong> jugadores</span>
+              <div class="roster-status-right">
+                <span class="roster-ovr-legend" title="Medias en cada ficha: Estrella = Prime, Rayo = Actual"><span class="leg-p">★ Prime</span> · <span class="leg-a">⚡ Actual</span></span>
+                <span class="roster-photo-pill">📸 ${totalWithPhoto} / ${DATA.plantilla.length} retratos</span>
+              </div>
+            `;
+          }
         }
         if (!list.length) {
           rosterGrid.innerHTML = `
             <div class="empty-state" style="grid-column: 1 / -1;">
-              <p style="font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:6px;">No se encontraron jugadores con ese filtro</p>
+              <p style="font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:6px;">No se encontraron ${isIconos ? 'iconos' : 'jugadores'} con ese filtro</p>
               <p>Prueba limpiando el buscador o seleccionando "Todos".</p>
             </div>`;
           return;
         }
-        rosterGrid.innerHTML = list.map(p => {
-          const activeRoles = getPlayerActiveRoles(p);
-          const tierCls = getPlayerDominantTier(activeRoles);
-          const hof = p.salonFama ? HOF_META[p.salonFama] : null;
-          const numStr = String(p.num).padStart(2, '0');
+        rosterGrid.innerHTML = list.map((p, idx) => {
+          const activeRoles = isIconos ? [] : getPlayerActiveRoles(p);
+          const tierCls = isIconos ? 'tier-icono' : getPlayerDominantTier(activeRoles);
+          const hofKey = p.salonFama || HOF_TIER_BY_NAME.get(normText(p.nombre));
+          const hof = hofKey ? HOF_META[hofKey] : null;
+          const numStr = p.num ? String(p.num).padStart(2, '0') : '★';
 
           const hofMedalHtml = hof
             ? `<span class="hof-medal ${hof.cls} js-go-hof" title="${hof.title}">${hof.label}</span>`
@@ -5401,7 +5628,9 @@
 
           const rolesHtml = activeRoles.length
             ? `<div class="player-roles">${activeRoles.map(r => `<span class="role-badge ${r.cls}">${r.label}</span>`).join('')}</div>`
-            : '';
+            : (isIconos && p.perfil && p.perfil.etapa
+                ? `<div class="player-roles"><span class="role-badge role-pres">★ Icono · ${p.perfil.etapa}</span></div>`
+                : '');
 
           const primeOvr = p.perfil && p.perfil.prime ? calcOvr(p.perfil.prime) : null;
           const actualOvr = p.perfil && p.perfil.actual ? calcOvr(p.perfil.actual) : null;
@@ -5414,17 +5643,18 @@
             scoutingBadge = `<span class="tm-scouting-pill" title="Media Actual: ${actualOvr} — Abrir ficha completa"><span class="ovr-a">⚡ ${actualOvr}</span></span>`;
           }
 
+          const cornerLabel = p.num ? `#${numStr}` : '★';
           const avatarHtml = p.foto
             ? `<div class="tm-avatar-wrap">
                  <img src="${p.foto}" alt="${p.nombre}" loading="lazy" />
-                 <span class="tm-dorsal-corner">#${numStr}</span>
+                 <span class="tm-dorsal-corner">${cornerLabel}</span>
                </div>`
             : `<div class="tm-avatar-wrap">
                  <span class="tm-num-fallback">${numStr}</span>
                </div>`;
 
           return `
-            <div class="player-card ${tierCls} ${p.foto ? 'has-photo' : ''}" data-open-player-num="${p.num}" title="Pincha para abrir la ficha oficial de ${p.nombre}">
+            <div class="player-card ${tierCls} ${p.foto ? 'has-photo' : ''}" data-open-roster-idx="${idx}" title="Pincha para abrir la ficha oficial de ${p.nombre}">
               ${avatarHtml}
               <div class="player-info">
                 <div class="player-head-row">
@@ -5441,10 +5671,9 @@
           `;
         }).join('');
 
-        rosterGrid.querySelectorAll('.player-card[data-open-player-num]').forEach(card => {
+        rosterGrid.querySelectorAll('.player-card[data-open-roster-idx]').forEach(card => {
           card.addEventListener('click', () => {
-            const num = Number(card.dataset.openPlayerNum);
-            const pl = DATA.plantilla.find(x => x.num === num);
+            const pl = list[Number(card.dataset.openRosterIdx)];
             if (pl) openPlayerModal(pl);
           });
         });
@@ -5621,15 +5850,22 @@
                    </div>`
                 : `<p class="riv-empty-mini">Sin duelos individuales cargados todavía para este clásico.</p>`);
 
+          const renderRivChip = (rawNm, isGold) => {
+            const canonical = rawNm === 'ReadyForIt (Luis David)' ? 'ReadyForIt'
+              : (rawNm === 'Eugenio (Velhinho)' ? 'Velhinho' : rawNm);
+            const pl = getPlayerByName(canonical);
+            const safeName = rawNm.replace(/"/g, '&quot;');
+            const ovr = pl && pl.perfil ? getPrimaryOvr(pl.perfil) : null;
+            const ovrTag = ovr ? `<span class="chip-ovr">★ ${ovr}</span>` : '';
+            const goldCls = isGold ? ' gold' : '';
+            if (pl && pl.foto) {
+              return `<button type="button" class="riv-player-chip${goldCls} with-pic clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}"><img src="${pl.foto}" alt="${safeName}" />${rawNm}${ovrTag}</button>`;
+            }
+            return `<button type="button" class="riv-player-chip${goldCls} clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}">${rawNm}${ovrTag}</button>`;
+          };
+
           const figMIHtml = (r.figurasMI && r.figurasMI.length)
-            ? r.figurasMI.map(name => {
-                const pl = getPlayerByName(name);
-                const safeName = name.replace(/"/g, '&quot;');
-                if (pl && pl.foto) {
-                  return `<button type="button" class="riv-player-chip with-pic clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}"><img src="${pl.foto}" alt="${safeName}" />${name}</button>`;
-                }
-                return `<button type="button" class="riv-player-chip clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}">${name}</button>`;
-              }).join('')
+            ? r.figurasMI.map(name => renderRivChip(name, false)).join('')
             : `<span class="riv-empty-mini">Por cargar</span>`;
 
           const figRivHtml = (r.figurasRival && r.figurasRival.length)
@@ -5638,14 +5874,7 @@
 
           const dobleHtml = (r.dobleCamiseta && r.dobleCamiseta.length)
             ? `<div class="riv-sublabel both">★ Jugaron en ambos clanes</div>
-               <div class="riv-chips">${r.dobleCamiseta.map(n => {
-                 const pl = getPlayerByName(n);
-                 const safeName = n.replace(/"/g, '&quot;');
-                 if (pl && pl.foto) {
-                   return `<button type="button" class="riv-player-chip gold with-pic clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}"><img src="${pl.foto}" alt="${safeName}" />${n}</button>`;
-                 }
-                 return `<button type="button" class="riv-player-chip gold clickable-mi" data-open-riv-player="${safeName}" title="Abrir ficha oficial de ${safeName}">${n}</button>`;
-               }).join('')}</div>`
+               <div class="riv-chips">${r.dobleCamiseta.map(n => renderRivChip(n, true)).join('')}</div>`
             : '';
 
           const isPesRiv = r.era === 'Era PES Clásico';
@@ -5733,10 +5962,11 @@
       }
 
 
-      // ================= SALÓN DE LA FAMA: AVATARES Y CONTADORES =================
+      // ================= SALÓN DE LA FAMA: AVATARES, MEDIAS Y CONTADORES =================
       const HOF_TIER_BY_NAME = new Map();
       function enhanceHallOfFame() {
         let totalHof = 0;
+        let profiledHof = 0;
         document.querySelectorAll('#view-historia .idol-group-card').forEach(card => {
           const chips = card.querySelectorAll('.idol-chip');
           totalHof += chips.length;
@@ -5759,20 +5989,43 @@
             const rawName = chip.textContent.trim();
             HOF_TIER_BY_NAME.set(normText(rawName), hofTierKey);
             const pl = getPlayerByName(rawName);
+            const ovr = pl && pl.perfil ? getPrimaryOvr(pl.perfil) : null;
+            const ovrTag = ovr ? `<span class="chip-ovr">★ ${ovr}</span>` : '';
             chip.classList.add('clickable-hof');
-            chip.title = `Abrir ficha oficial de ${rawName}`;
+            if (ovr) {
+              chip.classList.add('has-profile');
+              profiledHof++;
+            }
+            chip.title = ovr ? `Abrir ficha y radar de ${rawName} (Prime ${ovr})` : `Abrir ficha oficial de ${rawName}`;
             if (pl && pl.foto) {
               chip.classList.add('with-pic');
-              chip.innerHTML = `<img src="${pl.foto}" alt="${rawName}" loading="lazy" />${rawName}`;
+              chip.innerHTML = `<img src="${pl.foto}" alt="${rawName}" loading="lazy" />${rawName}${ovrTag}`;
+            } else if (ovrTag) {
+              chip.innerHTML = `${rawName}${ovrTag}`;
             }
             chip.addEventListener('click', () => {
               openPlayerModal(pl || { nombre: rawName, salonFama: hofTierKey, isHistoric: true });
             });
           });
         });
+        const hofSection = document.getElementById('salonFamaSection');
+        const hofHead = hofSection ? hofSection.querySelector('.idols-head') : null;
+        if (hofHead && profiledHof > 0 && !document.getElementById('hofOnlyProfiledBtn')) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.id = 'hofOnlyProfiledBtn';
+          btn.className = 'hof-filter-btn';
+          btn.textContent = `★ Solo con ficha (${profiledHof})`;
+          btn.addEventListener('click', () => {
+            const on = hofSection.classList.toggle('hof-only-profiled');
+            btn.classList.toggle('active', on);
+            btn.textContent = on ? `✓ Mostrando con ficha (${profiledHof})` : `★ Solo con ficha (${profiledHof})`;
+          });
+          hofHead.appendChild(btn);
+        }
         const hofSub = document.querySelector('#view-historia .idols-head p');
         if (hofSub && totalHof > 0) {
-          hofSub.textContent = `${totalHof} nombres que construyeron la grandeza de Master Invictus, reunidos bajo un mismo escudo. Pincha cualquier nombre para abrir su ficha oficial.`;
+          hofSub.textContent = `${totalHof} nombres que construyeron la grandeza de Master Invictus, reunidos bajo un mismo escudo. Los marcados con ★ ya cuentan con ficha y radar completos.`;
         }
       }
 
@@ -6024,8 +6277,8 @@
           }
         };
         DATA.plantilla.forEach(p => { if (p.perfil) addEntries(`pl-${p.num}`, p, ''); });
-        Object.entries(DATA.perfilesHistoricos || {}).forEach(([name, perfil]) => {
-          if (perfil) addEntries(`hist-${normText(name)}`, { nombre: name, perfil, isHistoric: true }, ' [Hist.]');
+        HISTORIC_LIST.forEach(item => {
+          if (item.perfil) addEntries(`icono-${normText(item.nombre)}`, item, ' [Icono]');
         });
         return list;
       }
@@ -6215,17 +6468,30 @@
 
       function openPlayerModal(rawObj) {
         let p = { ...rawObj };
-        if (!p.perfil && DATA.perfilesHistoricos && DATA.perfilesHistoricos[p.nombre]) {
-          p.perfil = DATA.perfilesHistoricos[p.nombre];
+        const normName = normText(p.nombre);
+        if (p.num === undefined && HISTORIC_MAP.has(normName)) {
+          const hist = HISTORIC_MAP.get(normName);
+          p = {
+            ...hist,
+            ...p,
+            perfil: p.perfil || hist.perfil,
+            foto: p.foto || hist.foto,
+            fotoFull: p.fotoFull || hist.fotoFull,
+            pais: p.pais || hist.pais,
+            flag: p.flag || hist.flag,
+            code: p.code || hist.code,
+            salonFama: p.salonFama || hist.salonFama,
+            isHistoric: true
+          };
         }
-        if (!p.salonFama && HOF_TIER_BY_NAME.has(normText(p.nombre))) {
-          p.salonFama = HOF_TIER_BY_NAME.get(normText(p.nombre));
+        if (!p.salonFama && HOF_TIER_BY_NAME.has(normName)) {
+          p.salonFama = HOF_TIER_BY_NAME.get(normName);
         }
         if (p.num === undefined) p.isHistoric = true;
         const perfil = p.perfil || null;
         const activeRoles = p.roles ? getPlayerActiveRoles(p) : [];
         const hof = p.salonFama ? HOF_META[p.salonFama] : null;
-        const numStr = p.num ? `#${String(p.num).padStart(2, '0')}` : 'HISTÓRICO';
+        const numStr = p.num ? `#${String(p.num).padStart(2, '0')}` : '★ ICONO';
         const flagStr = p.flag ? ` ${p.flag}` : '';
 
         const hasPrime = !!(perfil && perfil.prime);
@@ -6256,9 +6522,11 @@
             : `<div class="pm-avatar"><span class="pm-avatar-num">${p.num ? String(p.num).padStart(2, '0') : '★'}</span></div>`;
 
           const hofHtml = hof ? `<span class="hof-medal ${hof.cls}">${hof.label}</span>` : '';
-          const statusHtml = perfil && perfil.estado
-            ? `<span class="pm-status-pill">${perfil.estado}</span>`
-            : (p.isHistoric ? `<span class="pm-status-pill" style="background:rgba(245,206,98,0.16);color:#F5CE62;border-color:rgba(245,206,98,0.4);">Exjugador / Leyenda</span>` : `<span class="pm-status-pill">Plantilla Activa</span>`);
+          const statusHtml = p.isHistoric
+            ? `<span class="pm-status-pill" style="background:rgba(245,206,98,0.16);color:#F5CE62;border-color:rgba(245,206,98,0.45);">${(perfil && perfil.estado) ? perfil.estado : 'Exjugador'}</span>`
+            : (perfil && perfil.estado
+                ? `<span class="pm-status-pill">${perfil.estado}</span>`
+                : `<span class="pm-status-pill">Plantilla Activa</span>`);
           const rolesHtml = activeRoles.length
             ? `<div class="pm-roles-row">${activeRoles.map(r => `<span class="role-badge ${r.cls}">${r.label}</span>`).join('')}</div>`
             : '';
@@ -6546,6 +6814,7 @@
 
       // Render inicial
       enhanceHallOfFame();
+      syncRosterModeUI();
       renderRivKpis();
       renderRivalidades();
       renderYearPills();
