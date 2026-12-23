@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v32 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v33 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2010,11 +2010,11 @@ window.MI_DATA = {
         "rolVS": "Cazagigantes",
         "prime": {
           "ATQ": 96,
-          "PAS": 91,
+          "PAS": 92,
           "REG": 90,
           "DEF": 94,
           "TAC": 91,
-          "CLU": 91
+          "CLU": 92
         },
         "actual": {
           "ATQ": 88,
@@ -2064,7 +2064,7 @@ window.MI_DATA = {
           "ATQ": 99,
           "PAS": 97,
           "REG": 90,
-          "DEF": 91,
+          "DEF": 93,
           "TAC": 92,
           "CLU": 94
         },
@@ -2115,7 +2115,7 @@ window.MI_DATA = {
           "ATQ": 94,
           "PAS": 99,
           "REG": 94,
-          "DEF": 92,
+          "DEF": 93,
           "TAC": 93,
           "CLU": 94
         },
@@ -2347,7 +2347,34 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/andres.jpg",
       "fotoFull": "assets/players/andres-full.jpg",
-      "salonFama": "historico"
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2024 – 2027",
+        "estilo": "Contraataque Rápido",
+        "formacion": "4-3-3",
+        "fetiche": "Mbappé",
+        "rolVS": "Especialista en Relámpagos",
+        "actual": {
+          "ATQ": 89,
+          "PAS": 90,
+          "REG": 87,
+          "DEF": 88,
+          "TAC": 87,
+          "CLU": 89
+        },
+        "habilidades": [
+          "⚡ Ping-Pong al Primer Toque",
+          "🔥 Gegenpressing Asfixiante",
+          "⚡ Contragolpe Relámpago",
+          "🦅 Salto a la Élite",
+          "🧱 Antifútbol Letal",
+          "⚡ Síndrome del 1-0 Abajo"
+        ],
+        "clanes": "The Crushers → Master Invictus",
+        "eras": "eFootball",
+        "resena": "Representante puro del eFootball moderno, dio sus primeros pasos en The Crushers antes de pegar el gran salto de su carrera a Master Invictus. Fiel a la escuela Klopp —vertical, intenso y asfixiante—, tiene una idea clara y un techo enorme: el circuito mundial aún no está preparado para cuando desate todo su potencial con la franja roja."
+      }
     },
     {
       "num": 10,
@@ -2480,8 +2507,8 @@ window.MI_DATA = {
           "PAS": 92,
           "REG": 92,
           "DEF": 90,
-          "TAC": 91,
-          "CLU": 92
+          "TAC": 89,
+          "CLU": 91
         },
         "habilidades": [
           "📐 Pase Puñalada",
@@ -2552,7 +2579,7 @@ window.MI_DATA = {
           "PAS": 93,
           "REG": 88,
           "DEF": 93,
-          "TAC": 90,
+          "TAC": 92,
           "CLU": 94
         },
         "actual": {
