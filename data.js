@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v36 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v37 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2019,7 +2019,7 @@ window.MI_DATA = {
         "actual": {
           "ATQ": 88,
           "PAS": 88,
-          "REG": 90,
+          "REG": 88,
           "DEF": 84,
           "TAC": 82,
           "CLU": 86
@@ -2266,6 +2266,14 @@ window.MI_DATA = {
         "formacion": "4-2-2-2",
         "fetiche": "Gullit",
         "rolVS": "Todoterreno",
+        "prime": {
+          "ATQ": 95,
+          "PAS": 93,
+          "REG": 93,
+          "DEF": 94,
+          "TAC": 90,
+          "CLU": 92
+        },
         "actual": {
           "ATQ": 94,
           "PAS": 92,
@@ -2560,7 +2568,45 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/alan-a.jpg",
       "fotoFull": "assets/players/alan-a-full.jpg",
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Retirado",
+        "etapa": "2018 – 2027",
+        "apodo": "Naranjilla",
+        "estilo": "Ping-Pong Vertical",
+        "formacion": "4-3-1-2",
+        "fetiche": "Messi",
+        "rolVS": "Abridor de Serie",
+        "prime": {
+          "ATQ": 95,
+          "PAS": 94,
+          "REG": 92,
+          "DEF": 94,
+          "TAC": 92,
+          "CLU": 95
+        },
+        "actual": {
+          "ATQ": 85,
+          "PAS": 82,
+          "REG": 77,
+          "DEF": 82,
+          "TAC": 83,
+          "CLU": 82
+        },
+        "habilidades": [
+          "📡 Maestro del Pase Largo",
+          "⚡ Ping-Pong al Primer Toque",
+          "🔥 Gegenpressing Asfixiante",
+          "⚡ Improvisación Pura",
+          "⚡ Contragolpe Relámpago",
+          "💎 Antifrágil",
+          "🏆 Bicampeón de Eras",
+          "🌋 Modo Berserker"
+        ],
+        "clanes": "Fucking Master → Master Invictus → Ragnarok → Niupi → Necronix → Shelby → Indestructibles → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Pionero y fundador de Master Invictus. Aunque recorrió grandes clanes, ni sumando todas esas etapas iguala la huella que dejó con la franja roja. Sinónimo absoluto de fútbol champagne —no intentes entenderlo, solo disfrútalo—, alcanzó un prime demoledor en PES y eFootball para coronarse, sin debate posible, como el mejor paraguayo de todos los tiempos."
+      }
     },
     {
       "num": 16,
@@ -2636,11 +2682,11 @@ window.MI_DATA = {
         },
         "actual": {
           "ATQ": 86,
-          "PAS": 90,
+          "PAS": 88,
           "REG": 85,
           "DEF": 89,
           "TAC": 91,
-          "CLU": 88
+          "CLU": 87
         },
         "habilidades": [
           "🎼 Director de Orquesta",
@@ -2675,8 +2721,8 @@ window.MI_DATA = {
         "fetiche": "Messi",
         "rolVS": "Seguro de Vida",
         "prime": {
-          "ATQ": 91,
-          "PAS": 90,
+          "ATQ": 92,
+          "PAS": 92,
           "REG": 89,
           "DEF": 95,
           "TAC": 91,
