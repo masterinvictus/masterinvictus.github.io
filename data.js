@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v33 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v34 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2063,7 +2063,7 @@ window.MI_DATA = {
         "prime": {
           "ATQ": 99,
           "PAS": 97,
-          "REG": 90,
+          "REG": 91,
           "DEF": 93,
           "TAC": 92,
           "CLU": 94
@@ -2472,7 +2472,43 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/jessinho.jpg",
       "fotoFull": "assets/players/jessinho-full.jpg",
-      "salonFama": "referente"
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2025 – 2027",
+        "estilo": "Bloque Medio y Transición Directa",
+        "formacion": "4-3-1-2",
+        "fetiche": "Mbappé",
+        "rolVS": "Abridor de Serie",
+        "prime": {
+          "ATQ": 93,
+          "PAS": 90,
+          "REG": 89,
+          "DEF": 95,
+          "TAC": 91,
+          "CLU": 93
+        },
+        "actual": {
+          "ATQ": 84,
+          "PAS": 85,
+          "REG": 88,
+          "DEF": 83,
+          "TAC": 83,
+          "CLU": 85
+        },
+        "habilidades": [
+          "🚨 Antídoto Anti-Saque",
+          "🎯 Definición Letal",
+          "⚡ Contragolpe Relámpago",
+          "🦅 Olfato de Área",
+          "❄️ Efecto Bola de Nieve",
+          "🔋 Maestro de los Revulsivos",
+          "🧱 Antifútbol Letal"
+        ],
+        "clanes": "Elite Jkz → Master Invictus",
+        "eras": "eFootball",
+        "resena": "Forjó un prime arrollador en los albores de eFootball, brillando entre los mejores del continente dentro de la cancha y liderando con carácter su antigua institución. Tras consagrarse en importantes torneos individuales, desembarcó en Master Invictus decidido a despertar aquella versión temible y escribir su propia historia defendiendo la franja roja."
+      }
     },
     {
       "num": 15,
@@ -2543,7 +2579,44 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/pineda.jpg",
       "fotoFull": "assets/players/pineda-full.jpg",
-      "salonFama": "historico"
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2019 – 2027",
+        "estilo": "Catenaccio Moderno",
+        "formacion": "4-3-1-2",
+        "fetiche": "Messi",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 91,
+          "PAS": 90,
+          "REG": 89,
+          "DEF": 95,
+          "TAC": 91,
+          "CLU": 92
+        },
+        "actual": {
+          "ATQ": 86,
+          "PAS": 84,
+          "REG": 90,
+          "DEF": 88,
+          "TAC": 86,
+          "CLU": 83
+        },
+        "habilidades": [
+          "🛑 Destructor de Contras",
+          "🎯 Definición Letal",
+          "⚡ Contragolpe Relámpago",
+          "🦅 Olfato de Área",
+          "🍀 Factor Konami",
+          "📶 Domador del Lag",
+          "🧱 Antifútbol Letal",
+          "🎰 Victoria Fea"
+        ],
+        "clanes": "Diabolos → Fucking Master → Master Invictus → Predator → LCDP → Avengers → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Rey indiscutido del fútbol antiestético y uno de los mejores mexicanos de la era PES. Infravalorado por las formas, pero irrefutable en los números: en su prime 2019–2020 era capaz de derribar a cualquiera. Enfrentarlo en un VS era sinónimo de sufrir de principio a fin; en todo campeón alguien debe meter la pierna fuerte, y Pineda convirtió ese oficio en leyenda."
+      }
     },
     {
       "num": 19,
@@ -2920,6 +2993,16 @@ window.MI_DATA = {
       "pais": "México",
       "flag": "🇲🇽",
       "roles": []
+    },
+    {
+      "num": 55,
+      "nombre": "Lalo",
+      "code": "MX",
+      "pais": "México",
+      "flag": "🇲🇽",
+      "roles": [],
+      "foto": "assets/players/lalo.jpg",
+      "salonFama": "referente"
     }
   ],
 
