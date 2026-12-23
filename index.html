@@ -2753,22 +2753,46 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      font-size: 0.64rem;
+      font-size: 0.65rem;
       font-weight: 800;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.02em;
       padding: 2px 7px;
-      border-radius: 6px;
+      border-radius: 7px;
       background: linear-gradient(135deg, #0D0D12 0%, #261017 100%);
       color: var(--gold-bright);
       border: 1px solid rgba(200, 16, 46, 0.45);
       white-space: nowrap;
       flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
     }
+    .tm-scouting-pill .ovr-p { color: #F5CE62; }
+    .tm-scouting-pill .ovr-sep { color: rgba(255, 255, 255, 0.32); font-weight: 700; }
+    .tm-scouting-pill .ovr-a { color: #4ADE80; }
     [data-theme="dark"] .tm-scouting-pill {
-      background: rgba(225, 29, 62, 0.22);
+      background: rgba(225, 29, 62, 0.2);
       color: #F7D46E;
-      border-color: rgba(245, 206, 98, 0.45);
+      border-color: rgba(245, 206, 98, 0.42);
     }
+    .roster-status-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .roster-ovr-legend {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #101018;
+      border: 1px solid rgba(200, 16, 46, 0.35);
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #D4D4E0;
+    }
+    .roster-ovr-legend .leg-p { color: #F5CE62; }
+    .roster-ovr-legend .leg-a { color: #4ADE80; }
     .idol-chip.clickable-hof { cursor: pointer; }
     .idol-chip.clickable-hof:hover { border-color: var(--red); transform: translateY(-1px); }
 
@@ -4349,8 +4373,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v35) -->
-  <script src="data.js?v=35"></script>
+  <!-- Base de datos externa (v36) -->
+  <script src="data.js?v=36"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -5351,7 +5375,10 @@
           const totalWithPhoto = DATA.plantilla.filter(x => x.foto).length;
           statusBarEl.innerHTML = `
             <span>Mostrando <strong>${list.length}</strong> de <strong>${DATA.plantilla.length}</strong> jugadores</span>
-            <span class="roster-photo-pill">📸 ${totalWithPhoto} / ${DATA.plantilla.length} retratos oficiales</span>
+            <div class="roster-status-right">
+              <span class="roster-ovr-legend" title="Medias en cada ficha: Estrella = Prime, Rayo = Actual"><span class="leg-p">★ Prime</span> · <span class="leg-a">⚡ Actual</span></span>
+              <span class="roster-photo-pill">📸 ${totalWithPhoto} / ${DATA.plantilla.length} retratos</span>
+            </div>
           `;
         }
         if (!list.length) {
@@ -5376,10 +5403,16 @@
             ? `<div class="player-roles">${activeRoles.map(r => `<span class="role-badge ${r.cls}">${r.label}</span>`).join('')}</div>`
             : '';
 
-          const ovrVal = p.perfil ? getPrimaryOvr(p.perfil) : null;
-          const scoutingBadge = ovrVal
-            ? `<span class="tm-scouting-pill" title="Abrir Ficha y Radar">📊 ${ovrVal} · Ficha</span>`
-            : '';
+          const primeOvr = p.perfil && p.perfil.prime ? calcOvr(p.perfil.prime) : null;
+          const actualOvr = p.perfil && p.perfil.actual ? calcOvr(p.perfil.actual) : null;
+          let scoutingBadge = '';
+          if (primeOvr !== null && actualOvr !== null) {
+            scoutingBadge = `<span class="tm-scouting-pill" title="Prime: ${primeOvr} · Actual: ${actualOvr} — Abrir ficha completa"><span class="ovr-p">★ ${primeOvr}</span><span class="ovr-sep">·</span><span class="ovr-a">⚡ ${actualOvr}</span></span>`;
+          } else if (primeOvr !== null) {
+            scoutingBadge = `<span class="tm-scouting-pill" title="Media Prime: ${primeOvr} — Abrir ficha completa"><span class="ovr-p">★ ${primeOvr}</span></span>`;
+          } else if (actualOvr !== null) {
+            scoutingBadge = `<span class="tm-scouting-pill" title="Media Actual: ${actualOvr} — Abrir ficha completa"><span class="ovr-a">⚡ ${actualOvr}</span></span>`;
+          }
 
           const avatarHtml = p.foto
             ? `<div class="tm-avatar-wrap">
@@ -6208,9 +6241,12 @@
           const ovrTag = (!hasPrime && hasActual) || radarMode === 'actual'
             ? 'MEDIA ACTUAL'
             : (radarMode === 'vs' ? 'PRIME / ACTUAL' : 'MEDIA PRIME');
-          const ovrSub = (radarMode === 'vs' && hasPrime && hasActual)
-            ? `${calcOvr(perfil.prime)} vs ${calcOvr(perfil.actual)}`
-            : '';
+          let ovrSub = '';
+          if (hasPrime && hasActual) {
+            if (radarMode === 'vs') ovrSub = `${calcOvr(perfil.prime)} vs ${calcOvr(perfil.actual)}`;
+            else if (radarMode === 'actual') ovrSub = `★ Prime ${calcOvr(perfil.prime)}`;
+            else ovrSub = `⚡ Actual ${calcOvr(perfil.actual)}`;
+          }
 
           const avatarHtml = p.foto
             ? `<div class="pm-avatar zoomable js-zoom" data-src="${p.fotoFull || p.foto}" data-caption="${p.nombre} — Master Invictus">

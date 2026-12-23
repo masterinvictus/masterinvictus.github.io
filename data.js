@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v35 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v36 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2355,13 +2355,21 @@ window.MI_DATA = {
         "formacion": "4-3-3",
         "fetiche": "Mbappé",
         "rolVS": "Especialista en Relámpagos",
+        "prime": {
+          "ATQ": 90,
+          "PAS": 91,
+          "REG": 88,
+          "DEF": 89,
+          "TAC": 87,
+          "CLU": 87
+        },
         "actual": {
           "ATQ": 89,
-          "PAS": 90,
-          "REG": 87,
-          "DEF": 88,
+          "PAS": 89,
+          "REG": 83,
+          "DEF": 86,
           "TAC": 87,
-          "CLU": 89
+          "CLU": 87
         },
         "habilidades": [
           "⚡ Ping-Pong al Primer Toque",
@@ -2571,12 +2579,20 @@ window.MI_DATA = {
         "formacion": "3-4-2-1",
         "fetiche": "Neymar",
         "rolVS": "Abridor de Serie",
-        "actual": {
+        "prime": {
           "ATQ": 93,
           "PAS": 92,
           "REG": 92,
           "DEF": 90,
           "TAC": 89,
+          "CLU": 91
+        },
+        "actual": {
+          "ATQ": 91,
+          "PAS": 92,
+          "REG": 92,
+          "DEF": 89,
+          "TAC": 88,
           "CLU": 91
         },
         "habilidades": [
@@ -2601,7 +2617,45 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/obando.jpg",
       "fotoFull": "assets/players/obando-full.jpg",
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2020 – 2027",
+        "apodo": "Obangod",
+        "estilo": "Posesión Vertical",
+        "formacion": "4-2-2-2",
+        "fetiche": "Campbell",
+        "rolVS": "Cazagigantes",
+        "prime": {
+          "ATQ": 93,
+          "PAS": 94,
+          "REG": 90,
+          "DEF": 95,
+          "TAC": 96,
+          "CLU": 93
+        },
+        "actual": {
+          "ATQ": 86,
+          "PAS": 90,
+          "REG": 85,
+          "DEF": 89,
+          "TAC": 91,
+          "CLU": 88
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "🏹 Centrador Quirúrgico",
+          "🛡️ Muralla en Marca Manual",
+          "🛑 Destructor de Contras",
+          "✨ Dominio de Campbell",
+          "🧠 Lectura de Entretiempo",
+          "🔄 Espíritu de Remontada",
+          "🏆 Bicampeón de Eras"
+        ],
+        "clanes": "Master Invictus → LCDP → Black Leyends → Ragnarok → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "El mejor costarricense en la historia de PES y uno de los grandes referentes de eFootball. Titular inamovible y top 5 del plantel durante la era dorada 2020–2021 —cuando los torneos duraban meses ante los rivales más feroces—, Obangod es leyenda viva de Master Invictus, recordado por su fútbol inteligente y ganador."
+      }
     },
     {
       "num": 18,
@@ -2726,6 +2780,14 @@ window.MI_DATA = {
         "formacion": "4-2-2-2",
         "fetiche": "Kaká",
         "rolVS": "Especialista en Ida y Vuelta",
+        "prime": {
+          "ATQ": 89,
+          "PAS": 93,
+          "REG": 90,
+          "DEF": 86,
+          "TAC": 91,
+          "CLU": 92
+        },
         "actual": {
           "ATQ": 88,
           "PAS": 92,
