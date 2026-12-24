@@ -2011,6 +2011,7 @@
     }
 
     .staff-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .staff-grid > .staff-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .staff-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px; box-shadow: var(--shadow-sm); }
     .staff-role { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
     .staff-member-list { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -4157,6 +4158,7 @@
                 <span class="idol-chip">Ariel N</span>
                 <span class="idol-chip">Alvaro</span>
                 <span class="idol-chip">Wilson Reyes</span>
+                <span class="idol-chip">Francisco</span>
               </div>
             </div>
           </div>
@@ -4197,7 +4199,7 @@
               </div>
             </div>
             <div class="junta-box">
-              <div class="junta-label" id="juntaLabel">Junta Directiva (13 Miembros)</div>
+              <div class="junta-label" id="juntaLabel">Junta Directiva (10 Miembros)</div>
               <div class="junta-chips" id="juntaChips"></div>
             </div>
           </div>
@@ -4295,7 +4297,7 @@
           <div>
             <h3>Área de Scouting y Evaluación</h3>
             <p>
-              Las pruebas oficiales son evaluadas por nuestra área de Scouting (<strong>Exe</strong> y <strong>Angel</strong>), los Ayudantes Técnicos (<strong>Sayan, Jamg y Angel</strong>) y la Dirección Técnica de <strong>FelipeMj</strong>. Al entrar al grupo de WhatsApp, preséntate con tu país, disponibilidad horaria y captura de tu equipo base.
+              Las pruebas oficiales son evaluadas por nuestra área de Scouting y Fichajes (<strong>Exe</strong> y <strong>Angel</strong>), los Ayudantes Técnicos (<strong>Sayan y Jamg</strong>) y la Dirección Técnica de <strong>FelipeMj</strong>. Al entrar al grupo de WhatsApp, preséntate con tu país, disponibilidad horaria y captura de tu equipo base.
             </p>
           </div>
           <a href="https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z" target="_blank" rel="noopener noreferrer" class="btn-primary">
@@ -4490,8 +4492,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v38) -->
-  <script src="data.js?v=38"></script>
+  <!-- Base de datos externa (v39) -->
+  <script src="data.js?v=39"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -5406,7 +5408,7 @@
         'director tecnico': { label: '🎯 DT', cls: 'role-pres', prio: 2, group: 'pres' },
         'junta directiva': { label: '🛡️ Junta Directiva', cls: 'role-junta', prio: 3, group: 'junta' },
         'ayudante tecnico': { label: '📋 Ayudante DT', cls: 'role-staff', prio: 4, group: 'staff' },
-        'jefe de scouting': { label: '🔎 Jefe Scouting', cls: 'role-staff', prio: 5, group: 'staff' },
+        'scouting y fichajes': { label: '🔎 Scouting y Fichajes', cls: 'role-staff', prio: 5, group: 'staff' },
         'scouting': { label: '🔎 Scouting', cls: 'role-staff', prio: 6, group: 'staff' },
         'analista': { label: '📊 Analista', cls: 'role-staff', prio: 7, group: 'staff' },
         'diseno grafico': { label: '🎨 Diseño Gráfico', cls: 'role-staff', prio: 8, group: 'staff' }

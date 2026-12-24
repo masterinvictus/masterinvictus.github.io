@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v38 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v39 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -394,22 +394,16 @@ window.MI_DATA = {
       ]
     },
     {
-      "cargo": "Ayudantes Técnicos (Colíderes)",
+      "cargo": "Ayudantes Técnicos",
       "miembros": [
         "Sayan",
-        "Jamg",
-        "Angel"
+        "Jamg"
       ]
     },
     {
-      "cargo": "Jefe de Scouting",
+      "cargo": "Scouting y Fichajes",
       "miembros": [
-        "Exe"
-      ]
-    },
-    {
-      "cargo": "Scouting",
-      "miembros": [
+        "Exe",
         "Angel"
       ]
     },
@@ -435,12 +429,9 @@ window.MI_DATA = {
     "Diego K",
     "Exe",
     "Valentino",
-    "Andres",
     "Sayan",
-    "Richard",
     "Jamg",
-    "Angel",
-    "Jessinho"
+    "Angel"
   ]
 },
 
@@ -2112,11 +2103,11 @@ window.MI_DATA = {
         "fetiche": "Zico",
         "rolVS": "Todoterreno",
         "prime": {
-          "ATQ": 94,
+          "ATQ": 95,
           "PAS": 99,
           "REG": 94,
           "DEF": 93,
-          "TAC": 93,
+          "TAC": 95,
           "CLU": 94
         },
         "actual": {
@@ -2253,7 +2244,7 @@ window.MI_DATA = {
       "flag": "🇨🇱",
       "roles": [
         "Junta Directiva",
-        "Jefe de Scouting"
+        "Scouting y Fichajes"
       ],
       "foto": "assets/players/exe.jpg",
       "fotoFull": "assets/players/exe-full.jpg",
@@ -2350,9 +2341,7 @@ window.MI_DATA = {
       "code": "CL",
       "pais": "Chile",
       "flag": "🇨🇱",
-      "roles": [
-        "Junta Directiva"
-      ],
+      "roles": [],
       "foto": "assets/players/andres.jpg",
       "fotoFull": "assets/players/andres-full.jpg",
       "salonFama": "historico",
@@ -2372,12 +2361,12 @@ window.MI_DATA = {
           "CLU": 87
         },
         "actual": {
-          "ATQ": 89,
-          "PAS": 89,
+          "ATQ": 88,
+          "PAS": 87,
           "REG": 83,
           "DEF": 86,
           "TAC": 87,
-          "CLU": 87
+          "CLU": 85
         },
         "habilidades": [
           "⚡ Ping-Pong al Primer Toque",
@@ -2411,9 +2400,7 @@ window.MI_DATA = {
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
-      "roles": [
-        "Junta Directiva"
-      ],
+      "roles": [],
       "salonFama": "historico",
       "perfil": {
         "estado": "Activo",
@@ -2505,8 +2492,7 @@ window.MI_DATA = {
       "flag": "🇭🇳",
       "roles": [
         "Junta Directiva",
-        "Ayudante Técnico",
-        "Scouting"
+        "Scouting y Fichajes"
       ],
       "salonFama": "referente"
     },
@@ -2516,9 +2502,7 @@ window.MI_DATA = {
       "code": "CL",
       "pais": "Chile",
       "flag": "🇨🇱",
-      "roles": [
-        "Junta Directiva"
-      ],
+      "roles": [],
       "foto": "assets/players/jessinho.jpg",
       "fotoFull": "assets/players/jessinho-full.jpg",
       "salonFama": "referente",
@@ -2627,11 +2611,11 @@ window.MI_DATA = {
         "rolVS": "Abridor de Serie",
         "prime": {
           "ATQ": 93,
-          "PAS": 92,
+          "PAS": 94,
           "REG": 92,
-          "DEF": 90,
+          "DEF": 91,
           "TAC": 89,
-          "CLU": 91
+          "CLU": 92
         },
         "actual": {
           "ATQ": 91,
@@ -2760,7 +2744,44 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/belman.jpg",
       "fotoFull": "assets/players/belman-full.jpg",
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2023 – 2027",
+        "estilo": "Posesión Vertical",
+        "formacion": "4-2-2-2",
+        "fetiche": "Rummenigge",
+        "rolVS": "Rompe-Rachas",
+        "prime": {
+          "ATQ": 94,
+          "PAS": 95,
+          "REG": 93,
+          "DEF": 94,
+          "TAC": 96,
+          "CLU": 95
+        },
+        "actual": {
+          "ATQ": 89,
+          "PAS": 91,
+          "REG": 91,
+          "DEF": 89,
+          "TAC": 88,
+          "CLU": 87
+        },
+        "habilidades": [
+          "📡 Maestro del Pase Largo",
+          "⚡ Ping-Pong al Primer Toque",
+          "🧱 Bloque Compacto",
+          "🕺 Maestro del Doble Toque",
+          "🧠 Lectura de Entretiempo",
+          "❄️ Sangre Fría en Finales",
+          "💎 Antifrágil",
+          "🔴 Camiseta y Oficio"
+        ],
+        "clanes": "Master Invictus → Nameless → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Con más de tres temporadas defendiendo la franja roja, es sin discusión el mejor mexicano que ha pasado por Master Invictus. Dueño de un fútbol vertical, inteligente y lleno de jerarquía, brilló en finales y eliminatorias decisivas —inmortalizado en la remontada #118—, perfilándose como el mejor mexicano en la historia de eFootball mientras sigue agrandando su legado."
+      }
     },
     {
       "num": 20,
@@ -3233,7 +3254,7 @@ window.MI_DATA = {
       "salonFama": "idolo",
       "perfil": {
         "estado": "Icono Honorífico",
-        "etapa": "2020 – 2022",
+        "etapa": "2020 – 2023",
         "estilo": "Posesión por Bandas y Bloque Ordenado",
         "formacion": "4-2-2-2",
         "fetiche": "Nedved",
@@ -3259,6 +3280,44 @@ window.MI_DATA = {
         "clanes": "Master Invictus",
         "eras": "PES Clásico",
         "resena": "Cuando preguntan por el brasileño más elegante que haya pisado PES, un solo nombre viene a la mente: Bruninho. Quizás no el más mediático ni el más laureado, pero sí el talento más fino y quien mejor encarnó el ADN de Master Invictus dentro de la cancha. Su huella futbolística lo consagró para siempre como ídolo eterno de la institución."
+      }
+    },
+    "Nik": {
+      "nombre": "Nik",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "foto": "assets/players/nik.jpg",
+      "fotoFull": "assets/players/nik-full.jpg",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2022 – 2025",
+        "estilo": "Contraataque Rápido (Gegenpressing)",
+        "formacion": "4-3-1-2",
+        "fetiche": "Rummenigge",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 97,
+          "PAS": 95,
+          "REG": 94,
+          "DEF": 96,
+          "TAC": 96,
+          "CLU": 97
+        },
+        "habilidades": [
+          "🔥 Gegenpressing Asfixiante",
+          "🛡️ Muralla en Marca Manual",
+          "🕺 Maestro del Doble Toque",
+          "❄️ Efecto Bola de Nieve",
+          "📋 Experto en Instrucciones",
+          "🦚 Ego de Galáctico",
+          "🎭 Rey del Teatro",
+          "🎲 Factor Caos"
+        ],
+        "clanes": "Master Invictus y varios clanes",
+        "eras": "eFootball",
+        "resena": "Considerado el mejor peruano de la era eFootball y uno de los jugadores más temibles del mundo en su prime. Aunque defendió la franja roja en ciclos intermitentes, siempre entregó su versión más letal: múltiples victorias, finales decisivas y trofeos llevan su firma, dejando claro que fue en Master Invictus donde mejor rindió y más ganó."
       }
     }
   },
