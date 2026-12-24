@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v39 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v40 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -3318,6 +3318,80 @@ window.MI_DATA = {
         "clanes": "Master Invictus y varios clanes",
         "eras": "eFootball",
         "resena": "Considerado el mejor peruano de la era eFootball y uno de los jugadores más temibles del mundo en su prime. Aunque defendió la franja roja en ciclos intermitentes, siempre entregó su versión más letal: múltiples victorias, finales decisivas y trofeos llevan su firma, dejando claro que fue en Master Invictus donde mejor rindió y más ganó."
+      }
+    },
+    "Blackwhite": {
+      "nombre": "Blackwhite",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2020 – 2026",
+        "nombreReal": "Jorge",
+        "estilo": "Contraataque Largo",
+        "formacion": "4-3-1-2",
+        "fetiche": "Rummenigge",
+        "rolVS": "Abridor de Serie",
+        "prime": {
+          "ATQ": 97,
+          "PAS": 93,
+          "REG": 92,
+          "DEF": 97,
+          "TAC": 92,
+          "CLU": 95
+        },
+        "habilidades": [
+          "🕺 Maestro del Doble Toque",
+          "✨ Dominio de Rummenigge",
+          "🎯 Definición Letal",
+          "⚡ Contragolpe Relámpago",
+          "🦅 Olfato de Área",
+          "🏆 Bicampeón de Eras",
+          "🍀 Factor Konami",
+          "🧱 Antifútbol Letal"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Sinónimo absoluto de regularidad peruana entre la era PES y eFootball. Llegó a Master Invictus en 2020 tras imponerse en su VS en una final contra nosotros, y el resto fue historia: prime demoledor en ambas eras, vitrina multicampeona y un ganador nato que, sin necesitar fútbol vistoso, convertía cada partido en victoria."
+      }
+    },
+    "Cardona": {
+      "nombre": "Cardona",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2022 – 2026",
+        "nombreReal": "Jhonatan",
+        "estilo": "Posesión Total (Tiki-Taka)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Messi",
+        "rolVS": "Todoterreno",
+        "prime": {
+          "ATQ": 95,
+          "PAS": 98,
+          "REG": 94,
+          "DEF": 93,
+          "TAC": 96,
+          "CLU": 95
+        },
+        "habilidades": [
+          "🪄 ADN Fútbol Total",
+          "🎼 Director de Orquesta",
+          "🕺 Maestro del Doble Toque",
+          "🌪️ Gambeta en Baldosa",
+          "♟️ Ajedrecista en Cancha",
+          "⚔️ Cazador de Clásicos",
+          "👑 Líder de Era",
+          "⚡ Síndrome del 1-0 Abajo"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "eFootball",
+        "resena": "Uno de los colombianos con más fútbol cruyffista en las venas, dueño de un nivel que llegó a consolidarlo como el mejor de Colombia en la comunidad. Su huella trascendió la cancha: asumió el liderazgo en una etapa difícil, resistió en las buenas y en las malas y quedó grabado para siempre como ídolo multicampeón de Master Invictus."
       }
     }
   },
