@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v43 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v44 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -3339,8 +3339,8 @@ window.MI_DATA = {
           "PAS": 97,
           "REG": 95,
           "DEF": 93,
-          "TAC": 98,
-          "CLU": 96
+          "TAC": 97,
+          "CLU": 95
         },
         "habilidades": [
           "🎼 Director de Orquesta",
@@ -3484,12 +3484,12 @@ window.MI_DATA = {
         "fetiche": "Batistuta",
         "rolVS": "Estratega en Cancha",
         "prime": {
-          "ATQ": 93,
+          "ATQ": 94,
           "PAS": 98,
           "REG": 93,
           "DEF": 95,
           "TAC": 97,
-          "CLU": 90
+          "CLU": 91
         },
         "habilidades": [
           "🪄 ADN Fútbol Total",
@@ -3521,7 +3521,7 @@ window.MI_DATA = {
         "fetiche": "Lahm",
         "rolVS": "Cerrador / Desempates",
         "prime": {
-          "ATQ": 95,
+          "ATQ": 94,
           "PAS": 94,
           "REG": 94,
           "DEF": 93,
@@ -3720,6 +3720,78 @@ window.MI_DATA = {
         "clanes": "Master Invictus → TM Forze → HPF",
         "eras": "eFootball",
         "resena": "Velhinho veía el fútbol como muy pocos: con inteligencia, pausa, toque y cálculo quirúrgico. Profesional, regular y humilde a pesar de llegar desde la élite brasileña, se adaptó de inmediato para responder frente a los rivales más exigentes. Un jugador de época al que la hinchada recuerda con cariño y la sensación de que su techo aún daba para más."
+      }
+    },
+    "Fernando": {
+      "nombre": "Fernando",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2020 – 2025",
+        "apodo": "Fernandito",
+        "estilo": "Posesión Total (Tiki-Taka)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Messi",
+        "rolVS": "Especialista en Ida y Vuelta",
+        "prime": {
+          "ATQ": 93,
+          "PAS": 95,
+          "REG": 93,
+          "DEF": 93,
+          "TAC": 92,
+          "CLU": 94
+        },
+        "habilidades": [
+          "🧭 Salida Limpia desde el Fondo",
+          "🎪 Definición de Lujo",
+          "🔋 Maestro de los Revulsivos",
+          "💎 Antifrágil",
+          "🏆 Bicampeón de Eras",
+          "🦅 Salto a la Élite",
+          "⚡ Síndrome del 1-0 Abajo"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Uno de los jugadores más queridos que han pasado por Master Invictus. Dueño de un carisma enorme dentro y fuera de la cancha que contagiaba al vestuario, dio el salto de la cantera al mundo para mostrar en su mejor versión un fútbol vistoso, cruyffista y ganador. Campeón de dos eras con sitial eterno en nuestro museo."
+      }
+    },
+    "Luiz Nub": {
+      "nombre": "Luiz Nub",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2022 – 2027",
+        "estilo": "Posesión Total (Tiki-Taka)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Matthäus",
+        "rolVS": "Cerrador / Desempates",
+        "prime": {
+          "ATQ": 98,
+          "PAS": 97,
+          "REG": 95,
+          "DEF": 96,
+          "TAC": 97,
+          "CLU": 96
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "🧭 Salida Limpia desde el Fondo",
+          "👟 Especialista en Pase de la Muerte",
+          "🛡️ Muralla en Marca Manual",
+          "🌪️ Gambeta en Baldosa",
+          "❄️ Efecto Bola de Nieve",
+          "🧠 Lectura de Entretiempo",
+          "📈 Regularidad de Hierro"
+        ],
+        "clanes": "Master Invictus y múltiples clanes",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Describir a Luiz Nub sería limitarlo: leyenda viva y uno de los mejores jugadores en la historia del juego. Aunque sus ciclos en PES y eFootball fueron breves y quizá no mostró aquí su techo absoluto, vestir la franja roja con su jerarquía fue un honor: le bastó su clase para dejar magia, campañas memorables y copas eternas."
       }
     }
   },
