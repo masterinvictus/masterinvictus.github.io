@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v41 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v42 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2328,7 +2328,8 @@ window.MI_DATA = {
           "💎 Antifrágil",
           "🤝 Pilar de Vestuario",
           "📶 Domador del Lag",
-          "🧱 Antifútbol Letal"
+          "🧱 Antifútbol Letal",
+          "🕵️ Arquitecto en las Sombras"
         ],
         "clanes": "Instinct Soccer → TDA → Templarios → Avengers → TLM → Master Invictus",
         "eras": "PES Clásico & eFootball",
@@ -3411,7 +3412,7 @@ window.MI_DATA = {
         "prime": {
           "ATQ": 94,
           "PAS": 97,
-          "REG": 94,
+          "REG": 93,
           "DEF": 93,
           "TAC": 94,
           "CLU": 95
@@ -3539,6 +3540,112 @@ window.MI_DATA = {
         "clanes": "Master Invictus",
         "eras": "PES Clásico & eFootball",
         "resena": "Inició su cosecha ganadora en el cierre de PES, pero alcanzó su cumbre en eFootball defendiendo la franja roja durante los inolvidables 2024 y 2025. Pilar de la era dorada —ya sea cumpliendo en silencio o definiendo series calientes—, Luis David se ganó un lugar entre los mejores peruanos de todos los tiempos."
+      }
+    },
+    "Ayman": {
+      "nombre": "Ayman",
+      "code": "EC",
+      "pais": "Ecuador",
+      "flag": "🇪🇨",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2020 – 2023",
+        "estilo": "Camaleónico (Sub-Táctica)",
+        "formacion": "4-3-1-2",
+        "fetiche": "Rashford",
+        "rolVS": "Todoterreno",
+        "prime": {
+          "ATQ": 95,
+          "PAS": 89,
+          "REG": 89,
+          "DEF": 95,
+          "TAC": 93,
+          "CLU": 99
+        },
+        "habilidades": [
+          "📐 Pase Puñalada",
+          "⚡ Improvisación Pura",
+          "⚡ Contragolpe Relámpago",
+          "❄️ Sangre Fría en Finales",
+          "🍀 Factor Konami",
+          "📶 Domador del Lag",
+          "🧱 Antifútbol Letal",
+          "🎰 Victoria Fea"
+        ],
+        "clanes": "Master Invictus → Avengers → Master Invictus",
+        "eras": "PES Clásico",
+        "resena": "Considerado por muchos el mejor ecuatoriano de la era PES. Sin necesidad de lujos ni juego vistoso, hizo del pragmatismo un arma letal y selló uno de los récords más salvajes de la historia: más de 30 finales disputadas por Master Invictus sin perder una sola. Titular indiscutido de nuestra era dorada y ganador eterno."
+      }
+    },
+    "Armando": {
+      "nombre": "Armando",
+      "code": "VE",
+      "pais": "Venezuela",
+      "flag": "🇻🇪",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2020 – 2023",
+        "apodo": "Veneco",
+        "estilo": "Fútbol Rock & Roll (Ida y Vuelta)",
+        "formacion": "4-3-1-2",
+        "fetiche": "Cristiano Ronaldo",
+        "rolVS": "Comodín de Emergencia",
+        "prime": {
+          "ATQ": 85,
+          "PAS": 82,
+          "REG": 78,
+          "DEF": 83,
+          "TAC": 88,
+          "CLU": 82
+        },
+        "habilidades": [
+          "🎯 Amo de la Pelota Parada",
+          "🏆 Bicampeón de Eras",
+          "🤝 Pilar de Vestuario",
+          "🎲 Factor Caos",
+          "🕵️ Arquitecto en las Sombras"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico",
+        "resena": "Pieza vital de la era dorada en PES: cumplidor en cancha e insuperable como director deportivo desde las sombras. Bajo su ojo clínico llegaron figuras como Stronda y Bruninho, combinando la retención de la cantera con leyendas consagradas y jóvenes promesas. Un legado silencioso, eterno e inolvidable para el verdadero hincha."
+      }
+    },
+    "Eraldinho": {
+      "nombre": "Eraldinho",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2023 – 2025",
+        "estilo": "Posesión Total (Tiki-Taka)",
+        "formacion": "4-2-1-3",
+        "fetiche": "Cruyff",
+        "rolVS": "Abridor de Serie",
+        "prime": {
+          "ATQ": 93,
+          "PAS": 95,
+          "REG": 94,
+          "DEF": 93,
+          "TAC": 93,
+          "CLU": 92
+        },
+        "habilidades": [
+          "🧭 Salida Limpia desde el Fondo",
+          "🌊 Maestro de las Bandas",
+          "✂️ Cazador de Líneas de Pase",
+          "🕺 Maestro del Doble Toque",
+          "🎭 Amague Letal",
+          "🌀 Especialista en Rosca",
+          "🤝 Pilar de Vestuario",
+          "🧊 Inmune al Tilt"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "eFootball",
+        "resena": "Llegó como una promesa desde Brasil y pulverizó cualquier expectativa, tanto en la cancha como por su calidad humana. Sin egos y siempre dispuesto desde la titularidad o el banco, en su prime comandó al club hacia múltiples títulos a puro fútbol cruyffista, inteligente y elegante, dejando copas y un recuerdo imborrable."
       }
     }
   },
