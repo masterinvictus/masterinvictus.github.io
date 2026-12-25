@@ -10,7 +10,7 @@
   <!-- Open Graph / Vista previa profesional para WhatsApp y Redes -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="MASTER INVICTUS — Museo Oficial y Palmarés (291 Títulos)" />
-  <meta property="og:description" content="El clan más ganador de la historia de PES & eFootball. Explora los 291 títulos oficiales, hazañas #70, #100, #118, #150, #174, #193, #201, #232 y #251, multicampeonatos, plantilla internacional y pruebas oficiales." />
+  <meta property="og:description" content="El clan más ganador de la historia de PES & eFootball. Explora los 291 títulos oficiales, hazañas #36, #70, #100, #118, #150, #174, #193, #201, #232 y #251, multicampeonatos, plantilla internacional y pruebas oficiales." />
   <meta property="og:image" content="https://masterinvictus.github.io/assets/escudo-290.jpg" />
   <meta property="og:url" content="https://masterinvictus.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -3682,7 +3682,7 @@
                   🏆 Explorar los <span class="js-total-count">291</span> Títulos
                 </button>
                 <button class="btn-secondary" data-go-tab="hazanas">
-                  ★ Finales #70–#251
+                  ★ Finales #36–#251
                 </button>
                 <button class="btn-secondary" data-go-tab="pruebas">
                   🎯 Pruebas al Clan
@@ -3746,7 +3746,7 @@
           <button class="hub-card" data-go-tab="hazanas">
             <div class="hub-icon">⚔️</div>
             <h3>Momentos Históricos</h3>
-            <p>Actas oficiales partido a partido, camino a la final y capturas reales de los títulos #70, #100, #118, #150, #174, #193, #201, #232 y #251.</p>
+            <p>Actas oficiales partido a partido, camino a la final y capturas reales de los títulos #36, #70, #100, #118, #150, #174, #193, #201, #232 y #251.</p>
           </button>
           <button class="hub-card" data-go-tab="estadisticas">
             <div class="hub-icon">📊</div>
@@ -3792,7 +3792,7 @@
             <div class="section-kicker">Vitrina Histórica</div>
             <h2 class="section-title">Palmarés Oficial (<span class="js-total-count">291</span> 🏆)</h2>
             <p class="section-desc">
-              Filtra por temporada, federación o era. Pincha los títulos con ficha especial (<strong>#70, #100, #118, #150, #174, #193, #201, #232 y #251</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
+              Filtra por temporada, federación o era. Pincha los títulos con ficha especial (<strong>#36, #70, #100, #118, #150, #174, #193, #201, #232 y #251</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
             </p>
           </div>
         </div>
@@ -4492,8 +4492,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v44) -->
-  <script src="data.js?v=44"></script>
+  <!-- Base de datos externa (v45) -->
+  <script src="data.js?v=45"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -5231,7 +5231,7 @@
       });
 
       const timelineEl = document.getElementById('hazanasTimeline');
-      [1, 50, 70, 100, 118, 150, 174, 193, 200, 201, 232, 250, 251, total].forEach(n => {
+      [1, 36, 50, 70, 100, 118, 150, 174, 193, 200, 201, 232, 250, 251, total].forEach(n => {
         const t = ALL_TROPHIES.find(x => x.nro === n);
         if (!t) return;
         const haz = HAZANA_BY_NRO.get(n);
@@ -6202,6 +6202,12 @@
         }
         if (base === 'fernando' || base === 'fernandito') {
           ['fernando', 'fernandito'].forEach(x => set.add(x));
+        }
+        if (base === 'seba perez' || base === 'sebastian p') {
+          ['seba perez', 'sebastian p'].forEach(x => set.add(x));
+        }
+        if (base === 'felipemj' || base === 'felipe mj') {
+          ['felipemj', 'felipe mj'].forEach(x => set.add(x));
         }
         if (base === 'carlinhos' && pObj.code === 'BR') {
           set.delete('carlinhos');

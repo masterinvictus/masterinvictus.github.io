@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v44 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v45 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -436,6 +436,132 @@ window.MI_DATA = {
 },
 
   hazanas: [
+    {
+      "id": "trofeo-36",
+      "trophyNro": 36,
+      "era": "PES",
+      "miLogo": "assets/escudo-mi-pes.jpg",
+      "badge": "TROFEO #36 · ERA PES CLÁSICO",
+      "torneo": "TORNEO ÁGUILAS AZTECAS",
+      "instancia": "GRAN FINAL",
+      "federacion": "Guerra de Clanes · Era PES",
+      "fecha": "22/09/2020",
+      "rival": "OLYMPUS",
+      "rivalLogo": "assets/rival-olympus.jpg",
+      "marcadorMI": 6,
+      "marcadorRival": 0,
+      "notaMarcador": "INVICTO EN 7 TABLEROS (1 EMPATE) · ERA PES CLÁSICO",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-36.jpg",
+      "captura": "assets/captura-36.jpg",
+      "protagonista": {
+        "nombre": "Brayan C",
+        "rol": "Pionero & Figura de la Final · Victoria contundente 3-1 ante Cristian en su prime PES",
+        "foto": "assets/players/brayan-c.jpg",
+        "fotoFull": "assets/players/brayan-c-full.jpg"
+      },
+      "resumen": "El primer gran choque que sembró la semilla de uno de los clásicos más intensos de nuestra historia. En pleno septiembre de 2020, un naciente Olympus —el germen del clan que más adelante pasaría a llamarse Ragnarok— alcanzaba sus primeras finales decidido a desafiar al gigante que dominaba la era PES Mobile: Master Invictus en su prime arrollador. En la Gran Final de la Guerra de Clanes Águila Azteca (12vs12), la jerarquía de la franja roja no dio margen a sorpresas. Mientras Aldair sostuvo el invicto con un sólido 1-1, el equipo desató una ráfaga implacable de seis victorias al hilo: Brayan C (3-1), FelipeMj (2-0), Josué (2-0), Ayman (4-2), Alejo (3-2) y Orlando (2-0) sentenciaron un categórico 6-0 sin derrotas, coronando el Trofeo #36 con cinco tableros aún sin necesidad de disputarse y reafirmando la hegemonía absoluta del campeón de época.",
+      "datoCurioso": "Master Invictus liquidó la final 12vs12 de manera invicta (6G · 1E · 0P) con 17 goles a favor y solo 6 en contra en los 7 cruces disputados, antes de que David O, Quintero, Sebastian P, Penayo y Obando siquiera necesitaran jugar sus duelos. Aquella corona ante Olympus inauguró un historial que luego se haría legendario bajo el nombre de Ragnarok.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "David O",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Eduar",
+          "res": "NJ"
+        },
+        {
+          "nro": 2,
+          "mi": "Quintero",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Valdez",
+          "res": "NJ"
+        },
+        {
+          "nro": 3,
+          "mi": "Aldair",
+          "gMI": 1,
+          "gRival": 1,
+          "rival": "Gusgri",
+          "res": "D"
+        },
+        {
+          "nro": 4,
+          "mi": "Brayan C",
+          "gMI": 3,
+          "gRival": 1,
+          "rival": "Cristian",
+          "res": "W"
+        },
+        {
+          "nro": 5,
+          "mi": "FelipeMj",
+          "gMI": 2,
+          "gRival": 0,
+          "rival": "Alex",
+          "res": "W"
+        },
+        {
+          "nro": 6,
+          "mi": "Sebastian P",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Luis Toralva",
+          "res": "NJ"
+        },
+        {
+          "nro": 7,
+          "mi": "Josué",
+          "gMI": 2,
+          "gRival": 0,
+          "rival": "Juan David",
+          "res": "W"
+        },
+        {
+          "nro": 8,
+          "mi": "Penayo",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Paolo",
+          "res": "NJ"
+        },
+        {
+          "nro": 9,
+          "mi": "Ayman",
+          "gMI": 4,
+          "gRival": 2,
+          "rival": "Neo",
+          "res": "W"
+        },
+        {
+          "nro": 10,
+          "mi": "Alejo",
+          "gMI": 3,
+          "gRival": 2,
+          "rival": "Carlos Amoros",
+          "res": "W"
+        },
+        {
+          "nro": 11,
+          "mi": "Orlando",
+          "gMI": 2,
+          "gRival": 0,
+          "rival": "Cristian Parra",
+          "res": "W"
+        },
+        {
+          "nro": 12,
+          "mi": "Obando",
+          "gMI": null,
+          "gRival": null,
+          "rival": "Gabriel",
+          "res": "NJ"
+        }
+      ]
+    },
     {
       "id": "trofeo-70",
       "trophyNro": 70,
@@ -1571,7 +1697,7 @@ window.MI_DATA = {
         "mi": 15,
         "rival": 12
       },
-      "resumen": "Uno de los clásicos más electrizantes y parejos desde la era dorada del PES Mobile hasta eFootball: 119 enfrentamientos oficiales saldados con igualdad absoluta en el historial global (56G · 7E · 56P), pero con jerarquía de Master Invictus a la hora de levantar copas (15–12 en finales directas). Frente a un gigante impulsado por la estructura de Lplace (AKT) y fichajes estelares de Brasil y Chile, este clásico dejó dos noches inmortales en nuestro museo: el Trofeo #100 en la Olympus Cup (6-4) y la remontada imposible del Trofeo #118 en la Copa Krypton FIEM (de 1-5 abajo a 6-5 global).",
+      "resumen": "Uno de los clásicos más electrizantes y parejos desde la era dorada del PES Mobile hasta eFootball: 119 enfrentamientos oficiales saldados con igualdad absoluta en el historial global (56G · 7E · 56P), pero con jerarquía de Master Invictus a la hora de levantar copas (15–12 en finales directas). Desde sus primeros cruces decisivos en 2020 —cuando aún competían bajo el nombre de Olympus— hasta el gigante impulsado por Lplace (AKT) y fichajes estelares de Brasil y Chile, este clásico dejó tres noches inmortales en nuestro museo: el Trofeo #36 en el Torneo Águilas Aztecas (6-0 invicto ante Olympus), el Trofeo #100 en la Olympus Cup (6-4) y la remontada imposible del Trofeo #118 en la Copa Krypton FIEM (de 1-5 abajo a 6-5 global).",
       "duelosClave": [
         {
           "torneo": "Copa Krypton FIEM · Gran Final Ida y Vuelta (Trofeo #118)",
@@ -1586,6 +1712,13 @@ window.MI_DATA = {
           "marcador": "6 - 4",
           "res": "W",
           "hazanaNro": 100
+        },
+        {
+          "torneo": "Torneo Águilas Aztecas · Gran Final vs Olympus (Trofeo #36)",
+          "fecha": "22/09/2020",
+          "marcador": "6 - 0",
+          "res": "W",
+          "hazanaNro": 36
         }
       ],
       "figurasMI": [
@@ -1596,7 +1729,8 @@ window.MI_DATA = {
         "Eraldinho",
         "Pedrinho",
         "Belman",
-        "Joel Ac"
+        "Joel Ac",
+        "Brayan C"
       ],
       "figurasRival": [
         "Juninho",
@@ -3474,6 +3608,8 @@ window.MI_DATA = {
       "code": "CO",
       "pais": "Colombia",
       "flag": "🇨🇴",
+      "foto": "assets/players/brayan-c.jpg",
+      "fotoFull": "assets/players/brayan-c-full.jpg",
       "salonFama": "idolo",
       "perfil": {
         "estado": "Icono Honorífico",
