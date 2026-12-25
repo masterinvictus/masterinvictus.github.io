@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v42 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v43 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2413,10 +2413,10 @@ window.MI_DATA = {
         "prime": {
           "ATQ": 92,
           "PAS": 93,
-          "REG": 91,
+          "REG": 89,
           "DEF": 90,
           "TAC": 91,
-          "CLU": 92
+          "CLU": 90
         },
         "actual": {
           "ATQ": 89,
@@ -2948,7 +2948,44 @@ window.MI_DATA = {
       "roles": [],
       "foto": "assets/players/carlinhos-br.jpg",
       "fotoFull": "assets/players/carlinhos-br-full.jpg",
-      "salonFama": "historico"
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Activo",
+        "etapa": "2020 – 2027",
+        "estilo": "Por las Bandas (Desborde y Centro)",
+        "formacion": "4-3-3",
+        "fetiche": "Eto'o",
+        "rolVS": "Especialista en Relámpagos",
+        "prime": {
+          "ATQ": 97,
+          "PAS": 96,
+          "REG": 93,
+          "DEF": 96,
+          "TAC": 95,
+          "CLU": 94
+        },
+        "actual": {
+          "ATQ": 92,
+          "PAS": 90,
+          "REG": 93,
+          "DEF": 91,
+          "TAC": 90,
+          "CLU": 90
+        },
+        "habilidades": [
+          "📐 Pase Puñalada",
+          "🎯 Maestro del Pase Impresionante",
+          "🌊 Maestro de las Bandas",
+          "🛡️ Muralla en Marca Manual",
+          "🕺 Maestro del Doble Toque",
+          "🎯 Definición Letal",
+          "⚡ Contragolpe Relámpago",
+          "🏆 Bicampeón de Eras"
+        ],
+        "clanes": "Master Invictus → Múltiples clanes → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Hablar de Carlinhos es hablar de una regularidad histórica casi sin precedentes. Brilló entre la élite absoluta de PES y, cuando muchos colgaron los botines al llegar eFootball, se reinventó para volver a reinar en la nueva era. Leyenda viva en Brasil y en la escena mundial, y sin discusión uno de los mejores jugadores que jamás hayan vestido la franja roja."
+      }
     },
     {
       "num": 26,
@@ -3176,11 +3213,11 @@ window.MI_DATA = {
         "fetiche": "Messi",
         "rolVS": "Comodín de Emergencia",
         "prime": {
-          "ATQ": 94,
+          "ATQ": 92,
           "PAS": 95,
           "REG": 93,
           "DEF": 92,
-          "TAC": 95,
+          "TAC": 94,
           "CLU": 92
         },
         "actual": {
@@ -3299,10 +3336,10 @@ window.MI_DATA = {
         "rolVS": "Seguro de Vida",
         "prime": {
           "ATQ": 95,
-          "PAS": 98,
-          "REG": 96,
-          "DEF": 94,
-          "TAC": 99,
+          "PAS": 97,
+          "REG": 95,
+          "DEF": 93,
+          "TAC": 98,
           "CLU": 96
         },
         "habilidades": [
@@ -3484,12 +3521,12 @@ window.MI_DATA = {
         "fetiche": "Lahm",
         "rolVS": "Cerrador / Desempates",
         "prime": {
-          "ATQ": 96,
+          "ATQ": 95,
           "PAS": 94,
-          "REG": 95,
+          "REG": 94,
           "DEF": 93,
-          "TAC": 93,
-          "CLU": 94
+          "TAC": 92,
+          "CLU": 93
         },
         "habilidades": [
           "↩️ Recorte hacia Adentro",
@@ -3646,6 +3683,43 @@ window.MI_DATA = {
         "clanes": "Master Invictus",
         "eras": "eFootball",
         "resena": "Llegó como una promesa desde Brasil y pulverizó cualquier expectativa, tanto en la cancha como por su calidad humana. Sin egos y siempre dispuesto desde la titularidad o el banco, en su prime comandó al club hacia múltiples títulos a puro fútbol cruyffista, inteligente y elegante, dejando copas y un recuerdo imborrable."
+      }
+    },
+    "Velhinho": {
+      "nombre": "Velhinho",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "salonFama": "historico",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2023 – 2024",
+        "nombreReal": "Eugenio",
+        "estilo": "Posesión Asfixiante",
+        "formacion": "4-2-2-2",
+        "fetiche": "Messi",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 90,
+          "PAS": 96,
+          "REG": 92,
+          "DEF": 94,
+          "TAC": 97,
+          "CLU": 92
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "🧊 Posesión Asfixiante",
+          "🧭 Salida Limpia desde el Fondo",
+          "👟 Especialista en Pase de la Muerte",
+          "🧱 Bloque Compacto",
+          "🌪️ Gambeta en Baldosa",
+          "⏱️ Enfriador de Partidos",
+          "🤝 Pilar de Vestuario"
+        ],
+        "clanes": "Master Invictus → TM Forze → HPF",
+        "eras": "eFootball",
+        "resena": "Velhinho veía el fútbol como muy pocos: con inteligencia, pausa, toque y cálculo quirúrgico. Profesional, regular y humilde a pesar de llegar desde la élite brasileña, se adaptó de inmediato para responder frente a los rivales más exigentes. Un jugador de época al que la hinchada recuerda con cariño y la sensación de que su techo aún daba para más."
       }
     }
   },
