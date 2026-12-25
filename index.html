@@ -4096,7 +4096,7 @@
                 <span class="idol-chip">Sebas N</span>
                 <span class="idol-chip">Velhinho</span>
                 <span class="idol-chip">Carlinhos (BR)</span>
-                <span class="idol-chip">Fernandito</span>
+                <span class="idol-chip">Fernando</span>
                 <span class="idol-chip">Abdiel</span>
                 <span class="idol-chip">Pineda</span>
                 <span class="idol-chip">Jamg</span>
@@ -4492,8 +4492,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v43) -->
-  <script src="data.js?v=43"></script>
+  <!-- Base de datos externa (v44) -->
+  <script src="data.js?v=44"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -6199,6 +6199,9 @@
         }
         if (base === 'velhinho') {
           ['velhinho', 'eugenio (velhinho)'].forEach(x => set.add(x));
+        }
+        if (base === 'fernando' || base === 'fernandito') {
+          ['fernando', 'fernandito'].forEach(x => set.add(x));
         }
         if (base === 'carlinhos' && pObj.code === 'BR') {
           set.delete('carlinhos');
