@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v40 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v41 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1542,7 +1542,7 @@ window.MI_DATA = {
         "FelipeMj",
         "Joel Ac",
         "Ayman",
-        "ReadyForIt",
+        "Luis David",
         "Josué"
       ],
       "figurasRival": [
@@ -1688,7 +1688,7 @@ window.MI_DATA = {
       "figurasMI": [
         "Karlos S",
         "Obando",
-        "ReadyForIt",
+        "Luis David",
         "FelipeMj",
         "Blackwhite",
         "Osorio",
@@ -1780,7 +1780,7 @@ window.MI_DATA = {
       "figurasMI": [
         "Gabriel Souza",
         "Obando",
-        "ReadyForIt",
+        "Luis David",
         "Belman",
         "Karlos S",
         "Josué",
@@ -1910,7 +1910,7 @@ window.MI_DATA = {
       "figurasMI": [
         "Dhiego N",
         "Fernando",
-        "ReadyForIt (Luis David)",
+        "Luis David",
         "Karlos S"
       ],
       "figurasRival": [
@@ -3166,7 +3166,44 @@ window.MI_DATA = {
       "pais": "Brasil",
       "flag": "🇧🇷",
       "roles": [],
-      "salonFama": "idolo"
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Semi-retirado",
+        "etapa": "2021 – 2026",
+        "estilo": "Equilibrado / Control Total",
+        "formacion": "4-2-2-2",
+        "fetiche": "Messi",
+        "rolVS": "Comodín de Emergencia",
+        "prime": {
+          "ATQ": 94,
+          "PAS": 95,
+          "REG": 93,
+          "DEF": 92,
+          "TAC": 95,
+          "CLU": 92
+        },
+        "actual": {
+          "ATQ": 85,
+          "PAS": 88,
+          "REG": 89,
+          "DEF": 83,
+          "TAC": 85,
+          "CLU": 79
+        },
+        "habilidades": [
+          "⚡ Ping-Pong al Primer Toque",
+          "🎼 Director de Orquesta",
+          "🔥 Gegenpressing Asfixiante",
+          "🕺 Maestro del Doble Toque",
+          "🎪 Definición de Lujo",
+          "🏆 Bicampeón de Eras",
+          "🎪 Magia de Potrero",
+          "🎭 Rey del Teatro"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Uno de los brasileños más longevos en la historia de Master Invictus y leyenda viva de la comunidad. Compitiendo al más alto nivel desde PES 2021 hasta eFootball 2026, siempre respondió cuando el club lo necesitó: un crack de magia inagotable que marcó una época dorada defendiendo la franja roja."
+      }
     },
     {
       "num": 52,
@@ -3372,11 +3409,11 @@ window.MI_DATA = {
         "fetiche": "Messi",
         "rolVS": "Todoterreno",
         "prime": {
-          "ATQ": 95,
-          "PAS": 98,
+          "ATQ": 94,
+          "PAS": 97,
           "REG": 94,
           "DEF": 93,
-          "TAC": 96,
+          "TAC": 94,
           "CLU": 95
         },
         "habilidades": [
@@ -3389,9 +3426,119 @@ window.MI_DATA = {
           "👑 Líder de Era",
           "⚡ Síndrome del 1-0 Abajo"
         ],
-        "clanes": "Master Invictus",
+        "clanes": "Master Invictus → Joga Bonito",
         "eras": "eFootball",
         "resena": "Uno de los colombianos con más fútbol cruyffista en las venas, dueño de un nivel que llegó a consolidarlo como el mejor de Colombia en la comunidad. Su huella trascendió la cancha: asumió el liderazgo en una etapa difícil, resistió en las buenas y en las malas y quedó grabado para siempre como ídolo multicampeón de Master Invictus."
+      }
+    },
+    "Brayan C": {
+      "nombre": "Brayan C",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2018 – 2025",
+        "apodo": "Brayan Ronaldo",
+        "estilo": "Posesión Asfixiante",
+        "formacion": "4-2-2-2",
+        "fetiche": "Batistuta",
+        "rolVS": "Estratega en Cancha",
+        "prime": {
+          "ATQ": 93,
+          "PAS": 98,
+          "REG": 93,
+          "DEF": 95,
+          "TAC": 97,
+          "CLU": 90
+        },
+        "habilidades": [
+          "🪄 ADN Fútbol Total",
+          "🎼 Director de Orquesta",
+          "🧊 Posesión Asfixiante",
+          "✈️ Rey del Juego Aéreo",
+          "🌪️ Gambeta en Baldosa",
+          "🤼 Protección de Balón",
+          "🦚 Ego de Galáctico",
+          "🎭 Rey del Teatro"
+        ],
+        "clanes": "Fucking Master → Master Invictus → Avengers → Master Invictus → Joga Bonito",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Pionero y fundador de Master Invictus, reinó sin discusión como el mejor colombiano de PES 2018, 2019 y la primera mitad de 2020. En su prime absoluto era sinónimo de derrota asegurada para cualquier rival de la comunidad: uno de los talentos más descomunales que dio el juego y piedra angular de nuestra historia."
+      }
+    },
+    "Pedrinho": {
+      "nombre": "Pedrinho",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2024 – 2025",
+        "apodo": "Pedrintakaa",
+        "estilo": "Posesión por Bandas y Bloque Ordenado",
+        "formacion": "4-2-2-2",
+        "fetiche": "Lahm",
+        "rolVS": "Cerrador / Desempates",
+        "prime": {
+          "ATQ": 96,
+          "PAS": 94,
+          "REG": 95,
+          "DEF": 93,
+          "TAC": 93,
+          "CLU": 94
+        },
+        "habilidades": [
+          "↩️ Recorte hacia Adentro",
+          "🛡️ Muralla en Marca Manual",
+          "🕺 Maestro del Doble Toque",
+          "🎮 Domador del Super-Cancel",
+          "⚡ Especialista en Desempates",
+          "📈 Regularidad de Hierro",
+          "🦅 Salto a la Élite",
+          "🌋 Modo Berserker"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "eFootball",
+        "resena": "Llegó desde un club de media tabla en la exigente LBE brasileña y en Master Invictus terminó de pulir su inmenso potencial hasta alcanzar su prime absoluto. Durante meses fue el estandarte en cancha del equipo: dueño de las instancias decisivas y los desempates, se proyectó con la franja roja a la élite intercontinental."
+      }
+    },
+    "Luis David": {
+      "nombre": "Luis David",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2021 – 2025",
+        "apodo": "ReadyForIt",
+        "estilo": "Contraataque Rápido (Gegenpressing)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Kaká",
+        "rolVS": "Todoterreno",
+        "prime": {
+          "ATQ": 95,
+          "PAS": 94,
+          "REG": 93,
+          "DEF": 94,
+          "TAC": 92,
+          "CLU": 94
+        },
+        "habilidades": [
+          "⚡ Ping-Pong al Primer Toque",
+          "🛡️ Muralla en Marca Manual",
+          "🕺 Maestro del Doble Toque",
+          "💎 Antifrágil",
+          "🏆 Bicampeón de Eras",
+          "🤝 Pilar de Vestuario",
+          "⚡ Síndrome del 1-0 Abajo"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Inició su cosecha ganadora en el cierre de PES, pero alcanzó su cumbre en eFootball defendiendo la franja roja durante los inolvidables 2024 y 2025. Pilar de la era dorada —ya sea cumpliendo en silencio o definiendo series calientes—, Luis David se ganó un lugar entre los mejores peruanos de todos los tiempos."
       }
     }
   },

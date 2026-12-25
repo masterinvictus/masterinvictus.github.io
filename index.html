@@ -4067,7 +4067,7 @@
                 <span class="idol-chip">Exe</span>
                 <span class="idol-chip">Pedrinho</span>
                 <span class="idol-chip">Nik</span>
-                <span class="idol-chip">ReadyForIt</span>
+                <span class="idol-chip">Luis David</span>
                 <span class="idol-chip">Belman</span>
                 <span class="idol-chip">Gabriel Souza</span>
                 <span class="idol-chip">Ayman</span>
@@ -4492,8 +4492,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v40) -->
-  <script src="data.js?v=40"></script>
+  <!-- Base de datos externa (v41) -->
+  <script src="data.js?v=41"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4631,6 +4631,9 @@
       });
       HISTORIC_LIST.forEach(item => {
         registerPlayerLookup(item.nombre, item);
+        if (item.perfil && item.perfil.apodo) {
+          item.perfil.apodo.split(',').forEach(ap => registerPlayerLookup(ap.trim(), item));
+        }
       });
       (DATA.hazanas || []).forEach(h => {
         if (h.protagonista && h.protagonista.foto) {
@@ -5853,7 +5856,7 @@
                 : `<p class="riv-empty-mini">Sin duelos individuales cargados todavía para este clásico.</p>`);
 
           const renderRivChip = (rawNm, isGold) => {
-            const canonical = rawNm === 'ReadyForIt (Luis David)' ? 'ReadyForIt'
+            const canonical = (rawNm === 'ReadyForIt (Luis David)' || rawNm === 'ReadyForIt') ? 'Luis David'
               : (rawNm === 'Eugenio (Velhinho)' ? 'Velhinho' : rawNm);
             const pl = getPlayerByName(canonical);
             const safeName = rawNm.replace(/"/g, '&quot;');
@@ -5934,7 +5937,7 @@
           card.querySelectorAll('[data-open-riv-player]').forEach(btn => {
             btn.addEventListener('click', () => {
               const rawNm = btn.dataset.openRivPlayer;
-              const canonical = rawNm === 'ReadyForIt (Luis David)' ? 'ReadyForIt'
+              const canonical = (rawNm === 'ReadyForIt (Luis David)' || rawNm === 'ReadyForIt') ? 'Luis David'
                 : (rawNm === 'Eugenio (Velhinho)' ? 'Velhinho' : rawNm);
               const pl = getPlayerByName(canonical);
               openPlayerModal(pl || { nombre: canonical, isHistoric: true });
@@ -6181,8 +6184,8 @@
         if (base === 'josue') {
           ['josue', 'josue v', 'josue v.'].forEach(x => set.add(x));
         }
-        if (base === 'readyforit') {
-          ['readyforit', 'luis david', 'readyforit (luis david)'].forEach(x => set.add(x));
+        if (base === 'luis david' || base === 'readyforit') {
+          ['luis david', 'readyforit', 'readyforit (luis david)'].forEach(x => set.add(x));
         }
         if (base === 'juanma') {
           ['juanma', 'juanma c'].forEach(x => set.add(x));
