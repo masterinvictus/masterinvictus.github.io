@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v46 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v47 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1644,6 +1644,80 @@ window.MI_DATA = {
           "gMI": 3,
           "gRival": 0,
           "rival": "Andy",
+          "res": "W"
+        }
+      ]
+    },
+    {
+      "id": "trofeo-250",
+      "trophyNro": 250,
+      "badge": "TROFEO #250 · LEYENDA",
+      "torneo": "SUPER CUP",
+      "instancia": "GRAN FINAL",
+      "federacion": "VIKINGS LEAGUE",
+      "fecha": "14/11/2025",
+      "rival": "FENIX",
+      "rivalLogo": "assets/rival-fenix.jpg",
+      "marcadorMI": 3,
+      "marcadorRival": 2,
+      "notaMarcador": null,
+      "desempate": {
+        "mi": "Luccas",
+        "gMI": 2,
+        "gRival": 0,
+        "rival": "Quick"
+      },
+      "camino": null,
+      "banner": "assets/banner-250.jpg",
+      "captura": "assets/captura-250.jpg",
+      "protagonista": {
+        "nombre": "Luccas",
+        "rol": "Héroe del #250 · Goleó 6-1 en su serie y liquidó 2-0 a Quick en el desempate definitivo",
+        "foto": "assets/players/luccas.jpg",
+        "fotoFull": "assets/players/luccas-full.jpg"
+      },
+      "resumen": "Llegar a la cifra legendaria de los 250 títulos oficiales exigió carácter contra todo y contra todos. En la Gran Final de la Super Cup de Vikings League frente a Fenix, la serie arrancó envuelta en una fuerte polémica externa: una decisión arbitral injusta adjudicó un W.O. en el primer tablero de Exe, regalando ventaja de escritorio al rival y obligando a Master Invictus a remar cuesta arriba. Tras el empate luchado de Samuel (1-1 ante Carlos) y la caída ajustada de Nico (2-3 frente a Quick), el equipo sacó la mística de los grandes: Joel Ac sumó un triunfo clave 2-1 y Luccas desató una exhibición demoledora con un contundente 6-1 para emparejar la serie y forzar el desempate. En el cruce decisivo a muerte súbita, Luccas volvió a hacerse gigante bajo máxima presión y doblegó con autoridad 2-0 a Quick —el verdugo rival de la serie— para sellar el 3-2 global y conquistar la histórica copa #250 en la cancha.",
+      "datoCurioso": "El punto inicial de Fenix llegó por un polémico W.O. externo en el tablero #1 (no computable como derrota en cancha para Exe). Aun con el viento en contra, Luccas firmó un parcial implacable de 8 goles a favor y apenas 1 en contra entre su goleada 6-1 y el desempate 2-0 ante Quick para asegurar la corona #250.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Exe",
+          "gMI": 0,
+          "gRival": 1,
+          "rival": "Tucu",
+          "res": "WO",
+          "nota": "W.O. externo"
+        },
+        {
+          "nro": 2,
+          "mi": "Samuel",
+          "gMI": 1,
+          "gRival": 1,
+          "rival": "Carlos",
+          "res": "D"
+        },
+        {
+          "nro": 3,
+          "mi": "Nico",
+          "gMI": 2,
+          "gRival": 3,
+          "rival": "Quick",
+          "res": "L"
+        },
+        {
+          "nro": 4,
+          "mi": "Luccas",
+          "gMI": 6,
+          "gRival": 1,
+          "rival": "Fenix",
+          "res": "W"
+        },
+        {
+          "nro": 5,
+          "mi": "Joel Ac",
+          "gMI": 2,
+          "gRival": 1,
+          "rival": "Fenix",
           "res": "W"
         }
       ]

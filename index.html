@@ -10,7 +10,7 @@
   <!-- Open Graph / Vista previa profesional para WhatsApp y Redes -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="MASTER INVICTUS — Museo Oficial y Palmarés (291 Títulos)" />
-  <meta property="og:description" content="El clan más ganador de la historia de PES & eFootball. Explora los 291 títulos oficiales, hazañas #36, #70, #100, #118, #150, #174, #193, #200, #201, #232 y #251, multicampeonatos, plantilla internacional y pruebas oficiales." />
+  <meta property="og:description" content="El clan más ganador de la historia de PES & eFootball. Explora los 291 títulos oficiales, hazañas #36, #70, #100, #118, #150, #174, #193, #200, #201, #232, #250 y #251, multicampeonatos, plantilla internacional y pruebas oficiales." />
   <meta property="og:image" content="https://masterinvictus.github.io/assets/escudo-290.jpg" />
   <meta property="og:url" content="https://masterinvictus.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -1755,6 +1755,11 @@
     .res-dot.NJ { background: var(--bg-muted); color: var(--ink-muted); border: 1px solid var(--border); }
     .duel-row.nj { opacity: 0.72; }
     .duel-row.nj .duel-score { font-size: 0.86rem; color: var(--ink-muted); }
+    .res-dot.WO { background: rgba(245, 158, 11, 0.16); color: #B45309; border: 1px solid rgba(245, 158, 11, 0.45); font-size: 0.6rem; }
+    [data-theme="dark"] .res-dot.WO { color: #FBBF24; }
+    .duel-row.wo { opacity: 0.88; }
+    .duel-row.wo .duel-score { font-size: 0.82rem; background: rgba(245, 158, 11, 0.14); color: #B45309; border: 1px solid rgba(245, 158, 11, 0.35); }
+    [data-theme="dark"] .duel-row.wo .duel-score { color: #FBBF24; }
 
     .cruyff-banner {
       background: linear-gradient(130deg, var(--red) 0%, var(--red-dark) 62%, #470813 100%);
@@ -3746,7 +3751,7 @@
           <button class="hub-card" data-go-tab="hazanas">
             <div class="hub-icon">⚔️</div>
             <h3>Momentos Históricos</h3>
-            <p>Actas oficiales partido a partido, camino a la final y capturas reales de los títulos #36, #70, #100, #118, #150, #174, #193, #200, #201, #232 y #251.</p>
+            <p>Actas oficiales partido a partido, camino a la final y capturas reales de los títulos #36, #70, #100, #118, #150, #174, #193, #200, #201, #232, #250 y #251.</p>
           </button>
           <button class="hub-card" data-go-tab="estadisticas">
             <div class="hub-icon">📊</div>
@@ -3792,7 +3797,7 @@
             <div class="section-kicker">Vitrina Histórica</div>
             <h2 class="section-title">Palmarés Oficial (<span class="js-total-count">291</span> 🏆)</h2>
             <p class="section-desc">
-              Filtra por temporada, federación o era. Pincha los títulos con ficha especial (<strong>#36, #70, #100, #118, #150, #174, #193, #200, #201, #232 y #251</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
+              Filtra por temporada, federación o era. Pincha los títulos con ficha especial (<strong>#36, #70, #100, #118, #150, #174, #193, #200, #201, #232, #250 y #251</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
             </p>
           </div>
         </div>
@@ -4015,7 +4020,7 @@
               El 2025 quedará grabado como la temporada más dominante jamás vista: <strong>102 títulos oficiales en un solo año</strong>, consolidando a <strong>FelipeMj</strong> como el líder con el palmarés más amplio de nuestra historia, respaldado por figuras de la nueva generación como <strong>Luccas, Diego K, Exe y Pedrinho</strong> y los eternos de ambas eras: <strong>Joel Ac, Cardona, Gabriel Souza y Blackwhite</strong>.
             </p>
             <p>
-              En esa misma temporada superamos las barreras históricas de los <strong>200</strong> y <strong>250 títulos</strong> —marcando los hitos con el <span class="story-jump" data-jump-hazana="200">Trofeo #200</span> (<em>The Messi Experience</em> ante Space Fear) y la <em>Super Cup</em> (#250)— y vivimos noches eternas como el <span class="story-jump" data-jump-hazana="201">Trofeo #201</span> ante Death Attack —con Luccas heroico en el desempate— y el <span class="story-jump" data-jump-hazana="251">Trofeo #251</span> en la Primera División de FIEM frente a PureSkill, donde el exjugador histórico <strong>Nik</strong> firmó una victoria decisiva 3-2 para la historia.
+              En esa misma temporada superamos las barreras históricas de los <strong>200</strong> y <strong>250 títulos</strong> —marcando los hitos con el <span class="story-jump" data-jump-hazana="200">Trofeo #200</span> (<em>The Messi Experience</em> ante Space Fear) y el <span class="story-jump" data-jump-hazana="250">Trofeo #250</span> (<em>Super Cup</em> ante Fenix)— y vivimos noches eternas como el <span class="story-jump" data-jump-hazana="201">Trofeo #201</span> ante Death Attack —con Luccas heroico en el desempate— y el <span class="story-jump" data-jump-hazana="251">Trofeo #251</span> en la Primera División de FIEM frente a PureSkill, donde el exjugador histórico <strong>Nik</strong> firmó una victoria decisiva 3-2 para la historia.
             </p>
           </article>
 
@@ -4492,8 +4497,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v46) -->
-  <script src="data.js?v=46"></script>
+  <!-- Base de datos externa (v47) -->
+  <script src="data.js?v=47"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -5101,11 +5106,13 @@
 
         const renderDuelRow = d => {
           const isNJ = d.res === 'NJ';
-          const cls = d.res === 'W' ? 'win' : (d.res === 'L' ? 'loss' : (isNJ ? 'nj' : 'draw'));
-          const scoreTxt = isNJ ? 'N/J' : `${d.gMI} - ${d.gRival}`;
-          const resTxt = d.res === 'W' ? 'G' : (d.res === 'D' ? 'E' : (isNJ ? '—' : 'P'));
+          const isWO = d.res === 'WO';
+          const cls = d.res === 'W' ? 'win' : (d.res === 'L' ? 'loss' : (isNJ ? 'nj' : (isWO ? 'wo' : 'draw')));
+          const scoreTxt = isNJ ? 'N/J' : (isWO ? 'W.O.' : `${d.gMI} - ${d.gRival}`);
+          const resTxt = d.res === 'W' ? 'G' : (d.res === 'D' ? 'E' : (isNJ ? '—' : (isWO ? 'WO' : 'P')));
+          const titleAttr = isWO ? ` title="${d.nota || 'W.O. externo (no computable como derrota en cancha)'}"` : '';
           return `
-            <div class="duel-row ${cls}">
+            <div class="duel-row ${cls}"${titleAttr}>
               <span class="duel-idx">${d.nro}</span>
               <span class="duel-mi">${d.mi}</span>
               <span class="duel-score">${scoreTxt}</span>
@@ -5132,7 +5139,8 @@
         const draws = h.duelos.filter(d => d.res === 'D').length;
         const losses = h.duelos.filter(d => d.res === 'L').length;
         const njCount = h.duelos.filter(d => d.res === 'NJ').length;
-        const summaryActa = njCount > 0 ? `${wins}G · ${draws}E · ${losses}P · ${njCount} N/J` : `${wins}G · ${draws}E · ${losses}P`;
+        const woCount = h.duelos.filter(d => d.res === 'WO').length;
+        const summaryActa = `${wins}G · ${draws}E · ${losses}P${woCount > 0 ? ` · ${woCount} W.O.` : ''}${njCount > 0 ? ` · ${njCount} N/J` : ''}`;
         const protFull = h.protagonista.fotoFull || h.protagonista.foto;
 
         const card = document.createElement('article');
@@ -6227,6 +6235,7 @@
 
         (DATA.hazanas || []).forEach(h => {
           (h.duelos || []).forEach(d => {
+            if (d.res === 'WO') return;
             if (aliases.has(normText(d.mi))) {
               matches.push({
                 nro: h.trophyNro,
