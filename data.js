@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v49 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v50 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -4331,6 +4331,619 @@ window.MI_DATA = {
       }
     }
   },
+
+  // 11 Ideal por Temporada (9 canchas interactivas — PES 2018–2022 & eFootball 2023–2026)
+  onceIdeal: [
+    {
+      "id": "pes-2018",
+      "anio": 2018,
+      "titulo": "PES 2018",
+      "era": "PES",
+      "formacion": "4-3-1-2",
+      "dt": null,
+      "nota": "Temporada fundacional — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": false,
+      "suplentes": []
+    },
+    {
+      "id": "pes-2019",
+      "anio": 2019,
+      "titulo": "PES 2019",
+      "era": "PES",
+      "formacion": "4-3-1-2",
+      "dt": null,
+      "nota": "Consolidación inicial — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": false,
+      "suplentes": []
+    },
+    {
+      "id": "pes-2020",
+      "anio": 2020,
+      "titulo": "PES 2020",
+      "era": "PES",
+      "formacion": "4-3-1-2",
+      "dt": null,
+      "nota": "Inicio de la Era de Oro PES Mobile — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": true,
+      "suplentes": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "pes-2021",
+      "anio": 2021,
+      "titulo": "PES 2021",
+      "era": "PES",
+      "formacion": "4-3-1-2",
+      "dt": null,
+      "nota": "Cúspide de la Era PES Clásico — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": true,
+      "suplentes": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "pes-2022",
+      "anio": 2022,
+      "titulo": "PES 2022",
+      "era": "PES",
+      "formacion": "4-3-1-2",
+      "dt": null,
+      "nota": "Cierre de la Era PES Clásico — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": true,
+      "suplentes": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ef-2023",
+      "anio": 2023,
+      "titulo": "eFootball 2023",
+      "era": "eFootball",
+      "formacion": "4-2-2-2",
+      "dt": null,
+      "nota": "Reconstrucción y Trofeo #100 — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": true,
+      "suplentes": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ef-2024",
+      "anio": 2024,
+      "titulo": "eFootball 2024",
+      "era": "eFootball",
+      "formacion": "4-2-2-2",
+      "dt": null,
+      "nota": "El gran resurgir (56 títulos) — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": true,
+      "suplentes": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ef-2025",
+      "anio": 2025,
+      "titulo": "eFootball 2025",
+      "era": "eFootball",
+      "formacion": "4-2-2-2",
+      "dt": null,
+      "nota": "Temporada récord histórica (102 títulos) — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": true,
+      "suplentes": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ef-2026",
+      "anio": 2026,
+      "titulo": "eFootball 2026",
+      "era": "eFootball",
+      "formacion": "4-2-2-2",
+      "dt": null,
+      "nota": "Temporada vigente — Alineación oficial en preparación.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MO",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "LI",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "LD",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": true,
+      "suplentes": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
 
   // Ordenados del más reciente (#291) al más antiguo (#1)
   palmares: [
