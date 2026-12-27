@@ -108,7 +108,8 @@
     main { flex: 1; }
     img { max-width: 100%; display: block; }
     a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; touch-action: manipulation; }
+    a, .kpi-card, .trophy-card.has-hazana, .player-card, .feat-match-card, .tl-card, .ms-card, .multi-card { touch-action: manipulation; }
 
     .container {
       width: 100%;
@@ -1083,7 +1084,6 @@
       background: #000;
       border: 2px solid var(--red);
       flex-shrink: 0;
-      cursor: zoom-in;
     }
     .mvp-kicker { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--red); }
     .mvp-name { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; line-height: 1.1; color: var(--ink); }
@@ -1662,7 +1662,7 @@
     .panel-title { font-family: var(--font-display); font-size: 1.45rem; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase; margin-bottom: 4px; color: var(--ink); }
     .panel-sub { font-size: 0.83rem; color: var(--ink-muted); margin-bottom: 20px; }
 
-    .bar-chart { display: grid; grid-template-columns: repeat(9, 1fr); gap: 10px; align-items: end; height: 245px; padding: 18px 4px 4px; border-bottom: 2px solid var(--ink); }
+    .bar-chart { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 10px; align-items: end; height: 245px; padding: 18px 4px 4px; border-bottom: 2px solid var(--ink); }
     .bar-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; cursor: pointer; }
     .bar-val { font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
     .bar-fill { width: 100%; max-width: 44px; border-radius: 7px 7px 0 0; background: var(--ink); transition: background 0.2s, transform 0.2s; min-height: 10px; }
@@ -1901,7 +1901,7 @@
       font-weight: 700;
       transition: border-color 0.16s, transform 0.16s;
     }
-    .idol-chip.with-pic { padding-left: 4px; cursor: zoom-in; }
+    .idol-chip.with-pic { padding-left: 4px; cursor: pointer; }
     .idol-chip.with-pic:hover { border-color: var(--red); transform: translateY(-1px); }
     .idol-chip img {
       width: 22px;
@@ -2225,7 +2225,7 @@
       align-items: center;
       justify-content: center;
     }
-    .player-card.has-photo .tm-avatar-wrap { cursor: zoom-in; }
+    .player-card.has-photo .tm-avatar-wrap { cursor: pointer; }
     .player-card.tier-pres .tm-avatar-wrap {
       border-color: var(--gold);
       box-shadow: 0 4px 12px rgba(198, 151, 44, 0.28);
@@ -2705,6 +2705,8 @@
       display: none;
       max-height: 240px;
       overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
       background: #0B0B11;
     }
@@ -3079,6 +3081,8 @@
     .pm-body {
       padding: 20px 24px 26px;
       overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
       display: flex;
       flex-direction: column;
       gap: 20px;
@@ -3591,6 +3595,27 @@
       .btn-ig-nav span, .theme-toggle .theme-label { display: none; }
       .latest-banner { padding: 16px; }
       .latest-title { font-size: 1.5rem; }
+      .hazana-jump-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px;
+        gap: 8px;
+      }
+      .hazana-jump-bar::-webkit-scrollbar { display: none; }
+      .hazana-jump-btn {
+        flex-shrink: 0;
+        padding: 8px 14px;
+        font-size: 0.79rem;
+      }
+      body.radio-open .scroll-top-btn { opacity: 0 !important; pointer-events: none !important; }
+      .radio-dock { bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+    }
+    @media (max-width: 400px) {
+      .duel-row { grid-template-columns: 20px 1fr auto 1fr 22px; gap: 5px; font-size: 0.74rem; padding: 8px 8px; }
+      .duel-score { min-width: 44px; padding: 2px 6px; font-size: 0.92rem; }
+      .sb-team-name, .riv-team-name { font-size: 1.45rem; }
     }
     @media (max-width: 520px) {
       .kpi-grid, .milestones-grid, .roster-grid, .multi-grid, .req-grid, .riv-kpi-grid { grid-template-columns: 1fr; }
@@ -4079,6 +4104,9 @@
                 <span class="idol-chip">Edson</span>
                 <span class="idol-chip">Armando</span>
                 <span class="idol-chip">Eraldinho</span>
+                <span class="idol-chip">Valentino</span>
+                <span class="idol-chip">Quintero</span>
+                <span class="idol-chip">Sebas N</span>
               </div>
             </div>
 
@@ -4089,7 +4117,6 @@
                 <span class="idol-chip">Andres</span>
                 <span class="idol-chip">Byron</span>
                 <span class="idol-chip">Jean Franco</span>
-                <span class="idol-chip">Valentino</span>
                 <span class="idol-chip">Rique</span>
                 <span class="idol-chip">MF</span>
                 <span class="idol-chip">Jes</span>
@@ -4097,8 +4124,6 @@
                 <span class="idol-chip">Raffles</span>
                 <span class="idol-chip">Nico</span>
                 <span class="idol-chip">Aldair</span>
-                <span class="idol-chip">Quintero</span>
-                <span class="idol-chip">Sebas N</span>
                 <span class="idol-chip">Velhinho</span>
                 <span class="idol-chip">Carlinhos (BR)</span>
                 <span class="idol-chip">Fernando</span>
@@ -4114,6 +4139,10 @@
                 <span class="idol-chip">Jairo C</span>
                 <span class="idol-chip">Alejo</span>
                 <span class="idol-chip">Luiz Nub</span>
+                <span class="idol-chip">Renato</span>
+                <span class="idol-chip">Juanma</span>
+                <span class="idol-chip">Maykol</span>
+                <span class="idol-chip">Gustavo D</span>
               </div>
             </div>
 
@@ -4123,10 +4152,8 @@
                 <span class="idol-chip">Mauro</span>
                 <span class="idol-chip">Kevin Fuentes</span>
                 <span class="idol-chip">Carlinhos (BO)</span>
-                <span class="idol-chip">Juanma</span>
                 <span class="idol-chip">CS</span>
                 <span class="idol-chip">David N</span>
-                <span class="idol-chip">Renato</span>
                 <span class="idol-chip">Brayan (UY)</span>
                 <span class="idol-chip">Paltozo</span>
                 <span class="idol-chip">Roney</span>
@@ -4165,6 +4192,12 @@
                 <span class="idol-chip">Alvaro</span>
                 <span class="idol-chip">Wilson Reyes</span>
                 <span class="idol-chip">Francisco</span>
+                <span class="idol-chip">Cesar</span>
+                <span class="idol-chip">Gu1</span>
+                <span class="idol-chip">Aldo</span>
+                <span class="idol-chip">Jn Joga Easy</span>
+                <span class="idol-chip">Mello</span>
+                <span class="idol-chip">TioSam</span>
               </div>
             </div>
           </div>
@@ -4218,7 +4251,7 @@
             👥 Plantel Actual <span class="rm-count" id="rmActualCount">54</span>
           </button>
           <button type="button" class="roster-mode-tab iconos-tab" data-roster-mode="iconos" role="tab" aria-selected="false">
-            ★ Iconos『M.I』 <span class="rm-count" id="rmIconosCount">0</span>
+            ★ Iconos『M.I』 <span class="rm-count" id="rmIconosCount">21</span>
           </button>
         </div>
 
@@ -4498,8 +4531,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v48) -->
-  <script src="data.js?v=48"></script>
+  <!-- Base de datos externa (v49) -->
+  <script src="data.js?v=49"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4741,7 +4774,7 @@
             }
           }, 70);
         } else {
-          window.scrollTo({ top: 0, behavior: 'instant' });
+          window.scrollTo(0, 0);
         }
       }
 
@@ -4794,7 +4827,9 @@
       }
       function closeLightbox() {
         lightbox.classList.remove('open');
-        document.body.style.overflow = '';
+        if (!playerModal || !playerModal.classList.contains('open')) {
+          document.body.style.overflow = '';
+        }
       }
       document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
       lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
@@ -4889,6 +4924,8 @@
 
       const palmaresContainer = document.getElementById('palmaresContainer');
       const resultsCountEl = document.getElementById('resultsCount');
+      let allYearsCollapsed = false;
+      const toggleYearsBtn = document.getElementById('toggleYearsBtn');
       const resetFiltersBtn = document.getElementById('resetFiltersBtn');
       const familyChip = document.getElementById('familyChip');
       const familyChipText = document.getElementById('familyChipText');
@@ -4922,6 +4959,11 @@
           groupsMap.get(t.anio).push(t);
         });
 
+        allYearsCollapsed = false;
+        if (toggleYearsBtn) {
+          toggleYearsBtn.textContent = '📂 Colapsar años';
+          toggleYearsBtn.style.display = groupsMap.size > 1 ? 'inline-block' : 'none';
+        }
         palmaresContainer.innerHTML = '';
         groupsMap.forEach((items, anio) => {
           const block = document.createElement('div');
@@ -5033,14 +5075,30 @@
           });
           text += `\n`;
         });
-        navigator.clipboard.writeText(text.trim()).then(() => {
+        const outText = text.trim();
+        const showCopied = () => {
           copyBtn.classList.add('copied');
           copyBtn.textContent = '✅ ¡Copiado!';
           setTimeout(() => {
             copyBtn.classList.remove('copied');
             copyBtn.textContent = '📋 Copiar WhatsApp';
           }, 2200);
-        });
+        };
+        const fallbackCopy = () => {
+          const ta = document.createElement('textarea');
+          ta.value = outText;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); showCopied(); } catch (e) {}
+          document.body.removeChild(ta);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(outText).then(showCopied).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
       });
 
       // ================= RENDER HAZAÑAS + PREVIEW EN INICIO =================
@@ -5060,7 +5118,7 @@
           ? `${h.marcadorMI}-${h.marcadorRival} (Desempate ${h.desempate.gMI}-${h.desempate.gRival})`
           : `${h.marcadorMI}-${h.marcadorRival}`;
         prev.innerHTML = `
-          <div class="feat-match-img"><img src="${h.banner}" alt="${h.badge} — ${h.torneo}" /></div>
+          <div class="feat-match-img"><img src="${h.banner}" alt="${h.badge} — ${h.torneo}" loading="lazy" decoding="async" /></div>
           <div class="feat-match-body">
             <div>
               <div class="feat-match-badge">★ ${h.badge}${eraPill}</div>
@@ -5151,7 +5209,7 @@
         card.id = `hazana-card-${h.id}`;
         card.innerHTML = `
           <div class="hazana-banner-wrap js-zoom" data-src="${h.banner}" data-caption="${h.badge} — ${h.torneo} (${h.fecha})">
-            <img src="${h.banner}" alt="Banner oficial ${h.badge}" />
+            <img src="${h.banner}" alt="Banner oficial ${h.badge}" loading="lazy" decoding="async" />
             <span class="zoom-hint">🔍 Ampliar banner</span>
           </div>
 
@@ -5173,7 +5231,7 @@
                 <div class="sb-team-name">${h.rival}</div>
                 <div class="sb-team-tag">${h.federacion} · ${h.fecha}</div>
               </div>
-              <img src="${h.rivalLogo}" alt="${h.rival}" class="sb-crest" />
+              <img src="${h.rivalLogo}" alt="${h.rival}" class="sb-crest" loading="lazy" decoding="async" />
             </div>
           </div>
 
@@ -5185,7 +5243,7 @@
               <p>${h.resumen}</p>
 
               <div class="mvp-box" data-open-mvp="${h.protagonista.nombre}" title="Pincha para abrir la ficha oficial de ${h.protagonista.nombre}">
-                <img src="${h.protagonista.foto}" alt="${h.protagonista.nombre}" />
+                <img src="${h.protagonista.foto}" alt="${h.protagonista.nombre}" loading="lazy" decoding="async" />
                 <div>
                   <div class="mvp-kicker">★ Protagonista de la Jornada · Ver ficha →</div>
                   <div class="mvp-name">${h.protagonista.nombre}</div>
@@ -5790,7 +5848,7 @@
           }
 
           const rivalCrestHtml = r.logo
-            ? `<img src="${r.logo}" alt="${r.nombre}" class="riv-crest" />`
+            ? `<img src="${r.logo}" alt="${r.nombre}" class="riv-crest" loading="lazy" decoding="async" />`
             : `<div class="riv-crest-fallback">${r.sigla || r.nombre.slice(0, 2).toUpperCase()}</div>`;
 
           let h2hStripHtml = '';
@@ -6861,8 +6919,7 @@
       applyHashRoute();
 
       // ================= COLAPSAR / EXPANDIR AÑOS (PALMARÉS) =================
-      let allYearsCollapsed = false;
-      const toggleYearsBtn = document.getElementById('toggleYearsBtn');
+      // (Variables inicializadas arriba antes de renderPalmares)
       if (toggleYearsBtn) {
         toggleYearsBtn.addEventListener('click', () => {
           const blocks = palmaresContainer.querySelectorAll('.year-block');
@@ -7048,10 +7105,12 @@
         });
 
         navBtn.addEventListener('click', () => {
-          dock.classList.toggle('open');
+          const isOpen = dock.classList.toggle('open');
+          document.body.classList.toggle('radio-open', isOpen);
         });
         closeBtn.addEventListener('click', () => {
           dock.classList.remove('open');
+          document.body.classList.remove('radio-open');
         });
         playBtn.addEventListener('click', () => {
           if (!audio.src) {

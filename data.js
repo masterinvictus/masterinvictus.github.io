@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v48 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v49 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1849,13 +1849,13 @@ window.MI_DATA = {
       "categoria": "Clásico Histórico",
       "era": "PES & eFootball",
       "g": 67,
-      "e": 7,
+      "e": 9,
       "p": 56,
       "finales": {
         "mi": 15,
         "rival": 12
       },
-      "resumen": "Uno de los clásicos más electrizantes y exigentes desde la era dorada del PES Mobile hasta eFootball: 130 enfrentamientos oficiales con ventaja para Master Invictus tanto en el historial global (67G · 7E · 56P, contabilizando los cruces previos ante Olympus, antiguo nombre de Ragnarok) como en finales directas por el título (15–12). Desde sus primeros duelos decisivos en 2020 hasta el gigante impulsado por Lplace (AKT) y fichajes estelares de Brasil y Chile, este clásico dejó tres noches inmortales en nuestro museo: el Trofeo #36 en el Torneo Águilas Aztecas (6-0 invicto ante Olympus), el Trofeo #100 en la Olympus Cup (6-4) y la remontada imposible del Trofeo #118 en la Copa Krypton FIEM (de 1-5 abajo a 6-5 global).",
+      "resumen": "Uno de los clásicos más electrizantes y exigentes desde la era dorada del PES Mobile hasta eFootball: 132 enfrentamientos oficiales con ventaja para Master Invictus tanto en el historial global (67G · 9E · 56P, contabilizando los cruces previos ante Olympus, antiguo nombre de Ragnarok) como en finales directas por el título (15–12). Desde sus primeros duelos decisivos en 2020 hasta el gigante impulsado por Lplace (AKT) y fichajes estelares de Brasil y Chile, este clásico dejó tres noches inmortales en nuestro museo: el Trofeo #36 en el Torneo Águilas Aztecas (6-0 invicto ante Olympus), el Trofeo #100 en la Olympus Cup (6-4) y la remontada imposible del Trofeo #118 en la Copa Krypton FIEM (de 1-5 abajo a 6-5 global).",
       "duelosClave": [
         {
           "torneo": "Copa Krypton FIEM · Gran Final Ida y Vuelta (Trofeo #118)",
@@ -2626,7 +2626,7 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/valentino.jpg",
       "fotoFull": "assets/players/valentino-full.jpg",
-      "salonFama": "historico",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Semi-retirado",
         "etapa": "2022 – 2027",
@@ -4256,6 +4256,78 @@ window.MI_DATA = {
         "clanes": "LCDP → Master Invictus",
         "eras": "PES Clásico & eFootball",
         "resena": "Sumando PES y eFootball, integra sin discusión el top 3 histórico de Costa Rica y la élite de toda la comunidad. Tras vivir su prime en LCDP, desembarcó en Master Invictus para ganarse la titularidad a pura jerarquía, oficio y experiencia, conquistando múltiples títulos en épocas difíciles —justo allí donde se miden los verdaderos cracks."
+      }
+    },
+    "Quintero": {
+      "nombre": "Quintero",
+      "code": "CO",
+      "pais": "Colombia",
+      "flag": "🇨🇴",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2020 – 2023",
+        "estilo": "Contraataque Rápido (Gegenpressing)",
+        "formacion": "4-3-1-2",
+        "fetiche": "Rashford",
+        "rolVS": "Cerrador / Desempates",
+        "prime": {
+          "ATQ": 98,
+          "PAS": 94,
+          "REG": 93,
+          "DEF": 94,
+          "TAC": 90,
+          "CLU": 98
+        },
+        "habilidades": [
+          "📐 Pase Puñalada",
+          "⚡ Ping-Pong al Primer Toque",
+          "🔥 Gegenpressing Asfixiante",
+          "🎯 Definición Letal",
+          "⚡ Contragolpe Relámpago",
+          "❄️ Efecto Bola de Nieve",
+          "❄️ Sangre Fría en Finales",
+          "🧱 Antifútbol Letal"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico",
+        "resena": "Quizá no haya sido el colombiano de carrera más extensa, pero pocos discuten que firmó el prime más demoledor en la historia de su país. Entre 2020 y 2022, Quintero fue una bestia temida por toda la comunidad: cuando un duelo definía el título, aparecía él y traía la copa a casa. Hecho para las noches más calientes —como esas estrellas que brillan con más fuerza antes de apagarse—, la hinchada lo consagró para siempre como ídolo eterno."
+      }
+    },
+    "Sebas N": {
+      "nombre": "Sebas N",
+      "code": "PE",
+      "pais": "Perú",
+      "flag": "🇵🇪",
+      "salonFama": "idolo",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2020 – 2024",
+        "estilo": "Contraataque Largo",
+        "formacion": "4-3-1-2",
+        "fetiche": "Kaká",
+        "rolVS": "Todoterreno",
+        "prime": {
+          "ATQ": 96,
+          "PAS": 94,
+          "REG": 92,
+          "DEF": 94,
+          "TAC": 92,
+          "CLU": 97
+        },
+        "habilidades": [
+          "⚡ Ping-Pong al Primer Toque",
+          "🔒 Secador de Cracks",
+          "🎯 Definición Letal",
+          "🦅 Olfato de Área",
+          "🔋 Maestro de los Revulsivos",
+          "📈 Regularidad de Hierro",
+          "🤝 Pilar de Vestuario",
+          "🎰 Victoria Fea"
+        ],
+        "clanes": "Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Sin discusión dentro del top 3 de peruanos de toda la era PES —y para muchos dueño del prime más imponente de todos—, faltan palabras para dimensionar lo que fue en su apogeo. Títulos, victorias memorables y cátedra de fútbol lo instalaron entre los grandes nombres de la historia de PES; tras sostener un nivel competitivo en los inicios de eFootball, se ganó un sitial eterno en el Salón de la Fama de Master Invictus."
       }
     }
   },
