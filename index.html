@@ -4141,7 +4141,7 @@
                 <span class="idol-chip">Villa</span>
                 <span class="idol-chip">Marcos V</span>
                 <span class="idol-chip">Thallys Xavier</span>
-                <span class="idol-chip">Gerson</span>
+                <span class="idol-chip">Juanca</span>
                 <span class="idol-chip">Criss Castro</span>
                 <span class="idol-chip">Noe</span>
                 <span class="idol-chip">Samuel</span>
@@ -4149,7 +4149,8 @@
                 <span class="idol-chip">William</span>
                 <span class="idol-chip">Max</span>
                 <span class="idol-chip">Jesus Espejo</span>
-                <span class="idol-chip">Orlando</span>
+                <span class="idol-chip">Orlando (CL)</span>
+                <span class="idol-chip">Orlando (CO)</span>
                 <span class="idol-chip">Axel</span>
                 <span class="idol-chip">WL</span>
                 <span class="idol-chip">AndresPg</span>
@@ -4497,8 +4498,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v47) -->
-  <script src="data.js?v=47"></script>
+  <!-- Base de datos externa (v48) -->
+  <script src="data.js?v=48"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -4633,6 +4634,8 @@
         if (normText(p.nombre) === 'osorio') registerPlayerLookup('David Osorio', p);
         if (normText(p.nombre) === 'carlinhos' && p.code === 'BR') registerPlayerLookup('Carlinhos (BR)', p);
         if (normText(p.nombre) === 'carlinhos' && p.code === 'BO') registerPlayerLookup('Carlinhos (BO)', p);
+        if (normText(p.nombre) === 'orlando' && p.code === 'CL') registerPlayerLookup('Orlando (CL)', p);
+        if (normText(p.nombre) === 'orlando' && p.code === 'CO') registerPlayerLookup('Orlando (CO)', p);
       });
       HISTORIC_LIST.forEach(item => {
         registerPlayerLookup(item.nombre, item);
@@ -6224,6 +6227,14 @@
         if (base === 'carlinhos' && pObj.code === 'BO') {
           set.delete('carlinhos');
           set.add('carlinhos (bo)');
+        }
+        if (base === 'orlando' && pObj.code === 'CL') {
+          set.delete('orlando');
+          set.add('orlando (cl)');
+        }
+        if (base === 'orlando' && pObj.code === 'CO') {
+          set.delete('orlando');
+          set.add('orlando (co)');
         }
         return set;
       }

@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v47 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v48 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1848,14 +1848,14 @@ window.MI_DATA = {
       "logo": "assets/rival-ragnarok.jpg",
       "categoria": "Clásico Histórico",
       "era": "PES & eFootball",
-      "g": 56,
+      "g": 67,
       "e": 7,
       "p": 56,
       "finales": {
         "mi": 15,
         "rival": 12
       },
-      "resumen": "Uno de los clásicos más electrizantes y parejos desde la era dorada del PES Mobile hasta eFootball: 119 enfrentamientos oficiales saldados con igualdad absoluta en el historial global (56G · 7E · 56P), pero con jerarquía de Master Invictus a la hora de levantar copas (15–12 en finales directas). Desde sus primeros cruces decisivos en 2020 —cuando aún competían bajo el nombre de Olympus— hasta el gigante impulsado por Lplace (AKT) y fichajes estelares de Brasil y Chile, este clásico dejó tres noches inmortales en nuestro museo: el Trofeo #36 en el Torneo Águilas Aztecas (6-0 invicto ante Olympus), el Trofeo #100 en la Olympus Cup (6-4) y la remontada imposible del Trofeo #118 en la Copa Krypton FIEM (de 1-5 abajo a 6-5 global).",
+      "resumen": "Uno de los clásicos más electrizantes y exigentes desde la era dorada del PES Mobile hasta eFootball: 130 enfrentamientos oficiales con ventaja para Master Invictus tanto en el historial global (67G · 7E · 56P, contabilizando los cruces previos ante Olympus, antiguo nombre de Ragnarok) como en finales directas por el título (15–12). Desde sus primeros duelos decisivos en 2020 hasta el gigante impulsado por Lplace (AKT) y fichajes estelares de Brasil y Chile, este clásico dejó tres noches inmortales en nuestro museo: el Trofeo #36 en el Torneo Águilas Aztecas (6-0 invicto ante Olympus), el Trofeo #100 en la Olympus Cup (6-4) y la remontada imposible del Trofeo #118 en la Copa Krypton FIEM (de 1-5 abajo a 6-5 global).",
       "duelosClave": [
         {
           "torneo": "Copa Krypton FIEM · Gran Final Ida y Vuelta (Trofeo #118)",
@@ -2178,6 +2178,42 @@ window.MI_DATA = {
         "mi": 1,
         "rival": 0
       }
+    },
+    {
+      "id": "fenix",
+      "nombre": "FENIX",
+      "sigla": "FNX",
+      "logo": "assets/rival-fenix.jpg",
+      "categoria": "Rival de Élite",
+      "era": "Era eFootball",
+      "g": 6,
+      "e": 1,
+      "p": 1,
+      "finales": {
+        "mi": 1,
+        "rival": 0
+      },
+      "resumen": "Rival de la era eFootball ante el cual Master Invictus sostiene una clara superioridad en el historial global (6G · 1E · 1P), marcada por la épica Gran Final de la Super Cup de Vikings League que significó el histórico Trofeo #250: pese a un polémico W.O. externo en el primer tablero, Luccas brilló con un 6-1 y liquidó el desempate 2-0 ante Quick para levantar la copa en la cancha.",
+      "duelosClave": [
+        {
+          "torneo": "Super Cup (Vikings League) · Gran Final (Trofeo #250)",
+          "fecha": "14/11/2025",
+          "marcador": "3 - 2 (2-0 Des.)",
+          "res": "W",
+          "hazanaNro": 250
+        }
+      ],
+      "figurasMI": [
+        "Luccas",
+        "Joel Ac",
+        "Samuel"
+      ],
+      "figurasRival": [
+        "Quick",
+        "Carlos",
+        "Tucu"
+      ],
+      "dobleCamiseta": []
     },
     {
       "id": "orion-esports",
@@ -4062,7 +4098,7 @@ window.MI_DATA = {
           "PAS": 92,
           "REG": 91,
           "DEF": 94,
-          "TAC": 93,
+          "TAC": 95,
           "CLU": 92
         },
         "habilidades": [
@@ -4077,7 +4113,149 @@ window.MI_DATA = {
         ],
         "clanes": "Shelby → Ragnarok → Indestructibles → Black Leyends → Master Invictus",
         "eras": "PES Clásico & eFootball",
-        "resena": "Considerado por muchos el mejor costarricense de todos los tiempos y, sin discusión, el más versátil de su generación. Dueño de un palmarés envidiable forjado en los gigantes de la comunidad, llegó a Master Invictus para demostrar de inmediato su jerarquía, sumar nuevos títulos y dejar su sello entre los grandes jugadores de su época."
+        "resena": "Considerado uno de los mejores costarricenses en la historia del juego y uno de los competidores más versátiles de su generación. Dueño de un palmarés sólido forjado en grandes clanes de la comunidad, llegó a Master Invictus para aportar su jerarquía, sumar nuevos títulos y dejar su sello con la franja roja."
+      }
+    },
+    "Juanca": {
+      "nombre": "Juanca",
+      "code": "EC",
+      "pais": "Ecuador",
+      "flag": "🇪🇨",
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2021 – 2022",
+        "estilo": "Posesión Vertical",
+        "formacion": "4-2-2-2",
+        "fetiche": "Messi",
+        "rolVS": "Especialista en Relámpagos",
+        "prime": {
+          "ATQ": 92,
+          "PAS": 94,
+          "REG": 91,
+          "DEF": 95,
+          "TAC": 95,
+          "CLU": 93
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "🧱 Bloque Compacto",
+          "🎭 Amague Letal",
+          "⚡ Improvisación Pura",
+          "🔋 Maestro de los Revulsivos",
+          "📋 Experto en Instrucciones",
+          "🎲 Factor Caos"
+        ],
+        "clanes": "Master Invictus → Ragnarok → Nameless y varios más",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Uno de los mejores ecuatorianos entre PES y eFootball. Se consolidó en Master Invictus levantando títulos importantes de la era PES y, desde entonces, forjó una carrera exitosa sostenida por una regularidad envidiable que lo mantuvo compitiendo en la élite por más de cuatro años."
+      }
+    },
+    "WL": {
+      "nombre": "WL",
+      "code": "BR",
+      "pais": "Brasil",
+      "flag": "🇧🇷",
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2024 – 2025",
+        "estilo": "Contraataque Rápido (Gegenpressing)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Gullit",
+        "rolVS": "Comodín de Emergencia",
+        "prime": {
+          "ATQ": 92,
+          "PAS": 90,
+          "REG": 89,
+          "DEF": 90,
+          "TAC": 91,
+          "CLU": 92
+        },
+        "habilidades": [
+          "⚡ Ping-Pong al Primer Toque",
+          "🔥 Gegenpressing Asfixiante",
+          "💥 Bombardero (Disparo Impresionante)",
+          "🔄 Espíritu de Remontada",
+          "🤝 Pilar de Vestuario"
+        ],
+        "clanes": "Master Invictus → Darkness Spartans",
+        "eras": "eFootball",
+        "resena": "Carisma, entrega y oficio al servicio de la franja roja. Aunque alternó la titularidad durante su etapa en el club, cada vez que alcanzó su mejor versión respondió con victorias decisivas. Su paso fue breve, pero tan ganador y comprometido que se ganó para siempre el respeto de toda la afición."
+      }
+    },
+    "Brayan (UY)": {
+      "nombre": "Brayan (UY)",
+      "code": "UY",
+      "pais": "Uruguay",
+      "flag": "🇺🇾",
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2022 – 2024",
+        "apodo": "Brayan Uruguasho",
+        "estilo": "Posesión Total (Tiki-Taka)",
+        "formacion": "4-3-1-2",
+        "fetiche": "Cruyff",
+        "rolVS": "Abridor de Serie",
+        "prime": {
+          "ATQ": 94,
+          "PAS": 95,
+          "REG": 95,
+          "DEF": 93,
+          "TAC": 96,
+          "CLU": 94
+        },
+        "habilidades": [
+          "🪄 ADN Fútbol Total",
+          "🛑 Destructor de Contras",
+          "🕺 Maestro del Doble Toque",
+          "🎭 Amague Letal",
+          "🎪 Definición de Lujo",
+          "🧠 Lectura de Entretiempo",
+          "📈 Regularidad de Hierro",
+          "🎪 Magia de Potrero"
+        ],
+        "clanes": "Black Leyends → Master Invictus",
+        "eras": "PES Clásico",
+        "resena": "Considerado casi sin discusión el mejor jugador uruguayo de todos los tiempos. Aunque su cúspide nació en Black Leyends, Master Invictus supo disfrutar el último tramo de su prime con grandes alegrías y fútbol de alto vuelo: un lujo reservado a los clubes más grandes, el orgullo de haber tenido en nuestras filas al máximo referente histórico de Uruguay."
+      }
+    },
+    "David N": {
+      "nombre": "David N",
+      "code": "CR",
+      "pais": "Costa Rica",
+      "flag": "🇨🇷",
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2022 – 2024",
+        "apodo": "Navarro",
+        "estilo": "Camaleónico (Sub-Táctica)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Rummenigge",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 93,
+          "PAS": 93,
+          "REG": 90,
+          "DEF": 95,
+          "TAC": 95,
+          "CLU": 93
+        },
+        "habilidades": [
+          "📐 Pase Puñalada",
+          "👟 Especialista en Pase de la Muerte",
+          "🧱 Bloque Compacto",
+          "🔒 Secador de Cracks",
+          "🌪️ Gambeta en Baldosa",
+          "❄️ Efecto Bola de Nieve",
+          "♟️ Ajedrecista en Cancha",
+          "💎 Antifrágil"
+        ],
+        "clanes": "LCDP → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Sumando PES y eFootball, integra sin discusión el top 3 histórico de Costa Rica y la élite de toda la comunidad. Tras vivir su prime en LCDP, desembarcó en Master Invictus para ganarse la titularidad a pura jerarquía, oficio y experiencia, conquistando múltiples títulos en épocas difíciles —justo allí donde se miden los verdaderos cracks."
       }
     }
   },
