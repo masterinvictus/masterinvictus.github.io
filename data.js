@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v45 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v46 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -1343,6 +1343,90 @@ window.MI_DATA = {
           "gRival": 1,
           "rival": "Andrés G",
           "res": "L"
+        }
+      ]
+    },
+    {
+      "id": "trofeo-200",
+      "trophyNro": 200,
+      "badge": "TROFEO #200 · BICENTENARIO",
+      "torneo": "THE MESSI EXPERIENCE",
+      "instancia": "GRAN FINAL",
+      "federacion": "FEDELATAM",
+      "fecha": "02/07/2025",
+      "rival": "SPACE FEAR",
+      "rivalLogo": "assets/rival-space-fear.jpg",
+      "marcadorMI": 3,
+      "marcadorRival": 2,
+      "notaMarcador": "2 EMPATES · CAMPEÓN · 02/07/2025",
+      "desempate": null,
+      "camino": null,
+      "banner": "assets/banner-200.jpg",
+      "captura": "assets/captura-200.jpg",
+      "protagonista": {
+        "nombre": "Luiz Nub",
+        "rol": "Leyenda & Figura de la Final · Contundente 4-2 ante Darbok para encaminar el título #200",
+        "foto": "assets/players/luiz-nub.jpg",
+        "fotoFull": "assets/players/luiz-nub.jpg"
+      },
+      "resumen": "El hito inolvidable que metió a Master Invictus en la barrera histórica de las doscientas coronas oficiales. En pleno 2025 récord de 102 títulos, la Gran Final de The Messi Experience de FEDELATAM enfrentó a la franja roja contra Space Fear en una serie cerradísima a siete tableros que se resolvió por detalles. Tras el empate inicial de Jessinho (2-2 ante Mago) y una dura caída en el segundo cruce, emergió la jerarquía descomunal de Luiz Nub: leyenda viva del juego que se despachó con un contundente 4-2 frente a Darbok para cambiar la inercia del partido. Joel Ac sumó un triunfo clave 3-2 ante Rico, Exe sostuvo el pulso con un 1-1 frente a Antony y, en el séptimo y decisivo tablero, Luccas impuso su sangre fría habitual venciendo 1-0 a Cesar para sellar el 3-2 definitivo y levantar el histórico Trofeo #200.",
+      "datoCurioso": "La victoria bicentenaria se resolvió por margen mínimo (3-2 con dos empates): los cuatro goles de Luiz Nub frente a Darbok fueron la mayor anotación de Master Invictus en la final, mientras que Luccas cerró la serie en el tablero #7 con un quirúrgico 1-0.",
+      "duelos": [
+        {
+          "nro": 1,
+          "mi": "Jessinho",
+          "gMI": 2,
+          "gRival": 2,
+          "rival": "Mago",
+          "res": "D"
+        },
+        {
+          "nro": 2,
+          "mi": "Cardona",
+          "gMI": 1,
+          "gRival": 4,
+          "rival": "Nik",
+          "res": "L"
+        },
+        {
+          "nro": 3,
+          "mi": "Luiz Nub",
+          "gMI": 4,
+          "gRival": 2,
+          "rival": "Darbok",
+          "res": "W"
+        },
+        {
+          "nro": 4,
+          "mi": "Joel Ac",
+          "gMI": 3,
+          "gRival": 2,
+          "rival": "Rico",
+          "res": "W"
+        },
+        {
+          "nro": 5,
+          "mi": "Exe",
+          "gMI": 1,
+          "gRival": 1,
+          "rival": "Antony",
+          "res": "D"
+        },
+        {
+          "nro": 6,
+          "mi": "Diego K",
+          "gMI": 0,
+          "gRival": 3,
+          "rival": "Kgol",
+          "res": "L"
+        },
+        {
+          "nro": 7,
+          "mi": "Luccas",
+          "gMI": 1,
+          "gRival": 0,
+          "rival": "Cesar",
+          "res": "W"
         }
       ]
     },
@@ -3027,51 +3111,13 @@ window.MI_DATA = {
     },
     {
       "num": 24,
-      "nombre": "Roney",
-      "code": "CR",
-      "pais": "Costa Rica",
-      "flag": "🇨🇷",
+      "nombre": "Lalo",
+      "code": "MX",
+      "pais": "México",
+      "flag": "🇲🇽",
       "roles": [],
-      "foto": "assets/players/roney.jpg",
-      "fotoFull": "assets/players/roney-full.jpg",
-      "salonFama": "referente",
-      "perfil": {
-        "estado": "Activo",
-        "etapa": "2026 – 2027",
-        "estilo": "Camaleónico (Sub-Táctica)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Haaland",
-        "rolVS": "Seguro de Vida",
-        "prime": {
-          "ATQ": 92,
-          "PAS": 93,
-          "REG": 92,
-          "DEF": 95,
-          "TAC": 94,
-          "CLU": 93
-        },
-        "actual": {
-          "ATQ": 88,
-          "PAS": 91,
-          "REG": 90,
-          "DEF": 92,
-          "TAC": 94,
-          "CLU": 92
-        },
-        "habilidades": [
-          "🎼 Director de Orquesta",
-          "👟 Especialista en Pase de la Muerte",
-          "🛡️ Muralla en Marca Manual",
-          "🤼 Protección de Balón",
-          "♟️ Ajedrecista en Cancha",
-          "⏱️ Enfriador de Partidos",
-          "💎 Antifrágil",
-          "🎭 Rey del Teatro"
-        ],
-        "clanes": "Shelby → Ragnarok → Indestructibles → Black Leyends → Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Considerado por muchos el mejor costarricense de todos los tiempos y, sin discusión, el más versátil de su generación. Dueño de un palmarés envidiable forjado en los gigantes de la comunidad, llegó a Master Invictus para demostrar de inmediato su jerarquía, sumar nuevos títulos y consolidarse entre los mejores jugadores de la actualidad."
-      }
+      "foto": "assets/players/lalo.jpg",
+      "salonFama": "referente"
     },
     {
       "num": 25,
@@ -3401,16 +3447,6 @@ window.MI_DATA = {
       "pais": "México",
       "flag": "🇲🇽",
       "roles": []
-    },
-    {
-      "num": 55,
-      "nombre": "Lalo",
-      "code": "MX",
-      "pais": "México",
-      "flag": "🇲🇽",
-      "roles": [],
-      "foto": "assets/players/lalo.jpg",
-      "salonFama": "referente"
     }
   ],
 
@@ -3899,6 +3935,8 @@ window.MI_DATA = {
       "code": "BR",
       "pais": "Brasil",
       "flag": "🇧🇷",
+      "foto": "assets/players/luiz-nub.jpg",
+      "fotoFull": "assets/players/luiz-nub.jpg",
       "salonFama": "historico",
       "perfil": {
         "estado": "Icono Honorífico",
@@ -3928,6 +3966,44 @@ window.MI_DATA = {
         "clanes": "Master Invictus y múltiples clanes",
         "eras": "PES Clásico & eFootball",
         "resena": "Describir a Luiz Nub sería limitarlo: leyenda viva y uno de los mejores jugadores en la historia del juego. Aunque sus ciclos en PES y eFootball fueron breves y quizá no mostró aquí su techo absoluto, vestir la franja roja con su jerarquía fue un honor: le bastó su clase para dejar magia, campañas memorables y copas eternas."
+      }
+    },
+    "Roney": {
+      "nombre": "Roney",
+      "code": "CR",
+      "pais": "Costa Rica",
+      "flag": "🇨🇷",
+      "foto": "assets/players/roney.jpg",
+      "fotoFull": "assets/players/roney-full.jpg",
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2026",
+        "estilo": "Camaleónico (Sub-Táctica)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Haaland",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 91,
+          "PAS": 92,
+          "REG": 91,
+          "DEF": 94,
+          "TAC": 93,
+          "CLU": 92
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "👟 Especialista en Pase de la Muerte",
+          "🛡️ Muralla en Marca Manual",
+          "🤼 Protección de Balón",
+          "♟️ Ajedrecista en Cancha",
+          "⏱️ Enfriador de Partidos",
+          "💎 Antifrágil",
+          "🎭 Rey del Teatro"
+        ],
+        "clanes": "Shelby → Ragnarok → Indestructibles → Black Leyends → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Considerado por muchos el mejor costarricense de todos los tiempos y, sin discusión, el más versátil de su generación. Dueño de un palmarés envidiable forjado en los gigantes de la comunidad, llegó a Master Invictus para demostrar de inmediato su jerarquía, sumar nuevos títulos y dejar su sello entre los grandes jugadores de su época."
       }
     }
   },
