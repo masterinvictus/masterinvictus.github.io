@@ -2965,6 +2965,72 @@
       margin-top: 1px;
     }
     .xi-award-val.pending { color: var(--ink-muted); font-weight: 600; font-style: italic; font-size: 0.82rem; }
+    .xi-award-card.multi {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 7px;
+      padding: 11px 12px;
+    }
+    .xi-award-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .xi-award-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 8px;
+      border-radius: 9px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      text-align: left;
+      transition: border-color 0.15s, transform 0.14s, background 0.15s;
+    }
+    .xi-award-card.mvp .xi-award-row {
+      background: rgba(255, 255, 255, 0.72);
+    }
+    [data-theme="dark"] .xi-award-card.mvp .xi-award-row {
+      background: rgba(15, 15, 24, 0.65);
+    }
+    .xi-award-row:hover { border-color: var(--red); transform: translateY(-1px); }
+    .xi-award-tag {
+      font-size: 0.64rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #0D0D14;
+      color: var(--gold-bright);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .xi-award-mini-pic {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #14141E;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .xi-award-mini-pic img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .xi-award-mini-pic svg { width: 16px; height: 16px; }
+    .xi-award-row-name {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--ink);
+      min-width: 0;
+      flex: 1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
 
     .xi-bench-list {
       display: flex;
@@ -5443,8 +5509,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v52) -->
-  <script src="data.js?v=52"></script>
+  <!-- Base de datos externa (v53) -->
+  <script src="data.js?v=53"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -6675,7 +6741,7 @@
       let selectedRank = 'ALL';
       let playerQuery = '';
       const ONCE_IDEAL = DATA.onceIdeal || [];
-      let selectedIdealId = ONCE_IDEAL.find(s => s.id === 'ef-2025') ? 'ef-2025' : (ONCE_IDEAL.length ? ONCE_IDEAL[0].id : '');
+      let selectedIdealId = ONCE_IDEAL.find(s => s.id === 'historico-all-time') ? 'historico-all-time' : (ONCE_IDEAL.length ? ONCE_IDEAL[0].id : '');
 
       function getActiveRosterSource() {
         return rosterMode === 'iconos' ? HISTORIC_LIST : DATA.plantilla;
@@ -6880,7 +6946,8 @@
         const isHist = current.era === 'Historico';
         const seasonTrophies = isHist ? total : (yearCounts[current.anio] || 0);
         const coords = XI_FORMATIONS[current.formacion] || XI_FORMATIONS['4-3-1-2'];
-        const mvpNorm = current.premios && current.premios.mvp ? normText(current.premios.mvp) : '';
+        const rawMvp = current.premios ? current.premios.mvp : null;
+        const mvpNorm = Array.isArray(rawMvp) ? (rawMvp[0] && rawMvp[0].nombre ? normText(rawMvp[0].nombre) : '') : (rawMvp ? normText(rawMvp) : '');
 
         const nodesHtml = (current.titulares || []).map((slot, idx) => {
           const c = (typeof slot.x === 'number' && typeof slot.y === 'number')
@@ -6916,15 +6983,22 @@
           `;
         }).join('');
 
-        const awardDefs = [
-          { key: 'mvp', label: '🏆 MVP del Año', cls: 'mvp' },
-          { key: 'goleador', label: '⚽ Máximo Goleador / Ganador', cls: '' },
-          { key: 'revelacion', label: '🚀 Jugador Revelación', cls: '' },
-          { key: 'clutch', label: '❄️ Clutch / Hombre de Finales', cls: '' }
-        ];
+        const awardDefs = isHist
+          ? [
+              { key: 'mvp', label: '🏆 MVP Histórico', cls: 'mvp' },
+              { key: 'goleador', label: '⚽ Máximo Goleador Histórico', cls: '' },
+              { key: 'revelacion', label: '🚀 Revelaciones Históricas', cls: '' },
+              { key: 'clutch', label: '❄️ Clutch Históricos', cls: '' }
+            ]
+          : [
+              { key: 'mvp', label: '🏆 MVP del Año', cls: 'mvp' },
+              { key: 'goleador', label: '⚽ Máximo Goleador / Ganador', cls: '' },
+              { key: 'revelacion', label: '🚀 Jugador Revelación', cls: '' },
+              { key: 'clutch', label: '❄️ Clutch / Hombre de Finales', cls: '' }
+            ];
         const awardsHtml = awardDefs.map(aw => {
           const val = current.premios ? current.premios[aw.key] : null;
-          if (!val) {
+          if (!val || (Array.isArray(val) && !val.length)) {
             return `
               <div class="xi-award-card ${aw.cls}">
                 <div class="xi-award-pic">${FACELESS_SILHOUETTE_SVG}</div>
@@ -6932,6 +7006,30 @@
                   <div class="xi-award-lbl">${aw.label}</div>
                   <div class="xi-award-val pending">Por definir</div>
                 </div>
+              </div>
+            `;
+          }
+          if (Array.isArray(val)) {
+            const rowsHtml = val.map(entry => {
+              const nm = entry.nombre;
+              const pl = getPlayerByName(nm);
+              const safeNm = nm.replace(/"/g, '&quot;');
+              const ovr = pl && pl.perfil ? getPrimaryOvr(pl.perfil) : null;
+              const pic = pl && pl.foto ? `<img src="${pl.foto}" alt="${safeNm}" loading="lazy" />` : FACELESS_SILHOUETTE_SVG;
+              const flag = pl && pl.flag ? ` ${pl.flag}` : '';
+              const ovrChip = ovr ? ` <span class="chip-ovr">★ ${ovr}</span>` : '';
+              return `
+                <button type="button" class="xi-award-row" data-xi-player="${safeNm}" title="Abrir ficha oficial de ${safeNm}">
+                  <span class="xi-award-tag">${entry.tag}</span>
+                  <span class="xi-award-mini-pic">${pic}</span>
+                  <span class="xi-award-row-name">${nm}${flag}${ovrChip}</span>
+                </button>
+              `;
+            }).join('');
+            return `
+              <div class="xi-award-card ${aw.cls} multi">
+                <div class="xi-award-lbl">${aw.label}</div>
+                <div class="xi-award-rows">${rowsHtml}</div>
               </div>
             `;
           }
@@ -6983,9 +7081,12 @@
         }
 
         const dtVal = current.dt;
-        const dtHtml = dtVal
-          ? `<button type="button" class="xi-meta-pill dt-pill clickable" data-xi-player="${dtVal.replace(/"/g, '&quot;')}" title="Abrir ficha de ${dtVal.replace(/"/g, '&quot;')}">🎯 DT / Líder: ${dtVal}</button>`
-          : `<span class="xi-meta-pill dt-pill">🎯 DT / Líder: Por definir</span>`;
+        let dtHtml = `<span class="xi-meta-pill dt-pill">🎯 DT / Líder: Por definir</span>`;
+        if (Array.isArray(dtVal) && dtVal.length) {
+          dtHtml = dtVal.map(d => `<button type="button" class="xi-meta-pill dt-pill clickable" data-xi-player="${d.replace(/"/g, '&quot;')}" title="Abrir ficha de ${d.replace(/"/g, '&quot;')}">🎯 DT: ${d}</button>`).join('');
+        } else if (dtVal) {
+          dtHtml = `<button type="button" class="xi-meta-pill dt-pill clickable" data-xi-player="${dtVal.replace(/"/g, '&quot;')}" title="Abrir ficha de ${dtVal.replace(/"/g, '&quot;')}">🎯 DT / Líder: ${dtVal}</button>`;
+        }
 
         stageEl.innerHTML = `
           <div class="xi-stage-card${isHist ? ' era-hist' : (isPES ? ' era-pes' : '')}">
@@ -7011,7 +7112,7 @@
 
               <div class="xi-side">
                 <div class="xi-side-box">
-                  <div class="xi-side-title">🏅 Premios de la Temporada <span>${current.titulo}</span></div>
+                  <div class="xi-side-title">${isHist ? "🏅 Premios Históricos" : "🏅 Premios de la Temporada"} <span>${current.titulo}</span></div>
                   <div class="xi-awards-list">${awardsHtml}</div>
                 </div>
                 ${benchBoxHtml}

@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v52 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v53 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -4334,74 +4334,129 @@ window.MI_DATA = {
       "titulo": "XI Histórico (2018–2026)",
       "era": "Historico",
       "formacion": "3-1-3-3",
-      "dt": null,
-      "nota": "Alineación histórica de todos los tiempos estilo Johan Cruyff (11 titulares + 12 banca) — En definición.",
+      "dt": [
+        "FelipeMj",
+        "Josue V"
+      ],
+      "nota": "El Dream Team Cruyffista de todos los tiempos (291 títulos · 11 Titulares + 12 Suplentes).",
       "premios": {
-        "mvp": null,
-        "goleador": null,
-        "revelacion": null,
-        "clutch": null
+        "mvp": [
+          {
+            "tag": "Global",
+            "nombre": "FelipeMj"
+          },
+          {
+            "tag": "Era PES",
+            "nombre": "David Osorio"
+          },
+          {
+            "tag": "Era eFootball",
+            "nombre": "Luccas"
+          }
+        ],
+        "goleador": [
+          {
+            "tag": "Global · 1.310 GF",
+            "nombre": "FelipeMj"
+          },
+          {
+            "tag": "Era PES · 662 GF",
+            "nombre": "David Osorio"
+          },
+          {
+            "tag": "Era eFootball · 1.027 GF",
+            "nombre": "Joel Ac"
+          }
+        ],
+        "revelacion": [
+          {
+            "tag": "1.°",
+            "nombre": "Exe"
+          },
+          {
+            "tag": "2.°",
+            "nombre": "Blackwhite"
+          },
+          {
+            "tag": "3.°",
+            "nombre": "Edson"
+          }
+        ],
+        "clutch": [
+          {
+            "tag": "1.°",
+            "nombre": "Luccas"
+          },
+          {
+            "tag": "2.°",
+            "nombre": "Quintero"
+          },
+          {
+            "tag": "3.°",
+            "nombre": "Nik"
+          }
+        ]
       },
       "titulares": [
         {
           "pos": "EI",
-          "nombre": null
+          "nombre": "Exe"
         },
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "David Osorio"
         },
         {
           "pos": "ED",
-          "nombre": null
+          "nombre": "Quintero"
         },
         {
           "pos": "MC",
-          "nombre": null
+          "nombre": "Joel Ac"
         },
         {
           "pos": "MP",
-          "nombre": null
+          "nombre": "Luccas"
         },
         {
           "pos": "MC",
-          "nombre": null
+          "nombre": "Nik"
         },
         {
           "pos": "MCD",
-          "nombre": null
+          "nombre": "FelipeMj"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Alan Amarilla"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Blackwhite"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Luis David"
         },
         {
           "pos": "POR",
-          "nombre": null
+          "nombre": "Josue V"
         }
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        "Edson",
+        "Pedrinho",
+        "Eraldinho",
+        "Karlos S",
+        "Ayman",
+        "Belman",
+        "Diego K",
+        "Jhonatan Cardona",
+        "Fernando",
+        "Stronda",
+        "Sebastian N.",
+        "Obando"
       ]
     },
     {
@@ -4541,7 +4596,7 @@ window.MI_DATA = {
       "premios": {
         "mvp": "FelipeMj",
         "goleador": "David Osorio",
-        "revelacion": null,
+        "revelacion": "Ayman",
         "clutch": "Quintero"
       },
       "titulares": [
@@ -4717,7 +4772,7 @@ window.MI_DATA = {
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Nico"
         },
         {
           "pos": "LD",
@@ -4803,7 +4858,7 @@ window.MI_DATA = {
         "Eraldinho",
         "David N",
         "Renato",
-        null
+        "Alvaro"
       ]
     },
     {
