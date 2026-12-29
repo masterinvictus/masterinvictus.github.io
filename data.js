@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v53 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v54 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -461,7 +461,7 @@ window.MI_DATA = {
         "foto": "assets/players/brayan-c.jpg",
         "fotoFull": "assets/players/brayan-c-full.jpg"
       },
-      "resumen": "El primer gran choque que sembró la semilla de uno de los clásicos más intensos de nuestra historia. En pleno septiembre de 2020, un naciente Olympus —el germen del clan que más adelante pasaría a llamarse Ragnarok— alcanzaba sus primeras finales decidido a desafiar al gigante que dominaba la era PES Mobile: Master Invictus en su prime arrollador. En la Gran Final de la Guerra de Clanes Águila Azteca (12vs12), la jerarquía de la franja roja no dio margen a sorpresas. Mientras Aldair sostuvo el invicto con un sólido 1-1, el equipo desató una ráfaga implacable de seis victorias al hilo: Brayan C (3-1), FelipeMj (2-0), Josué (2-0), Ayman (4-2), Alejo (3-2) y Orlando (2-0) sentenciaron un categórico 6-0 sin derrotas, coronando el Trofeo #36 con cinco tableros aún sin necesidad de disputarse y reafirmando la hegemonía absoluta del campeón de época.",
+      "resumen": "El primer gran choque que sembró la semilla de uno de los clásicos más intensos de nuestra historia. En pleno septiembre de 2020, un naciente Olympus —el germen del clan que más adelante pasaría a llamarse Ragnarok— alcanzaba sus primeras finales decidido a desafiar al gigante que dominaba la era PES Mobile: Master Invictus en su prime arrollador. En la Gran Final de la Guerra de Clanes Águilas Aztecas (12vs12), la jerarquía de la franja roja no dio margen a sorpresas. Mientras Aldair sostuvo el invicto con un sólido 1-1, el equipo desató una ráfaga implacable de seis victorias al hilo: Brayan C (3-1), FelipeMj (2-0), Josué (2-0), Ayman (4-2), Alejo (3-2) y Orlando (2-0) sentenciaron un categórico 6-0 sin derrotas, coronando el Trofeo #36 con cinco tableros aún sin necesidad de disputarse y reafirmando la hegemonía absoluta del campeón de época.",
       "datoCurioso": "Master Invictus liquidó la final 12vs12 de manera invicta (6G · 1E · 0P) con 17 goles a favor y solo 6 en contra en los 7 cruces disputados, antes de que David O, Quintero, Sebastian P, Penayo y Obando siquiera necesitaran jugar sus duelos. Aquella corona ante Olympus inauguró un historial que luego se haría legendario bajo el nombre de Ragnarok.",
       "duelos": [
         {
@@ -5040,7 +5040,7 @@ window.MI_DATA = {
         },
         {
           "pos": "LI",
-          "nombre": "Pato"
+          "nombre": "Jhonatan Cardona"
         },
         {
           "pos": "DFC",
@@ -5061,7 +5061,7 @@ window.MI_DATA = {
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        "Jhonatan Cardona",
+        "Pato",
         "Robinson",
         "Luis Fernando",
         "Blackwhite",
