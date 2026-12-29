@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v50 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v52 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -18,422 +18,422 @@
 
 window.MI_DATA = {
   club: {
-  "nombre": "MASTER INVICTUS",
-  "sigla": "『M.I』",
-  "fundacion": 2018,
-  "lema": "MÁS QUE UN CLUB · FÚTBOL TOTAL DESDE 2018",
-  "instagram": "https://www.instagram.com/master_invictus/",
-  "instagramHandle": "@master_invictus",
-  "pruebasWhatsapp": "https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z"
-},
+    "nombre": "MASTER INVICTUS",
+    "sigla": "『M.I』",
+    "fundacion": 2018,
+    "lema": "MÁS QUE UN CLUB · FÚTBOL TOTAL DESDE 2018",
+    "instagram": "https://www.instagram.com/master_invictus/",
+    "instagramHandle": "@master_invictus",
+    "pruebasWhatsapp": "https://chat.whatsapp.com/B50N2rDhhNf4JfbL1N4b9z"
+  },
 
   playlist: [
-  {
-    "nro": 1,
-    "titulo": "Himno UEFA Champions League",
-    "artista": "UEFA",
-    "bloque": "Entrada al Estadio",
-    "src": "assets/music/01-himno-champions.mp3"
-  },
-  {
-    "nro": 2,
-    "titulo": "Sirius",
-    "artista": "The Alan Parsons Project",
-    "bloque": "Entrada al Estadio",
-    "src": "assets/music/02-sirius.mp3"
-  },
-  {
-    "nro": 3,
-    "titulo": "Viva La Vida",
-    "artista": "Coldplay",
-    "bloque": "Entrada al Estadio",
-    "src": "assets/music/03-viva-la-vida.mp3"
-  },
-  {
-    "nro": 4,
-    "titulo": "We Will Rock You",
-    "artista": "Queen",
-    "bloque": "Entrada al Estadio",
-    "src": "assets/music/04-we-will-rock-you.mp3"
-  },
-  {
-    "nro": 5,
-    "titulo": "Seven Nation Army",
-    "artista": "The White Stripes",
-    "bloque": "Entrada al Estadio",
-    "src": "assets/music/05-seven-nation-army.mp3"
-  },
-  {
-    "nro": 6,
-    "titulo": "They Don't Care About Us",
-    "artista": "Michael Jackson",
-    "bloque": "Entrada al Estadio",
-    "src": "assets/music/06-they-dont-care-about-us.mp3"
-  },
-  {
-    "nro": 7,
-    "titulo": "Bitter Sweet Symphony",
-    "artista": "The Verve",
-    "bloque": "Entrada al Estadio",
-    "src": "assets/music/07-bitter-sweet-symphony.mp3"
-  },
-  {
-    "nro": 8,
-    "titulo": "Main Menu Theme",
-    "artista": "PES 6",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/08-pes6-main-menu.mp3"
-  },
-  {
-    "nro": 9,
-    "titulo": "Main Menu (Spiral 2005)",
-    "artista": "PES 5",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/09-pes5-main-menu.mp3"
-  },
-  {
-    "nro": 10,
-    "titulo": "Edit Funk Jam",
-    "artista": "PES 5, 6 & 2008",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/10-pes-edit-funk-jam.mp3"
-  },
-  {
-    "nro": 11,
-    "titulo": "Song 2",
-    "artista": "Blur",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/11-song-2.mp3"
-  },
-  {
-    "nro": 12,
-    "titulo": "Ruby",
-    "artista": "Kaiser Chiefs",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/12-ruby.mp3"
-  },
-  {
-    "nro": 13,
-    "titulo": "Pompeii",
-    "artista": "Bastille",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/13-pompeii.mp3"
-  },
-  {
-    "nro": 14,
-    "titulo": "On Top Of The World",
-    "artista": "Imagine Dragons",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/14-on-top-of-the-world.mp3"
-  },
-  {
-    "nro": 15,
-    "titulo": "Wake Me Up",
-    "artista": "Avicii",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/15-wake-me-up.mp3"
-  },
-  {
-    "nro": 16,
-    "titulo": "Symphony",
-    "artista": "Clean Bandit ft. Zara Larsson",
-    "bloque": "Nostalgia PES & FIFA",
-    "src": "assets/music/16-symphony.mp3"
-  },
-  {
-    "nro": 17,
-    "titulo": "La Copa de la Vida",
-    "artista": "Ricky Martin",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/17-la-copa-de-la-vida.mp3"
-  },
-  {
-    "nro": 18,
-    "titulo": "Waka Waka (Esto es África)",
-    "artista": "Shakira",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/18-waka-waka.mp3"
-  },
-  {
-    "nro": 19,
-    "titulo": "Wavin' Flag",
-    "artista": "K'naan & David Bisbal",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/19-wavin-flag.mp3"
-  },
-  {
-    "nro": 20,
-    "titulo": "Santa Maradona",
-    "artista": "Mano Negra",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/20-santa-maradona.mp3"
-  },
-  {
-    "nro": 21,
-    "titulo": "La Mano de Dios",
-    "artista": "Rodrigo",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/21-la-mano-de-dios.mp3"
-  },
-  {
-    "nro": 22,
-    "titulo": "Joga Bonito (Mas Que Nada)",
-    "artista": "Sérgio Mendes",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/22-joga-bonito.mp3"
-  },
-  {
-    "nro": 23,
-    "titulo": "Magalenha",
-    "artista": "Sérgio Mendes",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/23-magalenha.mp3"
-  },
-  {
-    "nro": 24,
-    "titulo": "La Cumbia de los Trapos",
-    "artista": "Yerba Brava",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/24-la-cumbia-de-los-trapos.mp3"
-  },
-  {
-    "nro": 25,
-    "titulo": "Danza Kuduro",
-    "artista": "Don Omar",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/25-danza-kuduro.mp3"
-  },
-  {
-    "nro": 26,
-    "titulo": "Ai Se Eu Te Pego",
-    "artista": "Michel Teló",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/26-ai-se-eu-te-pego.mp3"
-  },
-  {
-    "nro": 27,
-    "titulo": "Tu Pai",
-    "artista": "Vakero",
-    "bloque": "Mundiales y Fiesta Latina",
-    "src": "assets/music/27-tu-pai.mp3"
-  },
-  {
-    "nro": 28,
-    "titulo": "Sweet Child O' Mine",
-    "artista": "Guns N' Roses",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/28-sweet-child-o-mine.mp3"
-  },
-  {
-    "nro": 29,
-    "titulo": "Smells Like Teen Spirit",
-    "artista": "Nirvana",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/29-smells-like-teen-spirit.mp3"
-  },
-  {
-    "nro": 30,
-    "titulo": "Can't Stop",
-    "artista": "Red Hot Chili Peppers",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/30-cant-stop.mp3"
-  },
-  {
-    "nro": 31,
-    "titulo": "Dirty Little Secret",
-    "artista": "The All-American Rejects",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/31-dirty-little-secret.mp3"
-  },
-  {
-    "nro": 32,
-    "titulo": "Reptilia",
-    "artista": "The Strokes",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/32-reptilia.mp3"
-  },
-  {
-    "nro": 33,
-    "titulo": "Even Flow",
-    "artista": "Pearl Jam",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/33-even-flow.mp3"
-  },
-  {
-    "nro": 34,
-    "titulo": "Under Pressure",
-    "artista": "Queen & David Bowie",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/34-under-pressure.mp3"
-  },
-  {
-    "nro": 35,
-    "titulo": "Pride (In the Name of Love)",
-    "artista": "U2",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/35-pride.mp3"
-  },
-  {
-    "nro": 36,
-    "titulo": "Boulevard of Broken Dreams",
-    "artista": "Green Day",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/36-boulevard-of-broken-dreams.mp3"
-  },
-  {
-    "nro": 37,
-    "titulo": "Wonderwall",
-    "artista": "Oasis",
-    "bloque": "Rock de Estadio",
-    "src": "assets/music/37-wonderwall.mp3"
-  },
-  {
-    "nro": 38,
-    "titulo": "De Música Ligera",
-    "artista": "Soda Stereo",
-    "bloque": "Clásicos en Español",
-    "src": "assets/music/38-de-musica-ligera.mp3"
-  },
-  {
-    "nro": 39,
-    "titulo": "Matador",
-    "artista": "Los Fabulosos Cadillacs",
-    "bloque": "Clásicos en Español",
-    "src": "assets/music/39-matador.mp3"
-  },
-  {
-    "nro": 40,
-    "titulo": "No Voy en Tren",
-    "artista": "Charly García",
-    "bloque": "Clásicos en Español",
-    "src": "assets/music/40-no-voy-en-tren.mp3"
-  },
-  {
-    "nro": 41,
-    "titulo": "Tren al Sur",
-    "artista": "Los Prisioneros",
-    "bloque": "Clásicos en Español",
-    "src": "assets/music/41-tren-al-sur.mp3"
-  },
-  {
-    "nro": 42,
-    "titulo": "ARRANCARMELO",
-    "artista": "WOS",
-    "bloque": "Clásicos en Español",
-    "src": "assets/music/42-arrancarmelo.mp3"
-  },
-  {
-    "nro": 43,
-    "titulo": "1977",
-    "artista": "Ana Tijoux",
-    "bloque": "Clásicos en Español",
-    "src": "assets/music/43-1977.mp3"
-  },
-  {
-    "nro": 44,
-    "titulo": "Best Day Of My Life",
-    "artista": "American Authors",
-    "bloque": "Groove & Flow de Menú",
-    "src": "assets/music/44-best-day-of-my-life.mp3"
-  },
-  {
-    "nro": 45,
-    "titulo": "Rather Be",
-    "artista": "Clean Bandit ft. Jess Glynne",
-    "bloque": "Groove & Flow de Menú",
-    "src": "assets/music/45-rather-be.mp3"
-  },
-  {
-    "nro": 46,
-    "titulo": "24K Magic",
-    "artista": "Bruno Mars",
-    "bloque": "Groove & Flow de Menú",
-    "src": "assets/music/46-24k-magic.mp3"
-  },
-  {
-    "nro": 47,
-    "titulo": "My Type",
-    "artista": "Saint Motel",
-    "bloque": "Groove & Flow de Menú",
-    "src": "assets/music/47-my-type.mp3"
-  },
-  {
-    "nro": 48,
-    "titulo": "Dreamers",
-    "artista": "Savoir Adore",
-    "bloque": "Groove & Flow de Menú",
-    "src": "assets/music/48-dreamers.mp3"
-  },
-  {
-    "nro": 49,
-    "titulo": "Still Want UUU",
-    "artista": "Zak Abel",
-    "bloque": "Groove & Flow de Menú",
-    "src": "assets/music/49-still-want-uuu.mp3"
-  },
-  {
-    "nro": 50,
-    "titulo": "you should see me in a crown",
-    "artista": "Billie Eilish",
-    "bloque": "Groove & Flow de Menú",
-    "src": "assets/music/50-you-should-see-me-in-a-crown.mp3"
-  }
-],
-
-  directiva: {
-  "presidente": {
-    "nombre": "FelipeMj",
-    "cargo": "Presidente & Director Técnico",
-    "pais": "🇨🇱"
-  },
-  "cuerpoTecnico": [
     {
-      "cargo": "Director Técnico",
-      "miembros": [
-        "FelipeMj"
-      ]
+      "nro": 1,
+      "titulo": "Himno UEFA Champions League",
+      "artista": "UEFA",
+      "bloque": "Entrada al Estadio",
+      "src": "assets/music/01-himno-champions.mp3"
     },
     {
-      "cargo": "Ayudantes Técnicos",
-      "miembros": [
-        "Sayan",
-        "Jamg"
-      ]
+      "nro": 2,
+      "titulo": "Sirius",
+      "artista": "The Alan Parsons Project",
+      "bloque": "Entrada al Estadio",
+      "src": "assets/music/02-sirius.mp3"
     },
     {
-      "cargo": "Scouting y Fichajes",
-      "miembros": [
-        "Exe",
-        "Angel"
-      ]
+      "nro": 3,
+      "titulo": "Viva La Vida",
+      "artista": "Coldplay",
+      "bloque": "Entrada al Estadio",
+      "src": "assets/music/03-viva-la-vida.mp3"
     },
     {
-      "cargo": "Analistas Tácticos",
-      "miembros": [
-        "Osorio",
-        "Diego K"
-      ]
+      "nro": 4,
+      "titulo": "We Will Rock You",
+      "artista": "Queen",
+      "bloque": "Entrada al Estadio",
+      "src": "assets/music/04-we-will-rock-you.mp3"
     },
     {
-      "cargo": "Diseño Gráfico",
-      "miembros": [
-        "Joel Ac"
-      ]
+      "nro": 5,
+      "titulo": "Seven Nation Army",
+      "artista": "The White Stripes",
+      "bloque": "Entrada al Estadio",
+      "src": "assets/music/05-seven-nation-army.mp3"
+    },
+    {
+      "nro": 6,
+      "titulo": "They Don't Care About Us",
+      "artista": "Michael Jackson",
+      "bloque": "Entrada al Estadio",
+      "src": "assets/music/06-they-dont-care-about-us.mp3"
+    },
+    {
+      "nro": 7,
+      "titulo": "Bitter Sweet Symphony",
+      "artista": "The Verve",
+      "bloque": "Entrada al Estadio",
+      "src": "assets/music/07-bitter-sweet-symphony.mp3"
+    },
+    {
+      "nro": 8,
+      "titulo": "Main Menu Theme",
+      "artista": "PES 6",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/08-pes6-main-menu.mp3"
+    },
+    {
+      "nro": 9,
+      "titulo": "Main Menu (Spiral 2005)",
+      "artista": "PES 5",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/09-pes5-main-menu.mp3"
+    },
+    {
+      "nro": 10,
+      "titulo": "Edit Funk Jam",
+      "artista": "PES 5, 6 & 2008",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/10-pes-edit-funk-jam.mp3"
+    },
+    {
+      "nro": 11,
+      "titulo": "Song 2",
+      "artista": "Blur",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/11-song-2.mp3"
+    },
+    {
+      "nro": 12,
+      "titulo": "Ruby",
+      "artista": "Kaiser Chiefs",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/12-ruby.mp3"
+    },
+    {
+      "nro": 13,
+      "titulo": "Pompeii",
+      "artista": "Bastille",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/13-pompeii.mp3"
+    },
+    {
+      "nro": 14,
+      "titulo": "On Top Of The World",
+      "artista": "Imagine Dragons",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/14-on-top-of-the-world.mp3"
+    },
+    {
+      "nro": 15,
+      "titulo": "Wake Me Up",
+      "artista": "Avicii",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/15-wake-me-up.mp3"
+    },
+    {
+      "nro": 16,
+      "titulo": "Symphony",
+      "artista": "Clean Bandit ft. Zara Larsson",
+      "bloque": "Nostalgia PES & FIFA",
+      "src": "assets/music/16-symphony.mp3"
+    },
+    {
+      "nro": 17,
+      "titulo": "La Copa de la Vida",
+      "artista": "Ricky Martin",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/17-la-copa-de-la-vida.mp3"
+    },
+    {
+      "nro": 18,
+      "titulo": "Waka Waka (Esto es África)",
+      "artista": "Shakira",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/18-waka-waka.mp3"
+    },
+    {
+      "nro": 19,
+      "titulo": "Wavin' Flag",
+      "artista": "K'naan & David Bisbal",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/19-wavin-flag.mp3"
+    },
+    {
+      "nro": 20,
+      "titulo": "Santa Maradona",
+      "artista": "Mano Negra",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/20-santa-maradona.mp3"
+    },
+    {
+      "nro": 21,
+      "titulo": "La Mano de Dios",
+      "artista": "Rodrigo",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/21-la-mano-de-dios.mp3"
+    },
+    {
+      "nro": 22,
+      "titulo": "Joga Bonito (Mas Que Nada)",
+      "artista": "Sérgio Mendes",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/22-joga-bonito.mp3"
+    },
+    {
+      "nro": 23,
+      "titulo": "Magalenha",
+      "artista": "Sérgio Mendes",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/23-magalenha.mp3"
+    },
+    {
+      "nro": 24,
+      "titulo": "La Cumbia de los Trapos",
+      "artista": "Yerba Brava",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/24-la-cumbia-de-los-trapos.mp3"
+    },
+    {
+      "nro": 25,
+      "titulo": "Danza Kuduro",
+      "artista": "Don Omar",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/25-danza-kuduro.mp3"
+    },
+    {
+      "nro": 26,
+      "titulo": "Ai Se Eu Te Pego",
+      "artista": "Michel Teló",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/26-ai-se-eu-te-pego.mp3"
+    },
+    {
+      "nro": 27,
+      "titulo": "Tu Pai",
+      "artista": "Vakero",
+      "bloque": "Mundiales y Fiesta Latina",
+      "src": "assets/music/27-tu-pai.mp3"
+    },
+    {
+      "nro": 28,
+      "titulo": "Sweet Child O' Mine",
+      "artista": "Guns N' Roses",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/28-sweet-child-o-mine.mp3"
+    },
+    {
+      "nro": 29,
+      "titulo": "Smells Like Teen Spirit",
+      "artista": "Nirvana",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/29-smells-like-teen-spirit.mp3"
+    },
+    {
+      "nro": 30,
+      "titulo": "Can't Stop",
+      "artista": "Red Hot Chili Peppers",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/30-cant-stop.mp3"
+    },
+    {
+      "nro": 31,
+      "titulo": "Dirty Little Secret",
+      "artista": "The All-American Rejects",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/31-dirty-little-secret.mp3"
+    },
+    {
+      "nro": 32,
+      "titulo": "Reptilia",
+      "artista": "The Strokes",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/32-reptilia.mp3"
+    },
+    {
+      "nro": 33,
+      "titulo": "Even Flow",
+      "artista": "Pearl Jam",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/33-even-flow.mp3"
+    },
+    {
+      "nro": 34,
+      "titulo": "Under Pressure",
+      "artista": "Queen & David Bowie",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/34-under-pressure.mp3"
+    },
+    {
+      "nro": 35,
+      "titulo": "Pride (In the Name of Love)",
+      "artista": "U2",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/35-pride.mp3"
+    },
+    {
+      "nro": 36,
+      "titulo": "Boulevard of Broken Dreams",
+      "artista": "Green Day",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/36-boulevard-of-broken-dreams.mp3"
+    },
+    {
+      "nro": 37,
+      "titulo": "Wonderwall",
+      "artista": "Oasis",
+      "bloque": "Rock de Estadio",
+      "src": "assets/music/37-wonderwall.mp3"
+    },
+    {
+      "nro": 38,
+      "titulo": "De Música Ligera",
+      "artista": "Soda Stereo",
+      "bloque": "Clásicos en Español",
+      "src": "assets/music/38-de-musica-ligera.mp3"
+    },
+    {
+      "nro": 39,
+      "titulo": "Matador",
+      "artista": "Los Fabulosos Cadillacs",
+      "bloque": "Clásicos en Español",
+      "src": "assets/music/39-matador.mp3"
+    },
+    {
+      "nro": 40,
+      "titulo": "No Voy en Tren",
+      "artista": "Charly García",
+      "bloque": "Clásicos en Español",
+      "src": "assets/music/40-no-voy-en-tren.mp3"
+    },
+    {
+      "nro": 41,
+      "titulo": "Tren al Sur",
+      "artista": "Los Prisioneros",
+      "bloque": "Clásicos en Español",
+      "src": "assets/music/41-tren-al-sur.mp3"
+    },
+    {
+      "nro": 42,
+      "titulo": "ARRANCARMELO",
+      "artista": "WOS",
+      "bloque": "Clásicos en Español",
+      "src": "assets/music/42-arrancarmelo.mp3"
+    },
+    {
+      "nro": 43,
+      "titulo": "1977",
+      "artista": "Ana Tijoux",
+      "bloque": "Clásicos en Español",
+      "src": "assets/music/43-1977.mp3"
+    },
+    {
+      "nro": 44,
+      "titulo": "Best Day Of My Life",
+      "artista": "American Authors",
+      "bloque": "Groove & Flow de Menú",
+      "src": "assets/music/44-best-day-of-my-life.mp3"
+    },
+    {
+      "nro": 45,
+      "titulo": "Rather Be",
+      "artista": "Clean Bandit ft. Jess Glynne",
+      "bloque": "Groove & Flow de Menú",
+      "src": "assets/music/45-rather-be.mp3"
+    },
+    {
+      "nro": 46,
+      "titulo": "24K Magic",
+      "artista": "Bruno Mars",
+      "bloque": "Groove & Flow de Menú",
+      "src": "assets/music/46-24k-magic.mp3"
+    },
+    {
+      "nro": 47,
+      "titulo": "My Type",
+      "artista": "Saint Motel",
+      "bloque": "Groove & Flow de Menú",
+      "src": "assets/music/47-my-type.mp3"
+    },
+    {
+      "nro": 48,
+      "titulo": "Dreamers",
+      "artista": "Savoir Adore",
+      "bloque": "Groove & Flow de Menú",
+      "src": "assets/music/48-dreamers.mp3"
+    },
+    {
+      "nro": 49,
+      "titulo": "Still Want UUU",
+      "artista": "Zak Abel",
+      "bloque": "Groove & Flow de Menú",
+      "src": "assets/music/49-still-want-uuu.mp3"
+    },
+    {
+      "nro": 50,
+      "titulo": "you should see me in a crown",
+      "artista": "Billie Eilish",
+      "bloque": "Groove & Flow de Menú",
+      "src": "assets/music/50-you-should-see-me-in-a-crown.mp3"
     }
   ],
-  "juntaDirectiva": [
-    "Josué",
-    "Osorio",
-    "Joel Ac",
-    "Luccas",
-    "Diego K",
-    "Exe",
-    "Valentino",
-    "Sayan",
-    "Jamg",
-    "Angel"
-  ]
-},
+
+  directiva: {
+    "presidente": {
+      "nombre": "FelipeMj",
+      "cargo": "Presidente & Director Técnico",
+      "pais": "🇨🇱"
+    },
+    "cuerpoTecnico": [
+      {
+        "cargo": "Director Técnico",
+        "miembros": [
+          "FelipeMj"
+        ]
+      },
+      {
+        "cargo": "Ayudantes Técnicos",
+        "miembros": [
+          "Sayan",
+          "JAMG"
+        ]
+      },
+      {
+        "cargo": "Scouting y Fichajes",
+        "miembros": [
+          "Exe",
+          "Angel"
+        ]
+      },
+      {
+        "cargo": "Analistas Tácticos",
+        "miembros": [
+          "David Osorio",
+          "Diego K"
+        ]
+      },
+      {
+        "cargo": "Diseño Gráfico",
+        "miembros": [
+          "Joel Ac"
+        ]
+      }
+    ],
+    "juntaDirectiva": [
+      "Josue V",
+      "David Osorio",
+      "Joel Ac",
+      "Luccas",
+      "Diego K",
+      "Exe",
+      "Valentino",
+      "Sayan",
+      "JAMG",
+      "Angel"
+    ]
+  },
 
   hazanas: [
     {
@@ -1800,7 +1800,7 @@ window.MI_DATA = {
     }
   ],
 
-  // Historial VS y Clásicos — para cargar un historial oficial, reemplaza null por los números reales en g, e, p
+  // Historial VS y Clásicos
   rivalidades: [
     {
       "id": "black-leyends",
@@ -1820,14 +1820,14 @@ window.MI_DATA = {
       "resumen": "La máxima rivalidad en la historia de PES y eFootball. 148 enfrentamientos oficiales y 35 finales disputadas frente a frente entre los dos grandes colosos del circuito, con historial favorable para Master Invictus tanto en el balance general (71G · 15E · 62P) como en finales directas por el título (21–14).",
       "duelosClave": [],
       "figurasMI": [
-        "Osorio",
+        "David Osorio",
         "Quintero",
-        "Sebas N",
+        "Sebastian N.",
         "FelipeMj",
         "Joel Ac",
         "Ayman",
         "Luis David",
-        "Josué"
+        "Josue V"
       ],
       "figurasRival": [
         "Arellano",
@@ -1880,7 +1880,7 @@ window.MI_DATA = {
         }
       ],
       "figurasMI": [
-        "Cardona",
+        "Jhonatan Cardona",
         "FelipeMj",
         "Quintero",
         "Blackwhite",
@@ -1904,7 +1904,7 @@ window.MI_DATA = {
         "Luccas",
         "Diego K",
         "Shem",
-        "Carlinhos (BR)"
+        "Carlinhos"
       ]
     },
     {
@@ -1937,8 +1937,8 @@ window.MI_DATA = {
         "Diego K",
         "Edson",
         "Jean Franco",
-        "Alan A",
-        "Cardona",
+        "Alan Amarilla",
+        "Jhonatan Cardona",
         "Joel Ac"
       ],
       "figurasRival": [
@@ -1983,7 +1983,7 @@ window.MI_DATA = {
         "Luis David",
         "FelipeMj",
         "Blackwhite",
-        "Osorio",
+        "David Osorio",
         "Exe",
         "Bruninho"
       ],
@@ -2023,10 +2023,10 @@ window.MI_DATA = {
       ],
       "figurasMI": [
         "FelipeMj",
-        "Sebas N",
-        "Diego F",
+        "Sebastian N.",
+        "Diego Fabian",
         "Fernando",
-        "Josué",
+        "Josue V",
         "Nico",
         "Quintero",
         "Nik"
@@ -2075,7 +2075,7 @@ window.MI_DATA = {
         "Luis David",
         "Belman",
         "Karlos S",
-        "Josué",
+        "Josue V",
         "Joel Ac",
         "FelipeMj"
       ],
@@ -2309,7 +2309,7 @@ window.MI_DATA = {
     },
     {
       "num": 2,
-      "nombre": "Josue",
+      "nombre": "Josue V",
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
@@ -2360,7 +2360,7 @@ window.MI_DATA = {
     },
     {
       "num": 3,
-      "nombre": "Osorio",
+      "nombre": "David Osorio",
       "code": "CO",
       "pais": "Colombia",
       "flag": "🇨🇴",
@@ -2472,7 +2472,7 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/luccas.jpg",
       "fotoFull": "assets/players/luccas-full.jpg",
-      "salonFama": "idolo",
+      "salonFama": "leyenda",
       "perfil": {
         "estado": "Activo",
         "etapa": "2023 – 2027",
@@ -2576,7 +2576,7 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/exe.jpg",
       "fotoFull": "assets/players/exe-full.jpg",
-      "salonFama": "idolo",
+      "salonFama": "leyenda",
       "perfil": {
         "estado": "Activo",
         "etapa": "2 años en M.I",
@@ -2626,7 +2626,7 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/valentino.jpg",
       "fotoFull": "assets/players/valentino-full.jpg",
-      "salonFama": "idolo",
+      "salonFama": "historico",
       "perfil": {
         "estado": "Semi-retirado",
         "etapa": "2022 – 2027",
@@ -2767,7 +2767,7 @@ window.MI_DATA = {
     },
     {
       "num": 12,
-      "nombre": "Jamg",
+      "nombre": "JAMG",
       "code": "MX",
       "pais": "México",
       "flag": "🇲🇽",
@@ -2874,14 +2874,14 @@ window.MI_DATA = {
     },
     {
       "num": 15,
-      "nombre": "Alan A",
+      "nombre": "Alan Amarilla",
       "code": "PY",
       "pais": "Paraguay",
       "flag": "🇵🇾",
       "roles": [],
       "foto": "assets/players/alan-a.jpg",
       "fotoFull": "assets/players/alan-a-full.jpg",
-      "salonFama": "idolo",
+      "salonFama": "leyenda",
       "perfil": {
         "estado": "Retirado",
         "etapa": "2018 – 2027",
@@ -3217,7 +3217,8 @@ window.MI_DATA = {
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
-      "roles": []
+      "roles": [],
+      "salonFama": "referente"
     },
     {
       "num": 24,
@@ -3283,7 +3284,8 @@ window.MI_DATA = {
       "code": "EC",
       "pais": "Ecuador",
       "flag": "🇪🇨",
-      "roles": []
+      "roles": [],
+      "salonFama": "referente"
     },
     {
       "num": 27,
@@ -3312,7 +3314,7 @@ window.MI_DATA = {
       "pais": "Colombia",
       "flag": "🇨🇴",
       "roles": [],
-      "salonFama": "referente"
+      "salonFama": "historico"
     },
     {
       "num": 30,
@@ -3333,24 +3335,14 @@ window.MI_DATA = {
     },
     {
       "num": 32,
-      "nombre": "Carlinhos",
-      "code": "BO",
-      "pais": "Bolivia",
-      "flag": "🇧🇴",
-      "roles": [],
-      "salonFama": "referente"
-    },
-    {
-      "num": 33,
       "nombre": "Orlando",
       "code": "CL",
       "pais": "Chile",
       "flag": "🇨🇱",
-      "roles": [],
-      "salonFama": "referente"
+      "roles": []
     },
     {
-      "num": 34,
+      "num": 33,
       "nombre": "Axel",
       "code": "CL",
       "pais": "Chile",
@@ -3359,7 +3351,7 @@ window.MI_DATA = {
       "salonFama": "referente"
     },
     {
-      "num": 35,
+      "num": 34,
       "nombre": "Joao Guilherme",
       "code": "BR",
       "pais": "Brasil",
@@ -3367,7 +3359,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 36,
+      "num": 35,
       "nombre": "Caio",
       "code": "BR",
       "pais": "Brasil",
@@ -3375,7 +3367,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 37,
+      "num": 36,
       "nombre": "Vinizinn",
       "code": "BR",
       "pais": "Brasil",
@@ -3383,7 +3375,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 38,
+      "num": 37,
       "nombre": "D.Saloto",
       "code": "BR",
       "pais": "Brasil",
@@ -3391,7 +3383,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 39,
+      "num": 38,
       "nombre": "Mike",
       "code": "CO",
       "pais": "Colombia",
@@ -3399,7 +3391,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 40,
+      "num": 39,
       "nombre": "Ronald",
       "code": "PE",
       "pais": "Perú",
@@ -3407,7 +3399,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 41,
+      "num": 40,
       "nombre": "Choutinho",
       "code": "HT",
       "pais": "Haití",
@@ -3415,7 +3407,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 42,
+      "num": 41,
       "nombre": "Andres Tm",
       "code": "EC",
       "pais": "Ecuador",
@@ -3423,7 +3415,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 43,
+      "num": 42,
       "nombre": "René",
       "code": "EC",
       "pais": "Ecuador",
@@ -3431,7 +3423,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 44,
+      "num": 43,
       "nombre": "Saxofonista",
       "code": "DO",
       "pais": "Rep. Dominicana",
@@ -3439,7 +3431,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 45,
+      "num": 44,
       "nombre": "Enos",
       "code": "BR",
       "pais": "Brasil",
@@ -3447,7 +3439,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 46,
+      "num": 45,
       "nombre": "SV Kratos",
       "code": "BR",
       "pais": "Brasil",
@@ -3455,7 +3447,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 47,
+      "num": 46,
       "nombre": "Farrell Dias",
       "code": "BR",
       "pais": "Brasil",
@@ -3463,7 +3455,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 48,
+      "num": 47,
       "nombre": "Jfc",
       "code": "HN",
       "pais": "Honduras",
@@ -3471,7 +3463,7 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 49,
+      "num": 48,
       "nombre": "Gustavo",
       "code": "BR",
       "pais": "Brasil",
@@ -3480,7 +3472,7 @@ window.MI_DATA = {
       "foto": "assets/players/gustavo.jpg"
     },
     {
-      "num": 50,
+      "num": 49,
       "nombre": "Leonardo",
       "code": "CL",
       "pais": "Chile",
@@ -3488,13 +3480,13 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 51,
+      "num": 50,
       "nombre": "Gabriel Souza",
       "code": "BR",
       "pais": "Brasil",
       "flag": "🇧🇷",
       "roles": [],
-      "salonFama": "idolo",
+      "salonFama": "historico",
       "perfil": {
         "estado": "Semi-retirado",
         "etapa": "2021 – 2026",
@@ -3534,7 +3526,7 @@ window.MI_DATA = {
       }
     },
     {
-      "num": 52,
+      "num": 51,
       "nombre": "Barbara",
       "code": "CL",
       "pais": "Chile",
@@ -3543,7 +3535,7 @@ window.MI_DATA = {
       "salonFama": "referente"
     },
     {
-      "num": 53,
+      "num": 52,
       "nombre": "Charles Arturo",
       "code": "CL",
       "pais": "Chile",
@@ -3551,16 +3543,56 @@ window.MI_DATA = {
       "roles": []
     },
     {
-      "num": 54,
+      "num": 53,
       "nombre": "Mateo",
       "code": "MX",
       "pais": "México",
       "flag": "🇲🇽",
       "roles": []
+    },
+    {
+      "num": 54,
+      "nombre": "Roney",
+      "code": "CR",
+      "pais": "Costa Rica",
+      "flag": "🇨🇷",
+      "roles": [],
+      "foto": "assets/players/roney.jpg",
+      "fotoFull": "assets/players/roney-full.jpg",
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Activo",
+        "etapa": "2026 – Presente",
+        "estilo": "Camaleónico (Sub-Táctica)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Haaland",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 93,
+          "PAS": 94,
+          "REG": 92,
+          "DEF": 94,
+          "TAC": 95,
+          "CLU": 93
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "👟 Especialista en Pase de la Muerte",
+          "🛡️ Muralla en Marca Manual",
+          "🤼 Protección de Balón",
+          "♟️ Ajedrecista en Cancha",
+          "⏱️ Enfriador de Partidos",
+          "💎 Antifrágil",
+          "🎭 Rey del Teatro"
+        ],
+        "clanes": "Shelby → Ragnarok → Indestructibles → Black Leyends → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Considerado uno de los mejores costarricenses en la historia del juego y uno de los competidores más versátiles de su generación. Dueño de un palmarés sólido forjado en grandes clanes de la comunidad, llegó a Master Invictus para aportar su jerarquía, sumar nuevos títulos y dejar su sello con la franja roja."
+      }
     }
   ],
 
-  // Fichas de perfil y radar para leyendas / exjugadores históricos (se abren desde el Salón de la Fama)
+  // Fichas de perfil y radar para iconos históricos
   perfilesHistoricos: {
     "Stronda": {
       "nombre": "Stronda",
@@ -3680,7 +3712,7 @@ window.MI_DATA = {
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
-      "salonFama": "idolo",
+      "salonFama": "leyenda",
       "perfil": {
         "estado": "Icono Honorífico",
         "etapa": "2020 – 2026",
@@ -3712,8 +3744,8 @@ window.MI_DATA = {
         "resena": "Sinónimo absoluto de regularidad peruana entre la era PES y eFootball. Llegó a Master Invictus en 2020 tras imponerse en su VS en una final contra nosotros, y el resto fue historia: prime demoledor en ambas eras, vitrina multicampeona y un ganador nato que, sin necesitar fútbol vistoso, convertía cada partido en victoria."
       }
     },
-    "Cardona": {
-      "nombre": "Cardona",
+    "Jhonatan Cardona": {
+      "nombre": "Jhonatan Cardona",
       "code": "CO",
       "pais": "Colombia",
       "flag": "🇨🇴",
@@ -3830,7 +3862,7 @@ window.MI_DATA = {
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
-      "salonFama": "idolo",
+      "salonFama": "leyenda",
       "perfil": {
         "estado": "Icono Honorífico",
         "etapa": "2021 – 2025",
@@ -4009,7 +4041,7 @@ window.MI_DATA = {
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
-      "salonFama": "historico",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Icono Honorífico",
         "etapa": "2020 – 2025",
@@ -4076,44 +4108,6 @@ window.MI_DATA = {
         "clanes": "Master Invictus y múltiples clanes",
         "eras": "PES Clásico & eFootball",
         "resena": "Describir a Luiz Nub sería limitarlo: leyenda viva y uno de los mejores jugadores en la historia del juego. Aunque sus ciclos en PES y eFootball fueron breves y quizá no mostró aquí su techo absoluto, vestir la franja roja con su jerarquía fue un honor: le bastó su clase para dejar magia, campañas memorables y copas eternas."
-      }
-    },
-    "Roney": {
-      "nombre": "Roney",
-      "code": "CR",
-      "pais": "Costa Rica",
-      "flag": "🇨🇷",
-      "foto": "assets/players/roney.jpg",
-      "fotoFull": "assets/players/roney-full.jpg",
-      "salonFama": "referente",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2026",
-        "estilo": "Camaleónico (Sub-Táctica)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Haaland",
-        "rolVS": "Seguro de Vida",
-        "prime": {
-          "ATQ": 91,
-          "PAS": 92,
-          "REG": 91,
-          "DEF": 94,
-          "TAC": 95,
-          "CLU": 92
-        },
-        "habilidades": [
-          "🎼 Director de Orquesta",
-          "👟 Especialista en Pase de la Muerte",
-          "🛡️ Muralla en Marca Manual",
-          "🤼 Protección de Balón",
-          "♟️ Ajedrecista en Cancha",
-          "⏱️ Enfriador de Partidos",
-          "💎 Antifrágil",
-          "🎭 Rey del Teatro"
-        ],
-        "clanes": "Shelby → Ragnarok → Indestructibles → Black Leyends → Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Considerado uno de los mejores costarricenses en la historia del juego y uno de los competidores más versátiles de su generación. Dueño de un palmarés sólido forjado en grandes clanes de la comunidad, llegó a Master Invictus para aportar su jerarquía, sumar nuevos títulos y dejar su sello con la franja roja."
       }
     },
     "Juanca": {
@@ -4184,12 +4178,12 @@ window.MI_DATA = {
         "resena": "Carisma, entrega y oficio al servicio de la franja roja. Aunque alternó la titularidad durante su etapa en el club, cada vez que alcanzó su mejor versión respondió con victorias decisivas. Su paso fue breve, pero tan ganador y comprometido que se ganó para siempre el respeto de toda la afición."
       }
     },
-    "Brayan (UY)": {
-      "nombre": "Brayan (UY)",
+    "Brayan S": {
+      "nombre": "Brayan S",
       "code": "UY",
       "pais": "Uruguay",
       "flag": "🇺🇾",
-      "salonFama": "referente",
+      "salonFama": "historico",
       "perfil": {
         "estado": "Icono Honorífico",
         "etapa": "2022 – 2024",
@@ -4294,8 +4288,8 @@ window.MI_DATA = {
         "resena": "Quizá no haya sido el colombiano de carrera más extensa, pero pocos discuten que firmó el prime más demoledor en la historia de su país. Entre 2020 y 2022, Quintero fue una bestia temida por toda la comunidad: cuando un duelo definía el título, aparecía él y traía la copa a casa. Hecho para las noches más calientes —como esas estrellas que brillan con más fuerza antes de apagarse—, la hinchada lo consagró para siempre como ídolo eterno."
       }
     },
-    "Sebas N": {
-      "nombre": "Sebas N",
+    "Sebastian N.": {
+      "nombre": "Sebastian N.",
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
@@ -4332,8 +4326,84 @@ window.MI_DATA = {
     }
   },
 
-  // 11 Ideal por Temporada (9 canchas interactivas — PES 2018–2022 & eFootball 2023–2026)
+  // 11 Ideal: XI Histórico 3-1-3-3 + 9 Temporadas (PES 2018–2022 & eFootball 2023–2026)
   onceIdeal: [
+    {
+      "id": "historico-all-time",
+      "anio": null,
+      "titulo": "XI Histórico (2018–2026)",
+      "era": "Historico",
+      "formacion": "3-1-3-3",
+      "dt": null,
+      "nota": "Alineación histórica de todos los tiempos estilo Johan Cruyff (11 titulares + 12 banca) — En definición.",
+      "premios": {
+        "mvp": null,
+        "goleador": null,
+        "revelacion": null,
+        "clutch": null
+      },
+      "titulares": [
+        {
+          "pos": "EI",
+          "nombre": null
+        },
+        {
+          "pos": "DC",
+          "nombre": null
+        },
+        {
+          "pos": "ED",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "MP",
+          "nombre": null
+        },
+        {
+          "pos": "MC",
+          "nombre": null
+        },
+        {
+          "pos": "MCD",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "DFC",
+          "nombre": null
+        },
+        {
+          "pos": "POR",
+          "nombre": null
+        }
+      ],
+      "tieneSuplentes": true,
+      "suplentes": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
     {
       "id": "pes-2018",
       "anio": 2018,
@@ -4341,7 +4411,7 @@ window.MI_DATA = {
       "era": "PES",
       "formacion": "4-3-1-2",
       "dt": null,
-      "nota": "Temporada fundacional — Alineación oficial en preparación.",
+      "nota": "Temporada fundacional (9 títulos) — Alineación oficial en preparación.",
       "premios": {
         "mvp": null,
         "goleador": null,
@@ -4358,7 +4428,7 @@ window.MI_DATA = {
           "nombre": null
         },
         {
-          "pos": "MO",
+          "pos": "MP",
           "nombre": null
         },
         {
@@ -4404,7 +4474,7 @@ window.MI_DATA = {
       "era": "PES",
       "formacion": "4-3-1-2",
       "dt": null,
-      "nota": "Consolidación inicial — Alineación oficial en preparación.",
+      "nota": "Consolidación inicial (17 títulos) — Alineación oficial en preparación.",
       "premios": {
         "mvp": null,
         "goleador": null,
@@ -4421,7 +4491,7 @@ window.MI_DATA = {
           "nombre": null
         },
         {
-          "pos": "MO",
+          "pos": "MP",
           "nombre": null
         },
         {
@@ -4466,67 +4536,67 @@ window.MI_DATA = {
       "titulo": "PES 2020",
       "era": "PES",
       "formacion": "4-3-1-2",
-      "dt": null,
-      "nota": "Inicio de la Era de Oro PES Mobile — Alineación oficial en preparación.",
+      "dt": "Josue V",
+      "nota": "Inicio de la Era de Oro PES Mobile (16 títulos) · Trofeo #36 invicto ante Olympus.",
       "premios": {
-        "mvp": null,
-        "goleador": null,
+        "mvp": "FelipeMj",
+        "goleador": "David Osorio",
         "revelacion": null,
-        "clutch": null
+        "clutch": "Quintero"
       },
       "titulares": [
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "David Osorio"
         },
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Quintero"
         },
         {
-          "pos": "MO",
-          "nombre": null
+          "pos": "MP",
+          "nombre": "Ayman"
         },
         {
           "pos": "MC",
-          "nombre": null
+          "nombre": "Brayan C"
         },
         {
           "pos": "MCD",
-          "nombre": null
+          "nombre": "FelipeMj"
         },
         {
           "pos": "MC",
-          "nombre": null
+          "nombre": "Josue V"
         },
         {
           "pos": "LI",
-          "nombre": null
+          "nombre": "Jesus Espejo"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Obando"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Alejo"
         },
         {
           "pos": "LD",
-          "nombre": null
+          "nombre": "Steven E"
         },
         {
           "pos": "POR",
-          "nombre": null
+          "nombre": "Penayo"
         }
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        null,
-        null,
-        null,
-        null,
-        null
+        "Max",
+        "Sebastian God",
+        "Sebastian P",
+        "Frank",
+        "Byron"
       ]
     },
     {
@@ -4534,68 +4604,68 @@ window.MI_DATA = {
       "anio": 2021,
       "titulo": "PES 2021",
       "era": "PES",
-      "formacion": "4-3-1-2",
-      "dt": null,
-      "nota": "Cúspide de la Era PES Clásico — Alineación oficial en preparación.",
+      "formacion": "4-2-1-3",
+      "dt": "Josue V",
+      "nota": "Cúspide de la Era PES Clásico (27 títulos) · Superada la barrera del Trofeo #50.",
       "premios": {
-        "mvp": null,
-        "goleador": null,
-        "revelacion": null,
-        "clutch": null
+        "mvp": "David Osorio",
+        "goleador": "David Osorio",
+        "revelacion": "Luis David",
+        "clutch": "Stronda"
       },
       "titulares": [
         {
-          "pos": "DC",
-          "nombre": null
+          "pos": "EI",
+          "nombre": "Bruninho"
         },
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Stronda"
         },
         {
-          "pos": "MO",
-          "nombre": null
+          "pos": "ED",
+          "nombre": "David Osorio"
+        },
+        {
+          "pos": "MP",
+          "nombre": "Ayman"
         },
         {
           "pos": "MC",
-          "nombre": null
+          "nombre": "FelipeMj"
         },
         {
           "pos": "MCD",
-          "nombre": null
-        },
-        {
-          "pos": "MC",
-          "nombre": null
+          "nombre": "Obando"
         },
         {
           "pos": "LI",
-          "nombre": null
+          "nombre": "Luis David"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Blackwhite"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Penayo"
         },
         {
           "pos": "LD",
-          "nombre": null
+          "nombre": "Andryck"
         },
         {
           "pos": "POR",
-          "nombre": null
+          "nombre": "Jhon Alex"
         }
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        null,
-        null,
-        null,
-        null,
-        null
+        "Josue V",
+        "Quintero",
+        "Byron",
+        "Alejo",
+        "Juanma"
       ]
     },
     {
@@ -4603,47 +4673,47 @@ window.MI_DATA = {
       "anio": 2022,
       "titulo": "PES 2022",
       "era": "PES",
-      "formacion": "4-3-1-2",
-      "dt": null,
-      "nota": "Cierre de la Era PES Clásico — Alineación oficial en preparación.",
+      "formacion": "4-1-2-3",
+      "dt": "Armando",
+      "nota": "Cierre de la Era PES Clásico (15 títulos) · Revancha en ASO-PES (Trofeo #70 vs LCDP).",
       "premios": {
-        "mvp": null,
-        "goleador": null,
-        "revelacion": null,
-        "clutch": null
+        "mvp": "Sebastian N.",
+        "goleador": "Brayan S",
+        "revelacion": "Jhonatan Cardona",
+        "clutch": "Stronda"
       },
       "titulares": [
         {
-          "pos": "DC",
-          "nombre": null
+          "pos": "EI",
+          "nombre": "Brayan S"
         },
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Alan Amarilla"
         },
         {
-          "pos": "MO",
-          "nombre": null
+          "pos": "ED",
+          "nombre": "David Osorio"
         },
         {
-          "pos": "MC",
-          "nombre": null
+          "pos": "MP",
+          "nombre": "Joel Ac"
+        },
+        {
+          "pos": "MP",
+          "nombre": "Jhonatan Cardona"
         },
         {
           "pos": "MCD",
-          "nombre": null
-        },
-        {
-          "pos": "MC",
-          "nombre": null
+          "nombre": "FelipeMj"
         },
         {
           "pos": "LI",
-          "nombre": null
+          "nombre": "Andryck"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Luis David"
         },
         {
           "pos": "DFC",
@@ -4651,20 +4721,20 @@ window.MI_DATA = {
         },
         {
           "pos": "LD",
-          "nombre": null
+          "nombre": "Yoseh Flores"
         },
         {
           "pos": "POR",
-          "nombre": null
+          "nombre": "Sebastian N."
         }
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        null,
-        null,
-        null,
-        null,
-        null
+        "Stronda",
+        "Josue V",
+        "Byron",
+        "Max",
+        "Emanuel"
       ]
     },
     {
@@ -4672,67 +4742,67 @@ window.MI_DATA = {
       "anio": 2023,
       "titulo": "eFootball 2023",
       "era": "eFootball",
-      "formacion": "4-2-2-2",
-      "dt": null,
-      "nota": "Reconstrucción y Trofeo #100 — Alineación oficial en preparación.",
+      "formacion": "4-2-2-2 (MP)",
+      "dt": "FelipeMj",
+      "nota": "Reconstrucción, recambio y Centenario (16 títulos) · Trofeo #100 ante Ragnarok.",
       "premios": {
-        "mvp": null,
-        "goleador": null,
-        "revelacion": null,
-        "clutch": null
+        "mvp": "FelipeMj",
+        "goleador": "Karlos S",
+        "revelacion": "Camilo B",
+        "clutch": "FelipeMj"
       },
       "titulares": [
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Karlos S"
         },
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Luis David"
         },
         {
-          "pos": "MO",
-          "nombre": null
+          "pos": "MP",
+          "nombre": "Belman"
         },
         {
-          "pos": "MO",
-          "nombre": null
+          "pos": "MP",
+          "nombre": "FelipeMj"
+        },
+        {
+          "pos": "MC",
+          "nombre": "Gabriel Souza"
         },
         {
           "pos": "MCD",
-          "nombre": null
-        },
-        {
-          "pos": "MCD",
-          "nombre": null
+          "nombre": "Diego Fabian"
         },
         {
           "pos": "LI",
-          "nombre": null
+          "nombre": "Sebastian N."
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Camilo B"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Jairo C"
         },
         {
           "pos": "LD",
-          "nombre": null
+          "nombre": "LV7"
         },
         {
           "pos": "POR",
-          "nombre": null
+          "nombre": "Josue V"
         }
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        null,
-        null,
-        null,
-        null,
+        "Alan Amarilla",
+        "Eraldinho",
+        "David N",
+        "Renato",
         null
       ]
     },
@@ -4741,68 +4811,68 @@ window.MI_DATA = {
       "anio": 2024,
       "titulo": "eFootball 2024",
       "era": "eFootball",
-      "formacion": "4-2-2-2",
-      "dt": null,
-      "nota": "El gran resurgir (56 títulos) — Alineación oficial en preparación.",
+      "formacion": "4-3-3 Estrecho",
+      "dt": "FelipeMj",
+      "nota": "El gran resurgir en eFootball (56 títulos) · Remontada #118 y goleada #150.",
       "premios": {
-        "mvp": null,
-        "goleador": null,
-        "revelacion": null,
-        "clutch": null
+        "mvp": "Nik",
+        "goleador": "Pedrinho",
+        "revelacion": "Dhiego N",
+        "clutch": "Pedrinho"
       },
       "titulares": [
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Dhiego N"
+        },
+        {
+          "pos": "SD",
+          "nombre": "Nik"
         },
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Luis David"
         },
         {
-          "pos": "MO",
-          "nombre": null
-        },
-        {
-          "pos": "MO",
-          "nombre": null
+          "pos": "MC",
+          "nombre": "Pedrinho"
         },
         {
           "pos": "MCD",
-          "nombre": null
+          "nombre": "FelipeMj"
         },
         {
-          "pos": "MCD",
-          "nombre": null
+          "pos": "MC",
+          "nombre": "Eraldinho"
         },
         {
           "pos": "LI",
-          "nombre": null
+          "nombre": "Abdiel"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Blackwhite"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Belman"
         },
         {
           "pos": "LD",
-          "nombre": null
+          "nombre": "TioSam"
         },
         {
           "pos": "POR",
-          "nombre": null
+          "nombre": "Velhinho"
         }
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        null,
-        null,
-        null,
-        null,
-        null
+        "Marcos Vasquez",
+        "Karlos S",
+        "Yester",
+        "Gustavo D",
+        "Fernando"
       ]
     },
     {
@@ -4810,68 +4880,68 @@ window.MI_DATA = {
       "anio": 2025,
       "titulo": "eFootball 2025",
       "era": "eFootball",
-      "formacion": "4-2-2-2",
-      "dt": null,
-      "nota": "Temporada récord histórica (102 títulos) — Alineación oficial en preparación.",
+      "formacion": "4-2-2-2 (Int.)",
+      "dt": "FelipeMj",
+      "nota": "Temporada récord histórica (102 títulos) · Hitos #200, #201, #232, #250 y #251.",
       "premios": {
-        "mvp": null,
-        "goleador": null,
-        "revelacion": null,
-        "clutch": null
+        "mvp": "Luccas",
+        "goleador": "Exe",
+        "revelacion": "Exe",
+        "clutch": "Luccas"
       },
       "titulares": [
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Exe"
         },
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Nik"
         },
         {
-          "pos": "MO",
-          "nombre": null
+          "pos": "MI",
+          "nombre": "Cesar"
         },
         {
-          "pos": "MO",
-          "nombre": null
+          "pos": "MD",
+          "nombre": "Luccas"
+        },
+        {
+          "pos": "MC",
+          "nombre": "Joel Ac"
         },
         {
           "pos": "MCD",
-          "nombre": null
-        },
-        {
-          "pos": "MCD",
-          "nombre": null
+          "nombre": "FelipeMj"
         },
         {
           "pos": "LI",
-          "nombre": null
+          "nombre": "Jhonatan Cardona"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Blackwhite"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Alan Amarilla"
         },
         {
           "pos": "LD",
-          "nombre": null
+          "nombre": "Gu1"
         },
         {
           "pos": "POR",
-          "nombre": null
+          "nombre": "Luiz Nub"
         }
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        null,
-        null,
-        null,
-        null,
-        null
+        "Rique",
+        "William",
+        "Andres",
+        "Diego K",
+        "Fernando"
       ]
     },
     {
@@ -4879,70 +4949,565 @@ window.MI_DATA = {
       "anio": 2026,
       "titulo": "eFootball 2026",
       "era": "eFootball",
-      "formacion": "4-2-2-2",
-      "dt": null,
-      "nota": "Temporada vigente — Alineación oficial en preparación.",
+      "formacion": "4-3-3 Clásico",
+      "dt": "FelipeMj",
+      "nota": "Temporada vigente (33 títulos) · Dominio sostenido rumbo a las 300 copas.",
       "premios": {
-        "mvp": null,
-        "goleador": null,
-        "revelacion": null,
-        "clutch": null
+        "mvp": "Edson",
+        "goleador": "Edson",
+        "revelacion": "Edson",
+        "clutch": "Exe"
       },
       "titulares": [
         {
-          "pos": "DC",
-          "nombre": null
+          "pos": "EI",
+          "nombre": "WL"
         },
         {
           "pos": "DC",
-          "nombre": null
+          "nombre": "Edson"
         },
         {
-          "pos": "MO",
-          "nombre": null
+          "pos": "ED",
+          "nombre": "Exe"
         },
         {
-          "pos": "MO",
-          "nombre": null
-        },
-        {
-          "pos": "MCD",
-          "nombre": null
+          "pos": "MC",
+          "nombre": "Diego K"
         },
         {
           "pos": "MCD",
-          "nombre": null
+          "nombre": "Luccas"
+        },
+        {
+          "pos": "MC",
+          "nombre": "Joel Ac"
         },
         {
           "pos": "LI",
-          "nombre": null
+          "nombre": "Pato"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Alan Amarilla"
         },
         {
           "pos": "DFC",
-          "nombre": null
+          "nombre": "Panda"
         },
         {
           "pos": "LD",
-          "nombre": null
+          "nombre": "Andres"
         },
         {
           "pos": "POR",
-          "nombre": null
+          "nombre": "Richard"
         }
       ],
       "tieneSuplentes": true,
       "suplentes": [
-        null,
-        null,
-        null,
-        null,
-        null
+        "Jhonatan Cardona",
+        "Robinson",
+        "Luis Fernando",
+        "Blackwhite",
+        "Jean Franco"
       ]
     }
+  ],
+
+  // Estadísticas Históricas Oficiales de Jugadores (2020–2026)
+  estadisticasHistoricas: [
+    {"r":1,"n":"FelipeMj","e":"PES + eF","pjPes":207,"pjEf":502,"pj":709,"pg":434,"pe":141,"pp":134,"gf":1310,"gc":670,"dif":640,"pts":1443,"pct":67.8,"ind":80.38,"pes":{"pj":207,"pg":140,"pe":39,"pp":28,"gf":503,"gc":216,"dif":287,"pts":459,"pct":73.9,"ind":82.26},"ef":{"pj":502,"pg":294,"pe":102,"pp":106,"gf":807,"gc":454,"dif":353,"pts":984,"pct":65.3,"ind":70.45,"m":30},"anios":{"2023":{"pj":200,"pg":109,"pe":52,"pp":39,"gf":289,"gc":165,"dif":124,"pts":379,"pct":63.2,"ind":74.01},"2024":{"pj":215,"pg":130,"pe":35,"pp":50,"gf":372,"gc":194,"dif":178,"pts":425,"pct":65.9,"ind":71.14},"2025":{"pj":85,"pg":55,"pe":14,"pp":16,"gf":143,"gc":91,"dif":52,"pts":179,"pct":70.2,"ind":53.27},"2026":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":3,"gc":4,"dif":-1,"pts":1,"pct":16.7,"ind":10.48}}},
+    {"r":2,"n":"Luccas","e":"Solo eF","pjPes":0,"pjEf":456,"pj":456,"pg":277,"pe":54,"pp":125,"gf":917,"gc":585,"dif":332,"pts":885,"pct":64.7,"ind":77.58,"ef":{"pj":456,"pg":277,"pe":54,"pp":125,"gf":917,"gc":585,"dif":332,"pts":885,"pct":64.7,"ind":74.56,"m":24},"anios":{"2024":{"pj":40,"pg":27,"pe":6,"pp":7,"gf":83,"gc":45,"dif":38,"pts":87,"pct":72.5,"ind":48.59},"2025":{"pj":303,"pg":183,"pe":35,"pp":85,"gf":610,"gc":387,"dif":223,"pts":584,"pct":64.2,"ind":75.95},"2026":{"pj":113,"pg":67,"pe":13,"pp":33,"gf":224,"gc":153,"dif":71,"pts":214,"pct":63.1,"ind":64.39}}},
+    {"r":3,"n":"Exe","e":"Solo eF","pjPes":0,"pjEf":471,"pj":471,"pg":283,"pe":50,"pp":138,"gf":1001,"gc":651,"dif":350,"pts":899,"pct":63.6,"ind":76.51,"ef":{"pj":471,"pg":283,"pe":50,"pp":138,"gf":1001,"gc":651,"dif":350,"pts":899,"pct":63.6,"ind":69.46,"m":23},"anios":{"2024":{"pj":19,"pg":11,"pe":3,"pp":5,"gf":30,"gc":22,"dif":8,"pts":36,"pct":63.2,"ind":33.71},"2025":{"pj":334,"pg":190,"pe":38,"pp":106,"gf":694,"gc":472,"dif":222,"pts":608,"pct":60.7,"ind":70.21},"2026":{"pj":118,"pg":82,"pe":9,"pp":27,"gf":277,"gc":157,"dif":120,"pts":255,"pct":72.0,"ind":71.46}}},
+    {"r":4,"n":"Nik","e":"Solo eF","pjPes":0,"pjEf":332,"pj":332,"pg":211,"pe":34,"pp":87,"gf":695,"gc":403,"dif":292,"pts":667,"pct":67.0,"ind":75.19,"ef":{"pj":332,"pg":211,"pe":34,"pp":87,"gf":695,"gc":403,"dif":292,"pts":667,"pct":67.0,"ind":68.66,"m":18},"anios":{"2023":{"pj":9,"pg":9,"pe":0,"pp":0,"gf":9,"gc":4,"dif":5,"pts":27,"pct":100.0,"ind":66.78},"2024":{"pj":173,"pg":115,"pe":20,"pp":38,"gf":359,"gc":170,"dif":189,"pts":365,"pct":70.3,"ind":75.74},"2025":{"pj":150,"pg":87,"pe":14,"pp":49,"gf":327,"gc":229,"dif":98,"pts":275,"pct":61.1,"ind":60.56}}},
+    {"r":5,"n":"Joel Ac","e":"PES + eF","pjPes":19,"pjEf":579,"pj":598,"pg":297,"pe":98,"pp":203,"gf":1062,"gc":858,"dif":204,"pts":989,"pct":55.1,"ind":74.91,"pes":{"pj":19,"pg":11,"pe":5,"pp":3,"gf":35,"gc":23,"dif":12,"pts":38,"pct":66.7,"ind":47.48},"ef":{"pj":579,"pg":286,"pe":93,"pp":200,"gf":1027,"gc":835,"dif":192,"pts":951,"pct":54.7,"ind":66.48,"m":42},"anios":{"2023":{"pj":63,"pg":24,"pe":19,"pp":20,"gf":94,"gc":79,"dif":15,"pts":91,"pct":48.1,"ind":43.78},"2024":{"pj":144,"pg":69,"pe":16,"pp":59,"gf":229,"gc":200,"dif":29,"pts":223,"pct":51.6,"ind":40.37},"2025":{"pj":267,"pg":143,"pe":35,"pp":89,"gf":490,"gc":380,"dif":110,"pts":464,"pct":57.9,"ind":65.41},"2026":{"pj":105,"pg":50,"pe":23,"pp":32,"gf":214,"gc":176,"dif":38,"pts":173,"pct":54.9,"ind":50.7}}},
+    {"r":6,"n":"Alan Amarilla","e":"PES + eF","pjPes":81,"pjEf":343,"pj":424,"pg":240,"pe":57,"pp":127,"gf":780,"gc":542,"dif":238,"pts":777,"pct":61.1,"ind":74.76,"pes":{"pj":81,"pg":44,"pe":14,"pp":23,"gf":143,"gc":97,"dif":46,"pts":146,"pct":60.1,"ind":57.86},"ef":{"pj":343,"pg":196,"pe":43,"pp":104,"gf":637,"gc":445,"dif":192,"pts":631,"pct":61.3,"ind":59.04,"m":18},"anios":{"2023":{"pj":34,"pg":24,"pe":2,"pp":8,"gf":72,"gc":47,"dif":25,"pts":74,"pct":72.5,"ind":52.7},"2024":{"pj":16,"pg":9,"pe":2,"pp":5,"gf":36,"gc":29,"dif":7,"pts":29,"pct":60.4,"ind":39.14},"2025":{"pj":240,"pg":131,"pe":35,"pp":74,"gf":423,"gc":308,"dif":115,"pts":428,"pct":59.4,"ind":60.63},"2026":{"pj":53,"pg":32,"pe":4,"pp":17,"gf":106,"gc":61,"dif":45,"pts":100,"pct":62.9,"ind":48.21}}},
+    {"r":7,"n":"Luis David","e":"PES + eF","pjPes":90,"pjEf":364,"pj":454,"pg":255,"pe":51,"pp":148,"gf":899,"gc":593,"dif":306,"pts":816,"pct":59.9,"ind":73.78,"pes":{"pj":90,"pg":50,"pe":10,"pp":30,"gf":197,"gc":147,"dif":50,"pts":160,"pct":59.3,"ind":59.3},"ef":{"pj":364,"pg":205,"pe":41,"pp":118,"gf":702,"gc":446,"dif":256,"pts":656,"pct":60.1,"ind":58.05,"m":17},"anios":{"2023":{"pj":115,"pg":64,"pe":15,"pp":36,"gf":212,"gc":122,"dif":90,"pts":207,"pct":60.0,"ind":54.38},"2024":{"pj":211,"pg":120,"pe":25,"pp":66,"gf":412,"gc":273,"dif":139,"pts":385,"pct":60.8,"ind":65.62},"2025":{"pj":36,"pg":20,"pe":1,"pp":15,"gf":77,"gc":49,"dif":28,"pts":61,"pct":56.5,"ind":37.62},"2026":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":3,"pct":50.0,"ind":15.2}}},
+    {"r":8,"n":"Edson","e":"Solo eF","pjPes":0,"pjEf":200,"pj":200,"pg":140,"pe":14,"pp":46,"gf":554,"gc":312,"dif":242,"pts":434,"pct":72.3,"ind":71.63,"ef":{"pj":200,"pg":140,"pe":14,"pp":46,"gf":554,"gc":312,"dif":242,"pts":434,"pct":72.3,"ind":59.66,"m":14},"anios":{"2025":{"pj":22,"pg":17,"pe":0,"pp":5,"gf":58,"gc":28,"dif":30,"pts":51,"pct":77.3,"ind":51.07},"2026":{"pj":178,"pg":123,"pe":14,"pp":41,"gf":496,"gc":284,"dif":212,"pts":383,"pct":71.7,"ind":78.8}}},
+    {"r":9,"n":"Josue V","e":"PES + eF","pjPes":181,"pjEf":299,"pj":480,"pg":255,"pe":87,"pp":138,"gf":850,"gc":665,"dif":185,"pts":852,"pct":59.2,"ind":70.97,"pes":{"pj":181,"pg":106,"pe":28,"pp":47,"gf":459,"gc":315,"dif":144,"pts":346,"pct":63.7,"ind":74.65},"ef":{"pj":299,"pg":149,"pe":59,"pp":91,"gf":391,"gc":350,"dif":41,"pts":506,"pct":56.4,"ind":51.33,"m":30},"anios":{"2023":{"pj":139,"pg":84,"pe":28,"pp":27,"gf":149,"gc":102,"dif":47,"pts":280,"pct":67.1,"ind":69.68},"2024":{"pj":113,"pg":47,"pe":25,"pp":41,"gf":175,"gc":164,"dif":11,"pts":166,"pct":49.0,"ind":40.69},"2025":{"pj":32,"pg":13,"pe":5,"pp":14,"gf":45,"gc":52,"dif":-7,"pts":44,"pct":45.8,"ind":30.81},"2026":{"pj":15,"pg":5,"pe":1,"pp":9,"gf":22,"gc":32,"dif":-10,"pts":16,"pct":35.6,"ind":25.33}}},
+    {"r":10,"n":"Pedrinho","e":"Solo eF","pjPes":0,"pjEf":338,"pj":338,"pg":184,"pe":48,"pp":106,"gf":586,"gc":452,"dif":134,"pts":600,"pct":59.2,"ind":70.58,"ef":{"pj":338,"pg":184,"pe":48,"pp":106,"gf":586,"gc":452,"dif":134,"pts":600,"pct":59.2,"ind":57.36,"m":14},"anios":{"2024":{"pj":241,"pg":140,"pe":36,"pp":65,"gf":433,"gc":293,"dif":140,"pts":456,"pct":63.1,"ind":76.83},"2025":{"pj":97,"pg":44,"pe":12,"pp":41,"gf":153,"gc":159,"dif":-6,"pts":144,"pct":49.5,"ind":32.92}}},
+    {"r":11,"n":"Blackwhite","e":"PES + eF","pjPes":64,"pjEf":476,"pj":540,"pg":305,"pe":62,"pp":173,"gf":992,"gc":700,"dif":292,"pts":977,"pct":60.3,"ind":70.24,"pes":{"pj":64,"pg":37,"pe":10,"pp":17,"gf":156,"gc":100,"dif":56,"pts":121,"pct":63.0,"ind":55.74},"ef":{"pj":476,"pg":268,"pe":52,"pp":156,"gf":836,"gc":600,"dif":236,"pts":856,"pct":59.9,"ind":61.85,"m":23},"anios":{"2023":{"pj":3,"pg":2,"pe":1,"pp":0,"gf":9,"gc":5,"dif":4,"pts":7,"pct":77.8,"ind":35.46},"2024":{"pj":224,"pg":132,"pe":23,"pp":69,"gf":391,"gc":266,"dif":125,"pts":419,"pct":62.4,"ind":69.92},"2025":{"pj":187,"pg":103,"pe":25,"pp":59,"gf":323,"gc":219,"dif":104,"pts":334,"pct":59.5,"ind":52.62},"2026":{"pj":62,"pg":31,"pe":3,"pp":28,"gf":113,"gc":110,"dif":3,"pts":96,"pct":51.6,"ind":34.46}}},
+    {"r":12,"n":"Quintero","e":"Solo PES","pjPes":153,"pjEf":0,"pj":153,"pg":98,"pe":27,"pp":28,"gf":443,"gc":239,"dif":204,"pts":321,"pct":69.9,"ind":69.33,"pes":{"pj":153,"pg":98,"pe":27,"pp":28,"gf":443,"gc":239,"dif":204,"pts":321,"pct":69.9,"ind":80.34}},
+    {"r":13,"n":"Eraldinho","e":"Solo eF","pjPes":0,"pjEf":292,"pj":292,"pg":163,"pe":45,"pp":84,"gf":566,"gc":357,"dif":209,"pts":534,"pct":61.0,"ind":68.64,"ef":{"pj":292,"pg":163,"pe":45,"pp":84,"gf":566,"gc":357,"dif":209,"pts":534,"pct":61.0,"ind":54.8,"m":20},"anios":{"2023":{"pj":36,"pg":20,"pe":6,"pp":10,"gf":74,"gc":43,"dif":31,"pts":66,"pct":61.1,"ind":50.71},"2024":{"pj":185,"pg":101,"pe":30,"pp":54,"gf":349,"gc":219,"dif":130,"pts":333,"pct":60.0,"ind":59.07},"2025":{"pj":71,"pg":42,"pe":9,"pp":20,"gf":143,"gc":95,"dif":48,"pts":135,"pct":63.4,"ind":46.97}}},
+    {"r":14,"n":"Karlos S","e":"PES + eF","pjPes":12,"pjEf":370,"pj":382,"pg":206,"pe":26,"pp":150,"gf":699,"gc":536,"dif":163,"pts":644,"pct":56.2,"ind":68.28,"pes":{"pj":12,"pg":6,"pe":2,"pp":4,"gf":22,"gc":17,"dif":5,"pts":20,"pct":55.6,"ind":39.86},"ef":{"pj":370,"pg":200,"pe":24,"pp":146,"gf":677,"gc":519,"dif":158,"pts":624,"pct":56.2,"ind":53.69,"m":24},"anios":{"2023":{"pj":192,"pg":110,"pe":14,"pp":68,"gf":355,"gc":229,"dif":126,"pts":344,"pct":59.7,"ind":70.93},"2024":{"pj":115,"pg":63,"pe":10,"pp":42,"gf":210,"gc":159,"dif":51,"pts":199,"pct":57.7,"ind":42.5},"2025":{"pj":56,"pg":26,"pe":0,"pp":30,"gf":106,"gc":109,"dif":-3,"pts":78,"pct":46.4,"ind":34.21},"2026":{"pj":7,"pg":1,"pe":0,"pp":6,"gf":6,"gc":22,"dif":-16,"pts":3,"pct":14.3,"ind":21.23}}},
+    {"r":15,"n":"Ayman","e":"PES + eF","pjPes":164,"pjEf":25,"pj":189,"pg":112,"pe":23,"pp":54,"gf":498,"gc":351,"dif":147,"pts":359,"pct":63.3,"ind":67.06,"pes":{"pj":164,"pg":108,"pe":19,"pp":37,"gf":475,"gc":293,"dif":182,"pts":343,"pct":69.7,"ind":80.3},"ef":{"pj":25,"pg":4,"pe":4,"pp":17,"gf":23,"gc":58,"dif":-35,"pts":16,"pct":21.3,"ind":6.32,"m":5},"anios":{"2024":{"pj":25,"pg":4,"pe":4,"pp":17,"gf":23,"gc":58,"dif":-35,"pts":16,"pct":21.3,"ind":5.71}}},
+    {"r":16,"n":"Belman","e":"Solo eF","pjPes":0,"pjEf":316,"pj":316,"pg":169,"pe":45,"pp":102,"gf":530,"gc":392,"dif":138,"pts":552,"pct":58.2,"ind":66.54,"ef":{"pj":316,"pg":169,"pe":45,"pp":102,"gf":530,"gc":392,"dif":138,"pts":552,"pct":58.2,"ind":53.06,"m":23},"anios":{"2023":{"pj":92,"pg":50,"pe":14,"pp":28,"gf":157,"gc":127,"dif":30,"pts":164,"pct":59.4,"ind":48.16},"2024":{"pj":186,"pg":101,"pe":26,"pp":59,"gf":304,"gc":208,"dif":96,"pts":329,"pct":59.0,"ind":61.28},"2026":{"pj":38,"pg":18,"pe":5,"pp":15,"gf":69,"gc":57,"dif":12,"pts":59,"pct":51.8,"ind":35.49}}},
+    {"r":17,"n":"Diego K","e":"Solo eF","pjPes":0,"pjEf":265,"pj":265,"pg":137,"pe":42,"pp":86,"gf":529,"gc":424,"dif":105,"pts":453,"pct":57.0,"ind":66.05,"ef":{"pj":265,"pg":137,"pe":42,"pp":86,"gf":529,"gc":424,"dif":105,"pts":453,"pct":57.0,"ind":50.5,"m":26},"anios":{"2024":{"pj":19,"pg":8,"pe":4,"pp":7,"gf":32,"gc":34,"dif":-2,"pts":28,"pct":49.1,"ind":28.75},"2025":{"pj":105,"pg":49,"pe":16,"pp":40,"gf":175,"gc":154,"dif":21,"pts":163,"pct":51.7,"ind":41.63},"2026":{"pj":141,"pg":80,"pe":22,"pp":39,"gf":322,"gc":236,"dif":86,"pts":262,"pct":61.9,"ind":62.1}}},
+    {"r":18,"n":"Jhonatan Cardona","e":"PES + eF","pjPes":16,"pjEf":289,"pj":305,"pg":180,"pe":33,"pp":92,"gf":560,"gc":403,"dif":157,"pts":573,"pct":62.6,"ind":64.07,"pes":{"pj":16,"pg":12,"pe":2,"pp":2,"gf":35,"gc":16,"dif":19,"pts":38,"pct":79.2,"ind":47.27},"ef":{"pj":289,"pg":168,"pe":31,"pp":90,"gf":525,"gc":387,"dif":138,"pts":535,"pct":61.7,"ind":53.97,"m":18},"anios":{"2023":{"pj":16,"pg":11,"pe":0,"pp":5,"gf":8,"gc":5,"dif":3,"pts":33,"pct":68.8,"ind":46.14},"2024":{"pj":63,"pg":37,"pe":6,"pp":20,"gf":105,"gc":78,"dif":27,"pts":117,"pct":61.9,"ind":45.29},"2025":{"pj":189,"pg":105,"pe":23,"pp":61,"gf":352,"gc":277,"dif":75,"pts":338,"pct":59.6,"ind":49.15},"2026":{"pj":21,"pg":15,"pe":2,"pp":4,"gf":60,"gc":27,"dif":33,"pts":47,"pct":74.6,"ind":57.27}}},
+    {"r":19,"n":"Fernando","e":"PES + eF","pjPes":12,"pjEf":244,"pj":256,"pg":141,"pe":41,"pp":74,"gf":469,"gc":339,"dif":130,"pts":464,"pct":60.4,"ind":64.0,"pes":{"pj":12,"pg":7,"pe":2,"pp":3,"gf":26,"gc":18,"dif":8,"pts":23,"pct":63.9,"ind":41.05},"ef":{"pj":244,"pg":134,"pe":39,"pp":71,"gf":443,"gc":321,"dif":122,"pts":441,"pct":60.2,"ind":50.28,"m":29},"anios":{"2023":{"pj":57,"pg":30,"pe":7,"pp":20,"gf":95,"gc":63,"dif":32,"pts":97,"pct":56.7,"ind":38.7},"2024":{"pj":72,"pg":39,"pe":14,"pp":19,"gf":122,"gc":88,"dif":34,"pts":131,"pct":60.6,"ind":41.68},"2025":{"pj":92,"pg":51,"pe":15,"pp":26,"gf":178,"gc":134,"dif":44,"pts":168,"pct":60.9,"ind":47.43},"2026":{"pj":23,"pg":14,"pe":3,"pp":6,"gf":48,"gc":36,"dif":12,"pts":45,"pct":65.2,"ind":38.09}}},
+    {"r":20,"n":"Dhiego N","e":"Solo eF","pjPes":0,"pjEf":185,"pj":185,"pg":114,"pe":26,"pp":45,"gf":419,"gc":246,"dif":173,"pts":368,"pct":66.3,"ind":63.68,"ef":{"pj":185,"pg":114,"pe":26,"pp":45,"gf":419,"gc":246,"dif":173,"pts":368,"pct":66.3,"ind":53.48,"m":14},"anios":{"2024":{"pj":141,"pg":89,"pe":17,"pp":35,"gf":341,"gc":190,"dif":151,"pts":284,"pct":67.1,"ind":59.88},"2025":{"pj":44,"pg":25,"pe":9,"pp":10,"gf":78,"gc":56,"dif":22,"pts":84,"pct":63.6,"ind":41.99}}},
+    {"r":21,"n":"David Osorio","e":"PES + eF","pjPes":210,"pjEf":374,"pj":584,"pg":304,"pe":79,"pp":201,"gf":1262,"gc":988,"dif":274,"pts":991,"pct":56.6,"ind":62.64,"pes":{"pj":210,"pg":145,"pe":36,"pp":29,"gf":662,"gc":306,"dif":356,"pts":471,"pct":74.8,"ind":83.83},"ef":{"pj":374,"pg":159,"pe":43,"pp":172,"gf":600,"gc":682,"dif":-82,"pts":520,"pct":46.3,"ind":41.81,"m":42},"anios":{"2023":{"pj":133,"pg":59,"pe":21,"pp":53,"gf":182,"gc":183,"dif":-1,"pts":198,"pct":49.6,"ind":51.79},"2024":{"pj":88,"pg":33,"pe":7,"pp":48,"gf":141,"gc":177,"dif":-36,"pts":106,"pct":40.2,"ind":21.52},"2025":{"pj":105,"pg":46,"pe":10,"pp":49,"gf":185,"gc":215,"dif":-30,"pts":148,"pct":47.0,"ind":31.18},"2026":{"pj":48,"pg":21,"pe":5,"pp":22,"gf":92,"gc":107,"dif":-15,"pts":68,"pct":47.2,"ind":35.85}}},
+    {"r":22,"n":"Abdiel","e":"Solo eF","pjPes":0,"pjEf":198,"pj":198,"pg":108,"pe":27,"pp":63,"gf":436,"gc":301,"dif":135,"pts":351,"pct":59.1,"ind":61.89,"ef":{"pj":198,"pg":108,"pe":27,"pp":63,"gf":436,"gc":301,"dif":135,"pts":351,"pct":59.1,"ind":48.29,"m":10},"anios":{"2024":{"pj":100,"pg":60,"pe":12,"pp":28,"gf":237,"gc":157,"dif":80,"pts":192,"pct":64.0,"ind":49.69},"2025":{"pj":98,"pg":48,"pe":15,"pp":35,"gf":199,"gc":144,"dif":55,"pts":159,"pct":54.1,"ind":39.47}}},
+    {"r":23,"n":"Penayo","e":"Solo PES","pjPes":188,"pjEf":0,"pj":188,"pg":97,"pe":42,"pp":49,"gf":364,"gc":251,"dif":113,"pts":333,"pct":59.0,"ind":61.49,"pes":{"pj":188,"pg":97,"pe":42,"pp":49,"gf":364,"gc":251,"dif":113,"pts":333,"pct":59.0,"ind":70.72}},
+    {"r":24,"n":"Rique","e":"Solo eF","pjPes":0,"pjEf":183,"pj":183,"pg":108,"pe":26,"pp":49,"gf":342,"gc":200,"dif":142,"pts":350,"pct":63.8,"ind":61.25,"ef":{"pj":183,"pg":108,"pe":26,"pp":49,"gf":342,"gc":200,"dif":142,"pts":350,"pct":63.8,"ind":49.71,"m":18},"anios":{"2024":{"pj":79,"pg":43,"pe":11,"pp":25,"gf":119,"gc":77,"dif":42,"pts":140,"pct":59.1,"ind":40.8},"2025":{"pj":104,"pg":65,"pe":15,"pp":24,"gf":223,"gc":123,"dif":100,"pts":210,"pct":67.3,"ind":51.67}}},
+    {"r":25,"n":"Cesar","e":"Solo eF","pjPes":0,"pjEf":72,"pj":72,"pg":53,"pe":4,"pp":15,"gf":201,"gc":82,"dif":119,"pts":163,"pct":75.5,"ind":60.11,"ef":{"pj":72,"pg":53,"pe":4,"pp":15,"gf":201,"gc":82,"dif":119,"pts":163,"pct":75.5,"ind":55.36,"m":4},"anios":{"2025":{"pj":72,"pg":53,"pe":4,"pp":15,"gf":201,"gc":82,"dif":119,"pts":163,"pct":75.5,"ind":59.26}}},
+    {"r":26,"n":"Stronda","e":"Solo PES","pjPes":42,"pjEf":0,"pj":42,"pg":31,"pe":4,"pp":7,"gf":103,"gc":45,"dif":58,"pts":97,"pct":77.0,"ind":59.96,"pes":{"pj":42,"pg":31,"pe":4,"pp":7,"gf":103,"gc":45,"dif":58,"pts":97,"pct":77.0,"ind":58.2}},
+    {"r":27,"n":"Diego Fabian","e":"Solo eF","pjPes":0,"pjEf":378,"pj":378,"pg":202,"pe":41,"pp":135,"gf":640,"gc":540,"dif":100,"pts":647,"pct":57.1,"ind":59.33,"ef":{"pj":378,"pg":202,"pe":41,"pp":135,"gf":640,"gc":540,"dif":100,"pts":647,"pct":57.1,"ind":50.81,"m":31},"anios":{"2023":{"pj":182,"pg":97,"pe":20,"pp":65,"gf":249,"gc":232,"dif":17,"pts":311,"pct":57.0,"ind":58.38},"2024":{"pj":73,"pg":35,"pe":12,"pp":26,"gf":137,"gc":107,"dif":30,"pts":117,"pct":53.4,"ind":33.44},"2025":{"pj":106,"pg":64,"pe":4,"pp":38,"gf":234,"gc":174,"dif":60,"pts":196,"pct":61.6,"ind":44.93},"2026":{"pj":17,"pg":6,"pe":5,"pp":6,"gf":20,"gc":27,"dif":-7,"pts":23,"pct":45.1,"ind":22.56}}},
+    {"r":28,"n":"Jesus Espejo","e":"Solo PES","pjPes":108,"pjEf":0,"pj":108,"pg":60,"pe":26,"pp":22,"gf":266,"gc":182,"dif":84,"pts":206,"pct":63.6,"ind":59.14,"pes":{"pj":108,"pg":60,"pe":26,"pp":22,"gf":266,"gc":182,"dif":84,"pts":206,"pct":63.6,"ind":64.62}},
+    {"r":29,"n":"Jairo C","e":"Solo eF","pjPes":0,"pjEf":320,"pj":320,"pg":172,"pe":46,"pp":102,"gf":498,"gc":374,"dif":124,"pts":562,"pct":58.5,"ind":58.93,"ef":{"pj":320,"pg":172,"pe":46,"pp":102,"gf":498,"gc":374,"dif":124,"pts":562,"pct":58.5,"ind":50.48,"m":34},"anios":{"2023":{"pj":117,"pg":67,"pe":16,"pp":34,"gf":153,"gc":120,"dif":33,"pts":217,"pct":61.8,"ind":49.9},"2024":{"pj":94,"pg":44,"pe":18,"pp":32,"gf":147,"gc":118,"dif":29,"pts":150,"pct":53.2,"ind":40.27},"2025":{"pj":102,"pg":59,"pe":12,"pp":31,"gf":190,"gc":124,"dif":66,"pts":189,"pct":61.8,"ind":45.26},"2026":{"pj":7,"pg":2,"pe":0,"pp":5,"gf":8,"gc":12,"dif":-4,"pts":6,"pct":28.6,"ind":8.25}}},
+    {"r":30,"n":"Sebastian N.","e":"PES + eF","pjPes":37,"pjEf":117,"pj":154,"pg":90,"pe":19,"pp":45,"gf":243,"gc":174,"dif":69,"pts":289,"pct":62.6,"ind":58.71,"pes":{"pj":37,"pg":27,"pe":7,"pp":3,"gf":41,"gc":11,"dif":30,"pts":88,"pct":79.3,"ind":61.7},"ef":{"pj":117,"pg":63,"pe":12,"pp":42,"gf":202,"gc":163,"dif":39,"pts":201,"pct":57.3,"ind":37.95,"m":10},"anios":{"2023":{"pj":92,"pg":51,"pe":7,"pp":34,"gf":152,"gc":121,"dif":31,"pts":160,"pct":58.0,"ind":45.9},"2024":{"pj":25,"pg":12,"pe":5,"pp":8,"gf":50,"gc":42,"dif":8,"pts":41,"pct":54.7,"ind":28.87}}},
+    {"r":31,"n":"Andryck","e":"PES + eF","pjPes":82,"pjEf":84,"pj":166,"pg":91,"pe":27,"pp":48,"gf":348,"gc":244,"dif":104,"pts":300,"pct":60.2,"ind":58.32,"pes":{"pj":82,"pg":50,"pe":12,"pp":20,"gf":190,"gc":118,"dif":72,"pts":162,"pct":65.9,"ind":61.32},"ef":{"pj":84,"pg":41,"pe":15,"pp":28,"gf":158,"gc":126,"dif":32,"pts":138,"pct":54.8,"ind":37.64,"m":10},"anios":{"2023":{"pj":30,"pg":16,"pe":3,"pp":11,"gf":59,"gc":46,"dif":13,"pts":51,"pct":56.7,"ind":42.81},"2024":{"pj":19,"pg":6,"pe":3,"pp":10,"gf":31,"gc":34,"dif":-3,"pts":21,"pct":36.8,"ind":17.71},"2025":{"pj":35,"pg":19,"pe":9,"pp":7,"gf":68,"gc":46,"dif":22,"pts":66,"pct":62.9,"ind":37.79}}},
+    {"r":32,"n":"Andres","e":"Solo eF","pjPes":0,"pjEf":188,"pj":188,"pg":98,"pe":31,"pp":59,"gf":391,"gc":250,"dif":141,"pts":325,"pct":57.6,"ind":57.88,"ef":{"pj":188,"pg":98,"pe":31,"pp":59,"gf":391,"gc":250,"dif":141,"pts":325,"pct":57.6,"ind":47.47,"m":18},"anios":{"2024":{"pj":4,"pg":2,"pe":0,"pp":2,"gf":9,"gc":4,"dif":5,"pts":6,"pct":50.0,"ind":15.33},"2025":{"pj":132,"pg":71,"pe":19,"pp":42,"gf":274,"gc":168,"dif":106,"pts":232,"pct":58.6,"ind":47.93},"2026":{"pj":52,"pg":25,"pe":12,"pp":15,"gf":108,"gc":78,"dif":30,"pts":87,"pct":55.8,"ind":47.19}}},
+    {"r":33,"n":"Camilo B","e":"Solo eF","pjPes":0,"pjEf":268,"pj":268,"pg":139,"pe":47,"pp":82,"gf":441,"gc":333,"dif":108,"pts":464,"pct":57.7,"ind":57.8,"ef":{"pj":268,"pg":139,"pe":47,"pp":82,"gf":441,"gc":333,"dif":108,"pts":464,"pct":57.7,"ind":47.07,"m":29},"anios":{"2023":{"pj":137,"pg":76,"pe":20,"pp":41,"gf":195,"gc":135,"dif":60,"pts":248,"pct":60.3,"ind":53.93},"2024":{"pj":84,"pg":41,"pe":13,"pp":30,"gf":147,"gc":117,"dif":30,"pts":136,"pct":54.0,"ind":37.5},"2025":{"pj":38,"pg":19,"pe":10,"pp":9,"gf":83,"gc":68,"dif":15,"pts":67,"pct":58.8,"ind":39.93},"2026":{"pj":9,"pg":3,"pe":4,"pp":2,"gf":16,"gc":13,"dif":3,"pts":13,"pct":48.1,"ind":26.69}}},
+    {"r":34,"n":"Luiz Nub","e":"Solo eF","pjPes":0,"pjEf":57,"pj":57,"pg":40,"pe":8,"pp":9,"gf":147,"gc":61,"dif":86,"pts":128,"pct":74.9,"ind":57.71,"ef":{"pj":57,"pg":40,"pe":8,"pp":9,"gf":147,"gc":61,"dif":86,"pts":128,"pct":74.9,"ind":54.19,"m":2},"anios":{"2025":{"pj":57,"pg":40,"pe":8,"pp":9,"gf":147,"gc":61,"dif":86,"pts":128,"pct":74.9,"ind":57.75}}},
+    {"r":35,"n":"Gu1","e":"Solo eF","pjPes":0,"pjEf":171,"pj":171,"pg":100,"pe":13,"pp":58,"gf":333,"gc":245,"dif":88,"pts":313,"pct":61.0,"ind":57.33,"ef":{"pj":171,"pg":100,"pe":13,"pp":58,"gf":333,"gc":245,"dif":88,"pts":313,"pct":61.0,"ind":46.46,"m":12},"anios":{"2025":{"pj":138,"pg":84,"pe":9,"pp":45,"gf":275,"gc":187,"dif":88,"pts":261,"pct":63.0,"ind":51.27},"2026":{"pj":33,"pg":16,"pe":4,"pp":13,"gf":58,"gc":58,"dif":0,"pts":52,"pct":52.5,"ind":32.08}}},
+    {"r":36,"n":"Brayan S","e":"PES + eF","pjPes":35,"pjEf":12,"pj":47,"pg":34,"pe":5,"pp":8,"gf":99,"gc":57,"dif":42,"pts":107,"pct":75.9,"ind":56.25,"pes":{"pj":35,"pg":27,"pe":5,"pp":3,"gf":86,"gc":35,"dif":51,"pts":86,"pct":81.9,"ind":56.21},"ef":{"pj":12,"pg":7,"pe":0,"pp":5,"gf":13,"gc":22,"dif":-9,"pts":21,"pct":58.3,"ind":41.37,"m":4},"anios":{"2023":{"pj":12,"pg":7,"pe":0,"pp":5,"gf":13,"gc":22,"dif":-9,"pts":21,"pct":58.3,"ind":42.22}}},
+    {"r":37,"n":"WL","e":"Solo eF","pjPes":0,"pjEf":77,"pj":77,"pg":49,"pe":10,"pp":18,"gf":211,"gc":123,"dif":88,"pts":157,"pct":68.0,"ind":56.13,"ef":{"pj":77,"pg":49,"pe":10,"pp":18,"gf":211,"gc":123,"dif":88,"pts":157,"pct":68.0,"ind":49.18,"m":5},"anios":{"2025":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":1,"gc":0,"dif":1,"pts":3,"pct":100.0,"ind":65.12},"2026":{"pj":76,"pg":48,"pe":10,"pp":18,"gf":210,"gc":123,"dif":87,"pts":154,"pct":67.5,"ind":58.51}}},
+    {"r":38,"n":"Orlando","e":"Solo PES","pjPes":98,"pjEf":0,"pj":98,"pg":50,"pe":22,"pp":26,"gf":185,"gc":117,"dif":68,"pts":172,"pct":58.5,"ind":55.36,"pes":{"pj":98,"pg":50,"pe":22,"pp":26,"gf":185,"gc":117,"dif":68,"pts":172,"pct":58.5,"ind":59.54}},
+    {"r":39,"n":"Alejo","e":"PES + eF","pjPes":124,"pjEf":48,"pj":172,"pg":85,"pe":29,"pp":58,"gf":314,"gc":234,"dif":80,"pts":284,"pct":55.0,"ind":54.65,"pes":{"pj":124,"pg":69,"pe":21,"pp":34,"gf":258,"gc":151,"dif":107,"pts":228,"pct":61.3,"ind":67.61},"ef":{"pj":48,"pg":16,"pe":8,"pp":24,"gf":56,"gc":83,"dif":-27,"pts":56,"pct":38.9,"ind":24.53,"m":15},"anios":{"2023":{"pj":10,"pg":3,"pe":2,"pp":5,"gf":8,"gc":13,"dif":-5,"pts":11,"pct":36.7,"ind":11.43},"2024":{"pj":27,"pg":10,"pe":2,"pp":15,"gf":33,"gc":50,"dif":-17,"pts":32,"pct":39.5,"ind":12.71},"2025":{"pj":11,"pg":3,"pe":4,"pp":4,"gf":15,"gc":20,"dif":-5,"pts":13,"pct":39.4,"ind":47.54}}},
+    {"r":40,"n":"Pato","e":"Solo eF","pjPes":0,"pjEf":293,"pj":293,"pg":164,"pe":32,"pp":97,"gf":609,"gc":473,"dif":136,"pts":524,"pct":59.6,"ind":54.64,"ef":{"pj":293,"pg":164,"pe":32,"pp":97,"gf":609,"gc":473,"dif":136,"pts":524,"pct":59.6,"ind":48.05,"m":25},"anios":{"2023":{"pj":47,"pg":26,"pe":3,"pp":18,"gf":90,"gc":67,"dif":23,"pts":81,"pct":57.4,"ind":35.17},"2024":{"pj":126,"pg":63,"pe":17,"pp":46,"gf":225,"gc":193,"dif":32,"pts":206,"pct":54.5,"ind":35.86},"2025":{"pj":16,"pg":9,"pe":2,"pp":5,"gf":32,"gc":32,"dif":0,"pts":29,"pct":60.4,"ind":34.87},"2026":{"pj":104,"pg":66,"pe":10,"pp":28,"gf":262,"gc":181,"dif":81,"pts":208,"pct":66.7,"ind":53.73}}},
+    {"r":41,"n":"Aldair","e":"Solo PES","pjPes":31,"pjEf":0,"pj":31,"pg":22,"pe":4,"pp":5,"gf":75,"gc":31,"dif":44,"pts":70,"pct":75.3,"ind":54.57,"pes":{"pj":31,"pg":22,"pe":4,"pp":5,"gf":75,"gc":31,"dif":44,"pts":70,"pct":75.3,"ind":51.95}},
+    {"r":42,"n":"Obando","e":"PES + eF","pjPes":98,"pjEf":77,"pj":175,"pg":92,"pe":27,"pp":56,"gf":337,"gc":262,"dif":75,"pts":303,"pct":57.7,"ind":54.55,"pes":{"pj":98,"pg":56,"pe":16,"pp":26,"gf":215,"gc":159,"dif":56,"pts":184,"pct":62.6,"ind":63.92},"ef":{"pj":77,"pg":36,"pe":11,"pp":30,"gf":122,"gc":103,"dif":19,"pts":119,"pct":51.5,"ind":34.81,"m":13},"anios":{"2023":{"pj":32,"pg":15,"pe":7,"pp":10,"gf":35,"gc":29,"dif":6,"pts":52,"pct":54.2,"ind":41.51},"2024":{"pj":11,"pg":4,"pe":2,"pp":5,"gf":10,"gc":17,"dif":-7,"pts":14,"pct":42.4,"ind":21.41},"2025":{"pj":34,"pg":17,"pe":2,"pp":15,"gf":77,"gc":57,"dif":20,"pts":53,"pct":52.0,"ind":32.42}}},
+    {"r":43,"n":"Steven E","e":"Solo PES","pjPes":87,"pjEf":0,"pj":87,"pg":45,"pe":18,"pp":24,"gf":194,"gc":154,"dif":40,"pts":153,"pct":58.6,"ind":54.52,"pes":{"pj":87,"pg":45,"pe":18,"pp":24,"gf":194,"gc":154,"dif":40,"pts":153,"pct":58.6,"ind":57.31}},
+    {"r":44,"n":"Marcos Vasquez","e":"Solo eF","pjPes":0,"pjEf":265,"pj":265,"pg":129,"pe":43,"pp":93,"gf":420,"gc":337,"dif":83,"pts":430,"pct":54.1,"ind":54.47,"ef":{"pj":265,"pg":129,"pe":43,"pp":93,"gf":420,"gc":337,"dif":83,"pts":430,"pct":54.1,"ind":44.89,"m":29},"anios":{"2023":{"pj":59,"pg":27,"pe":10,"pp":22,"gf":90,"gc":78,"dif":12,"pts":91,"pct":51.4,"ind":30.97},"2024":{"pj":158,"pg":83,"pe":26,"pp":49,"gf":265,"gc":180,"dif":85,"pts":275,"pct":58.0,"ind":51.24},"2025":{"pj":48,"pg":19,"pe":7,"pp":22,"gf":65,"gc":79,"dif":-14,"pts":64,"pct":44.4,"ind":27.18}}},
+    {"r":45,"n":"William","e":"Solo eF","pjPes":0,"pjEf":126,"pj":126,"pg":74,"pe":14,"pp":38,"gf":269,"gc":177,"dif":92,"pts":236,"pct":62.4,"ind":54.31,"ef":{"pj":126,"pg":74,"pe":14,"pp":38,"gf":269,"gc":177,"dif":92,"pts":236,"pct":62.4,"ind":44.9,"m":7},"anios":{"2025":{"pj":126,"pg":74,"pe":14,"pp":38,"gf":269,"gc":177,"dif":92,"pts":236,"pct":62.4,"ind":48.97}}},
+    {"r":46,"n":"Shem","e":"Solo PES","pjPes":27,"pjEf":0,"pj":27,"pg":19,"pe":5,"pp":3,"gf":67,"gc":24,"dif":43,"pts":62,"pct":76.5,"ind":53.9,"pes":{"pj":27,"pg":19,"pe":5,"pp":3,"gf":67,"gc":24,"dif":43,"pts":62,"pct":76.5,"ind":51.07}},
+    {"r":47,"n":"Velhinho","e":"Solo eF","pjPes":0,"pjEf":101,"pj":101,"pg":52,"pe":23,"pp":26,"gf":122,"gc":79,"dif":43,"pts":179,"pct":59.1,"ind":53.72,"ef":{"pj":101,"pg":52,"pe":23,"pp":26,"gf":122,"gc":79,"dif":43,"pts":179,"pct":59.1,"ind":43.83,"m":7},"anios":{"2024":{"pj":101,"pg":52,"pe":23,"pp":26,"gf":122,"gc":79,"dif":43,"pts":179,"pct":59.1,"ind":48.04}}},
+    {"r":48,"n":"TioSam","e":"Solo eF","pjPes":0,"pjEf":104,"pj":104,"pg":59,"pe":12,"pp":33,"gf":178,"gc":136,"dif":42,"pts":189,"pct":60.6,"ind":53.31,"ef":{"pj":104,"pg":59,"pe":12,"pp":33,"gf":178,"gc":136,"dif":42,"pts":189,"pct":60.6,"ind":42.5,"m":7},"anios":{"2024":{"pj":104,"pg":59,"pe":12,"pp":33,"gf":178,"gc":136,"dif":42,"pts":189,"pct":60.6,"ind":47.68}}},
+    {"r":49,"n":"Lautaro","e":"Solo PES","pjPes":27,"pjEf":0,"pj":27,"pg":19,"pe":1,"pp":7,"gf":68,"gc":31,"dif":37,"pts":58,"pct":71.6,"ind":53.05,"pes":{"pj":27,"pg":19,"pe":1,"pp":7,"gf":68,"gc":31,"dif":37,"pts":58,"pct":71.6,"ind":50.09}},
+    {"r":50,"n":"Frank","e":"Solo PES","pjPes":60,"pjEf":0,"pj":60,"pg":33,"pe":10,"pp":17,"gf":134,"gc":79,"dif":55,"pts":109,"pct":60.6,"ind":52.88,"pes":{"pj":60,"pg":33,"pe":10,"pp":17,"gf":134,"gc":79,"dif":55,"pts":109,"pct":60.6,"ind":52.54}},
+    {"r":51,"n":"Max","e":"PES + eF","pjPes":88,"pjEf":5,"pj":93,"pg":47,"pe":21,"pp":25,"gf":191,"gc":128,"dif":63,"pts":162,"pct":58.1,"ind":52.61,"pes":{"pj":88,"pg":46,"pe":21,"pp":21,"gf":187,"gc":122,"dif":65,"pts":159,"pct":60.2,"ind":59.43},"ef":{"pj":5,"pg":1,"pe":0,"pp":4,"gf":4,"gc":6,"dif":-2,"pts":3,"pct":20.0,"ind":5.9,"m":2},"anios":{"2024":{"pj":5,"pg":1,"pe":0,"pp":4,"gf":4,"gc":6,"dif":-2,"pts":3,"pct":20.0,"ind":5.45}}},
+    {"r":52,"n":"Jhon Alex","e":"Solo PES","pjPes":33,"pjEf":0,"pj":33,"pg":19,"pe":11,"pp":3,"gf":80,"gc":33,"dif":47,"pts":68,"pct":68.7,"ind":52.4,"pes":{"pj":33,"pg":19,"pe":11,"pp":3,"gf":80,"gc":33,"dif":47,"pts":68,"pct":68.7,"ind":49.74}},
+    {"r":53,"n":"Axel","e":"Solo eF","pjPes":0,"pjEf":113,"pj":113,"pg":67,"pe":9,"pp":37,"gf":218,"gc":162,"dif":56,"pts":210,"pct":61.9,"ind":52.24,"ef":{"pj":113,"pg":67,"pe":9,"pp":37,"gf":218,"gc":162,"dif":56,"pts":210,"pct":61.9,"ind":44.86,"m":17},"anios":{"2024":{"pj":53,"pg":28,"pe":5,"pp":20,"gf":86,"gc":69,"dif":17,"pts":89,"pct":56.0,"ind":35.89},"2025":{"pj":52,"pg":35,"pe":4,"pp":13,"gf":118,"gc":77,"dif":41,"pts":109,"pct":69.9,"ind":48.74},"2026":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":16,"dif":-2,"pts":12,"pct":50.0,"ind":27.18}}},
+    {"r":54,"n":"Lalo","e":"PES + eF","pjPes":53,"pjEf":2,"pj":55,"pg":30,"pe":9,"pp":16,"gf":151,"gc":96,"dif":55,"pts":99,"pct":60.0,"ind":51.96,"pes":{"pj":53,"pg":30,"pe":8,"pp":15,"gf":150,"gc":94,"dif":56,"pts":98,"pct":61.6,"ind":51.51},"ef":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":1,"pct":16.7,"ind":4.99,"m":2},"anios":{"2026":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":1,"pct":16.7,"ind":4.92}}},
+    {"r":55,"n":"Edgar M","e":"Solo PES","pjPes":24,"pjEf":0,"pj":24,"pg":16,"pe":5,"pp":3,"gf":46,"gc":24,"dif":22,"pts":53,"pct":73.6,"ind":51.89,"pes":{"pj":24,"pg":16,"pe":5,"pp":3,"gf":46,"gc":24,"dif":22,"pts":53,"pct":73.6,"ind":48.82}},
+    {"r":56,"n":"Julinho","e":"Solo PES","pjPes":57,"pjEf":0,"pj":57,"pg":30,"pe":11,"pp":16,"gf":128,"gc":90,"dif":38,"pts":101,"pct":59.1,"ind":51.78,"pes":{"pj":57,"pg":30,"pe":11,"pp":16,"gf":128,"gc":90,"dif":38,"pts":101,"pct":59.1,"ind":51.1}},
+    {"r":57,"n":"Byron","e":"PES + eF","pjPes":88,"pjEf":34,"pj":122,"pg":60,"pe":24,"pp":38,"gf":259,"gc":188,"dif":71,"pts":204,"pct":55.7,"ind":51.76,"pes":{"pj":88,"pg":47,"pe":19,"pp":22,"gf":217,"gc":137,"dif":80,"pts":160,"pct":60.6,"ind":59.65},"ef":{"pj":34,"pg":13,"pe":5,"pp":16,"gf":42,"gc":51,"dif":-9,"pts":44,"pct":43.1,"ind":27.49,"m":9},"anios":{"2023":{"pj":21,"pg":8,"pe":4,"pp":9,"gf":29,"gc":30,"dif":-1,"pts":28,"pct":44.4,"ind":23.83},"2024":{"pj":13,"pg":5,"pe":1,"pp":7,"gf":13,"gc":21,"dif":-8,"pts":16,"pct":41.0,"ind":37.88}}},
+    {"r":58,"n":"Sebastian God","e":"Solo PES","pjPes":69,"pjEf":0,"pj":69,"pg":31,"pe":24,"pp":14,"gf":130,"gc":83,"dif":47,"pts":117,"pct":56.5,"ind":51.72,"pes":{"pj":69,"pg":31,"pe":24,"pp":14,"gf":130,"gc":83,"dif":47,"pts":117,"pct":56.5,"ind":52.34}},
+    {"r":59,"n":"Diegby","e":"Solo PES","pjPes":22,"pjEf":0,"pj":22,"pg":15,"pe":4,"pp":3,"gf":46,"gc":27,"dif":19,"pts":49,"pct":74.2,"ind":51.44,"pes":{"pj":22,"pg":15,"pe":4,"pp":3,"gf":46,"gc":27,"dif":19,"pts":49,"pct":74.2,"ind":48.29}},
+    {"r":60,"n":"Pastrana","e":"Solo eF","pjPes":0,"pjEf":57,"pj":57,"pg":35,"pe":8,"pp":14,"gf":141,"gc":74,"dif":67,"pts":113,"pct":66.1,"ind":51.3,"ef":{"pj":57,"pg":35,"pe":8,"pp":14,"gf":141,"gc":74,"dif":67,"pts":113,"pct":66.1,"ind":45.17,"m":3},"anios":{"2025":{"pj":57,"pg":35,"pe":8,"pp":14,"gf":141,"gc":74,"dif":67,"pts":113,"pct":66.1,"ind":47.68}}},
+    {"r":61,"n":"Sebastian P","e":"PES + eF","pjPes":110,"pjEf":56,"pj":166,"pg":77,"pe":30,"pp":59,"gf":288,"gc":289,"dif":-1,"pts":261,"pct":52.4,"ind":51.29,"pes":{"pj":110,"pg":55,"pe":17,"pp":38,"gf":211,"gc":204,"dif":7,"pts":182,"pct":55.2,"ind":61.05},"ef":{"pj":56,"pg":22,"pe":13,"pp":21,"gf":77,"gc":85,"dif":-8,"pts":79,"pct":47.0,"ind":15.85,"m":13},"anios":{"2024":{"pj":39,"pg":14,"pe":12,"pp":13,"gf":51,"gc":60,"dif":-9,"pts":54,"pct":46.2,"ind":16.27},"2025":{"pj":11,"pg":7,"pe":0,"pp":4,"gf":20,"gc":15,"dif":5,"pts":21,"pct":63.6,"ind":19.95},"2026":{"pj":6,"pg":1,"pe":1,"pp":4,"gf":6,"gc":10,"dif":-4,"pts":4,"pct":22.2,"ind":5.94}}},
+    {"r":62,"n":"GB7","e":"Solo eF","pjPes":0,"pjEf":60,"pj":60,"pg":35,"pe":6,"pp":19,"gf":120,"gc":84,"dif":36,"pts":111,"pct":61.7,"ind":51.16,"ef":{"pj":60,"pg":35,"pe":6,"pp":19,"gf":120,"gc":84,"dif":36,"pts":111,"pct":61.7,"ind":43.05,"m":8},"anios":{"2023":{"pj":9,"pg":7,"pe":0,"pp":2,"gf":20,"gc":11,"dif":9,"pts":21,"pct":77.8,"ind":52.64},"2024":{"pj":51,"pg":28,"pe":6,"pp":17,"gf":100,"gc":73,"dif":27,"pts":90,"pct":58.8,"ind":42.11}}},
+    {"r":63,"n":"Juan Murcia","e":"Solo PES","pjPes":25,"pjEf":0,"pj":25,"pg":17,"pe":2,"pp":6,"gf":61,"gc":36,"dif":25,"pts":53,"pct":70.7,"ind":51.15,"pes":{"pj":25,"pg":17,"pe":2,"pp":6,"gf":61,"gc":36,"dif":25,"pts":53,"pct":70.7,"ind":48.04}},
+    {"r":64,"n":"Nico","e":"PES + eF","pjPes":15,"pjEf":151,"pj":166,"pg":87,"pe":20,"pp":59,"gf":317,"gc":246,"dif":71,"pts":281,"pct":56.4,"ind":51.09,"pes":{"pj":15,"pg":8,"pe":4,"pp":3,"gf":30,"gc":16,"dif":14,"pts":28,"pct":62.2,"ind":41.67},"ef":{"pj":151,"pg":79,"pe":16,"pp":56,"gf":287,"gc":230,"dif":57,"pts":253,"pct":55.8,"ind":41.08,"m":9},"anios":{"2023":{"pj":54,"pg":31,"pe":7,"pp":16,"gf":83,"gc":58,"dif":25,"pts":100,"pct":61.7,"ind":43.2},"2025":{"pj":85,"pg":44,"pe":8,"pp":33,"gf":191,"gc":156,"dif":35,"pts":140,"pct":54.9,"ind":40.55},"2026":{"pj":12,"pg":4,"pe":1,"pp":7,"gf":13,"gc":16,"dif":-3,"pts":13,"pct":36.1,"ind":22.37}}},
+    {"r":65,"n":"JV","e":"Solo eF","pjPes":0,"pjEf":119,"pj":119,"pg":60,"pe":20,"pp":39,"gf":213,"gc":162,"dif":51,"pts":200,"pct":56.0,"ind":51.06,"ef":{"pj":119,"pg":60,"pe":20,"pp":39,"gf":213,"gc":162,"dif":51,"pts":200,"pct":56.0,"ind":43.01,"m":12},"anios":{"2024":{"pj":57,"pg":26,"pe":10,"pp":21,"gf":94,"gc":83,"dif":11,"pts":88,"pct":51.5,"ind":34.8},"2025":{"pj":62,"pg":34,"pe":10,"pp":18,"gf":119,"gc":79,"dif":40,"pts":112,"pct":60.2,"ind":44.31}}},
+    {"r":66,"n":"Maykol","e":"Solo eF","pjPes":0,"pjEf":154,"pj":154,"pg":75,"pe":27,"pp":52,"gf":266,"gc":212,"dif":54,"pts":252,"pct":54.5,"ind":51.02,"ef":{"pj":154,"pg":75,"pe":27,"pp":52,"gf":266,"gc":212,"dif":54,"pts":252,"pct":54.5,"ind":40.55,"m":16},"anios":{"2023":{"pj":32,"pg":20,"pe":7,"pp":5,"gf":65,"gc":34,"dif":31,"pts":67,"pct":69.8,"ind":48.38},"2024":{"pj":121,"pg":55,"pe":20,"pp":46,"gf":200,"gc":175,"dif":25,"pts":185,"pct":51.0,"ind":38.35},"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":67,"n":"Renzo","e":"Solo PES","pjPes":60,"pjEf":0,"pj":60,"pg":31,"pe":9,"pp":20,"gf":104,"gc":85,"dif":19,"pts":102,"pct":56.7,"ind":50.89,"pes":{"pj":60,"pg":31,"pe":9,"pp":20,"gf":104,"gc":85,"dif":19,"pts":102,"pct":56.7,"ind":50.5}},
+    {"r":68,"n":"Jessinho","e":"Solo eF","pjPes":0,"pjEf":108,"pj":108,"pg":56,"pe":15,"pp":37,"gf":180,"gc":145,"dif":35,"pts":183,"pct":56.5,"ind":50.73,"ef":{"pj":108,"pg":56,"pe":15,"pp":37,"gf":180,"gc":145,"dif":35,"pts":183,"pct":56.5,"ind":41.25,"m":12},"anios":{"2024":{"pj":18,"pg":12,"pe":3,"pp":3,"gf":37,"gc":22,"dif":15,"pts":39,"pct":72.2,"ind":43.57},"2025":{"pj":83,"pg":42,"pe":11,"pp":30,"gf":132,"gc":106,"dif":26,"pts":137,"pct":55.0,"ind":40.32},"2026":{"pj":7,"pg":2,"pe":1,"pp":4,"gf":11,"gc":17,"dif":-6,"pts":7,"pct":33.3,"ind":13.51}}},
+    {"r":69,"n":"Esteban M","e":"Solo PES","pjPes":19,"pjEf":0,"pj":19,"pg":14,"pe":1,"pp":4,"gf":44,"gc":24,"dif":20,"pts":43,"pct":75.4,"ind":50.72,"pes":{"pj":19,"pg":14,"pe":1,"pp":4,"gf":44,"gc":24,"dif":20,"pts":43,"pct":75.4,"ind":47.48}},
+    {"r":70,"n":"JoseAT","e":"Solo eF","pjPes":0,"pjEf":89,"pj":89,"pg":52,"pe":13,"pp":24,"gf":168,"gc":116,"dif":52,"pts":169,"pct":63.3,"ind":50.62,"ef":{"pj":89,"pg":52,"pe":13,"pp":24,"gf":168,"gc":116,"dif":52,"pts":169,"pct":63.3,"ind":42.85,"m":8},"anios":{"2025":{"pj":89,"pg":52,"pe":13,"pp":24,"gf":168,"gc":116,"dif":52,"pts":169,"pct":63.3,"ind":45.71}}},
+    {"r":71,"n":"Armando","e":"Solo PES","pjPes":16,"pjEf":0,"pj":16,"pg":12,"pe":2,"pp":2,"gf":50,"gc":18,"dif":32,"pts":38,"pct":79.2,"ind":50.5,"pes":{"pj":16,"pg":12,"pe":2,"pp":2,"gf":50,"gc":18,"dif":32,"pts":38,"pct":79.2,"ind":47.27}},
+    {"r":72,"n":"Yester","e":"Solo eF","pjPes":0,"pjEf":101,"pj":101,"pg":52,"pe":16,"pp":33,"gf":161,"gc":112,"dif":49,"pts":172,"pct":56.8,"ind":50.24,"ef":{"pj":101,"pg":52,"pe":16,"pp":33,"gf":161,"gc":112,"dif":49,"pts":172,"pct":56.8,"ind":41.12,"m":16},"anios":{"2024":{"pj":79,"pg":44,"pe":11,"pp":24,"gf":132,"gc":79,"dif":53,"pts":143,"pct":60.3,"ind":44.33},"2025":{"pj":20,"pg":8,"pe":5,"pp":7,"gf":26,"gc":28,"dif":-2,"pts":29,"pct":48.3,"ind":28.28},"2026":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":3,"gc":5,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":73,"n":"Franco21","e":"Solo PES","pjPes":17,"pjEf":0,"pj":17,"pg":12,"pe":3,"pp":2,"gf":36,"gc":23,"dif":13,"pts":39,"pct":76.5,"ind":50.2,"pes":{"pj":17,"pg":12,"pe":3,"pp":2,"gf":36,"gc":23,"dif":13,"pts":39,"pct":76.5,"ind":46.91}},
+    {"r":74,"n":"Gabriel Souza","e":"Solo eF","pjPes":0,"pjEf":215,"pj":215,"pg":104,"pe":43,"pp":68,"gf":359,"gc":301,"dif":58,"pts":355,"pct":55.0,"ind":49.96,"ef":{"pj":215,"pg":104,"pe":43,"pp":68,"gf":359,"gc":301,"dif":58,"pts":355,"pct":55.0,"ind":42.58,"m":22},"anios":{"2023":{"pj":85,"pg":45,"pe":11,"pp":29,"gf":144,"gc":116,"dif":28,"pts":146,"pct":57.3,"ind":46.32},"2024":{"pj":10,"pg":2,"pe":3,"pp":5,"gf":9,"gc":14,"dif":-5,"pts":9,"pct":30.0,"ind":12.94},"2025":{"pj":120,"pg":57,"pe":29,"pp":34,"gf":206,"gc":171,"dif":35,"pts":200,"pct":55.6,"ind":39.61}}},
+    {"r":75,"n":"Nestor","e":"Solo PES","pjPes":36,"pjEf":0,"pj":36,"pg":20,"pe":6,"pp":10,"gf":74,"gc":53,"dif":21,"pts":66,"pct":61.1,"ind":49.82,"pes":{"pj":36,"pg":20,"pe":6,"pp":10,"gf":74,"gc":53,"dif":21,"pts":66,"pct":61.1,"ind":47.2}},
+    {"r":76,"n":"Brayan C","e":"PES + eF","pjPes":46,"pjEf":152,"pj":198,"pg":99,"pe":38,"pp":61,"gf":287,"gc":221,"dif":66,"pts":335,"pct":56.4,"ind":49.79,"pes":{"pj":46,"pg":28,"pe":8,"pp":10,"gf":99,"gc":60,"dif":39,"pts":92,"pct":66.7,"ind":55.33},"ef":{"pj":152,"pg":71,"pe":30,"pp":51,"gf":188,"gc":161,"dif":27,"pts":243,"pct":53.3,"ind":36.19,"m":15},"anios":{"2023":{"pj":47,"pg":23,"pe":15,"pp":9,"gf":29,"gc":24,"dif":5,"pts":84,"pct":59.6,"ind":42.41},"2024":{"pj":95,"pg":46,"pe":13,"pp":36,"gf":148,"gc":117,"dif":31,"pts":151,"pct":53.0,"ind":31.33},"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":0.0},"2026":{"pj":9,"pg":2,"pe":2,"pp":5,"gf":10,"gc":17,"dif":-7,"pts":8,"pct":29.6,"ind":11.3}}},
+    {"r":77,"n":"Jean Franco","e":"Solo eF","pjPes":0,"pjEf":74,"pj":74,"pg":40,"pe":16,"pp":18,"gf":124,"gc":80,"dif":44,"pts":136,"pct":61.3,"ind":49.66,"ef":{"pj":74,"pg":40,"pe":16,"pp":18,"gf":124,"gc":80,"dif":44,"pts":136,"pct":61.3,"ind":41.71,"m":13},"anios":{"2024":{"pj":7,"pg":4,"pe":0,"pp":3,"gf":6,"gc":5,"dif":1,"pts":12,"pct":57.1,"ind":30.3},"2025":{"pj":38,"pg":21,"pe":10,"pp":7,"gf":83,"gc":51,"dif":32,"pts":73,"pct":64.0,"ind":44.16},"2026":{"pj":29,"pg":15,"pe":6,"pp":8,"gf":35,"gc":24,"dif":11,"pts":51,"pct":58.6,"ind":38.73}}},
+    {"r":78,"n":"Baki","e":"Solo PES","pjPes":13,"pjEf":0,"pj":13,"pg":10,"pe":2,"pp":1,"gf":39,"gc":16,"dif":23,"pts":32,"pct":82.1,"ind":49.66,"pes":{"pj":13,"pg":10,"pe":2,"pp":1,"gf":39,"gc":16,"dif":23,"pts":32,"pct":82.1,"ind":46.44}},
+    {"r":79,"n":"Sechi","e":"Solo eF","pjPes":0,"pjEf":77,"pj":77,"pg":44,"pe":12,"pp":21,"gf":154,"gc":93,"dif":61,"pts":144,"pct":62.3,"ind":49.48,"ef":{"pj":77,"pg":44,"pe":12,"pp":21,"gf":154,"gc":93,"dif":61,"pts":144,"pct":62.3,"ind":42.74,"m":5},"anios":{"2024":{"pj":77,"pg":44,"pe":12,"pp":21,"gf":154,"gc":93,"dif":61,"pts":144,"pct":62.3,"ind":43.63}}},
+    {"r":80,"n":"Luis Fernando","e":"Solo eF","pjPes":0,"pjEf":130,"pj":130,"pg":63,"pe":21,"pp":46,"gf":175,"gc":148,"dif":27,"pts":210,"pct":53.8,"ind":49.45,"ef":{"pj":130,"pg":63,"pe":21,"pp":46,"gf":175,"gc":148,"dif":27,"pts":210,"pct":53.8,"ind":40.41,"m":16},"anios":{"2023":{"pj":35,"pg":16,"pe":4,"pp":15,"gf":23,"gc":38,"dif":-15,"pts":52,"pct":49.5,"ind":49.62},"2024":{"pj":48,"pg":23,"pe":7,"pp":18,"gf":57,"gc":49,"dif":8,"pts":76,"pct":52.8,"ind":32.57},"2026":{"pj":47,"pg":24,"pe":10,"pp":13,"gf":95,"gc":61,"dif":34,"pts":82,"pct":58.2,"ind":39.38}}},
+    {"r":81,"n":"Anderson B","e":"Solo eF","pjPes":0,"pjEf":91,"pj":91,"pg":50,"pe":18,"pp":23,"gf":172,"gc":116,"dif":56,"pts":168,"pct":61.5,"ind":49.34,"ef":{"pj":91,"pg":50,"pe":18,"pp":23,"gf":172,"gc":116,"dif":56,"pts":168,"pct":61.5,"ind":41.7,"m":11},"anios":{"2025":{"pj":91,"pg":50,"pe":18,"pp":23,"gf":172,"gc":116,"dif":56,"pts":168,"pct":61.5,"ind":44.48}}},
+    {"r":82,"n":"LV7","e":"PES + eF","pjPes":1,"pjEf":81,"pj":82,"pg":43,"pe":14,"pp":25,"gf":144,"gc":106,"dif":38,"pts":143,"pct":58.1,"ind":49.32,"pes":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":28.53},"ef":{"pj":81,"pg":43,"pe":14,"pp":24,"gf":142,"gc":103,"dif":39,"pts":143,"pct":58.8,"ind":40.73,"m":5},"anios":{"2023":{"pj":58,"pg":32,"pe":10,"pp":16,"gf":107,"gc":75,"dif":32,"pts":106,"pct":60.9,"ind":52.78},"2024":{"pj":23,"pg":11,"pe":4,"pp":8,"gf":35,"gc":28,"dif":7,"pts":37,"pct":53.6,"ind":25.36}}},
+    {"r":83,"n":"Lord Ali","e":"Solo PES","pjPes":27,"pjEf":0,"pj":27,"pg":16,"pe":4,"pp":7,"gf":57,"gc":28,"dif":29,"pts":52,"pct":64.2,"ind":49.29,"pes":{"pj":27,"pg":16,"pe":4,"pp":7,"gf":57,"gc":28,"dif":29,"pts":52,"pct":64.2,"ind":46.11}},
+    {"r":84,"n":"Yoseh Flores","e":"PES + eF","pjPes":45,"pjEf":46,"pj":91,"pg":50,"pe":18,"pp":23,"gf":190,"gc":139,"dif":51,"pts":168,"pct":61.5,"ind":49.25,"pes":{"pj":45,"pg":29,"pe":8,"pp":8,"gf":105,"gc":57,"dif":48,"pts":95,"pct":70.4,"ind":53.87},"ef":{"pj":46,"pg":21,"pe":10,"pp":15,"gf":85,"gc":82,"dif":3,"pts":73,"pct":52.9,"ind":17.66,"m":9},"anios":{"2023":{"pj":17,"pg":10,"pe":5,"pp":2,"gf":41,"gc":27,"dif":14,"pts":35,"pct":68.6,"ind":22.9},"2024":{"pj":29,"pg":11,"pe":5,"pp":13,"gf":44,"gc":55,"dif":-11,"pts":38,"pct":43.7,"ind":15.2}}},
+    {"r":85,"n":"Eduardo","e":"Solo PES","pjPes":31,"pjEf":0,"pj":31,"pg":16,"pe":9,"pp":6,"gf":53,"gc":31,"dif":22,"pts":57,"pct":61.3,"ind":49.0,"pes":{"pj":31,"pg":16,"pe":9,"pp":6,"gf":53,"gc":31,"dif":22,"pts":57,"pct":61.3,"ind":46.0}},
+    {"r":86,"n":"Bruninho","e":"PES + eF","pjPes":34,"pjEf":1,"pj":35,"pg":22,"pe":6,"pp":7,"gf":92,"gc":49,"dif":43,"pts":72,"pct":68.6,"ind":48.77,"pes":{"pj":34,"pg":22,"pe":6,"pp":6,"gf":92,"gc":48,"dif":44,"pts":72,"pct":70.6,"ind":50.87},"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":87,"n":"Joao","e":"Solo PES","pjPes":58,"pjEf":0,"pj":58,"pg":26,"pe":14,"pp":18,"gf":111,"gc":85,"dif":26,"pts":92,"pct":52.9,"ind":48.76,"pes":{"pj":58,"pg":26,"pe":14,"pp":18,"gf":111,"gc":85,"dif":26,"pts":92,"pct":52.9,"ind":48.1}},
+    {"r":88,"n":"Andres N","e":"Solo PES","pjPes":16,"pjEf":0,"pj":16,"pg":11,"pe":2,"pp":3,"gf":32,"gc":14,"dif":18,"pts":35,"pct":72.9,"ind":48.76,"pes":{"pj":16,"pg":11,"pe":2,"pp":3,"gf":32,"gc":14,"dif":18,"pts":35,"pct":72.9,"ind":45.33}},
+    {"r":89,"n":"Zarza","e":"PES + eF","pjPes":55,"pjEf":7,"pj":62,"pg":34,"pe":8,"pp":20,"gf":137,"gc":102,"dif":35,"pts":110,"pct":59.1,"ind":48.65,"pes":{"pj":55,"pg":31,"pe":8,"pp":16,"gf":129,"gc":95,"dif":34,"pts":101,"pct":61.2,"ind":51.76},"ef":{"pj":7,"pg":3,"pe":0,"pp":4,"gf":8,"gc":7,"dif":1,"pts":9,"pct":42.9,"ind":12.91,"m":2},"anios":{"2024":{"pj":7,"pg":3,"pe":0,"pp":4,"gf":8,"gc":7,"dif":1,"pts":9,"pct":42.9,"ind":12.67}}},
+    {"r":90,"n":"Paltozo","e":"Solo eF","pjPes":0,"pjEf":166,"pj":166,"pg":79,"pe":16,"pp":71,"gf":274,"gc":261,"dif":13,"pts":253,"pct":50.8,"ind":48.53,"ef":{"pj":166,"pg":79,"pe":16,"pp":71,"gf":274,"gc":261,"dif":13,"pts":253,"pct":50.8,"ind":38.95,"m":16},"anios":{"2024":{"pj":63,"pg":33,"pe":7,"pp":23,"gf":105,"gc":86,"dif":19,"pts":106,"pct":56.1,"ind":39.36},"2025":{"pj":100,"pg":44,"pe":9,"pp":47,"gf":164,"gc":172,"dif":-8,"pts":141,"pct":47.0,"ind":28.71},"2026":{"pj":3,"pg":2,"pe":0,"pp":1,"gf":5,"gc":3,"dif":2,"pts":6,"pct":66.7,"ind":55.39}}},
+    {"r":91,"n":"Rafael","e":"PES + eF","pjPes":23,"pjEf":12,"pj":35,"pg":20,"pe":10,"pp":5,"gf":89,"gc":58,"dif":31,"pts":70,"pct":66.7,"ind":48.38,"pes":{"pj":23,"pg":10,"pe":10,"pp":3,"gf":56,"gc":38,"dif":18,"pts":40,"pct":58.0,"ind":42.58},"ef":{"pj":12,"pg":10,"pe":0,"pp":2,"gf":33,"gc":20,"dif":13,"pts":30,"pct":83.3,"ind":49.2,"m":2},"anios":{"2025":{"pj":12,"pg":10,"pe":0,"pp":2,"gf":33,"gc":20,"dif":13,"pts":30,"pct":83.3,"ind":49.74}}},
+    {"r":92,"n":"Seat","e":"Solo eF","pjPes":0,"pjEf":150,"pj":150,"pg":75,"pe":20,"pp":55,"gf":329,"gc":282,"dif":47,"pts":245,"pct":54.4,"ind":48.27,"ef":{"pj":150,"pg":75,"pe":20,"pp":55,"gf":329,"gc":282,"dif":47,"pts":245,"pct":54.4,"ind":40.24,"m":9},"anios":{"2025":{"pj":70,"pg":38,"pe":9,"pp":23,"gf":163,"gc":133,"dif":30,"pts":123,"pct":58.6,"ind":40.55},"2026":{"pj":80,"pg":37,"pe":11,"pp":32,"gf":166,"gc":149,"dif":17,"pts":122,"pct":50.8,"ind":39.28}}},
+    {"r":93,"n":"Vergara","e":"Solo eF","pjPes":0,"pjEf":35,"pj":35,"pg":24,"pe":2,"pp":9,"gf":90,"gc":51,"dif":39,"pts":74,"pct":70.5,"ind":48.2,"ef":{"pj":35,"pg":24,"pe":2,"pp":9,"gf":90,"gc":51,"dif":39,"pts":74,"pct":70.5,"ind":50.15,"m":3},"anios":{"2024":{"pj":35,"pg":24,"pe":2,"pp":9,"gf":90,"gc":51,"dif":39,"pts":74,"pct":70.5,"ind":46.93}}},
+    {"r":94,"n":"Mago","e":"Solo PES","pjPes":16,"pjEf":0,"pj":16,"pg":11,"pe":1,"pp":4,"gf":46,"gc":26,"dif":20,"pts":34,"pct":70.8,"ind":48.17,"pes":{"pj":16,"pg":11,"pe":1,"pp":4,"gf":46,"gc":26,"dif":20,"pts":34,"pct":70.8,"ind":44.68}},
+    {"r":95,"n":"Raffles","e":"PES + eF","pjPes":32,"pjEf":6,"pj":38,"pg":19,"pe":12,"pp":7,"gf":84,"gc":50,"dif":34,"pts":69,"pct":60.5,"ind":48.04,"pes":{"pj":32,"pg":14,"pe":12,"pp":6,"gf":73,"gc":42,"dif":31,"pts":54,"pct":56.2,"ind":44.09},"ef":{"pj":6,"pg":5,"pe":0,"pp":1,"gf":11,"gc":8,"dif":3,"pts":15,"pct":83.3,"ind":25.38,"m":3},"anios":{"2023":{"pj":5,"pg":5,"pe":0,"pp":0,"gf":9,"gc":4,"dif":5,"pts":15,"pct":100.0,"ind":30.99},"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":4,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":96,"n":"Gustavo D","e":"Solo eF","pjPes":0,"pjEf":127,"pj":127,"pg":63,"pe":23,"pp":41,"gf":225,"gc":156,"dif":69,"pts":212,"pct":55.6,"ind":47.98,"ef":{"pj":127,"pg":63,"pe":23,"pp":41,"gf":225,"gc":156,"dif":69,"pts":212,"pct":55.6,"ind":42.72,"m":12},"anios":{"2023":{"pj":8,"pg":4,"pe":1,"pp":3,"gf":10,"gc":8,"dif":2,"pts":13,"pct":54.2,"ind":17.11},"2024":{"pj":119,"pg":59,"pe":22,"pp":38,"gf":215,"gc":148,"dif":67,"pts":199,"pct":55.7,"ind":44.93}}},
+    {"r":97,"n":"CS","e":"Solo eF","pjPes":0,"pjEf":179,"pj":179,"pg":82,"pe":42,"pp":55,"gf":255,"gc":202,"dif":53,"pts":288,"pct":53.6,"ind":47.77,"ef":{"pj":179,"pg":82,"pe":42,"pp":55,"gf":255,"gc":202,"dif":53,"pts":288,"pct":53.6,"ind":41.28,"m":19},"anios":{"2023":{"pj":96,"pg":46,"pe":20,"pp":30,"gf":138,"gc":107,"dif":31,"pts":158,"pct":54.9,"ind":45.89},"2024":{"pj":79,"pg":36,"pe":20,"pp":23,"gf":114,"gc":89,"dif":25,"pts":128,"pct":54.0,"ind":36.82},"2025":{"pj":4,"pg":0,"pe":2,"pp":2,"gf":3,"gc":6,"dif":-3,"pts":2,"pct":16.7,"ind":4.78}}},
+    {"r":98,"n":"Martinez","e":"PES + eF","pjPes":35,"pjEf":8,"pj":43,"pg":25,"pe":4,"pp":14,"gf":132,"gc":90,"dif":42,"pts":79,"pct":61.2,"ind":47.62,"pes":{"pj":35,"pg":21,"pe":4,"pp":10,"gf":117,"gc":75,"dif":42,"pts":67,"pct":63.8,"ind":49.15},"ef":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":15,"gc":15,"dif":0,"pts":12,"pct":50.0,"ind":15.24,"m":1},"anios":{"2024":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":15,"gc":15,"dif":0,"pts":12,"pct":50.0,"ind":15.58}}},
+    {"r":99,"n":"Gerson","e":"Solo eF","pjPes":0,"pjEf":115,"pj":115,"pg":62,"pe":22,"pp":31,"gf":176,"gc":124,"dif":52,"pts":208,"pct":60.3,"ind":47.25,"ef":{"pj":115,"pg":62,"pe":22,"pp":31,"gf":176,"gc":124,"dif":52,"pts":208,"pct":60.3,"ind":42.86,"m":8},"anios":{"2024":{"pj":87,"pg":50,"pe":13,"pp":24,"gf":135,"gc":100,"dif":35,"pts":163,"pct":62.5,"ind":42.68},"2025":{"pj":28,"pg":12,"pe":9,"pp":7,"gf":41,"gc":24,"dif":17,"pts":45,"pct":53.6,"ind":32.51}}},
+    {"r":100,"n":"Carlos Josue","e":"Solo PES","pjPes":38,"pjEf":0,"pj":38,"pg":17,"pe":11,"pp":10,"gf":86,"gc":82,"dif":4,"pts":62,"pct":54.4,"ind":47.22,"pes":{"pj":38,"pg":17,"pe":11,"pp":10,"gf":86,"gc":82,"dif":4,"pts":62,"pct":54.4,"ind":44.61}},
+    {"r":101,"n":"Victor Allan","e":"Solo eF","pjPes":0,"pjEf":41,"pj":41,"pg":21,"pe":11,"pp":9,"gf":68,"gc":50,"dif":18,"pts":74,"pct":60.2,"ind":46.82,"ef":{"pj":41,"pg":21,"pe":11,"pp":9,"gf":68,"gc":50,"dif":18,"pts":74,"pct":60.2,"ind":42.31,"m":4},"anios":{"2023":{"pj":7,"pg":5,"pe":1,"pp":1,"gf":16,"gc":9,"dif":7,"pts":16,"pct":76.2,"ind":55.58},"2024":{"pj":34,"pg":16,"pe":10,"pp":8,"gf":52,"gc":41,"dif":11,"pts":58,"pct":56.9,"ind":35.83}}},
+    {"r":102,"n":"Richard","e":"Solo eF","pjPes":0,"pjEf":124,"pj":124,"pg":62,"pe":27,"pp":35,"gf":188,"gc":135,"dif":53,"pts":213,"pct":57.3,"ind":46.78,"ef":{"pj":124,"pg":62,"pe":27,"pp":35,"gf":188,"gc":135,"dif":53,"pts":213,"pct":57.3,"ind":42.26,"m":18},"anios":{"2025":{"pj":56,"pg":26,"pe":14,"pp":16,"gf":89,"gc":68,"dif":21,"pts":92,"pct":54.8,"ind":38.61},"2026":{"pj":68,"pg":36,"pe":13,"pp":19,"gf":99,"gc":67,"dif":32,"pts":121,"pct":59.3,"ind":45.19}}},
+    {"r":103,"n":"Pineda","e":"PES + eF","pjPes":7,"pjEf":161,"pj":168,"pg":67,"pe":45,"pp":56,"gf":238,"gc":241,"dif":-3,"pts":246,"pct":48.8,"ind":46.58,"pes":{"pj":7,"pg":1,"pe":5,"pp":1,"gf":12,"gc":14,"dif":-2,"pts":8,"pct":38.1,"ind":36.24},"ef":{"pj":161,"pg":66,"pe":40,"pp":55,"gf":226,"gc":227,"dif":-1,"pts":238,"pct":49.3,"ind":32.5,"m":25},"anios":{"2024":{"pj":73,"pg":28,"pe":21,"pp":24,"gf":107,"gc":103,"dif":4,"pts":105,"pct":47.9,"ind":26.59},"2025":{"pj":63,"pg":28,"pe":13,"pp":22,"gf":88,"gc":89,"dif":-1,"pts":97,"pct":51.3,"ind":35.72},"2026":{"pj":25,"pg":10,"pe":6,"pp":9,"gf":31,"gc":35,"dif":-4,"pts":36,"pct":48.0,"ind":29.41}}},
+    {"r":104,"n":"Artssanc (R2D2)","e":"Solo PES","pjPes":23,"pjEf":0,"pj":23,"pg":12,"pe":4,"pp":7,"gf":38,"gc":27,"dif":11,"pts":40,"pct":58.0,"ind":46.18,"pes":{"pj":23,"pg":12,"pe":4,"pp":7,"gf":38,"gc":27,"dif":11,"pts":40,"pct":58.0,"ind":42.58}},
+    {"r":105,"n":"David N","e":"Solo eF","pjPes":0,"pjEf":43,"pj":43,"pg":26,"pe":8,"pp":9,"gf":59,"gc":41,"dif":18,"pts":86,"pct":66.7,"ind":46.01,"ef":{"pj":43,"pg":26,"pe":8,"pp":9,"gf":59,"gc":41,"dif":18,"pts":86,"pct":66.7,"ind":40.28,"m":6},"anios":{"2023":{"pj":43,"pg":26,"pe":8,"pp":9,"gf":59,"gc":41,"dif":18,"pts":86,"pct":66.7,"ind":45.23}}},
+    {"r":106,"n":"Jose G","e":"Solo PES","pjPes":5,"pjEf":0,"pj":5,"pg":5,"pe":0,"pp":0,"gf":7,"gc":3,"dif":4,"pts":15,"pct":100.0,"ind":45.88,"pes":{"pj":5,"pg":5,"pe":0,"pp":0,"gf":7,"gc":3,"dif":4,"pts":15,"pct":100.0,"ind":43.0}},
+    {"r":107,"n":"YazdCS","e":"Solo eF","pjPes":0,"pjEf":46,"pj":46,"pg":28,"pe":4,"pp":14,"gf":88,"gc":50,"dif":38,"pts":88,"pct":63.8,"ind":45.87,"ef":{"pj":46,"pg":28,"pe":4,"pp":14,"gf":88,"gc":50,"dif":38,"pts":88,"pct":63.8,"ind":43.4,"m":5},"anios":{"2024":{"pj":32,"pg":19,"pe":3,"pp":10,"gf":59,"gc":36,"dif":23,"pts":60,"pct":62.5,"ind":37.14},"2025":{"pj":14,"pg":9,"pe":1,"pp":4,"gf":29,"gc":14,"dif":15,"pts":28,"pct":66.7,"ind":44.48}}},
+    {"r":108,"n":"JN Joga Easy","e":"Solo eF","pjPes":0,"pjEf":54,"pj":54,"pg":34,"pe":4,"pp":16,"gf":103,"gc":64,"dif":39,"pts":106,"pct":65.4,"ind":45.76,"ef":{"pj":54,"pg":34,"pe":4,"pp":16,"gf":103,"gc":64,"dif":39,"pts":106,"pct":65.4,"ind":45.46,"m":3},"anios":{"2025":{"pj":34,"pg":22,"pe":3,"pp":9,"gf":58,"gc":38,"dif":20,"pts":69,"pct":67.6,"ind":47.24},"2026":{"pj":20,"pg":12,"pe":1,"pp":7,"gf":45,"gc":26,"dif":19,"pts":37,"pct":61.7,"ind":41.54}}},
+    {"r":109,"n":"Ariel N","e":"PES + eF","pjPes":3,"pjEf":93,"pj":96,"pg":55,"pe":15,"pp":26,"gf":180,"gc":108,"dif":72,"pts":180,"pct":62.5,"ind":45.71,"pes":{"pj":3,"pg":1,"pe":2,"pp":0,"gf":3,"gc":2,"dif":1,"pts":5,"pct":55.6,"ind":36.11},"ef":{"pj":93,"pg":54,"pe":13,"pp":26,"gf":177,"gc":106,"dif":71,"pts":175,"pct":62.7,"ind":41.37,"m":12},"anios":{"2024":{"pj":67,"pg":38,"pe":7,"pp":22,"gf":128,"gc":79,"dif":49,"pts":121,"pct":60.2,"ind":37.75},"2025":{"pj":26,"pg":16,"pe":6,"pp":4,"gf":49,"gc":27,"dif":22,"pts":54,"pct":69.2,"ind":43.53}}},
+    {"r":110,"n":"RudMax","e":"Solo eF","pjPes":0,"pjEf":58,"pj":58,"pg":30,"pe":12,"pp":16,"gf":76,"gc":59,"dif":17,"pts":102,"pct":58.6,"ind":45.52,"ef":{"pj":58,"pg":30,"pe":12,"pp":16,"gf":76,"gc":59,"dif":17,"pts":102,"pct":58.6,"ind":41.39,"m":7},"anios":{"2023":{"pj":58,"pg":30,"pe":12,"pp":16,"gf":76,"gc":59,"dif":17,"pts":102,"pct":58.6,"ind":46.26}}},
+    {"r":111,"n":"Juanca","e":"Solo PES","pjPes":41,"pjEf":0,"pj":41,"pg":18,"pe":7,"pp":16,"gf":68,"gc":60,"dif":8,"pts":61,"pct":49.6,"ind":45.46,"pes":{"pj":41,"pg":18,"pe":7,"pp":16,"gf":68,"gc":60,"dif":8,"pts":61,"pct":49.6,"ind":43.01}},
+    {"r":112,"n":"Ricardo","e":"Solo eF","pjPes":0,"pjEf":73,"pj":73,"pg":35,"pe":16,"pp":22,"gf":124,"gc":81,"dif":43,"pts":121,"pct":55.3,"ind":45.45,"ef":{"pj":73,"pg":35,"pe":16,"pp":22,"gf":124,"gc":81,"dif":43,"pts":121,"pct":55.3,"ind":38.66,"m":6},"anios":{"2024":{"pj":65,"pg":34,"pe":13,"pp":18,"gf":117,"gc":67,"dif":50,"pts":115,"pct":59.0,"ind":38.72},"2025":{"pj":8,"pg":1,"pe":3,"pp":4,"gf":7,"gc":14,"dif":-7,"pts":6,"pct":25.0,"ind":7.3}}},
+    {"r":113,"n":"Diego S","e":"Solo eF","pjPes":0,"pjEf":100,"pj":100,"pg":44,"pe":20,"pp":36,"gf":110,"gc":116,"dif":-6,"pts":152,"pct":50.7,"ind":45.24,"ef":{"pj":100,"pg":44,"pe":20,"pp":36,"gf":110,"gc":116,"dif":-6,"pts":152,"pct":50.7,"ind":39.48,"m":13},"anios":{"2023":{"pj":66,"pg":28,"pe":12,"pp":26,"gf":63,"gc":77,"dif":-14,"pts":96,"pct":48.5,"ind":36.71},"2024":{"pj":23,"pg":9,"pe":5,"pp":9,"gf":33,"gc":34,"dif":-1,"pts":32,"pct":46.4,"ind":24.0},"2025":{"pj":11,"pg":7,"pe":3,"pp":1,"gf":14,"gc":5,"dif":9,"pts":24,"pct":72.7,"ind":57.81}}},
+    {"r":114,"n":"Criss Castro","e":"Solo eF","pjPes":0,"pjEf":104,"pj":104,"pg":58,"pe":10,"pp":36,"gf":195,"gc":147,"dif":48,"pts":184,"pct":59.0,"ind":45.13,"ef":{"pj":104,"pg":58,"pe":10,"pp":36,"gf":195,"gc":147,"dif":48,"pts":184,"pct":59.0,"ind":36.78,"m":12},"anios":{"2024":{"pj":42,"pg":25,"pe":3,"pp":14,"gf":77,"gc":52,"dif":25,"pts":78,"pct":61.9,"ind":40.21},"2025":{"pj":62,"pg":33,"pe":7,"pp":22,"gf":118,"gc":95,"dif":23,"pts":106,"pct":57.0,"ind":31.08}}},
+    {"r":115,"n":"Aldo","e":"Solo eF","pjPes":0,"pjEf":100,"pj":100,"pg":52,"pe":13,"pp":35,"gf":168,"gc":153,"dif":15,"pts":169,"pct":56.3,"ind":45.06,"ef":{"pj":100,"pg":52,"pe":13,"pp":35,"gf":168,"gc":153,"dif":15,"pts":169,"pct":56.3,"ind":38.44,"m":8},"anios":{"2025":{"pj":88,"pg":47,"pe":9,"pp":32,"gf":152,"gc":137,"dif":15,"pts":150,"pct":56.8,"ind":42.56},"2026":{"pj":12,"pg":5,"pe":4,"pp":3,"gf":16,"gc":16,"dif":0,"pts":19,"pct":52.8,"ind":16.54}}},
+    {"r":116,"n":"Arthur","e":"Solo eF","pjPes":0,"pjEf":77,"pj":77,"pg":43,"pe":15,"pp":19,"gf":135,"gc":100,"dif":35,"pts":144,"pct":62.3,"ind":45.0,"ef":{"pj":77,"pg":43,"pe":15,"pp":19,"gf":135,"gc":100,"dif":35,"pts":144,"pct":62.3,"ind":44.52,"m":9},"anios":{"2024":{"pj":52,"pg":27,"pe":12,"pp":13,"gf":89,"gc":74,"dif":15,"pts":93,"pct":59.6,"ind":37.98},"2025":{"pj":25,"pg":16,"pe":3,"pp":6,"gf":46,"gc":26,"dif":20,"pts":51,"pct":68.0,"ind":48.19}}},
+    {"r":117,"n":"Juan Mayta","e":"Solo PES","pjPes":21,"pjEf":0,"pj":21,"pg":9,"pe":8,"pp":4,"gf":46,"gc":29,"dif":17,"pts":35,"pct":55.6,"ind":44.97,"pes":{"pj":21,"pg":9,"pe":8,"pp":4,"gf":46,"gc":29,"dif":17,"pts":35,"pct":55.6,"ind":41.19}},
+    {"r":118,"n":"Braulio","e":"Solo PES","pjPes":33,"pjEf":0,"pj":33,"pg":16,"pe":2,"pp":15,"gf":68,"gc":66,"dif":2,"pts":50,"pct":50.5,"ind":44.95,"pes":{"pj":33,"pg":16,"pe":2,"pp":15,"gf":68,"gc":66,"dif":2,"pts":50,"pct":50.5,"ind":41.82}},
+    {"r":119,"n":"Tathan","e":"Solo PES","pjPes":31,"pjEf":0,"pj":31,"pg":13,"pe":8,"pp":10,"gf":58,"gc":51,"dif":7,"pts":47,"pct":50.5,"ind":44.71,"pes":{"pj":31,"pg":13,"pe":8,"pp":10,"gf":58,"gc":51,"dif":7,"pts":47,"pct":50.5,"ind":41.43}},
+    {"r":120,"n":"Villa","e":"Solo eF","pjPes":0,"pjEf":149,"pj":149,"pg":71,"pe":24,"pp":54,"gf":279,"gc":252,"dif":27,"pts":237,"pct":53.0,"ind":44.61,"ef":{"pj":149,"pg":71,"pe":24,"pp":54,"gf":279,"gc":252,"dif":27,"pts":237,"pct":53.0,"ind":37.17,"m":25},"anios":{"2023":{"pj":32,"pg":14,"pe":8,"pp":10,"gf":62,"gc":52,"dif":10,"pts":50,"pct":52.1,"ind":18.66},"2024":{"pj":82,"pg":42,"pe":11,"pp":29,"gf":145,"gc":124,"dif":21,"pts":137,"pct":55.7,"ind":37.16},"2025":{"pj":33,"pg":15,"pe":5,"pp":13,"gf":70,"gc":68,"dif":2,"pts":50,"pct":50.5,"ind":40.54},"2026":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":8,"dif":-6,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":121,"n":"Kendel","e":"Solo eF","pjPes":0,"pjEf":70,"pj":70,"pg":30,"pe":17,"pp":23,"gf":82,"gc":70,"dif":12,"pts":107,"pct":51.0,"ind":44.53,"ef":{"pj":70,"pg":30,"pe":17,"pp":23,"gf":82,"gc":70,"dif":12,"pts":107,"pct":51.0,"ind":39.61,"m":5},"anios":{"2023":{"pj":70,"pg":30,"pe":17,"pp":23,"gf":82,"gc":70,"dif":12,"pts":107,"pct":51.0,"ind":47.24}}},
+    {"r":122,"n":"Alex Alvz","e":"Solo eF","pjPes":0,"pjEf":78,"pj":78,"pg":36,"pe":16,"pp":26,"gf":133,"gc":115,"dif":18,"pts":124,"pct":53.0,"ind":44.18,"ef":{"pj":78,"pg":36,"pe":16,"pp":26,"gf":133,"gc":115,"dif":18,"pts":124,"pct":53.0,"ind":37.71,"m":11},"anios":{"2024":{"pj":24,"pg":12,"pe":7,"pp":5,"gf":35,"gc":25,"dif":10,"pts":43,"pct":59.7,"ind":30.88},"2025":{"pj":54,"pg":24,"pe":9,"pp":21,"gf":98,"gc":90,"dif":8,"pts":81,"pct":50.0,"ind":38.02}}},
+    {"r":123,"n":"LIMA","e":"Solo eF","pjPes":0,"pjEf":50,"pj":50,"pg":25,"pe":7,"pp":18,"gf":84,"gc":58,"dif":26,"pts":82,"pct":54.7,"ind":44.07,"ef":{"pj":50,"pg":25,"pe":7,"pp":18,"gf":84,"gc":58,"dif":26,"pts":82,"pct":54.7,"ind":37.78,"m":5},"anios":{"2024":{"pj":50,"pg":25,"pe":7,"pp":18,"gf":84,"gc":58,"dif":26,"pts":82,"pct":54.7,"ind":36.56}}},
+    {"r":124,"n":"Bruno F","e":"Solo eF","pjPes":0,"pjEf":34,"pj":34,"pg":20,"pe":1,"pp":13,"gf":69,"gc":57,"dif":12,"pts":61,"pct":59.8,"ind":44.02,"ef":{"pj":34,"pg":20,"pe":1,"pp":13,"gf":69,"gc":57,"dif":12,"pts":61,"pct":59.8,"ind":41.43,"m":3},"anios":{"2025":{"pj":34,"pg":20,"pe":1,"pp":13,"gf":69,"gc":57,"dif":12,"pts":61,"pct":59.8,"ind":42.57}}},
+    {"r":125,"n":"VP","e":"Solo eF","pjPes":0,"pjEf":15,"pj":15,"pg":12,"pe":0,"pp":3,"gf":34,"gc":15,"dif":19,"pts":36,"pct":80.0,"ind":43.94,"ef":{"pj":15,"pg":12,"pe":0,"pp":3,"gf":34,"gc":15,"dif":19,"pts":36,"pct":80.0,"ind":51.57,"m":2},"anios":{"2025":{"pj":15,"pg":12,"pe":0,"pp":3,"gf":34,"gc":15,"dif":19,"pts":36,"pct":80.0,"ind":52.41}}},
+    {"r":126,"n":"Derek Fallas","e":"Solo PES","pjPes":22,"pjEf":0,"pj":22,"pg":10,"pe":4,"pp":8,"gf":41,"gc":30,"dif":11,"pts":34,"pct":51.5,"ind":43.81,"pes":{"pj":22,"pg":10,"pe":4,"pp":8,"gf":41,"gc":30,"dif":11,"pts":34,"pct":51.5,"ind":39.96}},
+    {"r":127,"n":"Jonas R","e":"Solo eF","pjPes":0,"pjEf":29,"pj":29,"pg":17,"pe":4,"pp":8,"gf":55,"gc":38,"dif":17,"pts":55,"pct":63.2,"ind":43.73,"ef":{"pj":29,"pg":17,"pe":4,"pp":8,"gf":55,"gc":38,"dif":17,"pts":55,"pct":63.2,"ind":47.79,"m":5},"anios":{"2025":{"pj":29,"pg":17,"pe":4,"pp":8,"gf":55,"gc":38,"dif":17,"pts":55,"pct":63.2,"ind":48.79}}},
+    {"r":128,"n":"Juanma","e":"PES + eF","pjPes":86,"pjEf":57,"pj":143,"pg":60,"pe":24,"pp":59,"gf":228,"gc":206,"dif":22,"pts":204,"pct":47.6,"ind":43.71,"pes":{"pj":86,"pg":44,"pe":19,"pp":23,"gf":175,"gc":121,"dif":54,"pts":151,"pct":58.5,"ind":58.04},"ef":{"pj":57,"pg":16,"pe":5,"pp":36,"gf":53,"gc":85,"dif":-32,"pts":53,"pct":31.0,"ind":9.57,"m":16},"anios":{"2023":{"pj":45,"pg":15,"pe":3,"pp":27,"gf":48,"gc":69,"dif":-21,"pts":48,"pct":35.6,"ind":11.5},"2024":{"pj":8,"pg":1,"pe":2,"pp":5,"gf":5,"gc":13,"dif":-8,"pts":5,"pct":20.8,"ind":6.12},"2025":{"pj":4,"pg":0,"pe":0,"pp":4,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":129,"n":"Samuel","e":"Solo eF","pjPes":0,"pjEf":70,"pj":70,"pg":39,"pe":11,"pp":20,"gf":136,"gc":94,"dif":42,"pts":128,"pct":61.0,"ind":43.7,"ef":{"pj":70,"pg":39,"pe":11,"pp":20,"gf":136,"gc":94,"dif":42,"pts":128,"pct":61.0,"ind":42.58,"m":6},"anios":{"2024":{"pj":35,"pg":13,"pe":10,"pp":12,"gf":52,"gc":47,"dif":5,"pts":49,"pct":46.7,"ind":21.7},"2025":{"pj":35,"pg":26,"pe":1,"pp":8,"gf":84,"gc":47,"dif":37,"pts":79,"pct":75.2,"ind":53.1}}},
+    {"r":130,"n":"MF","e":"Solo eF","pjPes":0,"pjEf":109,"pj":109,"pg":56,"pe":25,"pp":28,"gf":163,"gc":99,"dif":64,"pts":193,"pct":59.0,"ind":43.63,"ef":{"pj":109,"pg":56,"pe":25,"pp":28,"gf":163,"gc":99,"dif":64,"pts":193,"pct":59.0,"ind":40.01,"m":18},"anios":{"2023":{"pj":4,"pg":3,"pe":0,"pp":1,"gf":5,"gc":3,"dif":2,"pts":9,"pct":75.0,"ind":22.83},"2024":{"pj":68,"pg":36,"pe":16,"pp":16,"gf":105,"gc":60,"dif":45,"pts":124,"pct":60.8,"ind":41.38},"2025":{"pj":37,"pg":17,"pe":9,"pp":11,"gf":53,"gc":36,"dif":17,"pts":60,"pct":54.1,"ind":33.18}}},
+    {"r":131,"n":"Jes","e":"Solo eF","pjPes":0,"pjEf":88,"pj":88,"pg":47,"pe":18,"pp":23,"gf":168,"gc":116,"dif":52,"pts":159,"pct":60.2,"ind":43.62,"ef":{"pj":88,"pg":47,"pe":18,"pp":23,"gf":168,"gc":116,"dif":52,"pts":159,"pct":60.2,"ind":38.78,"m":9},"anios":{"2025":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":10,"gc":5,"dif":5,"pts":7,"pct":58.3,"ind":23.35},"2026":{"pj":84,"pg":45,"pe":17,"pp":22,"gf":158,"gc":111,"dif":47,"pts":152,"pct":60.3,"ind":42.99}}},
+    {"r":132,"n":"Omar","e":"Solo PES","pjPes":31,"pjEf":0,"pj":31,"pg":13,"pe":5,"pp":13,"gf":54,"gc":45,"dif":9,"pts":44,"pct":47.3,"ind":43.43,"pes":{"pj":31,"pg":13,"pe":5,"pp":13,"gf":54,"gc":45,"dif":9,"pts":44,"pct":47.3,"ind":40.06}},
+    {"r":133,"n":"Keller Estrada","e":"Solo eF","pjPes":0,"pjEf":37,"pj":37,"pg":19,"pe":8,"pp":10,"gf":64,"gc":45,"dif":19,"pts":65,"pct":58.6,"ind":43.4,"ef":{"pj":37,"pg":19,"pe":8,"pp":10,"gf":64,"gc":45,"dif":19,"pts":65,"pct":58.6,"ind":42.76,"m":6},"anios":{"2023":{"pj":17,"pg":9,"pe":3,"pp":5,"gf":27,"gc":16,"dif":11,"pts":30,"pct":58.8,"ind":49.29},"2024":{"pj":2,"pg":1,"pe":1,"pp":0,"gf":5,"gc":1,"dif":4,"pts":4,"pct":66.7,"ind":20.41},"2026":{"pj":18,"pg":9,"pe":4,"pp":5,"gf":32,"gc":28,"dif":4,"pts":31,"pct":57.4,"ind":38.69}}},
+    {"r":134,"n":"Mauro","e":"Solo eF","pjPes":0,"pjEf":106,"pj":106,"pg":54,"pe":18,"pp":34,"gf":191,"gc":126,"dif":65,"pts":180,"pct":56.6,"ind":42.87,"ef":{"pj":106,"pg":54,"pe":18,"pp":34,"gf":191,"gc":126,"dif":65,"pts":180,"pct":56.6,"ind":39.14,"m":11},"anios":{"2024":{"pj":106,"pg":54,"pe":18,"pp":34,"gf":191,"gc":126,"dif":65,"pts":180,"pct":56.6,"ind":40.41}}},
+    {"r":135,"n":"Murilo","e":"Solo eF","pjPes":0,"pjEf":22,"pj":22,"pg":13,"pe":2,"pp":7,"gf":48,"gc":33,"dif":15,"pts":41,"pct":62.1,"ind":42.87,"ef":{"pj":22,"pg":13,"pe":2,"pp":7,"gf":48,"gc":33,"dif":15,"pts":41,"pct":62.1,"ind":42.25,"m":1},"anios":{"2025":{"pj":22,"pg":13,"pe":2,"pp":7,"gf":48,"gc":33,"dif":15,"pts":41,"pct":62.1,"ind":43.17}}},
+    {"r":136,"n":"Leozinn","e":"Solo eF","pjPes":0,"pjEf":28,"pj":28,"pg":17,"pe":5,"pp":6,"gf":49,"gc":28,"dif":21,"pts":56,"pct":66.7,"ind":42.79,"ef":{"pj":28,"pg":17,"pe":5,"pp":6,"gf":49,"gc":28,"dif":21,"pts":56,"pct":66.7,"ind":40.51,"m":3},"anios":{"2025":{"pj":28,"pg":17,"pe":5,"pp":6,"gf":49,"gc":28,"dif":21,"pts":56,"pct":66.7,"ind":41.39}}},
+    {"r":137,"n":"Kevin Fuentes","e":"Solo PES","pjPes":5,"pjEf":0,"pj":5,"pg":3,"pe":2,"pp":0,"gf":7,"gc":0,"dif":7,"pts":11,"pct":73.3,"ind":42.71,"pes":{"pj":5,"pg":3,"pe":2,"pp":0,"gf":7,"gc":0,"dif":7,"pts":11,"pct":73.3,"ind":39.27}},
+    {"r":138,"n":"Emanuel","e":"PES + eF","pjPes":27,"pjEf":59,"pj":86,"pg":38,"pe":16,"pp":32,"gf":151,"gc":121,"dif":30,"pts":130,"pct":50.4,"ind":42.66,"pes":{"pj":27,"pg":15,"pe":7,"pp":5,"gf":56,"gc":41,"dif":15,"pts":52,"pct":64.2,"ind":46.11},"ef":{"pj":59,"pg":23,"pe":9,"pp":27,"gf":95,"gc":80,"dif":15,"pts":78,"pct":44.1,"ind":30.54,"m":11},"anios":{"2023":{"pj":47,"pg":21,"pe":7,"pp":19,"gf":71,"gc":49,"dif":22,"pts":70,"pct":49.6,"ind":37.01},"2024":{"pj":12,"pg":2,"pe":2,"pp":8,"gf":24,"gc":31,"dif":-7,"pts":8,"pct":22.2,"ind":5.94}}},
+    {"r":139,"n":"Maxi","e":"Solo PES","pjPes":6,"pjEf":0,"pj":6,"pg":4,"pe":0,"pp":2,"gf":16,"gc":14,"dif":2,"pts":12,"pct":66.7,"ind":42.53,"pes":{"pj":6,"pg":4,"pe":0,"pp":2,"gf":16,"gc":14,"dif":2,"pts":12,"pct":66.7,"ind":38.89}},
+    {"r":140,"n":"Renato","e":"PES + eF","pjPes":7,"pjEf":61,"pj":68,"pg":38,"pe":10,"pp":20,"gf":120,"gc":82,"dif":38,"pts":124,"pct":60.8,"ind":42.52,"pes":{"pj":7,"pg":3,"pe":1,"pp":3,"gf":11,"gc":13,"dif":-2,"pts":10,"pct":47.6,"ind":35.97},"ef":{"pj":61,"pg":35,"pe":9,"pp":17,"gf":109,"gc":69,"dif":40,"pts":114,"pct":62.3,"ind":40.84,"m":6},"anios":{"2023":{"pj":59,"pg":34,"pe":8,"pp":17,"gf":104,"gc":67,"dif":37,"pts":110,"pct":62.1,"ind":44.59},"2026":{"pj":2,"pg":1,"pe":1,"pp":0,"gf":5,"gc":2,"dif":3,"pts":4,"pct":66.7,"ind":20.26}}},
+    {"r":141,"n":"Panda","e":"Solo eF","pjPes":0,"pjEf":52,"pj":52,"pg":31,"pe":10,"pp":11,"gf":85,"gc":56,"dif":29,"pts":103,"pct":66.0,"ind":42.51,"ef":{"pj":52,"pg":31,"pe":10,"pp":11,"gf":85,"gc":56,"dif":29,"pts":103,"pct":66.0,"ind":43.2,"m":7},"anios":{"2026":{"pj":52,"pg":31,"pe":10,"pp":11,"gf":85,"gc":56,"dif":29,"pts":103,"pct":66.0,"ind":46.18}}},
+    {"r":142,"n":"José","e":"Solo eF","pjPes":0,"pjEf":20,"pj":20,"pg":12,"pe":6,"pp":2,"gf":43,"gc":23,"dif":20,"pts":42,"pct":70.0,"ind":42.39,"ef":{"pj":20,"pg":12,"pe":6,"pp":2,"gf":43,"gc":23,"dif":20,"pts":42,"pct":70.0,"ind":45.4,"m":2},"anios":{"2024":{"pj":20,"pg":12,"pe":6,"pp":2,"gf":43,"gc":23,"dif":20,"pts":42,"pct":70.0,"ind":40.74}}},
+    {"r":143,"n":"Chriss R","e":"Solo eF","pjPes":0,"pjEf":99,"pj":99,"pg":51,"pe":15,"pp":33,"gf":177,"gc":130,"dif":47,"pts":168,"pct":56.6,"ind":42.39,"ef":{"pj":99,"pg":51,"pe":15,"pp":33,"gf":177,"gc":130,"dif":47,"pts":168,"pct":56.6,"ind":39.52,"m":15},"anios":{"2024":{"pj":84,"pg":45,"pe":13,"pp":26,"gf":147,"gc":103,"dif":44,"pts":148,"pct":58.7,"ind":40.6},"2025":{"pj":15,"pg":6,"pe":2,"pp":7,"gf":30,"gc":27,"dif":3,"pts":20,"pct":44.4,"ind":12.94}}},
+    {"r":144,"n":"Japa","e":"Solo eF","pjPes":0,"pjEf":66,"pj":66,"pg":28,"pe":13,"pp":25,"gf":97,"gc":88,"dif":9,"pts":97,"pct":49.0,"ind":42.38,"ef":{"pj":66,"pg":28,"pe":13,"pp":25,"gf":97,"gc":88,"dif":9,"pts":97,"pct":49.0,"ind":36.98,"m":5},"anios":{"2023":{"pj":3,"pg":2,"pe":1,"pp":0,"gf":14,"gc":4,"dif":10,"pts":7,"pct":77.8,"ind":23.8},"2024":{"pj":63,"pg":26,"pe":12,"pp":25,"gf":83,"gc":84,"dif":-1,"pts":90,"pct":47.6,"ind":36.48}}},
+    {"r":145,"n":"Sergio David","e":"Solo eF","pjPes":0,"pjEf":32,"pj":32,"pg":16,"pe":6,"pp":10,"gf":50,"gc":48,"dif":2,"pts":54,"pct":56.2,"ind":42.2,"ef":{"pj":32,"pg":16,"pe":6,"pp":10,"gf":50,"gc":48,"dif":2,"pts":54,"pct":56.2,"ind":36.15,"m":3},"anios":{"2023":{"pj":32,"pg":16,"pe":6,"pp":10,"gf":50,"gc":48,"dif":2,"pts":54,"pct":56.2,"ind":41.27}}},
+    {"r":146,"n":"David","e":"Solo eF","pjPes":0,"pjEf":34,"pj":34,"pg":20,"pe":2,"pp":12,"gf":58,"gc":44,"dif":14,"pts":62,"pct":60.8,"ind":42.18,"ef":{"pj":34,"pg":20,"pe":2,"pp":12,"gf":58,"gc":44,"dif":14,"pts":62,"pct":60.8,"ind":37.02,"m":4},"anios":{"2025":{"pj":31,"pg":19,"pe":2,"pp":10,"gf":51,"gc":36,"dif":15,"pts":59,"pct":63.4,"ind":40.1},"2026":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":7,"gc":8,"dif":-1,"pts":3,"pct":33.3,"ind":21.45}}},
+    {"r":147,"n":"Thannyson","e":"Solo eF","pjPes":0,"pjEf":129,"pj":129,"pg":73,"pe":13,"pp":43,"gf":240,"gc":171,"dif":69,"pts":232,"pct":59.9,"ind":42.17,"ef":{"pj":129,"pg":73,"pe":13,"pp":43,"gf":240,"gc":171,"dif":69,"pts":232,"pct":59.9,"ind":39.07,"m":10},"anios":{"2024":{"pj":124,"pg":69,"pe":12,"pp":43,"gf":227,"gc":167,"dif":60,"pts":219,"pct":58.9,"ind":42.2},"2025":{"pj":5,"pg":4,"pe":1,"pp":0,"gf":13,"gc":4,"dif":9,"pts":13,"pct":86.7,"ind":38.2}}},
+    {"r":148,"n":"Adams","e":"Solo eF","pjPes":0,"pjEf":43,"pj":43,"pg":22,"pe":7,"pp":14,"gf":70,"gc":41,"dif":29,"pts":73,"pct":56.6,"ind":41.92,"ef":{"pj":43,"pg":22,"pe":7,"pp":14,"gf":70,"gc":41,"dif":29,"pts":73,"pct":56.6,"ind":36.43,"m":12},"anios":{"2024":{"pj":24,"pg":11,"pe":5,"pp":8,"gf":37,"gc":27,"dif":10,"pts":38,"pct":52.8,"ind":35.41},"2025":{"pj":19,"pg":11,"pe":2,"pp":6,"gf":33,"gc":14,"dif":19,"pts":35,"pct":61.4,"ind":19.33}}},
+    {"r":149,"n":"Johnnis","e":"Solo eF","pjPes":0,"pjEf":114,"pj":114,"pg":46,"pe":23,"pp":45,"gf":155,"gc":182,"dif":-27,"pts":161,"pct":47.1,"ind":41.76,"ef":{"pj":114,"pg":46,"pe":23,"pp":45,"gf":155,"gc":182,"dif":-27,"pts":161,"pct":47.1,"ind":35.01,"m":12},"anios":{"2023":{"pj":85,"pg":38,"pe":18,"pp":29,"gf":120,"gc":127,"dif":-7,"pts":132,"pct":51.8,"ind":45.33},"2024":{"pj":29,"pg":8,"pe":5,"pp":16,"gf":35,"gc":55,"dif":-20,"pts":29,"pct":33.3,"ind":10.12}}},
+    {"r":150,"n":"Renn","e":"Solo eF","pjPes":0,"pjEf":39,"pj":39,"pg":20,"pe":3,"pp":16,"gf":63,"gc":59,"dif":4,"pts":63,"pct":53.8,"ind":41.68,"ef":{"pj":39,"pg":20,"pe":3,"pp":16,"gf":63,"gc":59,"dif":4,"pts":63,"pct":53.8,"ind":40.25,"m":5},"anios":{"2025":{"pj":39,"pg":20,"pe":3,"pp":16,"gf":63,"gc":59,"dif":4,"pts":63,"pct":53.8,"ind":41.24}}},
+    {"r":151,"n":"Caique","e":"Solo eF","pjPes":0,"pjEf":60,"pj":60,"pg":26,"pe":15,"pp":19,"gf":76,"gc":74,"dif":2,"pts":93,"pct":51.7,"ind":41.5,"ef":{"pj":60,"pg":26,"pe":15,"pp":19,"gf":76,"gc":74,"dif":2,"pts":93,"pct":51.7,"ind":32.45,"m":15},"anios":{"2023":{"pj":13,"pg":8,"pe":1,"pp":4,"gf":22,"gc":18,"dif":4,"pts":25,"pct":64.1,"ind":20.88},"2024":{"pj":47,"pg":18,"pe":14,"pp":15,"gf":54,"gc":56,"dif":-2,"pts":68,"pct":48.2,"ind":28.81}}},
+    {"r":152,"n":"Guiguiba","e":"PES + eF","pjPes":6,"pjEf":6,"pj":12,"pg":8,"pe":1,"pp":3,"gf":20,"gc":14,"dif":6,"pts":25,"pct":69.4,"ind":41.45,"pes":{"pj":6,"pg":2,"pe":1,"pp":3,"gf":9,"gc":10,"dif":-1,"pts":7,"pct":38.9,"ind":29.41},"ef":{"pj":6,"pg":6,"pe":0,"pp":0,"gf":11,"gc":4,"dif":7,"pts":18,"pct":100.0,"ind":65.46,"m":3},"anios":{"2023":{"pj":6,"pg":6,"pe":0,"pp":0,"gf":11,"gc":4,"dif":7,"pts":18,"pct":100.0,"ind":66.19}}},
+    {"r":153,"n":"Alvaro","e":"Solo eF","pjPes":0,"pjEf":89,"pj":89,"pg":44,"pe":18,"pp":27,"gf":137,"gc":123,"dif":14,"pts":150,"pct":56.2,"ind":41.42,"ef":{"pj":89,"pg":44,"pe":18,"pp":27,"gf":137,"gc":123,"dif":14,"pts":150,"pct":56.2,"ind":37.79,"m":14},"anios":{"2023":{"pj":55,"pg":34,"pe":9,"pp":12,"gf":94,"gc":64,"dif":30,"pts":111,"pct":67.3,"ind":43.69},"2024":{"pj":34,"pg":10,"pe":9,"pp":15,"gf":43,"gc":59,"dif":-16,"pts":39,"pct":38.2,"ind":21.58}}},
+    {"r":154,"n":"Carlo","e":"Solo eF","pjPes":0,"pjEf":32,"pj":32,"pg":18,"pe":5,"pp":9,"gf":67,"gc":40,"dif":27,"pts":59,"pct":61.5,"ind":41.37,"ef":{"pj":32,"pg":18,"pe":5,"pp":9,"gf":67,"gc":40,"dif":27,"pts":59,"pct":61.5,"ind":19.94,"m":7},"anios":{"2024":{"pj":18,"pg":12,"pe":1,"pp":5,"gf":43,"gc":24,"dif":19,"pts":37,"pct":68.5,"ind":22.78},"2025":{"pj":14,"pg":6,"pe":4,"pp":4,"gf":24,"gc":16,"dif":8,"pts":22,"pct":52.4,"ind":16.62}}},
+    {"r":155,"n":"Jean C","e":"Solo PES","pjPes":15,"pjEf":0,"pj":15,"pg":6,"pe":3,"pp":6,"gf":25,"gc":29,"dif":-4,"pts":21,"pct":46.7,"ind":41.28,"pes":{"pj":15,"pg":6,"pe":3,"pp":6,"gf":25,"gc":29,"dif":-4,"pts":21,"pct":46.7,"ind":37.0}},
+    {"r":156,"n":"ANDRESPG","e":"Solo PES","pjPes":10,"pjEf":0,"pj":10,"pg":4,"pe":3,"pp":3,"gf":23,"gc":9,"dif":14,"pts":15,"pct":50.0,"ind":41.21,"pes":{"pj":10,"pg":4,"pe":3,"pp":3,"gf":23,"gc":9,"dif":14,"pts":15,"pct":50.0,"ind":37.0}},
+    {"r":157,"n":"Johny","e":"Solo PES","pjPes":10,"pjEf":0,"pj":10,"pg":4,"pe":3,"pp":3,"gf":20,"gc":21,"dif":-1,"pts":15,"pct":50.0,"ind":41.21,"pes":{"pj":10,"pg":4,"pe":3,"pp":3,"gf":20,"gc":21,"dif":-1,"pts":15,"pct":50.0,"ind":37.0}},
+    {"r":158,"n":"Teteu","e":"Solo eF","pjPes":0,"pjEf":68,"pj":68,"pg":35,"pe":12,"pp":21,"gf":126,"gc":84,"dif":42,"pts":117,"pct":57.4,"ind":41.04,"ef":{"pj":68,"pg":35,"pe":12,"pp":21,"gf":126,"gc":84,"dif":42,"pts":117,"pct":57.4,"ind":39.23,"m":7},"anios":{"2024":{"pj":24,"pg":13,"pe":5,"pp":6,"gf":54,"gc":31,"dif":23,"pts":44,"pct":61.1,"ind":32.78},"2025":{"pj":44,"pg":22,"pe":7,"pp":15,"gf":72,"gc":53,"dif":19,"pts":73,"pct":55.3,"ind":38.84}}},
+    {"r":159,"n":"Castiel","e":"Solo PES","pjPes":18,"pjEf":0,"pj":18,"pg":6,"pe":6,"pp":6,"gf":34,"gc":32,"dif":2,"pts":24,"pct":44.4,"ind":41.02,"pes":{"pj":18,"pg":6,"pe":6,"pp":6,"gf":34,"gc":32,"dif":2,"pts":24,"pct":44.4,"ind":36.76}},
+    {"r":160,"n":"Ruso","e":"Solo eF","pjPes":0,"pjEf":111,"pj":111,"pg":43,"pe":27,"pp":41,"gf":168,"gc":175,"dif":-7,"pts":156,"pct":46.8,"ind":40.99,"ef":{"pj":111,"pg":43,"pe":27,"pp":41,"gf":168,"gc":175,"dif":-7,"pts":156,"pct":46.8,"ind":31.98,"m":12},"anios":{"2024":{"pj":69,"pg":27,"pe":15,"pp":27,"gf":95,"gc":103,"dif":-8,"pts":96,"pct":46.4,"ind":30.09},"2025":{"pj":42,"pg":16,"pe":12,"pp":14,"gf":73,"gc":72,"dif":1,"pts":60,"pct":47.6,"ind":28.15}}},
+    {"r":161,"n":"Andres B","e":"Solo eF","pjPes":0,"pjEf":22,"pj":22,"pg":13,"pe":3,"pp":6,"gf":48,"gc":25,"dif":23,"pts":42,"pct":63.6,"ind":40.94,"ef":{"pj":22,"pg":13,"pe":3,"pp":6,"gf":48,"gc":25,"dif":23,"pts":42,"pct":63.6,"ind":38.41,"m":2},"anios":{"2024":{"pj":22,"pg":13,"pe":3,"pp":6,"gf":48,"gc":25,"dif":23,"pts":42,"pct":63.6,"ind":35.38}}},
+    {"r":162,"n":"Atom","e":"Solo eF","pjPes":0,"pjEf":18,"pj":18,"pg":10,"pe":5,"pp":3,"gf":31,"gc":22,"dif":9,"pts":35,"pct":64.8,"ind":40.63,"ef":{"pj":18,"pg":10,"pe":5,"pp":3,"gf":31,"gc":22,"dif":9,"pts":35,"pct":64.8,"ind":45.61,"m":2},"anios":{"2025":{"pj":18,"pg":10,"pe":5,"pp":3,"gf":31,"gc":22,"dif":9,"pts":35,"pct":64.8,"ind":46.16}}},
+    {"r":163,"n":"Jorge Kauam","e":"Solo PES","pjPes":9,"pjEf":0,"pj":9,"pg":4,"pe":1,"pp":4,"gf":14,"gc":13,"dif":1,"pts":13,"pct":48.1,"ind":40.63,"pes":{"pj":9,"pg":4,"pe":1,"pp":4,"gf":14,"gc":13,"dif":1,"pts":13,"pct":48.1,"ind":36.4}},
+    {"r":164,"n":"Ruan","e":"Solo eF","pjPes":0,"pjEf":32,"pj":32,"pg":19,"pe":3,"pp":10,"gf":69,"gc":43,"dif":26,"pts":60,"pct":62.5,"ind":40.59,"ef":{"pj":32,"pg":19,"pe":3,"pp":10,"gf":69,"gc":43,"dif":26,"pts":60,"pct":62.5,"ind":37.57,"m":3},"anios":{"2024":{"pj":17,"pg":9,"pe":2,"pp":6,"gf":35,"gc":21,"dif":14,"pts":29,"pct":56.9,"ind":29.76},"2025":{"pj":15,"pg":10,"pe":1,"pp":4,"gf":34,"gc":22,"dif":12,"pts":31,"pct":68.9,"ind":41.56}}},
+    {"r":165,"n":"Dominic","e":"Solo PES","pjPes":10,"pjEf":0,"pj":10,"pg":3,"pe":5,"pp":2,"gf":12,"gc":11,"dif":1,"pts":14,"pct":46.7,"ind":40.52,"pes":{"pj":10,"pg":3,"pe":5,"pp":2,"gf":12,"gc":11,"dif":1,"pts":14,"pct":46.7,"ind":36.22}},
+    {"r":166,"n":"Yamil","e":"Solo eF","pjPes":0,"pjEf":56,"pj":56,"pg":22,"pe":15,"pp":19,"gf":79,"gc":72,"dif":7,"pts":81,"pct":48.2,"ind":40.46,"ef":{"pj":56,"pg":22,"pe":15,"pp":19,"gf":79,"gc":72,"dif":7,"pts":81,"pct":48.2,"ind":39.86,"m":14},"anios":{"2024":{"pj":37,"pg":19,"pe":9,"pp":9,"gf":58,"gc":38,"dif":20,"pts":66,"pct":59.5,"ind":22.23},"2025":{"pj":17,"pg":3,"pe":5,"pp":9,"gf":17,"gc":32,"dif":-15,"pts":14,"pct":27.5,"ind":42.91},"2026":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":4,"gc":2,"dif":2,"pts":1,"pct":16.7,"ind":16.58}}},
+    {"r":167,"n":"GG","e":"Solo eF","pjPes":0,"pjEf":16,"pj":16,"pg":10,"pe":2,"pp":4,"gf":32,"gc":28,"dif":4,"pts":32,"pct":66.7,"ind":40.45,"ef":{"pj":16,"pg":10,"pe":2,"pp":4,"gf":32,"gc":28,"dif":4,"pts":32,"pct":66.7,"ind":41.07,"m":3},"anios":{"2023":{"pj":1,"pg":0,"pe":1,"pp":0,"gf":1,"gc":1,"dif":0,"pts":1,"pct":33.3,"ind":10.07},"2024":{"pj":15,"pg":10,"pe":1,"pp":4,"gf":31,"gc":27,"dif":4,"pts":31,"pct":68.9,"ind":37.4}}},
+    {"r":168,"n":"Beck27","e":"Solo eF","pjPes":0,"pjEf":24,"pj":24,"pg":14,"pe":3,"pp":7,"gf":46,"gc":28,"dif":18,"pts":45,"pct":62.5,"ind":40.43,"ef":{"pj":24,"pg":14,"pe":3,"pp":7,"gf":46,"gc":28,"dif":18,"pts":45,"pct":62.5,"ind":36.23,"m":4},"anios":{"2024":{"pj":24,"pg":14,"pe":3,"pp":7,"gf":46,"gc":28,"dif":18,"pts":45,"pct":62.5,"ind":33.27}}},
+    {"r":169,"n":"Robinson","e":"Solo eF","pjPes":0,"pjEf":46,"pj":46,"pg":28,"pe":2,"pp":16,"gf":97,"gc":69,"dif":28,"pts":86,"pct":62.3,"ind":40.42,"ef":{"pj":46,"pg":28,"pe":2,"pp":16,"gf":97,"gc":69,"dif":28,"pts":86,"pct":62.3,"ind":40.64,"m":6},"anios":{"2026":{"pj":46,"pg":28,"pe":2,"pp":16,"gf":97,"gc":69,"dif":28,"pts":86,"pct":62.3,"ind":43.51}}},
+    {"r":170,"n":"Yori","e":"Solo eF","pjPes":0,"pjEf":150,"pj":150,"pg":78,"pe":8,"pp":64,"gf":262,"gc":255,"dif":7,"pts":242,"pct":53.8,"ind":40.37,"ef":{"pj":150,"pg":78,"pe":8,"pp":64,"gf":262,"gc":255,"dif":7,"pts":242,"pct":53.8,"ind":36.31,"m":18},"anios":{"2023":{"pj":41,"pg":20,"pe":3,"pp":18,"gf":78,"gc":71,"dif":7,"pts":63,"pct":51.2,"ind":37.02},"2024":{"pj":103,"pg":57,"pe":4,"pp":42,"gf":180,"gc":172,"dif":8,"pts":175,"pct":56.6,"ind":36.67},"2025":{"pj":6,"pg":1,"pe":1,"pp":4,"gf":4,"gc":12,"dif":-8,"pts":4,"pct":22.2,"ind":6.38}}},
+    {"r":171,"n":"Felipe A","e":"Solo eF","pjPes":0,"pjEf":11,"pj":11,"pg":8,"pe":1,"pp":2,"gf":24,"gc":12,"dif":12,"pts":25,"pct":75.8,"ind":40.31,"ef":{"pj":11,"pg":8,"pe":1,"pp":2,"gf":24,"gc":12,"dif":12,"pts":25,"pct":75.8,"ind":58.36,"m":2},"anios":{"2024":{"pj":11,"pg":8,"pe":1,"pp":2,"gf":24,"gc":12,"dif":12,"pts":25,"pct":75.8,"ind":49.29}}},
+    {"r":172,"n":"Helinho","e":"Solo eF","pjPes":0,"pjEf":61,"pj":61,"pg":30,"pe":14,"pp":17,"gf":105,"gc":69,"dif":36,"pts":104,"pct":56.8,"ind":40.31,"ef":{"pj":61,"pg":30,"pe":14,"pp":17,"gf":105,"gc":69,"dif":36,"pts":104,"pct":56.8,"ind":33.82,"m":7},"anios":{"2024":{"pj":58,"pg":28,"pe":13,"pp":17,"gf":98,"gc":66,"dif":32,"pts":97,"pct":55.7,"ind":33.23},"2025":{"pj":3,"pg":2,"pe":1,"pp":0,"gf":7,"gc":3,"dif":4,"pts":7,"pct":77.8,"ind":23.62}}},
+    {"r":173,"n":"Jonathan","e":"Solo PES","pjPes":7,"pjEf":0,"pj":7,"pg":2,"pe":4,"pp":1,"gf":14,"gc":10,"dif":4,"pts":10,"pct":47.6,"ind":40.13,"pes":{"pj":7,"pg":2,"pe":4,"pp":1,"gf":14,"gc":10,"dif":4,"pts":10,"pct":47.6,"ind":35.97}},
+    {"r":174,"n":"Andy","e":"Solo eF","pjPes":0,"pjEf":104,"pj":104,"pg":40,"pe":32,"pp":32,"gf":205,"gc":178,"dif":27,"pts":152,"pct":48.7,"ind":40.08,"ef":{"pj":104,"pg":40,"pe":32,"pp":32,"gf":205,"gc":178,"dif":27,"pts":152,"pct":48.7,"ind":31.11,"m":14},"anios":{"2023":{"pj":33,"pg":11,"pe":10,"pp":12,"gf":69,"gc":71,"dif":-2,"pts":43,"pct":43.4,"ind":29.62},"2024":{"pj":67,"pg":28,"pe":21,"pp":18,"gf":126,"gc":94,"dif":32,"pts":105,"pct":52.2,"ind":29.19},"2025":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":10,"gc":13,"dif":-3,"pts":4,"pct":33.3,"ind":10.01}}},
+    {"r":175,"n":"David C","e":"Solo PES","pjPes":9,"pjEf":0,"pj":9,"pg":3,"pe":3,"pp":3,"gf":18,"gc":18,"dif":0,"pts":12,"pct":44.4,"ind":39.93,"pes":{"pj":9,"pg":3,"pe":3,"pp":3,"gf":18,"gc":18,"dif":0,"pts":12,"pct":44.4,"ind":35.59}},
+    {"r":176,"n":"Kaua","e":"Solo eF","pjPes":0,"pjEf":19,"pj":19,"pg":11,"pe":1,"pp":7,"gf":31,"gc":23,"dif":8,"pts":34,"pct":59.6,"ind":39.92,"ef":{"pj":19,"pg":11,"pe":1,"pp":7,"gf":31,"gc":23,"dif":8,"pts":34,"pct":59.6,"ind":38.08,"m":2},"anios":{"2025":{"pj":19,"pg":11,"pe":1,"pp":7,"gf":31,"gc":23,"dif":8,"pts":34,"pct":59.6,"ind":38.68}}},
+    {"r":177,"n":"Anderson","e":"Solo eF","pjPes":0,"pjEf":74,"pj":74,"pg":34,"pe":13,"pp":27,"gf":138,"gc":113,"dif":25,"pts":115,"pct":51.8,"ind":39.86,"ef":{"pj":74,"pg":34,"pe":13,"pp":27,"gf":138,"gc":113,"dif":25,"pts":115,"pct":51.8,"ind":33.88,"m":10},"anios":{"2024":{"pj":59,"pg":28,"pe":10,"pp":21,"gf":116,"gc":88,"dif":28,"pts":94,"pct":53.1,"ind":33.83},"2025":{"pj":15,"pg":6,"pe":3,"pp":6,"gf":22,"gc":25,"dif":-3,"pts":21,"pct":46.7,"ind":14.6}}},
+    {"r":178,"n":"Luis Flores","e":"Solo eF","pjPes":0,"pjEf":75,"pj":75,"pg":35,"pe":17,"pp":23,"gf":108,"gc":88,"dif":20,"pts":122,"pct":54.2,"ind":39.82,"ef":{"pj":75,"pg":35,"pe":17,"pp":23,"gf":108,"gc":88,"dif":20,"pts":122,"pct":54.2,"ind":37.44,"m":11},"anios":{"2023":{"pj":45,"pg":21,"pe":12,"pp":12,"gf":63,"gc":46,"dif":17,"pts":75,"pct":55.6,"ind":40.55},"2024":{"pj":30,"pg":14,"pe":5,"pp":11,"gf":45,"gc":42,"dif":3,"pts":47,"pct":52.2,"ind":29.46}}},
+    {"r":179,"n":"Issa Ahmed","e":"Solo PES","pjPes":6,"pjEf":0,"pj":6,"pg":2,"pe":2,"pp":2,"gf":8,"gc":10,"dif":-2,"pts":8,"pct":44.4,"ind":39.46,"pes":{"pj":6,"pg":2,"pe":2,"pp":2,"gf":8,"gc":10,"dif":-2,"pts":8,"pct":44.4,"ind":35.3}},
+    {"r":180,"n":"Mello","e":"Solo eF","pjPes":0,"pjEf":54,"pj":54,"pg":28,"pe":7,"pp":19,"gf":97,"gc":77,"dif":20,"pts":91,"pct":56.2,"ind":39.42,"ef":{"pj":54,"pg":28,"pe":7,"pp":19,"gf":97,"gc":77,"dif":20,"pts":91,"pct":56.2,"ind":32.96,"m":4},"anios":{"2024":{"pj":7,"pg":4,"pe":1,"pp":2,"gf":17,"gc":11,"dif":6,"pts":13,"pct":61.9,"ind":38.03},"2025":{"pj":47,"pg":24,"pe":6,"pp":17,"gf":80,"gc":66,"dif":14,"pts":78,"pct":55.3,"ind":29.41}}},
+    {"r":181,"n":"Cocodrilo","e":"Solo eF","pjPes":0,"pjEf":29,"pj":29,"pg":14,"pe":4,"pp":11,"gf":56,"gc":52,"dif":4,"pts":46,"pct":52.9,"ind":39.27,"ef":{"pj":29,"pg":14,"pe":4,"pp":11,"gf":56,"gc":52,"dif":4,"pts":46,"pct":52.9,"ind":52.03,"m":6},"anios":{"2025":{"pj":29,"pg":14,"pe":4,"pp":11,"gf":56,"gc":52,"dif":4,"pts":46,"pct":52.9,"ind":52.75}}},
+    {"r":182,"n":"Felipe Coelho","e":"Solo eF","pjPes":0,"pjEf":41,"pj":41,"pg":17,"pe":9,"pp":15,"gf":52,"gc":35,"dif":17,"pts":60,"pct":48.8,"ind":39.27,"ef":{"pj":41,"pg":17,"pe":9,"pp":15,"gf":52,"gc":35,"dif":17,"pts":60,"pct":48.8,"ind":32.31,"m":7},"anios":{"2024":{"pj":37,"pg":17,"pe":8,"pp":12,"gf":52,"gc":35,"dif":17,"pts":59,"pct":53.2,"ind":32.07},"2025":{"pj":4,"pg":0,"pe":1,"pp":3,"gf":0,"gc":0,"dif":0,"pts":1,"pct":8.3,"ind":1.82}}},
+    {"r":183,"n":"Xadnox","e":"Solo eF","pjPes":0,"pjEf":30,"pj":30,"pg":13,"pe":6,"pp":11,"gf":53,"gc":42,"dif":11,"pts":45,"pct":50.0,"ind":39.24,"ef":{"pj":30,"pg":13,"pe":6,"pp":11,"gf":53,"gc":42,"dif":11,"pts":45,"pct":50.0,"ind":36.78,"m":5},"anios":{"2025":{"pj":10,"pg":6,"pe":1,"pp":3,"gf":22,"gc":14,"dif":8,"pts":19,"pct":63.3,"ind":43.11},"2026":{"pj":20,"pg":7,"pe":5,"pp":8,"gf":31,"gc":28,"dif":3,"pts":26,"pct":43.3,"ind":34.38}}},
+    {"r":184,"n":"Viny","e":"Solo eF","pjPes":0,"pjEf":15,"pj":15,"pg":10,"pe":0,"pp":5,"gf":11,"gc":6,"dif":5,"pts":30,"pct":66.7,"ind":39.16,"ef":{"pj":15,"pg":10,"pe":0,"pp":5,"gf":11,"gc":6,"dif":5,"pts":30,"pct":66.7,"ind":38.26,"m":3},"anios":{"2023":{"pj":15,"pg":10,"pe":0,"pp":5,"gf":11,"gc":6,"dif":5,"pts":30,"pct":66.7,"ind":39.48}}},
+    {"r":185,"n":"Rivaldo","e":"Solo eF","pjPes":0,"pjEf":16,"pj":16,"pg":9,"pe":3,"pp":4,"gf":25,"gc":15,"dif":10,"pts":30,"pct":62.5,"ind":39.11,"ef":{"pj":16,"pg":9,"pe":3,"pp":4,"gf":25,"gc":15,"dif":10,"pts":30,"pct":62.5,"ind":54.51,"m":2},"anios":{"2024":{"pj":16,"pg":9,"pe":3,"pp":4,"gf":25,"gc":15,"dif":10,"pts":30,"pct":62.5,"ind":46.16}}},
+    {"r":186,"n":"Alejandro","e":"Solo eF","pjPes":0,"pjEf":28,"pj":28,"pg":13,"pe":3,"pp":12,"gf":44,"gc":35,"dif":9,"pts":42,"pct":50.0,"ind":39.08,"ef":{"pj":28,"pg":13,"pe":3,"pp":12,"gf":44,"gc":35,"dif":9,"pts":42,"pct":50.0,"ind":33.67,"m":2},"anios":{"2025":{"pj":28,"pg":13,"pe":3,"pp":12,"gf":44,"gc":35,"dif":9,"pts":42,"pct":50.0,"ind":34.4}}},
+    {"r":187,"n":"chlagou","e":"Solo eF","pjPes":0,"pjEf":31,"pj":31,"pg":16,"pe":8,"pp":7,"gf":43,"gc":28,"dif":15,"pts":56,"pct":60.2,"ind":39.03,"ef":{"pj":31,"pg":16,"pe":8,"pp":7,"gf":43,"gc":28,"dif":15,"pts":56,"pct":60.2,"ind":35.46,"m":3},"anios":{"2025":{"pj":31,"pg":16,"pe":8,"pp":7,"gf":43,"gc":28,"dif":15,"pts":56,"pct":60.2,"ind":36.27}}},
+    {"r":188,"n":"Kvara","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":9,"pe":1,"pp":4,"gf":32,"gc":25,"dif":7,"pts":28,"pct":66.7,"ind":39.01,"ef":{"pj":14,"pg":9,"pe":1,"pp":4,"gf":32,"gc":25,"dif":7,"pts":28,"pct":66.7,"ind":37.38,"m":3},"anios":{"2025":{"pj":14,"pg":9,"pe":1,"pp":4,"gf":32,"gc":25,"dif":7,"pts":28,"pct":66.7,"ind":37.82}}},
+    {"r":189,"n":"Camilo Barrios","e":"Solo PES","pjPes":2,"pjEf":0,"pj":2,"pg":1,"pe":0,"pp":1,"gf":5,"gc":2,"dif":3,"pts":3,"pct":50.0,"ind":38.81,"pes":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":5,"gc":2,"dif":3,"pts":3,"pct":50.0,"ind":35.4}},
+    {"r":190,"n":"Lucas Souza","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":6,"pe":0,"pp":0,"gf":9,"gc":4,"dif":5,"pts":18,"pct":100.0,"ind":38.8,"ef":{"pj":6,"pg":6,"pe":0,"pp":0,"gf":9,"gc":4,"dif":5,"pts":18,"pct":100.0,"ind":30.46,"m":2},"anios":{"2023":{"pj":6,"pg":6,"pe":0,"pp":0,"gf":9,"gc":4,"dif":5,"pts":18,"pct":100.0,"ind":31.19}}},
+    {"r":191,"n":"CL","e":"Solo eF","pjPes":0,"pjEf":16,"pj":16,"pg":8,"pe":5,"pp":3,"gf":7,"gc":5,"dif":2,"pts":29,"pct":60.4,"ind":38.74,"ef":{"pj":16,"pg":8,"pe":5,"pp":3,"gf":7,"gc":5,"dif":2,"pts":29,"pct":60.4,"ind":37.53,"m":2},"anios":{"2023":{"pj":16,"pg":8,"pe":5,"pp":3,"gf":7,"gc":5,"dif":2,"pts":29,"pct":60.4,"ind":38.7}}},
+    {"r":192,"n":"Tejotta","e":"Solo eF","pjPes":0,"pjEf":13,"pj":13,"pg":6,"pe":4,"pp":3,"gf":27,"gc":15,"dif":12,"pts":22,"pct":56.4,"ind":38.52,"ef":{"pj":13,"pg":6,"pe":4,"pp":3,"gf":27,"gc":15,"dif":12,"pts":22,"pct":56.4,"ind":38.1,"m":2},"anios":{"2025":{"pj":8,"pg":4,"pe":3,"pp":1,"gf":21,"gc":9,"dif":12,"pts":15,"pct":62.5,"ind":48.87},"2026":{"pj":5,"pg":2,"pe":1,"pp":2,"gf":6,"gc":6,"dif":0,"pts":7,"pct":46.7,"ind":25.86}}},
+    {"r":193,"n":"Nicolas","e":"Solo eF","pjPes":0,"pjEf":33,"pj":33,"pg":14,"pe":6,"pp":13,"gf":52,"gc":56,"dif":-4,"pts":48,"pct":48.5,"ind":38.52,"ef":{"pj":33,"pg":14,"pe":6,"pp":13,"gf":52,"gc":56,"dif":-4,"pts":48,"pct":48.5,"ind":32.82,"m":3},"anios":{"2024":{"pj":33,"pg":14,"pe":6,"pp":13,"gf":52,"gc":56,"dif":-4,"pts":48,"pct":48.5,"ind":30.32}}},
+    {"r":194,"n":"Largacha","e":"Solo eF","pjPes":0,"pjEf":32,"pj":32,"pg":15,"pe":9,"pp":8,"gf":55,"gc":51,"dif":4,"pts":54,"pct":56.2,"ind":38.5,"ef":{"pj":32,"pg":15,"pe":9,"pp":8,"gf":55,"gc":51,"dif":4,"pts":54,"pct":56.2,"ind":33.44,"m":3},"anios":{"2023":{"pj":32,"pg":15,"pe":9,"pp":8,"gf":55,"gc":51,"dif":4,"pts":54,"pct":56.2,"ind":39.22}}},
+    {"r":195,"n":"Patrick","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":8,"pe":3,"pp":3,"gf":10,"gc":6,"dif":4,"pts":27,"pct":64.3,"ind":38.43,"ef":{"pj":14,"pg":8,"pe":3,"pp":3,"gf":10,"gc":6,"dif":4,"pts":27,"pct":64.3,"ind":19.97,"m":3},"anios":{"2023":{"pj":14,"pg":8,"pe":3,"pp":3,"gf":10,"gc":6,"dif":4,"pts":27,"pct":64.3,"ind":21.07}}},
+    {"r":196,"n":"Carlinhos","e":"Solo eF","pjPes":0,"pjEf":43,"pj":43,"pg":22,"pe":7,"pp":14,"gf":74,"gc":77,"dif":-3,"pts":73,"pct":56.6,"ind":38.38,"ef":{"pj":43,"pg":22,"pe":7,"pp":14,"gf":74,"gc":77,"dif":-3,"pts":73,"pct":56.6,"ind":31.28,"m":8},"anios":{"2023":{"pj":19,"pg":11,"pe":4,"pp":4,"gf":14,"gc":21,"dif":-7,"pts":37,"pct":64.9,"ind":37.47},"2026":{"pj":24,"pg":11,"pe":3,"pp":10,"gf":60,"gc":56,"dif":4,"pts":36,"pct":50.0,"ind":28.07}}},
+    {"r":197,"n":"Fernando Alonso","e":"Solo eF","pjPes":0,"pjEf":24,"pj":24,"pg":11,"pe":4,"pp":9,"gf":39,"gc":28,"dif":11,"pts":37,"pct":51.4,"ind":38.3,"ef":{"pj":24,"pg":11,"pe":4,"pp":9,"gf":39,"gc":28,"dif":11,"pts":37,"pct":51.4,"ind":51.36,"m":5},"anios":{"2023":{"pj":24,"pg":11,"pe":4,"pp":9,"gf":39,"gc":28,"dif":11,"pts":37,"pct":51.4,"ind":52.86}}},
+    {"r":198,"n":"Jose N","e":"Solo PES","pjPes":16,"pjEf":0,"pj":16,"pg":7,"pe":1,"pp":8,"gf":20,"gc":17,"dif":3,"pts":22,"pct":45.8,"ind":38.19,"pes":{"pj":16,"pg":7,"pe":1,"pp":8,"gf":20,"gc":17,"dif":3,"pts":22,"pct":45.8,"ind":31.9}},
+    {"r":199,"n":"Angelo Nicolás","e":"Solo eF","pjPes":0,"pjEf":34,"pj":34,"pg":19,"pe":3,"pp":12,"gf":64,"gc":50,"dif":14,"pts":60,"pct":58.8,"ind":38.19,"ef":{"pj":34,"pg":19,"pe":3,"pp":12,"gf":64,"gc":50,"dif":14,"pts":60,"pct":58.8,"ind":34.94,"m":5},"anios":{"2023":{"pj":10,"pg":8,"pe":0,"pp":2,"gf":22,"gc":13,"dif":9,"pts":24,"pct":80.0,"ind":48.92},"2025":{"pj":24,"pg":11,"pe":3,"pp":10,"gf":42,"gc":37,"dif":5,"pts":36,"pct":50.0,"ind":29.73}}},
+    {"r":200,"n":"Braigton","e":"Solo eF","pjPes":0,"pjEf":131,"pj":131,"pg":60,"pe":14,"pp":57,"gf":238,"gc":216,"dif":22,"pts":194,"pct":49.4,"ind":38.16,"ef":{"pj":131,"pg":60,"pe":14,"pp":57,"gf":238,"gc":216,"dif":22,"pts":194,"pct":49.4,"ind":34.5,"m":14},"anios":{"2025":{"pj":73,"pg":38,"pe":5,"pp":30,"gf":148,"gc":118,"dif":30,"pts":119,"pct":54.3,"ind":38.69},"2026":{"pj":58,"pg":22,"pe":9,"pp":27,"gf":90,"gc":98,"dif":-8,"pts":75,"pct":43.1,"ind":29.01}}},
+    {"r":201,"n":"Noe","e":"Solo eF","pjPes":0,"pjEf":130,"pj":130,"pg":43,"pe":26,"pp":61,"gf":145,"gc":216,"dif":-71,"pts":155,"pct":39.7,"ind":38.15,"ef":{"pj":130,"pg":43,"pe":26,"pp":61,"gf":145,"gc":216,"dif":-71,"pts":155,"pct":39.7,"ind":30.74,"m":20},"anios":{"2023":{"pj":66,"pg":24,"pe":15,"pp":27,"gf":60,"gc":78,"dif":-18,"pts":87,"pct":43.9,"ind":34.8},"2024":{"pj":64,"pg":19,"pe":11,"pp":34,"gf":85,"gc":138,"dif":-53,"pts":68,"pct":35.4,"ind":20.82}}},
+    {"r":202,"n":"SM7","e":"Solo eF","pjPes":0,"pjEf":22,"pj":22,"pg":10,"pe":3,"pp":9,"gf":33,"gc":30,"dif":3,"pts":33,"pct":50.0,"ind":38.14,"ef":{"pj":22,"pg":10,"pe":3,"pp":9,"gf":33,"gc":30,"dif":3,"pts":33,"pct":50.0,"ind":50.84,"m":3},"anios":{"2025":{"pj":22,"pg":10,"pe":3,"pp":9,"gf":33,"gc":30,"dif":3,"pts":33,"pct":50.0,"ind":51.36}}},
+    {"r":203,"n":"Carletos","e":"Solo eF","pjPes":0,"pjEf":34,"pj":34,"pg":13,"pe":8,"pp":13,"gf":51,"gc":51,"dif":0,"pts":47,"pct":46.1,"ind":38.05,"ef":{"pj":34,"pg":13,"pe":8,"pp":13,"gf":51,"gc":51,"dif":0,"pts":47,"pct":46.1,"ind":50.02,"m":7},"anios":{"2023":{"pj":8,"pg":3,"pe":0,"pp":5,"gf":14,"gc":17,"dif":-3,"pts":9,"pct":37.5,"ind":46.54},"2024":{"pj":26,"pg":10,"pe":8,"pp":8,"gf":37,"gc":34,"dif":3,"pts":38,"pct":48.7,"ind":17.28}}},
+    {"r":204,"n":"Teo","e":"Solo eF","pjPes":0,"pjEf":26,"pj":26,"pg":16,"pe":3,"pp":7,"gf":48,"gc":35,"dif":13,"pts":51,"pct":65.4,"ind":38.03,"ef":{"pj":26,"pg":16,"pe":3,"pp":7,"gf":48,"gc":35,"dif":13,"pts":51,"pct":65.4,"ind":42.41,"m":2},"anios":{"2025":{"pj":26,"pg":16,"pe":3,"pp":7,"gf":48,"gc":35,"dif":13,"pts":51,"pct":65.4,"ind":42.09}}},
+    {"r":205,"n":"Iván Rocha","e":"Solo eF","pjPes":0,"pjEf":29,"pj":29,"pg":12,"pe":7,"pp":10,"gf":38,"gc":35,"dif":3,"pts":43,"pct":49.4,"ind":38.02,"ef":{"pj":29,"pg":12,"pe":7,"pp":10,"gf":38,"gc":35,"dif":3,"pts":43,"pct":49.4,"ind":30.5,"m":8},"anios":{"2023":{"pj":24,"pg":12,"pe":5,"pp":7,"gf":36,"gc":29,"dif":7,"pts":41,"pct":56.9,"ind":34.37},"2024":{"pj":5,"pg":0,"pe":2,"pp":3,"gf":2,"gc":6,"dif":-4,"pts":2,"pct":13.3,"ind":3.66}}},
+    {"r":206,"n":"Thalyson","e":"Solo eF","pjPes":0,"pjEf":37,"pj":37,"pg":18,"pe":11,"pp":8,"gf":50,"gc":36,"dif":14,"pts":65,"pct":58.6,"ind":38.02,"ef":{"pj":37,"pg":18,"pe":11,"pp":8,"gf":50,"gc":36,"dif":14,"pts":65,"pct":58.6,"ind":30.82,"m":10},"anios":{"2023":{"pj":34,"pg":18,"pe":10,"pp":6,"gf":49,"gc":32,"dif":17,"pts":64,"pct":62.7,"ind":40.55},"2024":{"pj":3,"pg":0,"pe":1,"pp":2,"gf":1,"gc":4,"dif":-3,"pts":1,"pct":11.1,"ind":2.82}}},
+    {"r":207,"n":"RDG","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":5,"pe":3,"pp":1,"gf":18,"gc":13,"dif":5,"pts":18,"pct":66.7,"ind":38.01,"ef":{"pj":9,"pg":5,"pe":3,"pp":1,"gf":18,"gc":13,"dif":5,"pts":18,"pct":66.7,"ind":41.85,"m":2},"anios":{"2024":{"pj":9,"pg":5,"pe":3,"pp":1,"gf":18,"gc":13,"dif":5,"pts":18,"pct":66.7,"ind":36.26}}},
+    {"r":208,"n":"Edson (PES)","e":"Solo PES","pjPes":4,"pjEf":0,"pj":4,"pg":0,"pe":4,"pp":0,"gf":12,"gc":12,"dif":0,"pts":4,"pct":33.3,"ind":37.97,"pes":{"pj":4,"pg":0,"pe":4,"pp":0,"gf":12,"gc":12,"dif":0,"pts":4,"pct":33.3,"ind":33.86}},
+    {"r":209,"n":"Joakin","e":"Solo eF","pjPes":0,"pjEf":155,"pj":155,"pg":66,"pe":19,"pp":70,"gf":226,"gc":251,"dif":-25,"pts":217,"pct":46.7,"ind":37.94,"ef":{"pj":155,"pg":66,"pe":19,"pp":70,"gf":226,"gc":251,"dif":-25,"pts":217,"pct":46.7,"ind":35.75,"m":19},"anios":{"2023":{"pj":20,"pg":7,"pe":3,"pp":10,"gf":30,"gc":37,"dif":-7,"pts":24,"pct":40.0,"ind":13.13},"2024":{"pj":113,"pg":52,"pe":13,"pp":48,"gf":171,"gc":178,"dif":-7,"pts":169,"pct":49.9,"ind":39.19},"2025":{"pj":21,"pg":7,"pe":3,"pp":11,"gf":25,"gc":36,"dif":-11,"pts":24,"pct":38.1,"ind":10.8},"2026":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":0,"dif":0,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":210,"n":"Joseph","e":"Solo eF","pjPes":0,"pjEf":28,"pj":28,"pg":16,"pe":5,"pp":7,"gf":24,"gc":13,"dif":11,"pts":53,"pct":63.1,"ind":37.88,"ef":{"pj":28,"pg":16,"pe":5,"pp":7,"gf":24,"gc":13,"dif":11,"pts":53,"pct":63.1,"ind":31.88,"m":4},"anios":{"2023":{"pj":28,"pg":16,"pe":5,"pp":7,"gf":24,"gc":13,"dif":11,"pts":53,"pct":63.1,"ind":33.82}}},
+    {"r":211,"n":"Daviz","e":"Solo eF","pjPes":0,"pjEf":72,"pj":72,"pg":31,"pe":9,"pp":32,"gf":98,"gc":122,"dif":-24,"pts":102,"pct":47.2,"ind":37.84,"ef":{"pj":72,"pg":31,"pe":9,"pp":32,"gf":98,"gc":122,"dif":-24,"pts":102,"pct":47.2,"ind":34.22,"m":17},"anios":{"2024":{"pj":57,"pg":26,"pe":9,"pp":22,"gf":79,"gc":73,"dif":6,"pts":87,"pct":50.9,"ind":33.3},"2025":{"pj":15,"pg":5,"pe":0,"pp":10,"gf":19,"gc":49,"dif":-30,"pts":15,"pct":33.3,"ind":9.87}}},
+    {"r":212,"n":"Eren","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":8,"pe":1,"pp":5,"gf":36,"gc":26,"dif":10,"pts":25,"pct":59.5,"ind":37.81,"ef":{"pj":14,"pg":8,"pe":1,"pp":5,"gf":36,"gc":26,"dif":10,"pts":25,"pct":59.5,"ind":34.83,"m":2},"anios":{"2025":{"pj":14,"pg":8,"pe":1,"pp":5,"gf":36,"gc":26,"dif":10,"pts":25,"pct":59.5,"ind":35.22}}},
+    {"r":213,"n":"Wilson Reyes","e":"Solo eF","pjPes":0,"pjEf":159,"pj":159,"pg":65,"pe":38,"pp":56,"gf":286,"gc":250,"dif":36,"pts":233,"pct":48.8,"ind":37.79,"ef":{"pj":159,"pg":65,"pe":38,"pp":56,"gf":286,"gc":250,"dif":36,"pts":233,"pct":48.8,"ind":31.87,"m":26},"anios":{"2024":{"pj":112,"pg":49,"pe":23,"pp":40,"gf":203,"gc":178,"dif":25,"pts":170,"pct":50.6,"ind":36.23},"2025":{"pj":35,"pg":13,"pe":10,"pp":12,"gf":68,"gc":57,"dif":11,"pts":49,"pct":46.7,"ind":16.8},"2026":{"pj":12,"pg":3,"pe":5,"pp":4,"gf":15,"gc":15,"dif":0,"pts":14,"pct":38.9,"ind":23.83}}},
+    {"r":214,"n":"The Causha","e":"Solo PES","pjPes":1,"pjEf":0,"pj":1,"pg":0,"pe":1,"pp":0,"gf":2,"gc":2,"dif":0,"pts":1,"pct":33.3,"ind":37.79,"pes":{"pj":1,"pg":0,"pe":1,"pp":0,"gf":2,"gc":2,"dif":0,"pts":1,"pct":33.3,"ind":34.64}},
+    {"r":215,"n":"Jaider","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":6,"pe":0,"pp":2,"gf":8,"gc":4,"dif":4,"pts":18,"pct":75.0,"ind":37.71,"ef":{"pj":8,"pg":6,"pe":0,"pp":2,"gf":8,"gc":4,"dif":4,"pts":18,"pct":75.0,"ind":22.96,"m":2},"anios":{"2023":{"pj":8,"pg":6,"pe":0,"pp":2,"gf":8,"gc":4,"dif":4,"pts":18,"pct":75.0,"ind":23.69}}},
+    {"r":216,"n":"Alison Dybala","e":"Solo eF","pjPes":0,"pjEf":22,"pj":22,"pg":9,"pe":6,"pp":7,"gf":36,"gc":26,"dif":10,"pts":33,"pct":50.0,"ind":37.71,"ef":{"pj":22,"pg":9,"pe":6,"pp":7,"gf":36,"gc":26,"dif":10,"pts":33,"pct":50.0,"ind":31.11,"m":7},"anios":{"2025":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":8,"gc":5,"dif":3,"pts":7,"pct":58.3,"ind":23.35},"2026":{"pj":18,"pg":7,"pe":5,"pp":6,"gf":28,"gc":21,"dif":7,"pts":26,"pct":48.1,"ind":34.02}}},
+    {"r":217,"n":"Nacho","e":"Solo eF","pjPes":0,"pjEf":30,"pj":30,"pg":17,"pe":3,"pp":10,"gf":55,"gc":31,"dif":24,"pts":54,"pct":60.0,"ind":37.69,"ef":{"pj":30,"pg":17,"pe":3,"pp":10,"gf":55,"gc":31,"dif":24,"pts":54,"pct":60.0,"ind":32.74,"m":7},"anios":{"2025":{"pj":17,"pg":11,"pe":3,"pp":3,"gf":33,"gc":11,"dif":22,"pts":36,"pct":70.6,"ind":45.99},"2026":{"pj":13,"pg":6,"pe":0,"pp":7,"gf":22,"gc":20,"dif":2,"pts":18,"pct":46.2,"ind":24.69}}},
+    {"r":218,"n":"Beto","e":"Solo eF","pjPes":0,"pjEf":40,"pj":40,"pg":18,"pe":7,"pp":15,"gf":88,"gc":85,"dif":3,"pts":61,"pct":50.8,"ind":37.67,"ef":{"pj":40,"pg":18,"pe":7,"pp":15,"gf":88,"gc":85,"dif":3,"pts":61,"pct":50.8,"ind":32.62,"m":6},"anios":{"2023":{"pj":33,"pg":16,"pe":4,"pp":13,"gf":76,"gc":73,"dif":3,"pts":52,"pct":52.5,"ind":36.07},"2024":{"pj":7,"pg":2,"pe":3,"pp":2,"gf":12,"gc":12,"dif":0,"pts":9,"pct":42.9,"ind":13.35}}},
+    {"r":219,"n":"Thiago","e":"Solo eF","pjPes":0,"pjEf":41,"pj":41,"pg":19,"pe":8,"pp":14,"gf":66,"gc":69,"dif":-3,"pts":65,"pct":52.8,"ind":37.65,"ef":{"pj":41,"pg":19,"pe":8,"pp":14,"gf":66,"gc":69,"dif":-3,"pts":65,"pct":52.8,"ind":30.91,"m":8},"anios":{"2023":{"pj":35,"pg":17,"pe":6,"pp":12,"gf":61,"gc":62,"dif":-1,"pts":57,"pct":54.3,"ind":37.0},"2024":{"pj":6,"pg":2,"pe":2,"pp":2,"gf":5,"gc":7,"dif":-2,"pts":8,"pct":44.4,"ind":13.51}}},
+    {"r":220,"n":"Thallys Xavier","e":"Solo eF","pjPes":0,"pjEf":64,"pj":64,"pg":26,"pe":14,"pp":24,"gf":44,"gc":58,"dif":-14,"pts":92,"pct":47.9,"ind":37.6,"ef":{"pj":64,"pg":26,"pe":14,"pp":24,"gf":44,"gc":58,"dif":-14,"pts":92,"pct":47.9,"ind":27.42,"m":12},"anios":{"2023":{"pj":55,"pg":23,"pe":11,"pp":21,"gf":36,"gc":50,"dif":-14,"pts":80,"pct":48.5,"ind":30.99},"2024":{"pj":9,"pg":3,"pe":3,"pp":3,"gf":8,"gc":8,"dif":0,"pts":12,"pct":44.4,"ind":13.99}}},
+    {"r":221,"n":"Sullivan","e":"Solo PES","pjPes":27,"pjEf":0,"pj":27,"pg":8,"pe":9,"pp":10,"gf":46,"gc":43,"dif":3,"pts":33,"pct":40.7,"ind":37.53,"pes":{"pj":27,"pg":8,"pe":9,"pp":10,"gf":46,"gc":43,"dif":3,"pts":33,"pct":40.7,"ind":31.68}},
+    {"r":222,"n":"Ronaldo","e":"Solo eF","pjPes":0,"pjEf":61,"pj":61,"pg":29,"pe":8,"pp":24,"gf":94,"gc":82,"dif":12,"pts":95,"pct":51.9,"ind":37.41,"ef":{"pj":61,"pg":29,"pe":8,"pp":24,"gf":94,"gc":82,"dif":12,"pts":95,"pct":51.9,"ind":34.85,"m":10},"anios":{"2024":{"pj":8,"pg":6,"pe":0,"pp":2,"gf":14,"gc":7,"dif":7,"pts":18,"pct":75.0,"ind":48.49},"2025":{"pj":53,"pg":23,"pe":8,"pp":22,"gf":80,"gc":75,"dif":5,"pts":77,"pct":48.4,"ind":30.47}}},
+    {"r":223,"n":"Crecco","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":5,"pe":0,"pp":2,"gf":20,"gc":13,"dif":7,"pts":15,"pct":71.4,"ind":37.37,"ef":{"pj":7,"pg":5,"pe":0,"pp":2,"gf":20,"gc":13,"dif":7,"pts":15,"pct":71.4,"ind":56.81,"m":1},"anios":{"2024":{"pj":7,"pg":5,"pe":0,"pp":2,"gf":20,"gc":13,"dif":7,"pts":15,"pct":71.4,"ind":47.44}}},
+    {"r":224,"n":"PEDRINxxx","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":5,"pe":0,"pp":2,"gf":8,"gc":5,"dif":3,"pts":15,"pct":71.4,"ind":37.37,"ef":{"pj":7,"pg":5,"pe":0,"pp":2,"gf":8,"gc":5,"dif":3,"pts":15,"pct":71.4,"ind":56.81,"m":2},"anios":{"2023":{"pj":7,"pg":5,"pe":0,"pp":2,"gf":8,"gc":5,"dif":3,"pts":15,"pct":71.4,"ind":57.42}}},
+    {"r":225,"n":"Ganso","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":5,"pe":1,"pp":1,"gf":12,"gc":6,"dif":6,"pts":16,"pct":76.2,"ind":37.35,"ef":{"pj":7,"pg":5,"pe":1,"pp":1,"gf":12,"gc":6,"dif":6,"pts":16,"pct":76.2,"ind":34.93,"m":2},"anios":{"2025":{"pj":7,"pg":5,"pe":1,"pp":1,"gf":12,"gc":6,"dif":6,"pts":16,"pct":76.2,"ind":35.18}}},
+    {"r":226,"n":"Cris Riquelme","e":"Solo eF","pjPes":0,"pjEf":48,"pj":48,"pg":22,"pe":6,"pp":20,"gf":56,"gc":54,"dif":2,"pts":72,"pct":50.0,"ind":37.26,"ef":{"pj":48,"pg":22,"pe":6,"pp":20,"gf":56,"gc":54,"dif":2,"pts":72,"pct":50.0,"ind":32.12,"m":5},"anios":{"2023":{"pj":35,"pg":16,"pe":3,"pp":16,"gf":40,"gc":41,"dif":-1,"pts":51,"pct":48.6,"ind":35.74},"2024":{"pj":13,"pg":6,"pe":3,"pp":4,"gf":16,"gc":13,"dif":3,"pts":21,"pct":53.8,"ind":21.59}}},
+    {"r":227,"n":"Valentino","e":"Solo eF","pjPes":0,"pjEf":192,"pj":192,"pg":57,"pe":32,"pp":103,"gf":277,"gc":433,"dif":-156,"pts":203,"pct":35.2,"ind":37.15,"ef":{"pj":192,"pg":57,"pe":32,"pp":103,"gf":277,"gc":433,"dif":-156,"pts":203,"pct":35.2,"ind":29.04,"m":38},"anios":{"2023":{"pj":31,"pg":8,"pe":1,"pp":22,"gf":33,"gc":75,"dif":-42,"pts":25,"pct":26.9,"ind":38.17},"2024":{"pj":76,"pg":20,"pe":17,"pp":39,"gf":95,"gc":161,"dif":-66,"pts":77,"pct":33.8,"ind":18.02},"2025":{"pj":59,"pg":21,"pe":8,"pp":30,"gf":100,"gc":136,"dif":-36,"pts":71,"pct":40.1,"ind":27.41},"2026":{"pj":26,"pg":8,"pe":6,"pp":12,"gf":49,"gc":61,"dif":-12,"pts":30,"pct":38.5,"ind":26.41}}},
+    {"r":228,"n":"El Brabo","e":"Solo eF","pjPes":0,"pjEf":12,"pj":12,"pg":6,"pe":3,"pp":3,"gf":16,"gc":10,"dif":6,"pts":21,"pct":58.3,"ind":37.09,"ef":{"pj":12,"pg":6,"pe":3,"pp":3,"gf":16,"gc":10,"dif":6,"pts":21,"pct":58.3,"ind":35.53,"m":2},"anios":{"2024":{"pj":12,"pg":6,"pe":3,"pp":3,"gf":16,"gc":10,"dif":6,"pts":21,"pct":58.3,"ind":31.54}}},
+    {"r":229,"n":"Iuri Campelo","e":"Solo eF","pjPes":0,"pjEf":31,"pj":31,"pg":17,"pe":3,"pp":11,"gf":56,"gc":47,"dif":9,"pts":54,"pct":58.1,"ind":37.06,"ef":{"pj":31,"pg":17,"pe":3,"pp":11,"gf":56,"gc":47,"dif":9,"pts":54,"pct":58.1,"ind":30.36,"m":4},"anios":{"2023":{"pj":31,"pg":17,"pe":3,"pp":11,"gf":56,"gc":47,"dif":9,"pts":54,"pct":58.1,"ind":32.68}}},
+    {"r":230,"n":"Kevin Guti","e":"Solo PES","pjPes":16,"pjEf":0,"pj":16,"pg":5,"pe":5,"pp":6,"gf":23,"gc":24,"dif":-1,"pts":20,"pct":41.7,"ind":37.02,"pes":{"pj":16,"pg":5,"pe":5,"pp":6,"gf":23,"gc":24,"dif":-1,"pts":20,"pct":41.7,"ind":30.61}},
+    {"r":231,"n":"Day","e":"Solo eF","pjPes":0,"pjEf":12,"pj":12,"pg":6,"pe":1,"pp":5,"gf":25,"gc":17,"dif":8,"pts":19,"pct":52.8,"ind":37.01,"ef":{"pj":12,"pg":6,"pe":1,"pp":5,"gf":25,"gc":17,"dif":8,"pts":19,"pct":52.8,"ind":38.19,"m":1},"anios":{"2025":{"pj":12,"pg":6,"pe":1,"pp":5,"gf":25,"gc":17,"dif":8,"pts":19,"pct":52.8,"ind":38.49}}},
+    {"r":232,"n":"James B","e":"Solo eF","pjPes":0,"pjEf":51,"pj":51,"pg":22,"pe":11,"pp":18,"gf":103,"gc":79,"dif":24,"pts":77,"pct":50.3,"ind":37.0,"ef":{"pj":51,"pg":22,"pe":11,"pp":18,"gf":103,"gc":79,"dif":24,"pts":77,"pct":50.3,"ind":28.65,"m":11},"anios":{"2025":{"pj":51,"pg":22,"pe":11,"pp":18,"gf":103,"gc":79,"dif":24,"pts":77,"pct":50.3,"ind":29.66}}},
+    {"r":233,"n":"Dudu Ferreira","e":"Solo eF","pjPes":0,"pjEf":19,"pj":19,"pg":12,"pe":3,"pp":4,"gf":47,"gc":22,"dif":25,"pts":39,"pct":68.4,"ind":36.99,"ef":{"pj":19,"pg":12,"pe":3,"pp":4,"gf":47,"gc":22,"dif":25,"pts":39,"pct":68.4,"ind":42.54,"m":4},"anios":{"2024":{"pj":19,"pg":12,"pe":3,"pp":4,"gf":47,"gc":22,"dif":25,"pts":39,"pct":68.4,"ind":37.84}}},
+    {"r":234,"n":"Cristian L","e":"Solo eF","pjPes":0,"pjEf":38,"pj":38,"pg":18,"pe":8,"pp":12,"gf":64,"gc":60,"dif":4,"pts":62,"pct":54.4,"ind":36.97,"ef":{"pj":38,"pg":18,"pe":8,"pp":12,"gf":64,"gc":60,"dif":4,"pts":62,"pct":54.4,"ind":29.49,"m":5},"anios":{"2023":{"pj":38,"pg":18,"pe":8,"pp":12,"gf":64,"gc":60,"dif":4,"pts":62,"pct":54.4,"ind":31.81}}},
+    {"r":235,"n":"Carlos SP","e":"Solo eF","pjPes":0,"pjEf":71,"pj":71,"pg":26,"pe":25,"pp":20,"gf":107,"gc":94,"dif":13,"pts":103,"pct":48.4,"ind":36.81,"ef":{"pj":71,"pg":26,"pe":25,"pp":20,"gf":107,"gc":94,"dif":13,"pts":103,"pct":48.4,"ind":32.98,"m":14},"anios":{"2023":{"pj":8,"pg":2,"pe":2,"pp":4,"gf":10,"gc":15,"dif":-5,"pts":8,"pct":33.3,"ind":10.23},"2024":{"pj":61,"pg":23,"pe":23,"pp":15,"gf":96,"gc":76,"dif":20,"pts":92,"pct":50.3,"ind":32.18},"2025":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":3,"pct":50.0,"ind":15.12}}},
+    {"r":236,"n":"Deiner","e":"Solo eF","pjPes":0,"pjEf":18,"pj":18,"pg":9,"pe":0,"pp":9,"gf":28,"gc":32,"dif":-4,"pts":27,"pct":50.0,"ind":36.75,"ef":{"pj":18,"pg":9,"pe":0,"pp":9,"gf":28,"gc":32,"dif":-4,"pts":27,"pct":50.0,"ind":15.69,"m":3},"anios":{"2024":{"pj":18,"pg":9,"pe":0,"pp":9,"gf":28,"gc":32,"dif":-4,"pts":27,"pct":50.0,"ind":17.06}}},
+    {"r":237,"n":"Criminal","e":"Solo eF","pjPes":0,"pjEf":32,"pj":32,"pg":16,"pe":5,"pp":11,"gf":60,"gc":46,"dif":14,"pts":53,"pct":55.2,"ind":36.61,"ef":{"pj":32,"pg":16,"pe":5,"pp":11,"gf":60,"gc":46,"dif":14,"pts":53,"pct":55.2,"ind":31.45,"m":4},"anios":{"2024":{"pj":14,"pg":8,"pe":2,"pp":4,"gf":29,"gc":21,"dif":8,"pts":26,"pct":61.9,"ind":31.66},"2025":{"pj":18,"pg":8,"pe":3,"pp":7,"gf":31,"gc":25,"dif":6,"pts":27,"pct":50.0,"ind":15.84}}},
+    {"r":238,"n":"Bryan Alfaro","e":"Solo eF","pjPes":0,"pjEf":56,"pj":56,"pg":25,"pe":8,"pp":23,"gf":77,"gc":66,"dif":11,"pts":83,"pct":49.4,"ind":36.59,"ef":{"pj":56,"pg":25,"pe":8,"pp":23,"gf":77,"gc":66,"dif":11,"pts":83,"pct":49.4,"ind":26.21,"m":6},"anios":{"2024":{"pj":56,"pg":25,"pe":8,"pp":23,"gf":77,"gc":66,"dif":11,"pts":83,"pct":49.4,"ind":25.89}}},
+    {"r":239,"n":"Coluchi","e":"Solo eF","pjPes":0,"pjEf":42,"pj":42,"pg":20,"pe":7,"pp":15,"gf":62,"gc":46,"dif":16,"pts":67,"pct":53.2,"ind":36.58,"ef":{"pj":42,"pg":20,"pe":7,"pp":15,"gf":62,"gc":46,"dif":16,"pts":67,"pct":53.2,"ind":24.52,"m":5},"anios":{"2024":{"pj":42,"pg":20,"pe":7,"pp":15,"gf":62,"gc":46,"dif":16,"pts":67,"pct":53.2,"ind":24.86}}},
+    {"r":240,"n":"Criss","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":4,"pe":0,"pp":1,"gf":7,"gc":5,"dif":2,"pts":12,"pct":80.0,"ind":36.53,"ef":{"pj":5,"pg":4,"pe":0,"pp":1,"gf":7,"gc":5,"dif":2,"pts":12,"pct":80.0,"ind":24.3,"m":2},"anios":{"2024":{"pj":5,"pg":4,"pe":0,"pp":1,"gf":7,"gc":5,"dif":2,"pts":12,"pct":80.0,"ind":24.66}}},
+    {"r":241,"n":"Ilians","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":3,"pe":2,"pp":0,"gf":13,"gc":6,"dif":7,"pts":11,"pct":73.3,"ind":36.52,"ef":{"pj":5,"pg":3,"pe":2,"pp":0,"gf":13,"gc":6,"dif":7,"pts":11,"pct":73.3,"ind":45.61,"m":1},"anios":{"2026":{"pj":5,"pg":3,"pe":2,"pp":0,"gf":13,"gc":6,"dif":7,"pts":11,"pct":73.3,"ind":46.05}}},
+    {"r":242,"n":"Vinizinn","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":3,"pe":1,"pp":1,"gf":5,"gc":3,"dif":2,"pts":10,"pct":66.7,"ind":36.44,"ef":{"pj":5,"pg":3,"pe":1,"pp":1,"gf":5,"gc":3,"dif":2,"pts":10,"pct":66.7,"ind":55.25,"m":2},"anios":{"2026":{"pj":5,"pg":3,"pe":1,"pp":1,"gf":5,"gc":3,"dif":2,"pts":10,"pct":66.7,"ind":55.65}}},
+    {"r":243,"n":"Coco","e":"Solo eF","pjPes":0,"pjEf":12,"pj":12,"pg":6,"pe":1,"pp":5,"gf":22,"gc":13,"dif":9,"pts":19,"pct":52.8,"ind":36.36,"ef":{"pj":12,"pg":6,"pe":1,"pp":5,"gf":22,"gc":13,"dif":9,"pts":19,"pct":52.8,"ind":32.65,"m":2},"anios":{"2025":{"pj":12,"pg":6,"pe":1,"pp":5,"gf":22,"gc":13,"dif":9,"pts":19,"pct":52.8,"ind":32.95}}},
+    {"r":244,"n":"Street","e":"Solo PES","pjPes":18,"pjEf":0,"pj":18,"pg":5,"pe":6,"pp":7,"gf":25,"gc":27,"dif":-2,"pts":21,"pct":38.9,"ind":36.35,"pes":{"pj":18,"pg":5,"pe":6,"pp":7,"gf":25,"gc":27,"dif":-2,"pts":21,"pct":38.9,"ind":29.92}},
+    {"r":245,"n":"Airllon","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":10,"dif":4,"pts":12,"pct":50.0,"ind":36.29,"ef":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":10,"dif":4,"pts":12,"pct":50.0,"ind":36.51,"m":2},"anios":{"2023":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":10,"dif":4,"pts":12,"pct":50.0,"ind":38.46}}},
+    {"r":246,"n":"Nathan","e":"Solo eF","pjPes":0,"pjEf":13,"pj":13,"pg":5,"pe":4,"pp":4,"gf":17,"gc":8,"dif":9,"pts":19,"pct":48.7,"ind":36.27,"ef":{"pj":13,"pg":5,"pe":4,"pp":4,"gf":17,"gc":8,"dif":9,"pts":19,"pct":48.7,"ind":35.51,"m":4},"anios":{"2024":{"pj":9,"pg":4,"pe":3,"pp":2,"gf":14,"gc":4,"dif":10,"pts":15,"pct":55.6,"ind":32.26},"2025":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":3,"gc":4,"dif":-1,"pts":4,"pct":33.3,"ind":10.01}}},
+    {"r":247,"n":"Bryan Rosado","e":"Solo eF","pjPes":0,"pjEf":13,"pj":13,"pg":6,"pe":2,"pp":5,"gf":27,"gc":24,"dif":3,"pts":20,"pct":51.3,"ind":36.26,"ef":{"pj":13,"pg":6,"pe":2,"pp":5,"gf":27,"gc":24,"dif":3,"pts":20,"pct":51.3,"ind":33.39,"m":2},"anios":{"2023":{"pj":13,"pg":6,"pe":2,"pp":5,"gf":27,"gc":24,"dif":3,"pts":20,"pct":51.3,"ind":34.2}}},
+    {"r":248,"n":"Base","e":"Solo eF","pjPes":0,"pjEf":98,"pj":98,"pg":44,"pe":18,"pp":36,"gf":142,"gc":115,"dif":27,"pts":150,"pct":51.0,"ind":36.25,"ef":{"pj":98,"pg":44,"pe":18,"pp":36,"gf":142,"gc":115,"dif":27,"pts":150,"pct":51.0,"ind":33.27,"m":11},"anios":{"2024":{"pj":95,"pg":44,"pe":18,"pp":33,"gf":140,"gc":108,"dif":32,"pts":150,"pct":52.6,"ind":36.18},"2025":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":2,"gc":7,"dif":-5,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":249,"n":"Juan Puerta","e":"Solo PES","pjPes":88,"pjEf":0,"pj":88,"pg":24,"pe":11,"pp":53,"gf":120,"gc":203,"dif":-83,"pts":83,"pct":31.4,"ind":36.21,"pes":{"pj":88,"pg":24,"pe":11,"pp":53,"gf":120,"gc":203,"dif":-83,"pts":83,"pct":31.4,"ind":37.01}},
+    {"r":250,"n":"Guty Gamer","e":"Solo eF","pjPes":0,"pjEf":35,"pj":35,"pg":16,"pe":7,"pp":12,"gf":53,"gc":45,"dif":8,"pts":55,"pct":52.4,"ind":36.1,"ef":{"pj":35,"pg":16,"pe":7,"pp":12,"gf":53,"gc":45,"dif":8,"pts":55,"pct":52.4,"ind":28.71,"m":6},"anios":{"2023":{"pj":35,"pg":16,"pe":7,"pp":12,"gf":53,"gc":45,"dif":8,"pts":55,"pct":52.4,"ind":30.74}}},
+    {"r":251,"n":"Juan","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":4,"pe":0,"pp":2,"gf":16,"gc":9,"dif":7,"pts":12,"pct":66.7,"ind":36.03,"ef":{"pj":6,"pg":4,"pe":0,"pp":2,"gf":16,"gc":9,"dif":7,"pts":12,"pct":66.7,"ind":20.3,"m":1},"anios":{"2025":{"pj":6,"pg":4,"pe":0,"pp":2,"gf":16,"gc":9,"dif":7,"pts":12,"pct":66.7,"ind":20.49}}},
+    {"r":252,"n":"Mikey","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":4,"pe":1,"pp":2,"gf":8,"gc":7,"dif":1,"pts":13,"pct":61.9,"ind":35.99,"ef":{"pj":7,"pg":4,"pe":1,"pp":2,"gf":8,"gc":7,"dif":1,"pts":13,"pct":61.9,"ind":18.9,"m":2},"anios":{"2024":{"pj":7,"pg":4,"pe":1,"pp":2,"gf":8,"gc":7,"dif":1,"pts":13,"pct":61.9,"ind":19.28}}},
+    {"r":253,"n":"Kev","e":"Solo eF","pjPes":0,"pjEf":102,"pj":102,"pg":48,"pe":13,"pp":41,"gf":234,"gc":180,"dif":54,"pts":157,"pct":51.3,"ind":35.97,"ef":{"pj":102,"pg":48,"pe":13,"pp":41,"gf":234,"gc":180,"dif":54,"pts":157,"pct":51.3,"ind":32.19,"m":16},"anios":{"2025":{"pj":45,"pg":23,"pe":4,"pp":18,"gf":112,"gc":79,"dif":33,"pts":73,"pct":54.1,"ind":31.33},"2026":{"pj":57,"pg":25,"pe":9,"pp":23,"gf":122,"gc":101,"dif":21,"pts":84,"pct":49.1,"ind":31.61}}},
+    {"r":254,"n":"Mateo","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":3,"pe":0,"pp":2,"gf":11,"gc":8,"dif":3,"pts":9,"pct":60.0,"ind":35.96,"ef":{"pj":5,"pg":3,"pe":0,"pp":2,"gf":11,"gc":8,"dif":3,"pts":9,"pct":60.0,"ind":53.23,"m":3},"anios":{"2026":{"pj":5,"pg":3,"pe":0,"pp":2,"gf":11,"gc":8,"dif":3,"pts":9,"pct":60.0,"ind":53.59}}},
+    {"r":255,"n":"LCs","e":"Solo eF","pjPes":0,"pjEf":10,"pj":10,"pg":5,"pe":1,"pp":4,"gf":19,"gc":13,"dif":6,"pts":16,"pct":53.3,"ind":35.89,"ef":{"pj":10,"pg":5,"pe":1,"pp":4,"gf":19,"gc":13,"dif":6,"pts":16,"pct":53.3,"ind":16.41,"m":3},"anios":{"2023":{"pj":6,"pg":4,"pe":1,"pp":1,"gf":14,"gc":6,"dif":8,"pts":13,"pct":72.2,"ind":22.52},"2024":{"pj":4,"pg":1,"pe":0,"pp":3,"gf":5,"gc":7,"dif":-2,"pts":3,"pct":25.0,"ind":7.36}}},
+    {"r":256,"n":"Kauann","e":"Solo eF","pjPes":0,"pjEf":11,"pj":11,"pg":5,"pe":2,"pp":4,"gf":13,"gc":18,"dif":-5,"pts":17,"pct":51.5,"ind":35.86,"ef":{"pj":11,"pg":5,"pe":2,"pp":4,"gf":13,"gc":18,"dif":-5,"pts":17,"pct":51.5,"ind":15.89,"m":3},"anios":{"2023":{"pj":11,"pg":5,"pe":2,"pp":4,"gf":13,"gc":18,"dif":-5,"pts":17,"pct":51.5,"ind":16.58}}},
+    {"r":257,"n":"Levi Lustoza","e":"Solo eF","pjPes":0,"pjEf":53,"pj":53,"pg":21,"pe":11,"pp":21,"gf":59,"gc":53,"dif":6,"pts":74,"pct":46.5,"ind":35.82,"ef":{"pj":53,"pg":21,"pe":11,"pp":21,"gf":59,"gc":53,"dif":6,"pts":74,"pct":46.5,"ind":15.78,"m":9},"anios":{"2023":{"pj":39,"pg":15,"pe":9,"pp":15,"gf":38,"gc":33,"dif":5,"pts":54,"pct":46.2,"ind":17.14},"2024":{"pj":14,"pg":6,"pe":2,"pp":6,"gf":21,"gc":20,"dif":1,"pts":20,"pct":47.6,"ind":15.77}}},
+    {"r":258,"n":"Picado","e":"Solo PES","pjPes":35,"pjEf":0,"pj":35,"pg":8,"pe":13,"pp":14,"gf":60,"gc":67,"dif":-7,"pts":37,"pct":35.2,"ind":35.77,"pes":{"pj":35,"pg":8,"pe":13,"pp":14,"gf":60,"gc":67,"dif":-7,"pts":37,"pct":35.2,"ind":30.42}},
+    {"r":259,"n":"Caianz","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":3,"pe":1,"pp":1,"gf":12,"gc":6,"dif":6,"pts":10,"pct":66.7,"ind":35.64,"ef":{"pj":5,"pg":3,"pe":1,"pp":1,"gf":12,"gc":6,"dif":6,"pts":10,"pct":66.7,"ind":37.75,"m":1},"anios":{"2023":{"pj":5,"pg":3,"pe":1,"pp":1,"gf":12,"gc":6,"dif":6,"pts":10,"pct":66.7,"ind":38.16}}},
+    {"r":260,"n":"Miguel","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":3,"pe":0,"pp":1,"gf":6,"gc":3,"dif":3,"pts":9,"pct":75.0,"ind":35.58,"ef":{"pj":4,"pg":3,"pe":0,"pp":1,"gf":6,"gc":3,"dif":3,"pts":9,"pct":75.0,"ind":22.73,"m":1},"anios":{"2023":{"pj":4,"pg":3,"pe":0,"pp":1,"gf":6,"gc":3,"dif":3,"pts":9,"pct":75.0,"ind":23.09}}},
+    {"r":261,"n":"Nrc","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":3,"pe":0,"pp":1,"gf":8,"gc":4,"dif":4,"pts":9,"pct":75.0,"ind":35.58,"ef":{"pj":4,"pg":3,"pe":0,"pp":1,"gf":8,"gc":4,"dif":4,"pts":9,"pct":75.0,"ind":22.73,"m":1},"anios":{"2025":{"pj":4,"pg":3,"pe":0,"pp":1,"gf":8,"gc":4,"dif":4,"pts":9,"pct":75.0,"ind":22.87}}},
+    {"r":262,"n":"Guilherme Victor","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":3,"pe":0,"pp":2,"gf":6,"gc":5,"dif":1,"pts":9,"pct":60.0,"ind":35.56,"ef":{"pj":5,"pg":3,"pe":0,"pp":2,"gf":6,"gc":5,"dif":1,"pts":9,"pct":60.0,"ind":41.56,"m":2},"anios":{"2023":{"pj":5,"pg":3,"pe":0,"pp":2,"gf":6,"gc":5,"dif":1,"pts":9,"pct":60.0,"ind":41.93}}},
+    {"r":263,"n":"Maty","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":3,"pe":3,"pp":2,"gf":11,"gc":7,"dif":4,"pts":12,"pct":50.0,"ind":35.55,"ef":{"pj":8,"pg":3,"pe":3,"pp":2,"gf":11,"gc":7,"dif":4,"pts":12,"pct":50.0,"ind":33.97,"m":2},"anios":{"2024":{"pj":7,"pg":3,"pe":3,"pp":1,"gf":10,"gc":5,"dif":5,"pts":12,"pct":57.1,"ind":34.47},"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":264,"n":"Elvis Souza","e":"Solo PES","pjPes":9,"pjEf":0,"pj":9,"pg":2,"pe":4,"pp":3,"gf":9,"gc":13,"dif":-4,"pts":10,"pct":37.0,"ind":35.53,"pes":{"pj":9,"pg":2,"pe":4,"pp":3,"gf":9,"gc":13,"dif":-4,"pts":10,"pct":37.0,"ind":28.98}},
+    {"r":265,"n":"Lucas Nub","e":"Solo eF","pjPes":0,"pjEf":15,"pj":15,"pg":10,"pe":2,"pp":3,"gf":31,"gc":14,"dif":17,"pts":32,"pct":71.1,"ind":35.52,"ef":{"pj":15,"pg":10,"pe":2,"pp":3,"gf":31,"gc":14,"dif":17,"pts":32,"pct":71.1,"ind":37.51,"m":2},"anios":{"2024":{"pj":15,"pg":10,"pe":2,"pp":3,"gf":31,"gc":14,"dif":17,"pts":32,"pct":71.1,"ind":34.03}}},
+    {"r":266,"n":"Angel V","e":"Solo eF","pjPes":0,"pjEf":141,"pj":141,"pg":46,"pe":37,"pp":58,"gf":196,"gc":216,"dif":-20,"pts":175,"pct":41.4,"ind":35.4,"ef":{"pj":141,"pg":46,"pe":37,"pp":58,"gf":196,"gc":216,"dif":-20,"pts":175,"pct":41.4,"ind":25.86,"m":23},"anios":{"2023":{"pj":37,"pg":13,"pe":9,"pp":15,"gf":49,"gc":53,"dif":-4,"pts":48,"pct":43.2,"ind":25.31},"2024":{"pj":87,"pg":31,"pe":23,"pp":33,"gf":130,"gc":131,"dif":-1,"pts":116,"pct":44.4,"ind":27.45},"2025":{"pj":17,"pg":2,"pe":5,"pp":10,"gf":17,"gc":32,"dif":-15,"pts":11,"pct":21.6,"ind":5.72}}},
+    {"r":267,"n":"Vitinho","e":"Solo eF","pjPes":0,"pjEf":35,"pj":35,"pg":14,"pe":13,"pp":8,"gf":55,"gc":40,"dif":15,"pts":55,"pct":52.4,"ind":35.37,"ef":{"pj":35,"pg":14,"pe":13,"pp":8,"gf":55,"gc":40,"dif":15,"pts":55,"pct":52.4,"ind":32.02,"m":7},"anios":{"2023":{"pj":5,"pg":3,"pe":2,"pp":0,"gf":11,"gc":3,"dif":8,"pts":11,"pct":73.3,"ind":46.06},"2024":{"pj":30,"pg":11,"pe":11,"pp":8,"gf":44,"gc":37,"dif":7,"pts":44,"pct":48.9,"ind":26.71}}},
+    {"r":268,"n":"José S","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":2,"pe":0,"pp":1,"gf":5,"gc":4,"dif":1,"pts":6,"pct":66.7,"ind":35.32,"ef":{"pj":3,"pg":2,"pe":0,"pp":1,"gf":5,"gc":4,"dif":1,"pts":6,"pct":66.7,"ind":43.59,"m":2},"anios":{"2023":{"pj":3,"pg":2,"pe":0,"pp":1,"gf":5,"gc":4,"dif":1,"pts":6,"pct":66.7,"ind":44.56}}},
+    {"r":269,"n":"Erik","e":"Solo eF","pjPes":0,"pjEf":29,"pj":29,"pg":14,"pe":2,"pp":13,"gf":43,"gc":41,"dif":2,"pts":44,"pct":50.6,"ind":35.28,"ef":{"pj":29,"pg":14,"pe":2,"pp":13,"gf":43,"gc":41,"dif":2,"pts":44,"pct":50.6,"ind":36.59,"m":5},"anios":{"2026":{"pj":29,"pg":14,"pe":2,"pp":13,"gf":43,"gc":41,"dif":2,"pts":44,"pct":50.6,"ind":37.97}}},
+    {"r":270,"n":"Cardenas","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":3,"pe":0,"pp":2,"gf":13,"gc":9,"dif":4,"pts":9,"pct":60.0,"ind":35.17,"ef":{"pj":5,"pg":3,"pe":0,"pp":2,"gf":13,"gc":9,"dif":4,"pts":9,"pct":60.0,"ind":35.73,"m":1},"anios":{"2025":{"pj":5,"pg":3,"pe":0,"pp":2,"gf":13,"gc":9,"dif":4,"pts":9,"pct":60.0,"ind":35.87}}},
+    {"r":271,"n":"Alda","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":3,"pe":1,"pp":2,"gf":8,"gc":11,"dif":-3,"pts":10,"pct":55.6,"ind":35.1,"ef":{"pj":6,"pg":3,"pe":1,"pp":2,"gf":8,"gc":11,"dif":-3,"pts":10,"pct":55.6,"ind":16.92,"m":1},"anios":{"2024":{"pj":6,"pg":3,"pe":1,"pp":2,"gf":8,"gc":11,"dif":-3,"pts":10,"pct":55.6,"ind":17.41}}},
+    {"r":272,"n":"Akir","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":4,"pe":0,"pp":4,"gf":12,"gc":12,"dif":0,"pts":12,"pct":50.0,"ind":35.08,"ef":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":12,"gc":12,"dif":0,"pts":12,"pct":50.0,"ind":15.3,"m":2},"anios":{"2025":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":12,"gc":12,"dif":0,"pts":12,"pct":50.0,"ind":15.49}}},
+    {"r":273,"n":"Maikel","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":4,"pe":0,"pp":4,"gf":13,"gc":16,"dif":-3,"pts":12,"pct":50.0,"ind":35.08,"ef":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":13,"gc":16,"dif":-3,"pts":12,"pct":50.0,"ind":15.3,"m":2},"anios":{"2023":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":13,"gc":16,"dif":-3,"pts":12,"pct":50.0,"ind":15.79}}},
+    {"r":274,"n":"Aldemir","e":"Solo eF","pjPes":0,"pjEf":27,"pj":27,"pg":13,"pe":4,"pp":10,"gf":44,"gc":39,"dif":5,"pts":43,"pct":53.1,"ind":35.06,"ef":{"pj":27,"pg":13,"pe":4,"pp":10,"gf":44,"gc":39,"dif":5,"pts":43,"pct":53.1,"ind":25.64,"m":6},"anios":{"2023":{"pj":25,"pg":13,"pe":4,"pp":8,"gf":43,"gc":35,"dif":8,"pts":43,"pct":57.3,"ind":28.25},"2024":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":1,"gc":4,"dif":-3,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":275,"n":"RN","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":2,"pe":0,"pp":1,"gf":6,"gc":4,"dif":2,"pts":6,"pct":66.7,"ind":35.02,"ef":{"pj":3,"pg":2,"pe":0,"pp":1,"gf":6,"gc":4,"dif":2,"pts":6,"pct":66.7,"ind":55.15,"m":1},"anios":{"2026":{"pj":3,"pg":2,"pe":0,"pp":1,"gf":6,"gc":4,"dif":2,"pts":6,"pct":66.7,"ind":55.39}}},
+    {"r":276,"n":"Miguel CL","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":2,"pe":0,"pp":0,"gf":3,"gc":2,"dif":1,"pts":6,"pct":100.0,"ind":34.98,"ef":{"pj":2,"pg":2,"pe":0,"pp":0,"gf":3,"gc":2,"dif":1,"pts":6,"pct":100.0,"ind":30.15,"m":2},"anios":{"2024":{"pj":2,"pg":2,"pe":0,"pp":0,"gf":3,"gc":2,"dif":1,"pts":6,"pct":100.0,"ind":30.33}}},
+    {"r":277,"n":"Gabo","e":"Solo eF","pjPes":0,"pjEf":20,"pj":20,"pg":10,"pe":5,"pp":5,"gf":34,"gc":21,"dif":13,"pts":35,"pct":58.3,"ind":34.96,"ef":{"pj":20,"pg":10,"pe":5,"pp":5,"gf":34,"gc":21,"dif":13,"pts":35,"pct":58.3,"ind":18.26,"m":6},"anios":{"2025":{"pj":20,"pg":10,"pe":5,"pp":5,"gf":34,"gc":21,"dif":13,"pts":35,"pct":58.3,"ind":18.41}}},
+    {"r":278,"n":"GabyGol","e":"Solo eF","pjPes":0,"pjEf":24,"pj":24,"pg":12,"pe":2,"pp":10,"gf":35,"gc":30,"dif":5,"pts":38,"pct":52.8,"ind":34.87,"ef":{"pj":24,"pg":12,"pe":2,"pp":10,"gf":35,"gc":30,"dif":5,"pts":38,"pct":52.8,"ind":28.4,"m":2},"anios":{"2024":{"pj":24,"pg":12,"pe":2,"pp":10,"gf":35,"gc":30,"dif":5,"pts":38,"pct":52.8,"ind":26.56}}},
+    {"r":279,"n":"Alex Lima","e":"Solo eF","pjPes":0,"pjEf":28,"pj":28,"pg":12,"pe":7,"pp":9,"gf":28,"gc":21,"dif":7,"pts":43,"pct":51.2,"ind":34.73,"ef":{"pj":28,"pg":12,"pe":7,"pp":9,"gf":28,"gc":21,"dif":7,"pts":43,"pct":51.2,"ind":25.65,"m":5},"anios":{"2023":{"pj":28,"pg":12,"pe":7,"pp":9,"gf":28,"gc":21,"dif":7,"pts":43,"pct":51.2,"ind":26.99}}},
+    {"r":280,"n":"Suricato","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":2,"pe":1,"pp":1,"gf":7,"gc":5,"dif":2,"pts":7,"pct":58.3,"ind":34.66,"ef":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":7,"gc":5,"dif":2,"pts":7,"pct":58.3,"ind":35.18,"m":2},"anios":{"2025":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":7,"gc":5,"dif":2,"pts":7,"pct":58.3,"ind":35.29}}},
+    {"r":281,"n":"Hector Gauto","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":2,"pe":1,"pp":1,"gf":12,"gc":4,"dif":8,"pts":7,"pct":58.3,"ind":34.6,"ef":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":12,"gc":4,"dif":8,"pts":7,"pct":58.3,"ind":17.68,"m":1},"anios":{"2023":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":12,"gc":4,"dif":8,"pts":7,"pct":58.3,"ind":17.96}}},
+    {"r":282,"n":"Weverton","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":2,"pe":1,"pp":1,"gf":7,"gc":8,"dif":-1,"pts":7,"pct":58.3,"ind":34.6,"ef":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":7,"gc":8,"dif":-1,"pts":7,"pct":58.3,"ind":17.68,"m":1},"anios":{"2025":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":7,"gc":8,"dif":-1,"pts":7,"pct":58.3,"ind":17.79}}},
+    {"r":283,"n":"Yonathan","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":2,"pe":1,"pp":1,"gf":6,"gc":4,"dif":2,"pts":7,"pct":58.3,"ind":34.6,"ef":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":6,"gc":4,"dif":2,"pts":7,"pct":58.3,"ind":29.34,"m":1},"anios":{"2025":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":6,"gc":4,"dif":2,"pts":7,"pct":58.3,"ind":29.45}}},
+    {"r":284,"n":"Poder","e":"Solo eF","pjPes":0,"pjEf":58,"pj":58,"pg":24,"pe":9,"pp":25,"gf":80,"gc":78,"dif":2,"pts":81,"pct":46.6,"ind":34.33,"ef":{"pj":58,"pg":24,"pe":9,"pp":25,"gf":80,"gc":78,"dif":2,"pts":81,"pct":46.6,"ind":31.29,"m":6},"anios":{"2024":{"pj":58,"pg":24,"pe":9,"pp":25,"gf":80,"gc":78,"dif":2,"pts":81,"pct":46.6,"ind":30.48}}},
+    {"r":285,"n":"ICON","e":"Solo eF","pjPes":0,"pjEf":29,"pj":29,"pg":12,"pe":6,"pp":11,"gf":43,"gc":40,"dif":3,"pts":42,"pct":48.3,"ind":34.27,"ef":{"pj":29,"pg":12,"pe":6,"pp":11,"gf":43,"gc":40,"dif":3,"pts":42,"pct":48.3,"ind":21.32,"m":10},"anios":{"2024":{"pj":24,"pg":11,"pe":4,"pp":9,"gf":38,"gc":33,"dif":5,"pts":37,"pct":51.4,"ind":21.54},"2025":{"pj":5,"pg":1,"pe":2,"pp":2,"gf":5,"gc":7,"dif":-2,"pts":5,"pct":33.3,"ind":10.06}}},
+    {"r":286,"n":"Charles Arturo","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":1,"pe":0,"pp":0,"gf":11,"gc":1,"dif":10,"pts":3,"pct":100.0,"ind":34.21,"ef":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":11,"gc":1,"dif":10,"pts":3,"pct":100.0,"ind":65.08,"m":1},"anios":{"2026":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":11,"gc":1,"dif":10,"pts":3,"pct":100.0,"ind":65.2}}},
+    {"r":287,"n":"Kaio","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":1,"pe":0,"pp":0,"gf":8,"gc":3,"dif":5,"pts":3,"pct":100.0,"ind":34.21,"ef":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":8,"gc":3,"dif":5,"pts":3,"pct":100.0,"ind":65.08,"m":1},"anios":{"2026":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":8,"gc":3,"dif":5,"pts":3,"pct":100.0,"ind":65.2}}},
+    {"r":288,"n":"Maty G","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":1,"pe":0,"pp":0,"gf":1,"gc":0,"dif":1,"pts":3,"pct":100.0,"ind":34.21,"ef":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":1,"gc":0,"dif":1,"pts":3,"pct":100.0,"ind":65.08,"m":1},"anios":{"2025":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":1,"gc":0,"dif":1,"pts":3,"pct":100.0,"ind":65.12}}},
+    {"r":289,"n":"Vt7","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":1,"pe":0,"pp":0,"gf":3,"gc":1,"dif":2,"pts":3,"pct":100.0,"ind":34.21,"ef":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":3,"gc":1,"dif":2,"pts":3,"pct":100.0,"ind":65.08,"m":1},"anios":{"2025":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":3,"gc":1,"dif":2,"pts":3,"pct":100.0,"ind":65.12}}},
+    {"r":290,"n":"Well","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":2,"pe":2,"pp":2,"gf":7,"gc":6,"dif":1,"pts":8,"pct":44.4,"ind":34.17,"ef":{"pj":6,"pg":2,"pe":2,"pp":2,"gf":7,"gc":6,"dif":1,"pts":8,"pct":44.4,"ind":13.54,"m":2},"anios":{"2024":{"pj":6,"pg":2,"pe":2,"pp":2,"gf":7,"gc":6,"dif":1,"pts":8,"pct":44.4,"ind":13.77}}},
+    {"r":291,"n":"LZINN","e":"Solo eF","pjPes":0,"pjEf":12,"pj":12,"pg":7,"pe":1,"pp":4,"gf":24,"gc":12,"dif":12,"pts":22,"pct":61.1,"ind":34.15,"ef":{"pj":12,"pg":7,"pe":1,"pp":4,"gf":24,"gc":12,"dif":12,"pts":22,"pct":61.1,"ind":30.49,"m":4},"anios":{"2024":{"pj":12,"pg":7,"pe":1,"pp":4,"gf":24,"gc":12,"dif":12,"pts":22,"pct":61.1,"ind":28.38}}},
+    {"r":292,"n":"Kevinho","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":2,"pe":1,"pp":2,"gf":13,"gc":7,"dif":6,"pts":7,"pct":46.7,"ind":34.15,"ef":{"pj":5,"pg":2,"pe":1,"pp":2,"gf":13,"gc":7,"dif":6,"pts":7,"pct":46.7,"ind":25.84,"m":2},"anios":{"2025":{"pj":5,"pg":2,"pe":1,"pp":2,"gf":13,"gc":7,"dif":6,"pts":7,"pct":46.7,"ind":25.95}}},
+    {"r":293,"n":"Theuzin","e":"Solo eF","pjPes":0,"pjEf":24,"pj":24,"pg":10,"pe":3,"pp":11,"gf":28,"gc":26,"dif":2,"pts":33,"pct":45.8,"ind":34.06,"ef":{"pj":24,"pg":10,"pe":3,"pp":11,"gf":28,"gc":26,"dif":2,"pts":33,"pct":45.8,"ind":37.88,"m":7},"anios":{"2024":{"pj":8,"pg":4,"pe":1,"pp":3,"gf":10,"gc":6,"dif":4,"pts":13,"pct":54.2,"ind":41.96},"2025":{"pj":16,"pg":6,"pe":2,"pp":8,"gf":18,"gc":20,"dif":-2,"pts":20,"pct":41.7,"ind":30.52}}},
+    {"r":294,"n":"Ruddy","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":1,"pp":1,"gf":4,"gc":4,"dif":0,"pts":4,"pct":44.4,"ind":34.01,"ef":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":4,"gc":4,"dif":0,"pts":4,"pct":44.4,"ind":36.77,"m":1},"anios":{"2024":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":4,"gc":4,"dif":0,"pts":4,"pct":44.4,"ind":30.22}}},
+    {"r":295,"n":"Gbr","e":"Solo eF","pjPes":0,"pjEf":10,"pj":10,"pg":6,"pe":1,"pp":3,"gf":22,"gc":11,"dif":11,"pts":19,"pct":63.3,"ind":33.99,"ef":{"pj":10,"pg":6,"pe":1,"pp":3,"gf":22,"gc":11,"dif":11,"pts":19,"pct":63.3,"ind":33.03,"m":2},"anios":{"2025":{"pj":10,"pg":6,"pe":1,"pp":3,"gf":22,"gc":11,"dif":11,"pts":19,"pct":63.3,"ind":33.13}}},
+    {"r":296,"n":"Erick Alencar","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":8,"pe":1,"pp":5,"gf":18,"gc":5,"dif":13,"pts":25,"pct":59.5,"ind":33.94,"ef":{"pj":14,"pg":8,"pe":1,"pp":5,"gf":18,"gc":5,"dif":13,"pts":25,"pct":59.5,"ind":22.25,"m":4},"anios":{"2025":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":1,"gc":0,"dif":1,"pts":0,"pct":0.0,"ind":0.0},"2026":{"pj":12,"pg":8,"pe":1,"pp":3,"gf":17,"gc":5,"dif":12,"pts":25,"pct":69.4,"ind":28.03}}},
+    {"r":297,"n":"Sagaz","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":1,"pe":0,"pp":0,"gf":1,"gc":0,"dif":1,"pts":3,"pct":100.0,"ind":33.73,"ef":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":1,"gc":0,"dif":1,"pts":3,"pct":100.0,"ind":30.08,"m":1},"anios":{"2023":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":1,"gc":0,"dif":1,"pts":3,"pct":100.0,"ind":30.2}}},
+    {"r":298,"n":"Lucas S","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":1,"pe":4,"pp":1,"gf":6,"gc":8,"dif":-2,"pts":7,"pct":38.9,"ind":33.71,"ef":{"pj":6,"pg":1,"pe":4,"pp":1,"gf":6,"gc":8,"dif":-2,"pts":7,"pct":38.9,"ind":11.84,"m":3},"anios":{"2024":{"pj":6,"pg":1,"pe":4,"pp":1,"gf":6,"gc":8,"dif":-2,"pts":7,"pct":38.9,"ind":12.05}}},
+    {"r":299,"n":"Lucas Felix","e":"Solo eF","pjPes":0,"pjEf":11,"pj":11,"pg":6,"pe":2,"pp":3,"gf":17,"gc":12,"dif":5,"pts":20,"pct":60.6,"ind":33.68,"ef":{"pj":11,"pg":6,"pe":2,"pp":3,"gf":17,"gc":12,"dif":5,"pts":20,"pct":60.6,"ind":18.62,"m":3},"anios":{"2023":{"pj":11,"pg":6,"pe":2,"pp":3,"gf":17,"gc":12,"dif":5,"pts":20,"pct":60.6,"ind":19.23}}},
+    {"r":300,"n":"AlephCSS","e":"Solo eF","pjPes":0,"pjEf":24,"pj":24,"pg":11,"pe":2,"pp":11,"gf":27,"gc":23,"dif":4,"pts":35,"pct":48.6,"ind":33.67,"ef":{"pj":24,"pg":11,"pe":2,"pp":11,"gf":27,"gc":23,"dif":4,"pts":35,"pct":48.6,"ind":24.09,"m":7},"anios":{"2025":{"pj":17,"pg":8,"pe":2,"pp":7,"gf":20,"gc":13,"dif":7,"pts":26,"pct":51.0,"ind":15.83},"2026":{"pj":7,"pg":3,"pe":0,"pp":4,"gf":7,"gc":10,"dif":-3,"pts":9,"pct":42.9,"ind":30.79}}},
+    {"r":301,"n":"Mathias","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":8,"pe":0,"pp":6,"gf":25,"gc":18,"dif":7,"pts":24,"pct":57.1,"ind":33.56,"ef":{"pj":14,"pg":8,"pe":0,"pp":6,"gf":25,"gc":18,"dif":7,"pts":24,"pct":57.1,"ind":38.57,"m":4},"anios":{"2024":{"pj":6,"pg":4,"pe":0,"pp":2,"gf":14,"gc":6,"dif":8,"pts":12,"pct":66.7,"ind":39.41},"2025":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":11,"gc":12,"dif":-1,"pts":12,"pct":50.0,"ind":32.24}}},
+    {"r":302,"n":"Jafet","e":"Solo PES","pjPes":17,"pjEf":0,"pj":17,"pg":4,"pe":3,"pp":10,"gf":24,"gc":32,"dif":-8,"pts":15,"pct":29.4,"ind":33.55,"pes":{"pj":17,"pg":4,"pe":3,"pp":10,"gf":24,"gc":32,"dif":-8,"pts":15,"pct":29.4,"ind":26.78}},
+    {"r":303,"n":"Barba Ruiva","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":1,"pp":1,"gf":4,"gc":3,"dif":1,"pts":4,"pct":44.4,"ind":33.54,"ef":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":4,"gc":3,"dif":1,"pts":4,"pct":44.4,"ind":13.43,"m":2},"anios":{"2024":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":4,"gc":3,"dif":1,"pts":4,"pct":44.4,"ind":13.55}}},
+    {"r":304,"n":"Ferney","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":1,"pp":1,"gf":2,"gc":5,"dif":-3,"pts":4,"pct":44.4,"ind":33.54,"ef":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":2,"gc":5,"dif":-3,"pts":4,"pct":44.4,"ind":13.43,"m":1},"anios":{"2024":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":2,"gc":5,"dif":-3,"pts":4,"pct":44.4,"ind":13.55}}},
+    {"r":305,"n":"Marcos M","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":1,"pp":1,"gf":3,"gc":3,"dif":0,"pts":4,"pct":44.4,"ind":33.54,"ef":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":3,"gc":3,"dif":0,"pts":4,"pct":44.4,"ind":13.43,"m":2},"anios":{"2023":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":3,"gc":3,"dif":0,"pts":4,"pct":44.4,"ind":13.6}}},
+    {"r":306,"n":"Pepsi","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":1,"pp":1,"gf":3,"gc":3,"dif":0,"pts":4,"pct":44.4,"ind":33.54,"ef":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":3,"gc":3,"dif":0,"pts":4,"pct":44.4,"ind":13.43,"m":1},"anios":{"2024":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":3,"gc":3,"dif":0,"pts":4,"pct":44.4,"ind":13.55}}},
+    {"r":307,"n":"Elkin","e":"Solo eF","pjPes":0,"pjEf":16,"pj":16,"pg":8,"pe":1,"pp":7,"gf":22,"gc":29,"dif":-7,"pts":25,"pct":52.1,"ind":33.42,"ef":{"pj":16,"pg":8,"pe":1,"pp":7,"gf":22,"gc":29,"dif":-7,"pts":25,"pct":52.1,"ind":16.19,"m":6},"anios":{"2024":{"pj":4,"pg":3,"pe":0,"pp":1,"gf":4,"gc":2,"dif":2,"pts":9,"pct":75.0,"ind":22.99},"2025":{"pj":12,"pg":5,"pe":1,"pp":6,"gf":18,"gc":27,"dif":-9,"pts":16,"pct":44.4,"ind":13.57}}},
+    {"r":308,"n":"Alexsandre","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":1,"pe":0,"pp":1,"gf":2,"gc":2,"dif":0,"pts":3,"pct":50.0,"ind":33.42,"ef":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":2,"gc":2,"dif":0,"pts":3,"pct":50.0,"ind":15.08,"m":1},"anios":{"2023":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":2,"gc":2,"dif":0,"pts":3,"pct":50.0,"ind":15.2}}},
+    {"r":309,"n":"Jfc","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":1,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":3,"pct":50.0,"ind":33.42,"ef":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":3,"pct":50.0,"ind":15.08,"m":1},"anios":{"2026":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":3,"pct":50.0,"ind":15.2}}},
+    {"r":310,"n":"Luchito","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":1,"pe":0,"pp":1,"gf":6,"gc":3,"dif":3,"pts":3,"pct":50.0,"ind":33.42,"ef":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":6,"gc":3,"dif":3,"pts":3,"pct":50.0,"ind":15.08,"m":1},"anios":{"2024":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":6,"gc":3,"dif":3,"pts":3,"pct":50.0,"ind":15.36}}},
+    {"r":311,"n":"Saxofonista","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":1,"pe":0,"pp":1,"gf":3,"gc":3,"dif":0,"pts":3,"pct":50.0,"ind":33.42,"ef":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":3,"gc":3,"dif":0,"pts":3,"pct":50.0,"ind":15.08,"m":1},"anios":{"2026":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":3,"gc":3,"dif":0,"pts":3,"pct":50.0,"ind":15.2}}},
+    {"r":312,"n":"Kevin Gamer","e":"Solo eF","pjPes":0,"pjEf":10,"pj":10,"pg":6,"pe":1,"pp":3,"gf":15,"gc":12,"dif":3,"pts":19,"pct":63.3,"ind":33.41,"ef":{"pj":10,"pg":6,"pe":1,"pp":3,"gf":15,"gc":12,"dif":3,"pts":19,"pct":63.3,"ind":23.24,"m":2},"anios":{"2023":{"pj":10,"pg":6,"pe":1,"pp":3,"gf":15,"gc":12,"dif":3,"pts":19,"pct":63.3,"ind":23.61}}},
+    {"r":313,"n":"Inmortal","e":"Solo eF","pjPes":0,"pjEf":20,"pj":20,"pg":9,"pe":1,"pp":10,"gf":30,"gc":26,"dif":4,"pts":28,"pct":46.7,"ind":33.35,"ef":{"pj":20,"pg":9,"pe":1,"pp":10,"gf":30,"gc":26,"dif":4,"pts":28,"pct":46.7,"ind":14.67,"m":5},"anios":{"2023":{"pj":12,"pg":5,"pe":1,"pp":6,"gf":14,"gc":10,"dif":4,"pts":16,"pct":44.4,"ind":14.24},"2024":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":16,"gc":16,"dif":0,"pts":12,"pct":50.0,"ind":15.66}}},
+    {"r":314,"n":"Caio","e":"Solo eF","pjPes":0,"pjEf":25,"pj":25,"pg":10,"pe":3,"pp":12,"gf":40,"gc":42,"dif":-2,"pts":33,"pct":44.0,"ind":33.28,"ef":{"pj":25,"pg":10,"pe":3,"pp":12,"gf":40,"gc":42,"dif":-2,"pts":33,"pct":44.0,"ind":13.96,"m":7},"anios":{"2024":{"pj":24,"pg":10,"pe":3,"pp":11,"gf":39,"gc":40,"dif":-1,"pts":33,"pct":45.8,"ind":15.79},"2026":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":315,"n":"Jean Correa","e":"Solo PES","pjPes":3,"pjEf":0,"pj":3,"pg":0,"pe":1,"pp":2,"gf":0,"gc":6,"dif":-6,"pts":1,"pct":11.1,"ind":33.27,"pes":{"pj":3,"pg":0,"pe":1,"pp":2,"gf":0,"gc":6,"dif":-6,"pts":1,"pct":11.1,"ind":27.05}},
+    {"r":316,"n":"Marcelino","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":6,"pe":3,"pp":5,"gf":22,"gc":19,"dif":3,"pts":21,"pct":50.0,"ind":33.21,"ef":{"pj":14,"pg":6,"pe":3,"pp":5,"gf":22,"gc":19,"dif":3,"pts":21,"pct":50.0,"ind":30.63,"m":3},"anios":{"2026":{"pj":14,"pg":6,"pe":3,"pp":5,"gf":22,"gc":19,"dif":3,"pts":21,"pct":50.0,"ind":31.27}}},
+    {"r":317,"n":"Roney","e":"Solo eF","pjPes":0,"pjEf":46,"pj":46,"pg":21,"pe":8,"pp":17,"gf":87,"gc":83,"dif":4,"pts":71,"pct":51.4,"ind":33.01,"ef":{"pj":46,"pg":21,"pe":8,"pp":17,"gf":87,"gc":83,"dif":4,"pts":71,"pct":51.4,"ind":32.27,"m":7},"anios":{"2026":{"pj":46,"pg":21,"pe":8,"pp":17,"gf":87,"gc":83,"dif":4,"pts":71,"pct":51.4,"ind":34.34}}},
+    {"r":318,"n":"Alessandro","e":"Solo eF","pjPes":0,"pjEf":67,"pj":67,"pg":21,"pe":24,"pp":22,"gf":91,"gc":89,"dif":2,"pts":87,"pct":43.3,"ind":32.99,"ef":{"pj":67,"pg":21,"pe":24,"pp":22,"gf":91,"gc":89,"dif":2,"pts":87,"pct":43.3,"ind":27.52,"m":7},"anios":{"2023":{"pj":65,"pg":21,"pe":22,"pp":22,"gf":90,"gc":88,"dif":2,"pts":85,"pct":43.6,"ind":31.23},"2024":{"pj":2,"pg":0,"pe":2,"pp":0,"gf":1,"gc":1,"dif":0,"pts":2,"pct":33.3,"ind":10.11}}},
+    {"r":319,"n":"Gustavo","e":"Solo eF","pjPes":0,"pjEf":25,"pj":25,"pg":8,"pe":7,"pp":10,"gf":36,"gc":40,"dif":-4,"pts":31,"pct":41.3,"ind":32.94,"ef":{"pj":25,"pg":8,"pe":7,"pp":10,"gf":36,"gc":40,"dif":-4,"pts":31,"pct":41.3,"ind":29.45,"m":5},"anios":{"2026":{"pj":25,"pg":8,"pe":7,"pp":10,"gf":36,"gc":40,"dif":-4,"pts":31,"pct":41.3,"ind":30.46}}},
+    {"r":320,"n":"Barbara","e":"PES + eF","pjPes":12,"pjEf":38,"pj":50,"pg":20,"pe":9,"pp":21,"gf":32,"gc":55,"dif":-23,"pts":69,"pct":46.0,"ind":32.93,"pes":{"pj":12,"pg":6,"pe":1,"pp":5,"gf":15,"gc":15,"dif":0,"pts":19,"pct":52.8,"ind":38.13},"ef":{"pj":38,"pg":14,"pe":8,"pp":16,"gf":17,"gc":40,"dif":-23,"pts":50,"pct":43.9,"ind":25.83,"m":7},"anios":{"2023":{"pj":34,"pg":14,"pe":7,"pp":13,"gf":15,"gc":33,"dif":-18,"pts":49,"pct":48.0,"ind":33.2},"2025":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0},"2026":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":2,"gc":6,"dif":-4,"pts":1,"pct":16.7,"ind":4.92}}},
+    {"r":321,"n":"Michael","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":2,"pp":0,"gf":3,"gc":3,"dif":0,"pts":2,"pct":33.3,"ind":32.9,"ef":{"pj":2,"pg":0,"pe":2,"pp":0,"gf":3,"gc":3,"dif":0,"pts":2,"pct":33.3,"ind":21.72,"m":2},"anios":{"2023":{"pj":2,"pg":0,"pe":2,"pp":0,"gf":3,"gc":3,"dif":0,"pts":2,"pct":33.3,"ind":21.8}}},
+    {"r":322,"n":"Pato Batera","e":"Solo eF","pjPes":0,"pjEf":24,"pj":24,"pg":10,"pe":0,"pp":14,"gf":36,"gc":36,"dif":0,"pts":30,"pct":41.7,"ind":32.67,"ef":{"pj":24,"pg":10,"pe":0,"pp":14,"gf":36,"gc":36,"dif":0,"pts":30,"pct":41.7,"ind":13.11,"m":8},"anios":{"2023":{"pj":14,"pg":6,"pe":0,"pp":8,"gf":23,"gc":24,"dif":-1,"pts":18,"pct":42.9,"ind":13.74},"2024":{"pj":10,"pg":4,"pe":0,"pp":6,"gf":13,"gc":12,"dif":1,"pts":12,"pct":40.0,"ind":12.55}}},
+    {"r":323,"n":"Patzuken","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":1,"pp":0,"gf":0,"gc":0,"dif":0,"pts":1,"pct":33.3,"ind":32.66,"ef":{"pj":1,"pg":0,"pe":1,"pp":0,"gf":0,"gc":0,"dif":0,"pts":1,"pct":33.3,"ind":21.69,"m":1},"anios":{"2026":{"pj":1,"pg":0,"pe":1,"pp":0,"gf":0,"gc":0,"dif":0,"pts":1,"pct":33.3,"ind":21.73}}},
+    {"r":324,"n":"Theu","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":4,"pe":3,"pp":2,"gf":14,"gc":13,"dif":1,"pts":15,"pct":55.6,"ind":32.58,"ef":{"pj":9,"pg":4,"pe":3,"pp":2,"gf":14,"gc":13,"dif":1,"pts":15,"pct":55.6,"ind":34.43,"m":4},"anios":{"2026":{"pj":9,"pg":4,"pe":3,"pp":2,"gf":14,"gc":13,"dif":1,"pts":15,"pct":55.6,"ind":34.65}}},
+    {"r":325,"n":"Dantas","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":5,"pe":2,"pp":7,"gf":22,"gc":25,"dif":-3,"pts":17,"pct":40.5,"ind":32.51,"ef":{"pj":14,"pg":5,"pe":2,"pp":7,"gf":22,"gc":25,"dif":-3,"pts":17,"pct":40.5,"ind":47.5,"m":5},"anios":{"2023":{"pj":6,"pg":2,"pe":1,"pp":3,"gf":6,"gc":7,"dif":-1,"pts":7,"pct":38.9,"ind":46.98},"2024":{"pj":8,"pg":3,"pe":1,"pp":4,"gf":16,"gc":18,"dif":-2,"pts":10,"pct":41.7,"ind":38.09}}},
+    {"r":326,"n":"Andres Luis","e":"Solo eF","pjPes":0,"pjEf":10,"pj":10,"pg":5,"pe":3,"pp":2,"gf":20,"gc":12,"dif":8,"pts":18,"pct":60.0,"ind":32.43,"ef":{"pj":10,"pg":5,"pe":3,"pp":2,"gf":20,"gc":12,"dif":8,"pts":18,"pct":60.0,"ind":32.85,"m":1},"anios":{"2024":{"pj":10,"pg":5,"pe":3,"pp":2,"gf":20,"gc":12,"dif":8,"pts":18,"pct":60.0,"ind":29.04}}},
+    {"r":327,"n":"TSKINNG","e":"Solo eF","pjPes":0,"pjEf":17,"pj":17,"pg":6,"pe":4,"pp":7,"gf":22,"gc":23,"dif":-1,"pts":22,"pct":43.1,"ind":32.37,"ef":{"pj":17,"pg":6,"pe":4,"pp":7,"gf":22,"gc":23,"dif":-1,"pts":22,"pct":43.1,"ind":25.13,"m":5},"anios":{"2024":{"pj":17,"pg":6,"pe":4,"pp":7,"gf":22,"gc":23,"dif":-1,"pts":22,"pct":43.1,"ind":22.91}}},
+    {"r":328,"n":"Kendall","e":"Solo eF","pjPes":0,"pjEf":48,"pj":48,"pg":20,"pe":6,"pp":22,"gf":91,"gc":104,"dif":-13,"pts":66,"pct":45.8,"ind":32.37,"ef":{"pj":48,"pg":20,"pe":6,"pp":22,"gf":91,"gc":104,"dif":-13,"pts":66,"pct":45.8,"ind":26.95,"m":9},"anios":{"2023":{"pj":47,"pg":20,"pe":5,"pp":22,"gf":90,"gc":103,"dif":-13,"pts":65,"pct":46.1,"ind":29.22},"2024":{"pj":1,"pg":0,"pe":1,"pp":0,"gf":1,"gc":1,"dif":0,"pts":1,"pct":33.3,"ind":10.05}}},
+    {"r":329,"n":"TADALA7","e":"Solo eF","pjPes":0,"pjEf":42,"pj":42,"pg":18,"pe":4,"pp":20,"gf":60,"gc":75,"dif":-15,"pts":58,"pct":46.0,"ind":32.25,"ef":{"pj":42,"pg":18,"pe":4,"pp":20,"gf":60,"gc":75,"dif":-15,"pts":58,"pct":46.0,"ind":29.27,"m":7},"anios":{"2024":{"pj":36,"pg":17,"pe":3,"pp":16,"gf":53,"gc":58,"dif":-5,"pts":54,"pct":50.0,"ind":28.6},"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":5,"dif":-4,"pts":0,"pct":0.0,"ind":0.0},"2026":{"pj":5,"pg":1,"pe":1,"pp":3,"gf":6,"gc":12,"dif":-6,"pts":4,"pct":26.7,"ind":7.69}}},
+    {"r":330,"n":"Steven Seagal","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":4,"pe":0,"pp":3,"gf":12,"gc":11,"dif":1,"pts":12,"pct":57.1,"ind":32.14,"ef":{"pj":7,"pg":4,"pe":0,"pp":3,"gf":12,"gc":11,"dif":1,"pts":12,"pct":57.1,"ind":17.38,"m":2},"anios":{"2024":{"pj":7,"pg":4,"pe":0,"pp":3,"gf":12,"gc":11,"dif":1,"pts":12,"pct":57.1,"ind":17.53}}},
+    {"r":331,"n":"Isaac M","e":"Solo eF","pjPes":0,"pjEf":13,"pj":13,"pg":5,"pe":2,"pp":6,"gf":11,"gc":7,"dif":4,"pts":17,"pct":43.6,"ind":32.03,"ef":{"pj":13,"pg":5,"pe":2,"pp":6,"gf":11,"gc":7,"dif":4,"pts":17,"pct":43.6,"ind":13.47,"m":3},"anios":{"2024":{"pj":13,"pg":5,"pe":2,"pp":6,"gf":11,"gc":7,"dif":4,"pts":17,"pct":43.6,"ind":13.86}}},
+    {"r":332,"n":"Bermudez","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":5,"pe":3,"pp":6,"gf":22,"gc":22,"dif":0,"pts":18,"pct":42.9,"ind":32.02,"ef":{"pj":14,"pg":5,"pe":3,"pp":6,"gf":22,"gc":22,"dif":0,"pts":18,"pct":42.9,"ind":13.28,"m":2},"anios":{"2024":{"pj":14,"pg":5,"pe":3,"pp":6,"gf":22,"gc":22,"dif":0,"pts":18,"pct":42.9,"ind":13.89}}},
+    {"r":333,"n":"Ryan","e":"Solo eF","pjPes":0,"pjEf":15,"pj":15,"pg":6,"pe":1,"pp":8,"gf":21,"gc":25,"dif":-4,"pts":19,"pct":42.2,"ind":32.02,"ef":{"pj":15,"pg":6,"pe":1,"pp":8,"gf":21,"gc":25,"dif":-4,"pts":19,"pct":42.2,"ind":13.07,"m":5},"anios":{"2023":{"pj":12,"pg":6,"pe":1,"pp":5,"gf":20,"gc":19,"dif":1,"pts":19,"pct":52.8,"ind":17.09},"2024":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":1,"gc":6,"dif":-5,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":334,"n":"Sayan","e":"Solo eF","pjPes":0,"pjEf":35,"pj":35,"pg":13,"pe":8,"pp":14,"gf":57,"gc":56,"dif":1,"pts":47,"pct":44.8,"ind":31.98,"ef":{"pj":35,"pg":13,"pe":8,"pp":14,"gf":57,"gc":56,"dif":1,"pts":47,"pct":44.8,"ind":30.28,"m":12},"anios":{"2024":{"pj":11,"pg":3,"pe":2,"pp":6,"gf":18,"gc":22,"dif":-4,"pts":11,"pct":33.3,"ind":10.08},"2025":{"pj":24,"pg":10,"pe":6,"pp":8,"gf":39,"gc":34,"dif":5,"pts":36,"pct":50.0,"ind":40.15}}},
+    {"r":335,"n":"Pedrin","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":5,"pe":0,"pp":4,"gf":17,"gc":12,"dif":5,"pts":15,"pct":55.6,"ind":31.93,"ef":{"pj":9,"pg":5,"pe":0,"pp":4,"gf":17,"gc":12,"dif":5,"pts":15,"pct":55.6,"ind":16.85,"m":2},"anios":{"2024":{"pj":9,"pg":5,"pe":0,"pp":4,"gf":17,"gc":12,"dif":5,"pts":15,"pct":55.6,"ind":17.07}}},
+    {"r":336,"n":"Guille","e":"Solo eF","pjPes":0,"pjEf":29,"pj":29,"pg":9,"pe":5,"pp":15,"gf":52,"gc":66,"dif":-14,"pts":32,"pct":36.8,"ind":31.91,"ef":{"pj":29,"pg":9,"pe":5,"pp":15,"gf":52,"gc":66,"dif":-14,"pts":32,"pct":36.8,"ind":25.62,"m":9},"anios":{"2023":{"pj":21,"pg":8,"pe":4,"pp":9,"gf":47,"gc":54,"dif":-7,"pts":28,"pct":44.4,"ind":23.51},"2024":{"pj":8,"pg":1,"pe":1,"pp":6,"gf":5,"gc":12,"dif":-7,"pts":4,"pct":16.7,"ind":29.47}}},
+    {"r":337,"n":"Joss","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":13,"dif":1,"pts":12,"pct":50.0,"ind":31.82,"ef":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":13,"dif":1,"pts":12,"pct":50.0,"ind":26.9,"m":1},"anios":{"2025":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":13,"dif":1,"pts":12,"pct":50.0,"ind":26.89}}},
+    {"r":338,"n":"Malvadeza","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":14,"dif":0,"pts":12,"pct":50.0,"ind":31.82,"ef":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":14,"dif":0,"pts":12,"pct":50.0,"ind":26.9,"m":2},"anios":{"2024":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":14,"gc":14,"dif":0,"pts":12,"pct":50.0,"ind":23.72}}},
+    {"r":339,"n":"Ian","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":4,"pe":1,"pp":4,"gf":6,"gc":5,"dif":1,"pts":13,"pct":48.1,"ind":31.81,"ef":{"pj":9,"pg":4,"pe":1,"pp":4,"gf":6,"gc":5,"dif":1,"pts":13,"pct":48.1,"ind":26.37,"m":1},"anios":{"2025":{"pj":9,"pg":4,"pe":1,"pp":4,"gf":6,"gc":5,"dif":1,"pts":13,"pct":48.1,"ind":26.38}}},
+    {"r":340,"n":"Johan","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":4,"pe":1,"pp":4,"gf":13,"gc":9,"dif":4,"pts":13,"pct":48.1,"ind":31.81,"ef":{"pj":9,"pg":4,"pe":1,"pp":4,"gf":13,"gc":9,"dif":4,"pts":13,"pct":48.1,"ind":26.37,"m":4},"anios":{"2026":{"pj":9,"pg":4,"pe":1,"pp":4,"gf":13,"gc":9,"dif":4,"pts":13,"pct":48.1,"ind":26.69}}},
+    {"r":341,"n":"Zaid","e":"Solo eF","pjPes":0,"pjEf":27,"pj":27,"pg":8,"pe":6,"pp":13,"gf":28,"gc":43,"dif":-15,"pts":30,"pct":37.0,"ind":31.8,"ef":{"pj":27,"pg":8,"pe":6,"pp":13,"gf":28,"gc":43,"dif":-15,"pts":30,"pct":37.0,"ind":11.69,"m":6},"anios":{"2023":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":4,"gc":5,"dif":-1,"pts":3,"pct":33.3,"ind":10.05},"2024":{"pj":24,"pg":7,"pe":6,"pp":11,"gf":24,"gc":38,"dif":-14,"pts":27,"pct":37.5,"ind":12.13}}},
+    {"r":342,"n":"Reizin","e":"Solo eF","pjPes":0,"pjEf":17,"pj":17,"pg":6,"pe":5,"pp":6,"gf":18,"gc":18,"dif":0,"pts":23,"pct":45.1,"ind":31.73,"ef":{"pj":17,"pg":6,"pe":5,"pp":6,"gf":18,"gc":18,"dif":0,"pts":23,"pct":45.1,"ind":16.83,"m":4},"anios":{"2024":{"pj":17,"pg":6,"pe":5,"pp":6,"gf":18,"gc":18,"dif":0,"pts":23,"pct":45.1,"ind":16.27}}},
+    {"r":343,"n":"Héctor","e":"Solo eF","pjPes":0,"pjEf":12,"pj":12,"pg":5,"pe":2,"pp":5,"gf":16,"gc":19,"dif":-3,"pts":17,"pct":47.2,"ind":31.7,"ef":{"pj":12,"pg":5,"pe":2,"pp":5,"gf":16,"gc":19,"dif":-3,"pts":17,"pct":47.2,"ind":18.35,"m":2},"anios":{"2026":{"pj":12,"pg":5,"pe":2,"pp":5,"gf":16,"gc":19,"dif":-3,"pts":17,"pct":47.2,"ind":18.63}}},
+    {"r":344,"n":"Leroy","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":3,"pe":2,"pp":2,"gf":12,"gc":12,"dif":0,"pts":11,"pct":52.4,"ind":31.69,"ef":{"pj":7,"pg":3,"pe":2,"pp":2,"gf":12,"gc":12,"dif":0,"pts":11,"pct":52.4,"ind":15.93,"m":2},"anios":{"2024":{"pj":7,"pg":3,"pe":2,"pp":2,"gf":12,"gc":12,"dif":0,"pts":11,"pct":52.4,"ind":16.05}}},
+    {"r":345,"n":"Alemão","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":4,"pe":1,"pp":4,"gf":12,"gc":11,"dif":1,"pts":13,"pct":48.1,"ind":31.67,"ef":{"pj":9,"pg":4,"pe":1,"pp":4,"gf":12,"gc":11,"dif":1,"pts":13,"pct":48.1,"ind":14.71,"m":3},"anios":{"2023":{"pj":9,"pg":4,"pe":1,"pp":4,"gf":12,"gc":11,"dif":1,"pts":13,"pct":48.1,"ind":15.04}}},
+    {"r":346,"n":"JAMG","e":"PES + eF","pjPes":8,"pjEf":27,"pj":35,"pg":13,"pe":8,"pp":14,"gf":42,"gc":58,"dif":-16,"pts":47,"pct":44.8,"ind":31.66,"pes":{"pj":8,"pg":6,"pe":1,"pp":1,"gf":14,"gc":8,"dif":6,"pts":19,"pct":79.2,"ind":42.43},"ef":{"pj":27,"pg":7,"pe":7,"pp":13,"gf":28,"gc":50,"dif":-22,"pts":28,"pct":34.6,"ind":22.34,"m":12},"anios":{"2023":{"pj":14,"pg":4,"pe":4,"pp":6,"gf":16,"gc":17,"dif":-1,"pts":16,"pct":38.1,"ind":47.18},"2024":{"pj":9,"pg":2,"pe":3,"pp":4,"gf":11,"gc":20,"dif":-9,"pts":9,"pct":33.3,"ind":10.19},"2025":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":3,"pct":50.0,"ind":14.37},"2026":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":1,"gc":12,"dif":-11,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":347,"n":"Dan","e":"Solo eF","pjPes":0,"pjEf":11,"pj":11,"pg":4,"pe":3,"pp":4,"gf":15,"gc":15,"dif":0,"pts":15,"pct":45.5,"ind":31.64,"ef":{"pj":11,"pg":4,"pe":3,"pp":4,"gf":15,"gc":15,"dif":0,"pts":15,"pct":45.5,"ind":13.95,"m":3},"anios":{"2024":{"pj":11,"pg":4,"pe":3,"pp":4,"gf":15,"gc":15,"dif":0,"pts":15,"pct":45.5,"ind":14.19}}},
+    {"r":348,"n":"Yahir","e":"Solo eF","pjPes":0,"pjEf":11,"pj":11,"pg":4,"pe":2,"pp":5,"gf":18,"gc":14,"dif":4,"pts":14,"pct":42.4,"ind":31.64,"ef":{"pj":11,"pg":4,"pe":2,"pp":5,"gf":18,"gc":14,"dif":4,"pts":14,"pct":42.4,"ind":13.05,"m":2},"anios":{"2024":{"pj":11,"pg":4,"pe":2,"pp":5,"gf":18,"gc":14,"dif":4,"pts":14,"pct":42.4,"ind":13.34}}},
+    {"r":349,"n":"Oliver","e":"Solo eF","pjPes":0,"pjEf":24,"pj":24,"pg":7,"pe":5,"pp":12,"gf":23,"gc":24,"dif":-1,"pts":26,"pct":36.1,"ind":31.44,"ef":{"pj":24,"pg":7,"pe":5,"pp":12,"gf":23,"gc":24,"dif":-1,"pts":26,"pct":36.1,"ind":11.31,"m":9},"anios":{"2024":{"pj":6,"pg":2,"pe":3,"pp":1,"gf":5,"gc":4,"dif":1,"pts":9,"pct":50.0,"ind":15.49},"2025":{"pj":18,"pg":5,"pe":2,"pp":11,"gf":18,"gc":20,"dif":-2,"pts":17,"pct":31.5,"ind":9.24}}},
+    {"r":350,"n":"Falcão","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":3,"pe":0,"pp":3,"gf":12,"gc":10,"dif":2,"pts":9,"pct":50.0,"ind":31.37,"ef":{"pj":6,"pg":3,"pe":0,"pp":3,"gf":12,"gc":10,"dif":2,"pts":9,"pct":50.0,"ind":26.83,"m":2},"anios":{"2023":{"pj":6,"pg":3,"pe":0,"pp":3,"gf":12,"gc":10,"dif":2,"pts":9,"pct":50.0,"ind":26.99}}},
+    {"r":351,"n":"Bauti","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":4,"pe":0,"pp":4,"gf":12,"gc":11,"dif":1,"pts":12,"pct":50.0,"ind":31.35,"ef":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":12,"gc":11,"dif":1,"pts":12,"pct":50.0,"ind":15.17,"m":2},"anios":{"2024":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":12,"gc":11,"dif":1,"pts":12,"pct":50.0,"ind":15.12}}},
+    {"r":352,"n":"Edu","e":"Solo eF","pjPes":0,"pjEf":31,"pj":31,"pg":14,"pe":1,"pp":16,"gf":52,"gc":52,"dif":0,"pts":43,"pct":46.2,"ind":31.31,"ef":{"pj":31,"pg":14,"pe":1,"pp":16,"gf":52,"gc":52,"dif":0,"pts":43,"pct":46.2,"ind":29.41,"m":5},"anios":{"2025":{"pj":20,"pg":11,"pe":1,"pp":8,"gf":35,"gc":31,"dif":4,"pts":34,"pct":56.7,"ind":37.84},"2026":{"pj":11,"pg":3,"pe":0,"pp":8,"gf":17,"gc":21,"dif":-4,"pts":9,"pct":27.3,"ind":7.49}}},
+    {"r":353,"n":"Nelson F","e":"Solo eF","pjPes":0,"pjEf":45,"pj":45,"pg":16,"pe":10,"pp":19,"gf":33,"gc":37,"dif":-4,"pts":58,"pct":43.0,"ind":31.28,"ef":{"pj":45,"pg":16,"pe":10,"pp":19,"gf":33,"gc":37,"dif":-4,"pts":58,"pct":43.0,"ind":25.85,"m":7},"anios":{"2023":{"pj":45,"pg":16,"pe":10,"pp":19,"gf":33,"gc":37,"dif":-4,"pts":58,"pct":43.0,"ind":27.66}}},
+    {"r":354,"n":"Jm","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":3,"pe":1,"pp":5,"gf":10,"gc":12,"dif":-2,"pts":10,"pct":37.0,"ind":31.26,"ef":{"pj":9,"pg":3,"pe":1,"pp":5,"gf":10,"gc":12,"dif":-2,"pts":10,"pct":37.0,"ind":46.29,"m":3},"anios":{"2024":{"pj":9,"pg":3,"pe":1,"pp":5,"gf":10,"gc":12,"dif":-2,"pts":10,"pct":37.0,"ind":36.36}}},
+    {"r":355,"n":"Alexis","e":"Solo eF","pjPes":0,"pjEf":28,"pj":28,"pg":8,"pe":5,"pp":15,"gf":20,"gc":42,"dif":-22,"pts":29,"pct":34.5,"ind":31.25,"ef":{"pj":28,"pg":8,"pe":5,"pp":15,"gf":20,"gc":42,"dif":-22,"pts":29,"pct":34.5,"ind":10.83,"m":9},"anios":{"2023":{"pj":24,"pg":8,"pe":5,"pp":11,"gf":19,"gc":32,"dif":-13,"pts":29,"pct":40.3,"ind":13.55},"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":2,"dif":-2,"pts":0,"pct":0.0,"ind":0.0},"2025":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":1,"gc":8,"dif":-7,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":356,"n":"G7","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":3,"pe":0,"pp":3,"gf":11,"gc":8,"dif":3,"pts":9,"pct":50.0,"ind":31.23,"ef":{"pj":6,"pg":3,"pe":0,"pp":3,"gf":11,"gc":8,"dif":3,"pts":9,"pct":50.0,"ind":15.16,"m":2},"anios":{"2025":{"pj":6,"pg":3,"pe":0,"pp":3,"gf":11,"gc":8,"dif":3,"pts":9,"pct":50.0,"ind":15.1}}},
+    {"r":357,"n":"Leonel Retamal","e":"Solo eF","pjPes":0,"pjEf":10,"pj":10,"pg":4,"pe":0,"pp":6,"gf":17,"gc":23,"dif":-6,"pts":12,"pct":40.0,"ind":31.23,"ef":{"pj":10,"pg":4,"pe":0,"pp":6,"gf":17,"gc":23,"dif":-6,"pts":12,"pct":40.0,"ind":12.23,"m":2},"anios":{"2024":{"pj":10,"pg":4,"pe":0,"pp":6,"gf":17,"gc":23,"dif":-6,"pts":12,"pct":40.0,"ind":12.55}}},
+    {"r":358,"n":"Fernando R","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":2,"pe":1,"pp":3,"gf":8,"gc":12,"dif":-4,"pts":7,"pct":38.9,"ind":31.17,"ef":{"pj":6,"pg":2,"pe":1,"pp":3,"gf":8,"gc":12,"dif":-4,"pts":7,"pct":38.9,"ind":32.22,"m":1},"anios":{"2024":{"pj":6,"pg":2,"pe":1,"pp":3,"gf":8,"gc":12,"dif":-4,"pts":7,"pct":38.9,"ind":26.48}}},
+    {"r":359,"n":"Joao Guilherme","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":2,"pe":0,"pp":1,"gf":4,"gc":3,"dif":1,"pts":6,"pct":66.7,"ind":31.14,"ef":{"pj":3,"pg":2,"pe":0,"pp":1,"gf":4,"gc":3,"dif":1,"pts":6,"pct":66.7,"ind":20.09,"m":1},"anios":{"2026":{"pj":3,"pg":2,"pe":0,"pp":1,"gf":4,"gc":3,"dif":1,"pts":6,"pct":66.7,"ind":20.12}}},
+    {"r":360,"n":"Gabriel Angulo","e":"Solo eF","pjPes":0,"pjEf":20,"pj":20,"pg":6,"pe":3,"pp":11,"gf":22,"gc":30,"dif":-8,"pts":21,"pct":35.0,"ind":31.02,"ef":{"pj":20,"pg":6,"pe":3,"pp":11,"gf":22,"gc":30,"dif":-8,"pts":21,"pct":35.0,"ind":10.85,"m":7},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":0,"dif":1,"pts":0,"pct":0.0,"ind":0.0},"2025":{"pj":19,"pg":6,"pe":3,"pp":10,"gf":21,"gc":30,"dif":-9,"pts":21,"pct":36.8,"ind":11.32}}},
+    {"r":361,"n":"GIAN","e":"Solo eF","pjPes":0,"pjEf":45,"pj":45,"pg":16,"pe":10,"pp":19,"gf":54,"gc":60,"dif":-6,"pts":58,"pct":43.0,"ind":31.0,"ef":{"pj":45,"pg":16,"pe":10,"pp":19,"gf":54,"gc":60,"dif":-6,"pts":58,"pct":43.0,"ind":23.84,"m":6},"anios":{"2024":{"pj":45,"pg":16,"pe":10,"pp":19,"gf":54,"gc":60,"dif":-6,"pts":58,"pct":43.0,"ind":22.99}}},
+    {"r":362,"n":"Paulo","e":"Solo eF","pjPes":0,"pjEf":29,"pj":29,"pg":6,"pe":11,"pp":12,"gf":22,"gc":36,"dif":-14,"pts":29,"pct":33.3,"ind":31.0,"ef":{"pj":29,"pg":6,"pe":11,"pp":12,"gf":22,"gc":36,"dif":-14,"pts":29,"pct":33.3,"ind":10.51,"m":8},"anios":{"2024":{"pj":28,"pg":5,"pe":11,"pp":12,"gf":21,"gc":36,"dif":-15,"pts":26,"pct":31.0,"ind":9.66},"2025":{"pj":1,"pg":1,"pe":0,"pp":0,"gf":1,"gc":0,"dif":1,"pts":3,"pct":100.0,"ind":30.12}}},
+    {"r":363,"n":"Aczino","e":"Solo PES","pjPes":5,"pjEf":0,"pj":5,"pg":0,"pe":0,"pp":5,"gf":3,"gc":7,"dif":-4,"pts":0,"pct":0.0,"ind":30.99,"pes":{"pj":5,"pg":0,"pe":0,"pp":5,"gf":3,"gc":7,"dif":-4,"pts":0,"pct":0.0,"ind":24.0}},
+    {"r":364,"n":"Andres Tm","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":2,"pe":0,"pp":2,"gf":3,"gc":6,"dif":-3,"pts":6,"pct":50.0,"ind":30.84,"ef":{"pj":4,"pg":2,"pe":0,"pp":2,"gf":3,"gc":6,"dif":-3,"pts":6,"pct":50.0,"ind":26.75,"m":1},"anios":{"2026":{"pj":4,"pg":2,"pe":0,"pp":2,"gf":3,"gc":6,"dif":-3,"pts":6,"pct":50.0,"ind":26.79}}},
+    {"r":365,"n":"Pituzera","e":"Solo eF","pjPes":0,"pjEf":16,"pj":16,"pg":10,"pe":1,"pp":5,"gf":30,"gc":18,"dif":12,"pts":31,"pct":64.6,"ind":30.82,"ef":{"pj":16,"pg":10,"pe":1,"pp":5,"gf":30,"gc":18,"dif":12,"pts":31,"pct":64.6,"ind":19.91,"m":1},"anios":{"2025":{"pj":16,"pg":10,"pe":1,"pp":5,"gf":30,"gc":18,"dif":12,"pts":31,"pct":64.6,"ind":19.63}}},
+    {"r":366,"n":"Mayorquin","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":2,"pe":2,"pp":3,"gf":10,"gc":13,"dif":-3,"pts":8,"pct":38.1,"ind":30.81,"ef":{"pj":7,"pg":2,"pe":2,"pp":3,"gf":10,"gc":13,"dif":-3,"pts":8,"pct":38.1,"ind":27.15,"m":3},"anios":{"2025":{"pj":5,"pg":2,"pe":1,"pp":2,"gf":7,"gc":8,"dif":-1,"pts":7,"pct":46.7,"ind":29.84},"2026":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":3,"gc":5,"dif":-2,"pts":1,"pct":16.7,"ind":4.92}}},
+    {"r":367,"n":"Savio Gabriel","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":2,"pe":3,"pp":3,"gf":8,"gc":5,"dif":3,"pts":9,"pct":37.5,"ind":30.77,"ef":{"pj":8,"pg":2,"pe":3,"pp":3,"gf":8,"gc":5,"dif":3,"pts":9,"pct":37.5,"ind":11.44,"m":2},"anios":{"2024":{"pj":8,"pg":2,"pe":3,"pp":3,"gf":8,"gc":5,"dif":3,"pts":9,"pct":37.5,"ind":11.79}}},
+    {"r":368,"n":"Manuel","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":2,"pe":2,"pp":3,"gf":8,"gc":10,"dif":-2,"pts":8,"pct":38.1,"ind":30.74,"ef":{"pj":7,"pg":2,"pe":2,"pp":3,"gf":8,"gc":10,"dif":-2,"pts":8,"pct":38.1,"ind":23.26,"m":2},"anios":{"2025":{"pj":7,"pg":2,"pe":2,"pp":3,"gf":8,"gc":10,"dif":-2,"pts":8,"pct":38.1,"ind":23.27}}},
+    {"r":369,"n":"Fernando N","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":2,"pe":0,"pp":2,"gf":4,"gc":0,"dif":4,"pts":6,"pct":50.0,"ind":30.7,"ef":{"pj":4,"pg":2,"pe":0,"pp":2,"gf":4,"gc":0,"dif":4,"pts":6,"pct":50.0,"ind":15.09,"m":1},"anios":{"2025":{"pj":4,"pg":2,"pe":0,"pp":2,"gf":4,"gc":0,"dif":4,"pts":6,"pct":50.0,"ind":14.98}}},
+    {"r":370,"n":"Jean","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":3,"pe":1,"pp":3,"gf":17,"gc":15,"dif":2,"pts":10,"pct":47.6,"ind":30.65,"ef":{"pj":7,"pg":3,"pe":1,"pp":3,"gf":17,"gc":15,"dif":2,"pts":10,"pct":47.6,"ind":14.34,"m":1},"anios":{"2023":{"pj":7,"pg":3,"pe":1,"pp":3,"gf":17,"gc":15,"dif":2,"pts":10,"pct":47.6,"ind":14.15}}},
+    {"r":371,"n":"Fabian","e":"Solo eF","pjPes":0,"pjEf":47,"pj":47,"pg":15,"pe":12,"pp":20,"gf":29,"gc":53,"dif":-24,"pts":57,"pct":40.4,"ind":30.64,"ef":{"pj":47,"pg":15,"pe":12,"pp":20,"gf":29,"gc":53,"dif":-24,"pts":57,"pct":40.4,"ind":24.99,"m":5},"anios":{"2023":{"pj":47,"pg":15,"pe":12,"pp":20,"gf":29,"gc":53,"dif":-24,"pts":57,"pct":40.4,"ind":26.54}}},
+    {"r":372,"n":"Gomez","e":"Solo PES","pjPes":8,"pjEf":0,"pj":8,"pg":0,"pe":2,"pp":6,"gf":8,"gc":18,"dif":-10,"pts":2,"pct":8.3,"ind":30.53,"pes":{"pj":8,"pg":0,"pe":2,"pp":6,"gf":8,"gc":18,"dif":-10,"pts":2,"pct":8.3,"ind":23.27}},
+    {"r":373,"n":"Alanm","e":"Solo eF","pjPes":0,"pjEf":55,"pj":55,"pg":20,"pe":3,"pp":32,"gf":64,"gc":87,"dif":-23,"pts":63,"pct":38.2,"ind":30.52,"ef":{"pj":55,"pg":20,"pe":3,"pp":32,"gf":64,"gc":87,"dif":-23,"pts":63,"pct":38.2,"ind":26.15,"m":11},"anios":{"2023":{"pj":4,"pg":0,"pe":0,"pp":4,"gf":3,"gc":9,"dif":-6,"pts":0,"pct":0.0,"ind":0.0},"2025":{"pj":45,"pg":17,"pe":3,"pp":25,"gf":57,"gc":76,"dif":-19,"pts":54,"pct":40.0,"ind":24.42},"2026":{"pj":6,"pg":3,"pe":0,"pp":3,"gf":4,"gc":2,"dif":2,"pts":9,"pct":50.0,"ind":33.09}}},
+    {"r":374,"n":"Bob Almeida","e":"Solo eF","pjPes":0,"pjEf":29,"pj":29,"pg":6,"pe":9,"pp":14,"gf":23,"gc":39,"dif":-16,"pts":27,"pct":31.0,"ind":30.44,"ef":{"pj":29,"pg":6,"pe":9,"pp":14,"gf":23,"gc":39,"dif":-16,"pts":27,"pct":31.0,"ind":9.7,"m":11},"anios":{"2023":{"pj":12,"pg":2,"pe":2,"pp":8,"gf":8,"gc":18,"dif":-10,"pts":8,"pct":22.2,"ind":6.29},"2024":{"pj":17,"pg":4,"pe":7,"pp":6,"gf":15,"gc":21,"dif":-6,"pts":19,"pct":37.3,"ind":11.92}}},
+    {"r":375,"n":"Ronald","e":"Solo eF","pjPes":0,"pjEf":30,"pj":30,"pg":11,"pe":7,"pp":12,"gf":38,"gc":38,"dif":0,"pts":40,"pct":44.4,"ind":30.41,"ef":{"pj":30,"pg":11,"pe":7,"pp":12,"gf":38,"gc":38,"dif":0,"pts":40,"pct":44.4,"ind":14.25,"m":5},"anios":{"2025":{"pj":30,"pg":11,"pe":7,"pp":12,"gf":38,"gc":38,"dif":0,"pts":40,"pct":44.4,"ind":14.56}}},
+    {"r":376,"n":"Fran","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":2,"pe":2,"pp":4,"gf":7,"gc":10,"dif":-3,"pts":8,"pct":33.3,"ind":30.33,"ef":{"pj":8,"pg":2,"pe":2,"pp":4,"gf":7,"gc":10,"dif":-3,"pts":8,"pct":33.3,"ind":10.13,"m":3},"anios":{"2023":{"pj":8,"pg":2,"pe":2,"pp":4,"gf":7,"gc":10,"dif":-3,"pts":8,"pct":33.3,"ind":10.23}}},
+    {"r":377,"n":"Henrique","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":1,"pe":3,"pp":2,"gf":6,"gc":6,"dif":0,"pts":6,"pct":33.3,"ind":30.25,"ef":{"pj":6,"pg":1,"pe":3,"pp":2,"gf":6,"gc":6,"dif":0,"pts":6,"pct":33.3,"ind":10.11,"m":3},"anios":{"2024":{"pj":6,"pg":1,"pe":3,"pp":2,"gf":6,"gc":6,"dif":0,"pts":6,"pct":33.3,"ind":10.37}}},
+    {"r":378,"n":"Yarissel","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":2,"pe":0,"pp":4,"gf":5,"gc":9,"dif":-4,"pts":6,"pct":33.3,"ind":30.25,"ef":{"pj":6,"pg":2,"pe":0,"pp":4,"gf":5,"gc":9,"dif":-4,"pts":6,"pct":33.3,"ind":10.08,"m":1},"anios":{"2024":{"pj":6,"pg":2,"pe":0,"pp":4,"gf":5,"gc":9,"dif":-4,"pts":6,"pct":33.3,"ind":10.03}}},
+    {"r":379,"n":"Jesús","e":"Solo eF","pjPes":0,"pjEf":16,"pj":16,"pg":4,"pe":3,"pp":9,"gf":14,"gc":19,"dif":-5,"pts":15,"pct":31.2,"ind":30.2,"ef":{"pj":16,"pg":4,"pe":3,"pp":9,"gf":14,"gc":19,"dif":-5,"pts":15,"pct":31.2,"ind":9.57,"m":5},"anios":{"2023":{"pj":16,"pg":4,"pe":3,"pp":9,"gf":14,"gc":19,"dif":-5,"pts":15,"pct":31.2,"ind":9.61}}},
+    {"r":380,"n":"Araujo","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":1,"pp":1,"gf":5,"gc":3,"dif":2,"pts":4,"pct":44.4,"ind":30.13,"ef":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":5,"gc":3,"dif":2,"pts":4,"pct":44.4,"ind":19.2,"m":2},"anios":{"2023":{"pj":3,"pg":1,"pe":1,"pp":1,"gf":5,"gc":3,"dif":2,"pts":4,"pct":44.4,"ind":19.16}}},
+    {"r":381,"n":"Kaká","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":1,"pe":1,"pp":2,"gf":4,"gc":6,"dif":-2,"pts":4,"pct":33.3,"ind":30.13,"ef":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":4,"gc":6,"dif":-2,"pts":4,"pct":33.3,"ind":10.06,"m":2},"anios":{"2025":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":4,"gc":6,"dif":-2,"pts":4,"pct":33.3,"ind":10.01}}},
+    {"r":382,"n":"La Bestia","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":1,"pe":1,"pp":2,"gf":2,"gc":3,"dif":-1,"pts":4,"pct":33.3,"ind":30.13,"ef":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":2,"gc":3,"dif":-1,"pts":4,"pct":33.3,"ind":10.06,"m":1},"anios":{"2024":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":2,"gc":3,"dif":-1,"pts":4,"pct":33.3,"ind":10.07}}},
+    {"r":383,"n":"MHF","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":1,"pe":1,"pp":2,"gf":7,"gc":6,"dif":1,"pts":4,"pct":33.3,"ind":30.13,"ef":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":7,"gc":6,"dif":1,"pts":4,"pct":33.3,"ind":10.06,"m":1},"anios":{"2024":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":7,"gc":6,"dif":1,"pts":4,"pct":33.3,"ind":10.26}}},
+    {"r":384,"n":"Yuusse","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":1,"pe":1,"pp":2,"gf":3,"gc":4,"dif":-1,"pts":4,"pct":33.3,"ind":30.13,"ef":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":3,"gc":4,"dif":-1,"pts":4,"pct":33.3,"ind":10.06,"m":2},"anios":{"2024":{"pj":4,"pg":1,"pe":1,"pp":2,"gf":3,"gc":4,"dif":-1,"pts":4,"pct":33.3,"ind":10.26}}},
+    {"r":385,"n":"Alvin","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":0,"pp":2,"gf":4,"gc":5,"dif":-1,"pts":3,"pct":33.3,"ind":30.03,"ef":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":4,"gc":5,"dif":-1,"pts":3,"pct":33.3,"ind":10.04,"m":1},"anios":{"2025":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":4,"gc":5,"dif":-1,"pts":3,"pct":33.3,"ind":9.97}}},
+    {"r":386,"n":"Elian Alba","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":0,"pp":2,"gf":3,"gc":4,"dif":-1,"pts":3,"pct":33.3,"ind":30.03,"ef":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":3,"gc":4,"dif":-1,"pts":3,"pct":33.3,"ind":10.04,"m":1},"anios":{"2023":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":3,"gc":4,"dif":-1,"pts":3,"pct":33.3,"ind":10.05}}},
+    {"r":387,"n":"Herold","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":0,"pp":2,"gf":3,"gc":6,"dif":-3,"pts":3,"pct":33.3,"ind":30.03,"ef":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":3,"gc":6,"dif":-3,"pts":3,"pct":33.3,"ind":10.04,"m":1},"anios":{"2023":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":3,"gc":6,"dif":-3,"pts":3,"pct":33.3,"ind":10.05}}},
+    {"r":388,"n":"Hilian","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":0,"pp":2,"gf":6,"gc":9,"dif":-3,"pts":3,"pct":33.3,"ind":30.03,"ef":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":6,"gc":9,"dif":-3,"pts":3,"pct":33.3,"ind":10.04,"m":1},"anios":{"2025":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":6,"gc":9,"dif":-3,"pts":3,"pct":33.3,"ind":9.97}}},
+    {"r":389,"n":"Jhoel Arias","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":0,"pp":2,"gf":5,"gc":5,"dif":0,"pts":3,"pct":33.3,"ind":30.03,"ef":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":5,"gc":5,"dif":0,"pts":3,"pct":33.3,"ind":10.04,"m":1},"anios":{"2023":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":5,"gc":5,"dif":0,"pts":3,"pct":33.3,"ind":10.05}}},
+    {"r":390,"n":"Vittex","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":1,"pe":0,"pp":1,"gf":4,"gc":2,"dif":2,"pts":3,"pct":50.0,"ind":30.01,"ef":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":4,"gc":2,"dif":2,"pts":3,"pct":50.0,"ind":15.01,"m":1},"anios":{"2023":{"pj":2,"pg":1,"pe":0,"pp":1,"gf":4,"gc":2,"dif":2,"pts":3,"pct":50.0,"ind":14.93}}},
+    {"r":391,"n":"KVL","e":"Solo eF","pjPes":0,"pjEf":32,"pj":32,"pg":13,"pe":6,"pp":13,"gf":52,"gc":54,"dif":-2,"pts":45,"pct":46.9,"ind":29.97,"ef":{"pj":32,"pg":13,"pe":6,"pp":13,"gf":52,"gc":54,"dif":-2,"pts":45,"pct":46.9,"ind":29.12,"m":3},"anios":{"2023":{"pj":32,"pg":13,"pe":6,"pp":13,"gf":52,"gc":54,"dif":-2,"pts":45,"pct":46.9,"ind":30.18}}},
+    {"r":392,"n":"Carvalho","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":2,"pe":1,"pp":5,"gf":9,"gc":16,"dif":-7,"pts":7,"pct":29.2,"ind":29.89,"ef":{"pj":8,"pg":2,"pe":1,"pp":5,"gf":9,"gc":16,"dif":-7,"pts":7,"pct":29.2,"ind":8.82,"m":5},"anios":{"2024":{"pj":4,"pg":2,"pe":1,"pp":1,"gf":8,"gc":6,"dif":2,"pts":7,"pct":58.3,"ind":17.88},"2025":{"pj":4,"pg":0,"pe":0,"pp":4,"gf":1,"gc":10,"dif":-9,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":393,"n":"Angel G","e":"Solo eF","pjPes":0,"pjEf":31,"pj":31,"pg":12,"pe":5,"pp":14,"gf":44,"gc":38,"dif":6,"pts":41,"pct":44.1,"ind":29.83,"ef":{"pj":31,"pg":12,"pe":5,"pp":14,"gf":44,"gc":38,"dif":6,"pts":41,"pct":44.1,"ind":20.59,"m":6},"anios":{"2025":{"pj":31,"pg":12,"pe":5,"pp":14,"gf":44,"gc":38,"dif":6,"pts":41,"pct":44.1,"ind":20.21}}},
+    {"r":394,"n":"Estevo Nub","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":1,"pe":2,"pp":3,"gf":8,"gc":14,"dif":-6,"pts":5,"pct":27.8,"ind":29.78,"ef":{"pj":6,"pg":1,"pe":2,"pp":3,"gf":8,"gc":14,"dif":-6,"pts":5,"pct":27.8,"ind":8.39,"m":2},"anios":{"2025":{"pj":6,"pg":1,"pe":2,"pp":3,"gf":8,"gc":14,"dif":-6,"pts":5,"pct":27.8,"ind":8.24}}},
+    {"r":395,"n":"Dino","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":1,"pe":1,"pp":3,"gf":3,"gc":7,"dif":-4,"pts":4,"pct":26.7,"ind":29.72,"ef":{"pj":5,"pg":1,"pe":1,"pp":3,"gf":3,"gc":7,"dif":-4,"pts":4,"pct":26.7,"ind":8.03,"m":2},"anios":{"2023":{"pj":5,"pg":1,"pe":1,"pp":3,"gf":3,"gc":7,"dif":-4,"pts":4,"pct":26.7,"ind":7.96}}},
+    {"r":396,"n":"Paolo Sangama","e":"Solo eF","pjPes":0,"pjEf":30,"pj":30,"pg":14,"pe":3,"pp":13,"gf":37,"gc":38,"dif":-1,"pts":45,"pct":50.0,"ind":29.65,"ef":{"pj":30,"pg":14,"pe":3,"pp":13,"gf":37,"gc":38,"dif":-1,"pts":45,"pct":50.0,"ind":21.59,"m":6},"anios":{"2024":{"pj":30,"pg":14,"pe":3,"pp":13,"gf":37,"gc":38,"dif":-1,"pts":45,"pct":50.0,"ind":20.08}}},
+    {"r":397,"n":"Chuy Goat","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":1,"pe":0,"pp":3,"gf":5,"gc":7,"dif":-2,"pts":3,"pct":25.0,"ind":29.64,"ef":{"pj":4,"pg":1,"pe":0,"pp":3,"gf":5,"gc":7,"dif":-2,"pts":3,"pct":25.0,"ind":7.5,"m":2},"anios":{"2024":{"pj":4,"pg":1,"pe":0,"pp":3,"gf":5,"gc":7,"dif":-2,"pts":3,"pct":25.0,"ind":7.36}}},
+    {"r":398,"n":"Marcos","e":"Solo eF","pjPes":0,"pjEf":11,"pj":11,"pg":1,"pe":6,"pp":4,"gf":9,"gc":14,"dif":-5,"pts":9,"pct":27.3,"ind":29.61,"ef":{"pj":11,"pg":1,"pe":6,"pp":4,"gf":9,"gc":14,"dif":-5,"pts":9,"pct":27.3,"ind":8.3,"m":3},"anios":{"2024":{"pj":11,"pg":1,"pe":6,"pp":4,"gf":9,"gc":14,"dif":-5,"pts":9,"pct":27.3,"ind":8.23}}},
+    {"r":399,"n":"Yaniozinho","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":0,"pe":2,"pp":1,"gf":4,"gc":5,"dif":-1,"pts":2,"pct":22.2,"ind":29.53,"ef":{"pj":3,"pg":0,"pe":2,"pp":1,"gf":4,"gc":5,"dif":-1,"pts":2,"pct":22.2,"ind":6.68,"m":2},"anios":{"2025":{"pj":3,"pg":0,"pe":2,"pp":1,"gf":4,"gc":5,"dif":-1,"pts":2,"pct":22.2,"ind":6.6}}},
+    {"r":400,"n":"Alejo Mx","e":"Solo eF","pjPes":0,"pjEf":19,"pj":19,"pg":8,"pe":2,"pp":9,"gf":35,"gc":33,"dif":2,"pts":26,"pct":45.6,"ind":29.49,"ef":{"pj":19,"pg":8,"pe":2,"pp":9,"gf":35,"gc":33,"dif":2,"pts":26,"pct":45.6,"ind":22.92,"m":4},"anios":{"2024":{"pj":19,"pg":8,"pe":2,"pp":9,"gf":35,"gc":33,"dif":2,"pts":26,"pct":45.6,"ind":21.06}}},
+    {"r":401,"n":"Chino","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":2,"pe":0,"pp":6,"gf":9,"gc":10,"dif":-1,"pts":6,"pct":25.0,"ind":29.45,"ef":{"pj":8,"pg":2,"pe":0,"pp":6,"gf":9,"gc":10,"dif":-1,"pts":6,"pct":25.0,"ind":7.5,"m":3},"anios":{"2023":{"pj":8,"pg":2,"pe":0,"pp":6,"gf":9,"gc":10,"dif":-1,"pts":6,"pct":25.0,"ind":7.3}}},
+    {"r":402,"n":"Kevin Josué","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":2,"pe":0,"pp":6,"gf":13,"gc":16,"dif":-3,"pts":6,"pct":25.0,"ind":29.45,"ef":{"pj":8,"pg":2,"pe":0,"pp":6,"gf":13,"gc":16,"dif":-3,"pts":6,"pct":25.0,"ind":7.5,"m":2},"anios":{"2025":{"pj":8,"pg":2,"pe":0,"pp":6,"gf":13,"gc":16,"dif":-3,"pts":6,"pct":25.0,"ind":7.15}}},
+    {"r":403,"n":"Anderson P","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":1,"pp":1,"gf":2,"gc":2,"dif":0,"pts":1,"pct":16.7,"ind":29.38,"ef":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":2,"gc":2,"dif":0,"pts":1,"pct":16.7,"ind":4.99,"m":1},"anios":{"2024":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":2,"gc":2,"dif":0,"pts":1,"pct":16.7,"ind":4.9}}},
+    {"r":404,"n":"Dary Werner","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":1,"dif":0,"pts":1,"pct":16.7,"ind":29.38,"ef":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":1,"dif":0,"pts":1,"pct":16.7,"ind":4.99,"m":1},"anios":{"2025":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":1,"dif":0,"pts":1,"pct":16.7,"ind":4.89}}},
+    {"r":405,"n":"Keirryson","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":1,"pp":1,"gf":3,"gc":6,"dif":-3,"pts":1,"pct":16.7,"ind":29.38,"ef":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":3,"gc":6,"dif":-3,"pts":1,"pct":16.7,"ind":4.99,"m":1},"anios":{"2023":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":3,"gc":6,"dif":-3,"pts":1,"pct":16.7,"ind":4.92}}},
+    {"r":406,"n":"Romilo","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":1,"pct":16.7,"ind":29.38,"ef":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":1,"pct":16.7,"ind":4.99,"m":1},"anios":{"2023":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":1,"pct":16.7,"ind":4.92}}},
+    {"r":407,"n":"Tony Quiroz","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":1,"pct":16.7,"ind":29.38,"ef":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":1,"pct":16.7,"ind":4.99,"m":1},"anios":{"2023":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":1,"pct":16.7,"ind":4.92}}},
+    {"r":408,"n":"Biel","e":"Solo eF","pjPes":0,"pjEf":19,"pj":19,"pg":7,"pe":2,"pp":10,"gf":20,"gc":34,"dif":-14,"pts":23,"pct":40.4,"ind":29.37,"ef":{"pj":19,"pg":7,"pe":2,"pp":10,"gf":20,"gc":34,"dif":-14,"pts":23,"pct":40.4,"ind":28.52,"m":3},"anios":{"2025":{"pj":19,"pg":7,"pe":2,"pp":10,"gf":20,"gc":34,"dif":-14,"pts":23,"pct":40.4,"ind":28.41}}},
+    {"r":409,"n":"Gabriel Freitas","e":"Solo eF","pjPes":0,"pjEf":19,"pj":19,"pg":8,"pe":1,"pp":10,"gf":8,"gc":7,"dif":1,"pts":25,"pct":43.9,"ind":29.29,"ef":{"pj":19,"pg":8,"pe":1,"pp":10,"gf":8,"gc":7,"dif":1,"pts":25,"pct":43.9,"ind":13.65,"m":2},"anios":{"2023":{"pj":19,"pg":8,"pe":1,"pp":10,"gf":8,"gc":7,"dif":1,"pts":25,"pct":43.9,"ind":14.24}}},
+    {"r":410,"n":"KC","e":"Solo eF","pjPes":0,"pjEf":15,"pj":15,"pg":6,"pe":2,"pp":7,"gf":34,"gc":34,"dif":0,"pts":20,"pct":44.4,"ind":29.24,"ef":{"pj":15,"pg":6,"pe":2,"pp":7,"gf":34,"gc":34,"dif":0,"pts":20,"pct":44.4,"ind":27.74,"m":3},"anios":{"2023":{"pj":15,"pg":6,"pe":2,"pp":7,"gf":34,"gc":34,"dif":0,"pts":20,"pct":44.4,"ind":28.24}}},
+    {"r":411,"n":"Lennos","e":"Solo eF","pjPes":0,"pjEf":12,"pj":12,"pg":7,"pe":0,"pp":5,"gf":22,"gc":22,"dif":0,"pts":21,"pct":58.3,"ind":29.2,"ef":{"pj":12,"pg":7,"pe":0,"pp":5,"gf":22,"gc":22,"dif":0,"pts":21,"pct":58.3,"ind":30.9,"m":3},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":4,"dif":-4,"pts":0,"pct":0.0,"ind":0.0},"2025":{"pj":11,"pg":7,"pe":0,"pp":4,"gf":22,"gc":18,"dif":4,"pts":21,"pct":63.6,"ind":34.2}}},
+    {"r":412,"n":"RabeloGol","e":"Solo eF","pjPes":0,"pjEf":31,"pj":31,"pg":11,"pe":4,"pp":16,"gf":47,"gc":54,"dif":-7,"pts":37,"pct":39.8,"ind":29.17,"ef":{"pj":31,"pg":11,"pe":4,"pp":16,"gf":47,"gc":54,"dif":-7,"pts":37,"pct":39.8,"ind":21.89,"m":6},"anios":{"2024":{"pj":31,"pg":11,"pe":4,"pp":16,"gf":47,"gc":54,"dif":-7,"pts":37,"pct":39.8,"ind":20.12}}},
+    {"r":413,"n":"Cauazin","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":414,"n":"Cn","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":415,"n":"Emanuel (Uru)","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":416,"n":"Fuentes","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2026":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":417,"n":"GUTT1","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":2,"dif":-2,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":2,"dif":-2,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":2,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":418,"n":"Ito","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":419,"n":"Jhon","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":420,"n":"Juan Jimenez","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":3,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":421,"n":"JuniorSC","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":422,"n":"Lens","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":423,"n":"Manuel L","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":424,"n":"Nunes","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":425,"n":"Patricio Rojas","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":426,"n":"Thithi","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":1,"gc":2,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":427,"n":"Tocino","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":428,"n":"Tulio","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":429,"n":"Ykzm","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2026":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":2,"gc":3,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":430,"n":"dseven","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":2,"dif":-2,"pts":0,"pct":0.0,"ind":29.12,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":2,"dif":-2,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":2,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":431,"n":"Leticia","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":0,"pe":1,"pp":2,"gf":1,"gc":9,"dif":-8,"pts":1,"pct":11.1,"ind":29.02,"ef":{"pj":3,"pg":0,"pe":1,"pp":2,"gf":1,"gc":9,"dif":-8,"pts":1,"pct":11.1,"ind":3.28,"m":2},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":4,"dif":-4,"pts":0,"pct":0.0,"ind":0.0},"2025":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":5,"dif":-4,"pts":1,"pct":16.7,"ind":4.89}}},
+    {"r":432,"n":"Lucas Marley","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":0,"pe":1,"pp":2,"gf":2,"gc":8,"dif":-6,"pts":1,"pct":11.1,"ind":29.02,"ef":{"pj":3,"pg":0,"pe":1,"pp":2,"gf":2,"gc":8,"dif":-6,"pts":1,"pct":11.1,"ind":3.28,"m":1},"anios":{"2026":{"pj":3,"pg":0,"pe":1,"pp":2,"gf":2,"gc":8,"dif":-6,"pts":1,"pct":11.1,"ind":3.1}}},
+    {"r":433,"n":"Uesley","e":"Solo eF","pjPes":0,"pjEf":14,"pj":14,"pg":6,"pe":1,"pp":7,"gf":27,"gc":26,"dif":1,"pts":19,"pct":45.2,"ind":29.0,"ef":{"pj":14,"pg":6,"pe":1,"pp":7,"gf":27,"gc":26,"dif":1,"pts":19,"pct":45.2,"ind":13.95,"m":4},"anios":{"2024":{"pj":14,"pg":6,"pe":1,"pp":7,"gf":27,"gc":26,"dif":1,"pts":19,"pct":45.2,"ind":14.58}}},
+    {"r":434,"n":"Eder","e":"Solo eF","pjPes":0,"pjEf":28,"pj":28,"pg":9,"pe":5,"pp":14,"gf":33,"gc":43,"dif":-10,"pts":32,"pct":38.1,"ind":28.97,"ef":{"pj":28,"pg":9,"pe":5,"pp":14,"gf":33,"gc":43,"dif":-10,"pts":32,"pct":38.1,"ind":25.71,"m":5},"anios":{"2024":{"pj":24,"pg":9,"pe":4,"pp":11,"gf":29,"gc":34,"dif":-5,"pts":31,"pct":43.1,"ind":24.21},"2025":{"pj":4,"pg":0,"pe":1,"pp":3,"gf":4,"gc":9,"dif":-5,"pts":1,"pct":8.3,"ind":2.09}}},
+    {"r":435,"n":"JonyPro","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":1,"pe":1,"pp":5,"gf":5,"gc":11,"dif":-6,"pts":4,"pct":19.0,"ind":28.94,"ef":{"pj":7,"pg":1,"pe":1,"pp":5,"gf":5,"gc":11,"dif":-6,"pts":4,"pct":19.0,"ind":5.67,"m":1},"anios":{"2024":{"pj":7,"pg":1,"pe":1,"pp":5,"gf":5,"gc":11,"dif":-6,"pts":4,"pct":19.0,"ind":5.33}}},
+    {"r":436,"n":"Alisson","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":3,"gc":8,"dif":-5,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":3,"gc":8,"dif":-5,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2024":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":3,"gc":8,"dif":-5,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":437,"n":"Andrei","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":4,"dif":-2,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":4,"dif":-2,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2025":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":4,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":438,"n":"BIMA","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":1,"gc":6,"dif":-5,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":1,"gc":6,"dif":-5,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":1,"gc":6,"dif":-5,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":439,"n":"Gui Victor","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2026":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":440,"n":"Javier","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":441,"n":"Jose Contreras","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2025":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":442,"n":"Juan V","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":8,"dif":-6,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":8,"dif":-6,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":8,"dif":-6,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":443,"n":"KF","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":4,"dif":-4,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":4,"dif":-4,"pts":0,"pct":0.0,"ind":0.0,"m":2},"anios":{"2023":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":4,"dif":-4,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":444,"n":"Neto","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2023":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":445,"n":"Papi Juan","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":0.0,"m":2},"anios":{"2023":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":446,"n":"Raynel","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":9,"dif":-7,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":9,"dif":-7,"pts":0,"pct":0.0,"ind":0.0,"m":2},"anios":{"2025":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":2,"gc":9,"dif":-7,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":447,"n":"Rodrigo","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":4,"dif":-4,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":4,"dif":-4,"pts":0,"pct":0.0,"ind":0.0,"m":2},"anios":{"2024":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":4,"dif":-4,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":448,"n":"Thiago A","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":28.85,"ef":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2024":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":0,"gc":5,"dif":-5,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":449,"n":"Francisco","e":"Solo eF","pjPes":0,"pjEf":25,"pj":25,"pg":8,"pe":5,"pp":12,"gf":47,"gc":40,"dif":7,"pts":29,"pct":38.7,"ind":28.66,"ef":{"pj":25,"pg":8,"pe":5,"pp":12,"gf":47,"gc":40,"dif":7,"pts":29,"pct":38.7,"ind":12.12,"m":5},"anios":{"2023":{"pj":4,"pg":1,"pe":0,"pp":3,"gf":5,"gc":7,"dif":-2,"pts":3,"pct":25.0,"ind":7.4},"2024":{"pj":21,"pg":7,"pe":5,"pp":9,"gf":42,"gc":33,"dif":9,"pts":26,"pct":41.3,"ind":14.01}}},
+    {"r":450,"n":"Flopz","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":1,"pe":2,"pp":6,"gf":6,"gc":16,"dif":-10,"pts":5,"pct":18.5,"ind":28.65,"ef":{"pj":9,"pg":1,"pe":2,"pp":6,"gf":6,"gc":16,"dif":-10,"pts":5,"pct":18.5,"ind":5.5,"m":5},"anios":{"2023":{"pj":8,"pg":1,"pe":2,"pp":5,"gf":6,"gc":15,"dif":-9,"pts":5,"pct":20.8,"ind":5.98},"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":451,"n":"Joaco","e":"Solo eF","pjPes":0,"pjEf":11,"pj":11,"pg":5,"pe":0,"pp":6,"gf":21,"gc":27,"dif":-6,"pts":15,"pct":45.5,"ind":28.64,"ef":{"pj":11,"pg":5,"pe":0,"pp":6,"gf":21,"gc":27,"dif":-6,"pts":15,"pct":45.5,"ind":13.91,"m":3},"anios":{"2023":{"pj":11,"pg":5,"pe":0,"pp":6,"gf":21,"gc":27,"dif":-6,"pts":15,"pct":45.5,"ind":14.21}}},
+    {"r":452,"n":"Dylan","e":"Solo eF","pjPes":0,"pjEf":13,"pj":13,"pg":5,"pe":2,"pp":6,"gf":20,"gc":23,"dif":-3,"pts":17,"pct":43.6,"ind":28.62,"ef":{"pj":13,"pg":5,"pe":2,"pp":6,"gf":20,"gc":23,"dif":-3,"pts":17,"pct":43.6,"ind":13.4,"m":3},"anios":{"2024":{"pj":5,"pg":1,"pe":2,"pp":2,"gf":8,"gc":6,"dif":2,"pts":5,"pct":33.3,"ind":10.32},"2026":{"pj":8,"pg":4,"pe":0,"pp":4,"gf":12,"gc":17,"dif":-5,"pts":12,"pct":50.0,"ind":15.52}}},
+    {"r":453,"n":"Camorlinga","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":0,"pe":0,"pp":3,"gf":4,"gc":10,"dif":-6,"pts":0,"pct":0.0,"ind":28.52,"ef":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":4,"gc":10,"dif":-6,"pts":0,"pct":0.0,"ind":0.0,"m":2},"anios":{"2024":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":1,"gc":5,"dif":-4,"pts":0,"pct":0.0,"ind":0.0},"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":3,"gc":5,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":454,"n":"Jose Zamora","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":0,"pe":0,"pp":3,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":28.52,"ef":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2026":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":2,"gc":6,"dif":-4,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":455,"n":"Parodis","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":0,"pe":0,"pp":3,"gf":1,"gc":11,"dif":-10,"pts":0,"pct":0.0,"ind":28.52,"ef":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":1,"gc":11,"dif":-10,"pts":0,"pct":0.0,"ind":0.0,"m":2},"anios":{"2023":{"pj":2,"pg":0,"pe":0,"pp":2,"gf":1,"gc":8,"dif":-7,"pts":0,"pct":0.0,"ind":0.0},"2026":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":456,"n":"Christian","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":1,"pe":0,"pp":6,"gf":14,"gc":19,"dif":-5,"pts":3,"pct":14.3,"ind":28.49,"ef":{"pj":7,"pg":1,"pe":0,"pp":6,"gf":14,"gc":19,"dif":-5,"pts":3,"pct":14.3,"ind":4.17,"m":2},"anios":{"2023":{"pj":7,"pg":1,"pe":0,"pp":6,"gf":14,"gc":19,"dif":-5,"pts":3,"pct":14.3,"ind":3.73}}},
+    {"r":457,"n":"Joao Victor","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":0,"pe":3,"pp":4,"gf":6,"gc":12,"dif":-6,"pts":3,"pct":14.3,"ind":28.49,"ef":{"pj":7,"pg":0,"pe":3,"pp":4,"gf":6,"gc":12,"dif":-6,"pts":3,"pct":14.3,"ind":4.21,"m":4},"anios":{"2023":{"pj":1,"pg":0,"pe":1,"pp":0,"gf":1,"gc":1,"dif":0,"pts":1,"pct":33.3,"ind":10.07},"2024":{"pj":3,"pg":0,"pe":1,"pp":2,"gf":2,"gc":6,"dif":-4,"pts":1,"pct":11.1,"ind":3.09},"2025":{"pj":3,"pg":0,"pe":1,"pp":2,"gf":3,"gc":5,"dif":-2,"pts":1,"pct":11.1,"ind":3.07}}},
+    {"r":458,"n":"Douglas","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":0,"pe":2,"pp":4,"gf":10,"gc":14,"dif":-4,"pts":2,"pct":11.1,"ind":28.4,"ef":{"pj":6,"pg":0,"pe":2,"pp":4,"gf":10,"gc":14,"dif":-4,"pts":2,"pct":11.1,"ind":3.23,"m":2},"anios":{"2024":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":1,"dif":-1,"pts":0,"pct":0.0,"ind":0.0},"2025":{"pj":5,"pg":0,"pe":2,"pp":3,"gf":10,"gc":13,"dif":-3,"pts":2,"pct":13.3,"ind":3.63}}},
+    {"r":459,"n":"Lucas Santana","e":"Solo eF","pjPes":0,"pjEf":15,"pj":15,"pg":6,"pe":2,"pp":7,"gf":21,"gc":17,"dif":4,"pts":20,"pct":44.4,"ind":28.39,"ef":{"pj":15,"pg":6,"pe":2,"pp":7,"gf":21,"gc":17,"dif":4,"pts":20,"pct":44.4,"ind":13.6,"m":3},"anios":{"2023":{"pj":15,"pg":6,"pe":2,"pp":7,"gf":21,"gc":17,"dif":4,"pts":20,"pct":44.4,"ind":13.7}}},
+    {"r":460,"n":"MT","e":"Solo eF","pjPes":0,"pjEf":55,"pj":55,"pg":23,"pe":6,"pp":26,"gf":83,"gc":80,"dif":3,"pts":75,"pct":45.5,"ind":28.38,"ef":{"pj":55,"pg":23,"pe":6,"pp":26,"gf":83,"gc":80,"dif":3,"pts":75,"pct":45.5,"ind":29.34,"m":14},"anios":{"2023":{"pj":26,"pg":12,"pe":3,"pp":11,"gf":36,"gc":33,"dif":3,"pts":39,"pct":50.0,"ind":33.13},"2024":{"pj":13,"pg":4,"pe":2,"pp":7,"gf":16,"gc":18,"dif":-2,"pts":14,"pct":35.9,"ind":36.09},"2025":{"pj":11,"pg":4,"pe":1,"pp":6,"gf":15,"gc":17,"dif":-2,"pts":13,"pct":39.4,"ind":20.98},"2026":{"pj":5,"pg":3,"pe":0,"pp":2,"gf":16,"gc":12,"dif":4,"pts":9,"pct":60.0,"ind":36.09}}},
+    {"r":461,"n":"Romanof","e":"Solo eF","pjPes":0,"pjEf":20,"pj":20,"pg":6,"pe":5,"pp":9,"gf":24,"gc":26,"dif":-2,"pts":23,"pct":38.3,"ind":28.28,"ef":{"pj":20,"pg":6,"pe":5,"pp":9,"gf":24,"gc":26,"dif":-2,"pts":23,"pct":38.3,"ind":19.68,"m":4},"anios":{"2023":{"pj":20,"pg":6,"pe":5,"pp":9,"gf":24,"gc":26,"dif":-2,"pts":23,"pct":38.3,"ind":20.08}}},
+    {"r":462,"n":"Cleiton","e":"Solo eF","pjPes":0,"pjEf":15,"pj":15,"pg":5,"pe":3,"pp":7,"gf":16,"gc":25,"dif":-9,"pts":18,"pct":40.0,"ind":28.24,"ef":{"pj":15,"pg":5,"pe":3,"pp":7,"gf":16,"gc":25,"dif":-9,"pts":18,"pct":40.0,"ind":18.15,"m":3},"anios":{"2023":{"pj":15,"pg":5,"pe":3,"pp":7,"gf":16,"gc":25,"dif":-9,"pts":18,"pct":40.0,"ind":18.45}}},
+    {"r":463,"n":"PIN","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":4,"pe":0,"pp":5,"gf":7,"gc":6,"dif":1,"pts":12,"pct":44.4,"ind":28.24,"ef":{"pj":9,"pg":4,"pe":0,"pp":5,"gf":7,"gc":6,"dif":1,"pts":12,"pct":44.4,"ind":13.53,"m":2},"anios":{"2023":{"pj":9,"pg":4,"pe":0,"pp":5,"gf":7,"gc":6,"dif":1,"pts":12,"pct":44.4,"ind":13.71}}},
+    {"r":464,"n":"Felipe","e":"Solo eF","pjPes":0,"pjEf":25,"pj":25,"pg":8,"pe":6,"pp":11,"gf":40,"gc":40,"dif":0,"pts":30,"pct":40.0,"ind":28.22,"ef":{"pj":25,"pg":8,"pe":6,"pp":11,"gf":40,"gc":40,"dif":0,"pts":30,"pct":40.0,"ind":18.15,"m":3},"anios":{"2023":{"pj":25,"pg":8,"pe":6,"pp":11,"gf":40,"gc":40,"dif":0,"pts":30,"pct":40.0,"ind":18.03}}},
+    {"r":465,"n":"BryanGTM","e":"Solo eF","pjPes":0,"pjEf":21,"pj":21,"pg":6,"pe":5,"pp":10,"gf":30,"gc":31,"dif":-1,"pts":23,"pct":36.5,"ind":27.97,"ef":{"pj":21,"pg":6,"pe":5,"pp":10,"gf":30,"gc":31,"dif":-1,"pts":23,"pct":36.5,"ind":17.15,"m":3},"anios":{"2023":{"pj":21,"pg":6,"pe":5,"pp":10,"gf":30,"gc":31,"dif":-1,"pts":23,"pct":36.5,"ind":17.44}}},
+    {"r":466,"n":"Deka","e":"Solo eF","pjPes":0,"pjEf":10,"pj":10,"pg":3,"pe":3,"pp":4,"gf":7,"gc":10,"dif":-3,"pts":12,"pct":40.0,"ind":27.82,"ef":{"pj":10,"pg":3,"pe":3,"pp":4,"gf":7,"gc":10,"dif":-3,"pts":12,"pct":40.0,"ind":12.2,"m":2},"anios":{"2024":{"pj":10,"pg":3,"pe":3,"pp":4,"gf":7,"gc":10,"dif":-3,"pts":12,"pct":40.0,"ind":12.24}}},
+    {"r":467,"n":"Pedro","e":"Solo eF","pjPes":0,"pjEf":7,"pj":7,"pg":3,"pe":0,"pp":4,"gf":14,"gc":12,"dif":2,"pts":9,"pct":42.9,"ind":27.79,"ef":{"pj":7,"pg":3,"pe":0,"pp":4,"gf":14,"gc":12,"dif":2,"pts":9,"pct":42.9,"ind":12.98,"m":2},"anios":{"2024":{"pj":4,"pg":2,"pe":0,"pp":2,"gf":7,"gc":7,"dif":0,"pts":6,"pct":50.0,"ind":15.06},"2025":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":7,"gc":5,"dif":2,"pts":3,"pct":33.3,"ind":9.97}}},
+    {"r":468,"n":"CarpeDiem","e":"Solo eF","pjPes":0,"pjEf":31,"pj":31,"pg":5,"pe":3,"pp":23,"gf":30,"gc":59,"dif":-29,"pts":18,"pct":19.4,"ind":27.52,"ef":{"pj":31,"pg":5,"pe":3,"pp":23,"gf":30,"gc":59,"dif":-29,"pts":18,"pct":19.4,"ind":5.59,"m":9},"anios":{"2023":{"pj":27,"pg":5,"pe":1,"pp":21,"gf":29,"gc":50,"dif":-21,"pts":16,"pct":19.8,"ind":4.58},"2024":{"pj":4,"pg":0,"pe":2,"pp":2,"gf":1,"gc":9,"dif":-8,"pts":2,"pct":16.7,"ind":4.81}}},
+    {"r":469,"n":"Choutinho","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":2,"pe":1,"pp":3,"gf":10,"gc":12,"dif":-2,"pts":7,"pct":38.9,"ind":27.3,"ef":{"pj":6,"pg":2,"pe":1,"pp":3,"gf":10,"gc":12,"dif":-2,"pts":7,"pct":38.9,"ind":11.74,"m":3},"anios":{"2026":{"pj":6,"pg":2,"pe":1,"pp":3,"gf":10,"gc":12,"dif":-2,"pts":7,"pct":38.9,"ind":11.71}}},
+    {"r":470,"n":"Pedro Fera","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":2,"pe":3,"pp":4,"gf":11,"gc":15,"dif":-4,"pts":9,"pct":33.3,"ind":27.21,"ef":{"pj":9,"pg":2,"pe":3,"pp":4,"gf":11,"gc":15,"dif":-4,"pts":9,"pct":33.3,"ind":23.42,"m":1},"anios":{"2024":{"pj":9,"pg":2,"pe":3,"pp":4,"gf":11,"gc":15,"dif":-4,"pts":9,"pct":33.3,"ind":19.84}}},
+    {"r":471,"n":"Rigo","e":"Solo eF","pjPes":0,"pjEf":15,"pj":15,"pg":4,"pe":3,"pp":8,"gf":28,"gc":39,"dif":-11,"pts":15,"pct":33.3,"ind":27.13,"ef":{"pj":15,"pg":4,"pe":3,"pp":8,"gf":28,"gc":39,"dif":-11,"pts":15,"pct":33.3,"ind":16.0,"m":3},"anios":{"2024":{"pj":12,"pg":4,"pe":2,"pp":6,"gf":18,"gc":26,"dif":-8,"pts":14,"pct":38.9,"ind":16.03},"2025":{"pj":3,"pg":0,"pe":1,"pp":2,"gf":10,"gc":13,"dif":-3,"pts":1,"pct":11.1,"ind":3.07}}},
+    {"r":472,"n":"Jardiel","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":3,"pe":2,"pp":4,"gf":20,"gc":17,"dif":3,"pts":11,"pct":40.7,"ind":26.91,"ef":{"pj":9,"pg":3,"pe":2,"pp":4,"gf":20,"gc":17,"dif":3,"pts":11,"pct":40.7,"ind":29.78,"m":1},"anios":{"2023":{"pj":9,"pg":3,"pe":2,"pp":4,"gf":20,"gc":17,"dif":3,"pts":11,"pct":40.7,"ind":29.55}}},
+    {"r":473,"n":"Andrezinn","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":1,"pe":2,"pp":2,"gf":10,"gc":12,"dif":-2,"pts":5,"pct":33.3,"ind":26.79,"ef":{"pj":5,"pg":1,"pe":2,"pp":2,"gf":10,"gc":12,"dif":-2,"pts":5,"pct":33.3,"ind":15.86,"m":1},"anios":{"2024":{"pj":5,"pg":1,"pe":2,"pp":2,"gf":10,"gc":12,"dif":-2,"pts":5,"pct":33.3,"ind":14.02}}},
+    {"r":474,"n":"Blackzin","e":"Solo eF","pjPes":0,"pjEf":16,"pj":16,"pg":4,"pe":3,"pp":9,"gf":22,"gc":29,"dif":-7,"pts":15,"pct":31.2,"ind":26.77,"ef":{"pj":16,"pg":4,"pe":3,"pp":9,"gf":22,"gc":29,"dif":-7,"pts":15,"pct":31.2,"ind":18.87,"m":4},"anios":{"2023":{"pj":16,"pg":4,"pe":3,"pp":9,"gf":22,"gc":29,"dif":-7,"pts":15,"pct":31.2,"ind":19.25}}},
+    {"r":475,"n":"Pb","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":0,"pp":2,"gf":2,"gc":3,"dif":-1,"pts":3,"pct":33.3,"ind":26.77,"ef":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":2,"gc":3,"dif":-1,"pts":3,"pct":33.3,"ind":21.64,"m":1},"anios":{"2026":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":2,"gc":3,"dif":-1,"pts":3,"pct":33.3,"ind":21.45}}},
+    {"r":476,"n":"Jh","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":1,"pe":0,"pp":2,"gf":7,"gc":5,"dif":2,"pts":3,"pct":33.3,"ind":26.63,"ef":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":7,"gc":5,"dif":2,"pts":3,"pct":33.3,"ind":9.97,"m":1},"anios":{"2025":{"pj":3,"pg":1,"pe":0,"pp":2,"gf":7,"gc":5,"dif":2,"pts":3,"pct":33.3,"ind":9.71}}},
+    {"r":477,"n":"Pezao","e":"Solo eF","pjPes":0,"pjEf":32,"pj":32,"pg":13,"pe":5,"pp":14,"gf":54,"gc":56,"dif":-2,"pts":44,"pct":45.8,"ind":26.62,"ef":{"pj":32,"pg":13,"pe":5,"pp":14,"gf":54,"gc":56,"dif":-2,"pts":44,"pct":45.8,"ind":28.58,"m":6},"anios":{"2024":{"pj":32,"pg":13,"pe":5,"pp":14,"gf":54,"gc":56,"dif":-2,"pts":44,"pct":45.8,"ind":25.57}}},
+    {"r":478,"n":"Leonardo","e":"Solo eF","pjPes":0,"pjEf":8,"pj":8,"pg":2,"pe":1,"pp":5,"gf":5,"gc":18,"dif":-13,"pts":7,"pct":29.2,"ind":26.48,"ef":{"pj":8,"pg":2,"pe":1,"pp":5,"gf":5,"gc":18,"dif":-13,"pts":7,"pct":29.2,"ind":8.75,"m":4},"anios":{"2025":{"pj":7,"pg":2,"pe":1,"pp":4,"gf":5,"gc":15,"dif":-10,"pts":7,"pct":33.3,"ind":9.99},"2026":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":479,"n":"Marti","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":1,"pe":0,"pp":3,"gf":6,"gc":12,"dif":-6,"pts":3,"pct":25.0,"ind":26.23,"ef":{"pj":4,"pg":1,"pe":0,"pp":3,"gf":6,"gc":12,"dif":-6,"pts":3,"pct":25.0,"ind":7.43,"m":1},"anios":{"2026":{"pj":4,"pg":1,"pe":0,"pp":3,"gf":6,"gc":12,"dif":-6,"pts":3,"pct":25.0,"ind":7.13}}},
+    {"r":480,"n":"Cheka","e":"Solo eF","pjPes":0,"pjEf":2,"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":1,"pct":16.7,"ind":25.97,"ef":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":1,"pct":16.7,"ind":4.92,"m":1},"anios":{"2025":{"pj":2,"pg":0,"pe":1,"pp":1,"gf":1,"gc":4,"dif":-3,"pts":1,"pct":16.7,"ind":4.62}}},
+    {"r":481,"n":"Josi","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":1,"pe":1,"pp":4,"gf":7,"gc":13,"dif":-6,"pts":4,"pct":22.2,"ind":25.78,"ef":{"pj":6,"pg":1,"pe":1,"pp":4,"gf":7,"gc":13,"dif":-6,"pts":4,"pct":22.2,"ind":15.86,"m":1},"anios":{"2025":{"pj":6,"pg":1,"pe":1,"pp":4,"gf":7,"gc":13,"dif":-6,"pts":4,"pct":22.2,"ind":15.18}}},
+    {"r":482,"n":"Fariasz","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":25.72,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2025":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":483,"n":"Rezende","e":"Solo eF","pjPes":0,"pjEf":1,"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":25.72,"ef":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2026":{"pj":1,"pg":0,"pe":0,"pp":1,"gf":0,"gc":3,"dif":-3,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":484,"n":"Sandrinho","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":2,"pe":0,"pp":7,"gf":14,"gc":30,"dif":-16,"pts":6,"pct":22.2,"ind":25.67,"ef":{"pj":9,"pg":2,"pe":0,"pp":7,"gf":14,"gc":30,"dif":-16,"pts":6,"pct":22.2,"ind":6.56,"m":3},"anios":{"2026":{"pj":9,"pg":2,"pe":0,"pp":7,"gf":14,"gc":30,"dif":-16,"pts":6,"pct":22.2,"ind":6.04}}},
+    {"r":485,"n":"Yuri","e":"Solo eF","pjPes":0,"pjEf":4,"pj":4,"pg":0,"pe":2,"pp":2,"gf":3,"gc":8,"dif":-5,"pts":2,"pct":16.7,"ind":25.41,"ef":{"pj":4,"pg":0,"pe":2,"pp":2,"gf":3,"gc":8,"dif":-5,"pts":2,"pct":16.7,"ind":4.84,"m":2},"anios":{"2025":{"pj":4,"pg":0,"pe":2,"pp":2,"gf":3,"gc":8,"dif":-5,"pts":2,"pct":16.7,"ind":4.25}}},
+    {"r":486,"n":"Manuel Costa","e":"Solo eF","pjPes":0,"pjEf":3,"pj":3,"pg":0,"pe":0,"pp":3,"gf":2,"gc":7,"dif":-5,"pts":0,"pct":0.0,"ind":25.11,"ef":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":2,"gc":7,"dif":-5,"pts":0,"pct":0.0,"ind":0.0,"m":1},"anios":{"2026":{"pj":3,"pg":0,"pe":0,"pp":3,"gf":2,"gc":7,"dif":-5,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":487,"n":"Black Nub","e":"Solo eF","pjPes":0,"pjEf":5,"pj":5,"pg":0,"pe":0,"pp":5,"gf":5,"gc":7,"dif":-2,"pts":0,"pct":0.0,"ind":24.41,"ef":{"pj":5,"pg":0,"pe":0,"pp":5,"gf":5,"gc":7,"dif":-2,"pts":0,"pct":0.0,"ind":0.0,"m":2},"anios":{"2023":{"pj":5,"pg":0,"pe":0,"pp":5,"gf":5,"gc":7,"dif":-2,"pts":0,"pct":0.0,"ind":0.0}}},
+    {"r":488,"n":"Naxo","e":"Solo eF","pjPes":0,"pjEf":6,"pj":6,"pg":0,"pe":1,"pp":5,"gf":2,"gc":23,"dif":-21,"pts":1,"pct":5.6,"ind":24.2,"ef":{"pj":6,"pg":0,"pe":1,"pp":5,"gf":2,"gc":23,"dif":-21,"pts":1,"pct":5.6,"ind":1.37,"m":4},"anios":{"2026":{"pj":6,"pg":0,"pe":1,"pp":5,"gf":2,"gc":23,"dif":-21,"pts":1,"pct":5.6,"ind":0.45}}},
+    {"r":489,"n":"Blackbeear","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":1,"pe":2,"pp":6,"gf":1,"gc":10,"dif":-9,"pts":5,"pct":18.5,"ind":23.88,"ef":{"pj":9,"pg":1,"pe":2,"pp":6,"gf":1,"gc":10,"dif":-9,"pts":5,"pct":18.5,"ind":5.31,"m":4},"anios":{"2025":{"pj":9,"pg":1,"pe":2,"pp":6,"gf":1,"gc":10,"dif":-9,"pts":5,"pct":18.5,"ind":4.26}}},
+    {"r":490,"n":"Jorge H","e":"Solo eF","pjPes":0,"pjEf":9,"pj":9,"pg":0,"pe":1,"pp":8,"gf":10,"gc":23,"dif":-13,"pts":1,"pct":3.7,"ind":23.54,"ef":{"pj":9,"pg":0,"pe":1,"pp":8,"gf":10,"gc":23,"dif":-13,"pts":1,"pct":3.7,"ind":0.77,"m":3},"anios":{"2024":{"pj":9,"pg":0,"pe":1,"pp":8,"gf":10,"gc":23,"dif":-13,"pts":1,"pct":3.7,"ind":0.0}}},
+    {"r":491,"n":"Dg","e":"Solo eF","pjPes":0,"pjEf":16,"pj":16,"pg":6,"pe":1,"pp":9,"gf":27,"gc":23,"dif":4,"pts":19,"pct":39.6,"ind":23.37,"ef":{"pj":16,"pg":6,"pe":1,"pp":9,"gf":27,"gc":23,"dif":4,"pts":19,"pct":39.6,"ind":23.47,"m":3},"anios":{"2023":{"pj":10,"pg":4,"pe":0,"pp":6,"gf":15,"gc":14,"dif":1,"pts":12,"pct":40.0,"ind":26.74},"2024":{"pj":6,"pg":2,"pe":1,"pp":3,"gf":12,"gc":9,"dif":3,"pts":7,"pct":38.9,"ind":11.08}}}
   ],
 
   // Ordenados del más reciente (#291) al más antiguo (#1)

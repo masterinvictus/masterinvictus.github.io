@@ -2512,6 +2512,59 @@
     }
     .xi-era-group.pes { border-top: 3px solid var(--gold); }
     .xi-era-group.ef { border-top: 3px solid var(--red); }
+    .xi-hist-banner-btn {
+      grid-column: 1 / -1;
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: linear-gradient(120deg, #12121A 0%, #2B1018 52%, #2E210C 100%);
+      border: 1.5px solid rgba(245, 206, 98, 0.45);
+      color: #FFFFFF;
+      text-align: left;
+      transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+    }
+    .xi-hist-banner-btn:hover { border-color: var(--gold-bright); transform: translateY(-1px); }
+    .xi-hist-banner-btn.active {
+      border: 2px solid var(--gold-bright);
+      box-shadow: 0 8px 22px rgba(198, 151, 44, 0.28);
+    }
+    .xi-hist-banner-left { display: flex; flex-direction: column; gap: 2px; }
+    .xi-hist-banner-left strong {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      line-height: 1.05;
+    }
+    .xi-hist-banner-left span { font-size: 0.76rem; color: #D4D4E2; }
+    .xi-hist-banner-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      background: rgba(245, 206, 98, 0.18);
+      border: 1px solid rgba(245, 206, 98, 0.5);
+      color: var(--gold-bright);
+      white-space: nowrap;
+    }
+    .xi-stage-card.era-hist { border: 2px solid var(--gold); }
+    .xi-stage-card.era-hist .xi-stage-head {
+      background: linear-gradient(125deg, #0D0D14 0%, #3E0B18 52%, #291D09 100%);
+      border-bottom-color: var(--gold-bright);
+    }
+    .xi-stage-card.era-hist .xi-pos-badge {
+      background: linear-gradient(135deg, #F5CE62 0%, #C6972C 100%);
+      color: #0D0D12;
+      border-color: #FFF3C4;
+    }
+    .xi-stage-card.era-hist .xi-node.filled { border-color: rgba(245, 206, 98, 0.75); }
+    .xi-stage-card.era-hist .xi-node.filled .xi-avatar { border-color: var(--gold-bright); }
     .xi-era-label {
       font-size: 0.7rem;
       font-weight: 800;
@@ -5103,7 +5156,7 @@
             ★ Iconos『M.I』 <span class="rm-count" id="rmIconosCount">20</span>
           </button>
           <button type="button" class="roster-mode-tab ideal-tab" data-roster-mode="once-ideal" role="tab" aria-selected="false">
-            ⚽ 11 Ideal <span class="rm-count" id="rmIdealCount">9</span>
+            ⚽ 11 Ideal <span class="rm-count" id="rmIdealCount">10</span>
           </button>
         </div>
 
@@ -5390,8 +5443,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v51) -->
-  <script src="data.js?v=51"></script>
+  <!-- Base de datos externa (v52) -->
+  <script src="data.js?v=52"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -6622,7 +6675,7 @@
       let selectedRank = 'ALL';
       let playerQuery = '';
       const ONCE_IDEAL = DATA.onceIdeal || [];
-      let selectedIdealId = ONCE_IDEAL.length ? ONCE_IDEAL[0].id : '';
+      let selectedIdealId = ONCE_IDEAL.find(s => s.id === 'ef-2025') ? 'ef-2025' : (ONCE_IDEAL.length ? ONCE_IDEAL[0].id : '');
 
       function getActiveRosterSource() {
         return rosterMode === 'iconos' ? HISTORIC_LIST : DATA.plantilla;
@@ -6736,6 +6789,13 @@
           { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
           { x: 50, y: 89 }
         ],
+        '3-1-3-3': [
+          { x: 17, y: 14 }, { x: 50, y: 10 }, { x: 83, y: 14 },
+          { x: 20, y: 35 }, { x: 50, y: 31 }, { x: 80, y: 35 },
+          { x: 50, y: 52 },
+          { x: 22, y: 71 }, { x: 50, y: 73 }, { x: 78, y: 71 },
+          { x: 50, y: 89 }
+        ],
         '3-4-2-1': [
           { x: 50, y: 12 },
           { x: 34, y: 29 }, { x: 66, y: 29 },
@@ -6776,6 +6836,7 @@
         const stageEl = document.getElementById('xiStageContainer');
         if (!selBox || !stageEl || !ONCE_IDEAL.length) return;
 
+        const histSeason = ONCE_IDEAL.find(s => s.era === 'Historico');
         const pesSeasons = ONCE_IDEAL.filter(s => s.era === 'PES');
         const efSeasons = ONCE_IDEAL.filter(s => s.era === 'eFootball');
         const current = ONCE_IDEAL.find(s => s.id === selectedIdealId) || ONCE_IDEAL[0];
@@ -6787,7 +6848,18 @@
           return `<button type="button" class="xi-year-btn${actCls}" data-xi-id="${s.id}">${s.anio} <span>${tCnt}🏆</span></button>`;
         }).join('');
 
+        const histBtnHtml = histSeason ? `
+          <button type="button" class="xi-hist-banner-btn${histSeason.id === current.id ? ' active' : ''}" data-xi-id="${histSeason.id}">
+            <div class="xi-hist-banner-left">
+              <strong>👑 ${histSeason.titulo} · ${histSeason.formacion}</strong>
+              <span>El Dream Team Cruyffista de toda la historia (11 Titulares + 12 Suplentes)</span>
+            </div>
+            <span class="xi-hist-banner-pill">🏆 ${total} Títulos · Ver XI →</span>
+          </button>
+        ` : '';
+
         selBox.innerHTML = `
+          ${histBtnHtml}
           <div class="xi-era-group pes">
             <div class="xi-era-label"><strong>🏛️ Era PES Clásico</strong><span>2018 – 2022 (${pesSeasons.length} canchas)</span></div>
             <div class="xi-year-pills">${renderSeasonBtns(pesSeasons)}</div>
@@ -6805,7 +6877,8 @@
         });
 
         const isPES = current.era === 'PES';
-        const seasonTrophies = yearCounts[current.anio] || 0;
+        const isHist = current.era === 'Historico';
+        const seasonTrophies = isHist ? total : (yearCounts[current.anio] || 0);
         const coords = XI_FORMATIONS[current.formacion] || XI_FORMATIONS['4-3-1-2'];
         const mvpNorm = current.premios && current.premios.mvp ? normText(current.premios.mvp) : '';
 
@@ -6896,7 +6969,7 @@
           }).join('');
           benchBoxHtml = `
             <div class="xi-side-box">
-              <div class="xi-side-title">🪑 Banco de Suplentes <span>Menciones ${current.anio}</span></div>
+              <div class="xi-side-title">🪑 Banco de Suplentes <span>${isHist ? "12 Menciones Históricas" : "Menciones " + current.anio}</span></div>
               <div class="xi-bench-list">${benchChipsHtml}</div>
             </div>
           `;
@@ -6915,15 +6988,15 @@
           : `<span class="xi-meta-pill dt-pill">🎯 DT / Líder: Por definir</span>`;
 
         stageEl.innerHTML = `
-          <div class="xi-stage-card${isPES ? ' era-pes' : ''}">
+          <div class="xi-stage-card${isHist ? ' era-hist' : (isPES ? ' era-pes' : '')}">
             <div class="xi-stage-head">
               <div>
-                <div class="xi-head-kicker">★ 11 IDEAL MASTER INVICTUS · ${isPES ? 'ERA PES CLÁSICO' : 'ERA eFOOTBALL'}</div>
+                <div class="xi-head-kicker">★ 11 IDEAL MASTER INVICTUS · ${isHist ? 'DREAM TEAM HISTÓRICO' : (isPES ? 'ERA PES CLÁSICO' : 'ERA eFOOTBALL')}</div>
                 <div class="xi-head-title">${current.titulo}</div>
                 <div class="xi-head-note">${current.nota || ''}</div>
               </div>
               <div class="xi-head-badges">
-                <button type="button" class="xi-meta-pill trophies" data-xi-trophies-year="${current.anio}" title="Ver los ${seasonTrophies} títulos de ${current.anio} en el Palmarés">🏆 ${seasonTrophies} Títulos →</button>
+                <button type="button" class="xi-meta-pill trophies" data-xi-trophies-year="${isHist ? 'ALL' : current.anio}" title="Ver los ${seasonTrophies} títulos en el Palmarés">🏆 ${seasonTrophies} Títulos →</button>
                 <span class="xi-meta-pill">📐 ${current.formacion}</span>
                 ${dtHtml}
               </div>
@@ -6953,7 +7026,7 @@
         });
         const troBtn = stageEl.querySelector('[data-xi-trophies-year]');
         if (troBtn) {
-          troBtn.addEventListener('click', () => jumpToPalmaresFilter({ year: Number(troBtn.dataset.xiTrophiesYear) }));
+          troBtn.addEventListener('click', () => { const yv = troBtn.dataset.xiTrophiesYear; jumpToPalmaresFilter({ year: yv === 'ALL' ? 'ALL' : Number(yv) }); });
         }
       }
 
