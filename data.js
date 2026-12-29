@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v51 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v50 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -397,7 +397,7 @@ window.MI_DATA = {
       "cargo": "Ayudantes Técnicos",
       "miembros": [
         "Sayan",
-        "JAMG"
+        "Jamg"
       ]
     },
     {
@@ -410,7 +410,7 @@ window.MI_DATA = {
     {
       "cargo": "Analistas Tácticos",
       "miembros": [
-        "David Osorio",
+        "Osorio",
         "Diego K"
       ]
     },
@@ -422,15 +422,15 @@ window.MI_DATA = {
     }
   ],
   "juntaDirectiva": [
-    "Josue V",
-    "David Osorio",
+    "Josué",
+    "Osorio",
     "Joel Ac",
     "Luccas",
     "Diego K",
     "Exe",
     "Valentino",
     "Sayan",
-    "JAMG",
+    "Jamg",
     "Angel"
   ]
 },
@@ -1820,14 +1820,14 @@ window.MI_DATA = {
       "resumen": "La máxima rivalidad en la historia de PES y eFootball. 148 enfrentamientos oficiales y 35 finales disputadas frente a frente entre los dos grandes colosos del circuito, con historial favorable para Master Invictus tanto en el balance general (71G · 15E · 62P) como en finales directas por el título (21–14).",
       "duelosClave": [],
       "figurasMI": [
-        "David Osorio",
+        "Osorio",
         "Quintero",
-        "Sebastian N.",
+        "Sebas N",
         "FelipeMj",
         "Joel Ac",
         "Ayman",
         "Luis David",
-        "Josue V"
+        "Josué"
       ],
       "figurasRival": [
         "Arellano",
@@ -1880,7 +1880,7 @@ window.MI_DATA = {
         }
       ],
       "figurasMI": [
-        "Jhonatan Cardona",
+        "Cardona",
         "FelipeMj",
         "Quintero",
         "Blackwhite",
@@ -1904,7 +1904,7 @@ window.MI_DATA = {
         "Luccas",
         "Diego K",
         "Shem",
-        "Carlinhos"
+        "Carlinhos (BR)"
       ]
     },
     {
@@ -1937,8 +1937,8 @@ window.MI_DATA = {
         "Diego K",
         "Edson",
         "Jean Franco",
-        "Alan Amarilla",
-        "Jhonatan Cardona",
+        "Alan A",
+        "Cardona",
         "Joel Ac"
       ],
       "figurasRival": [
@@ -1983,7 +1983,7 @@ window.MI_DATA = {
         "Luis David",
         "FelipeMj",
         "Blackwhite",
-        "David Osorio",
+        "Osorio",
         "Exe",
         "Bruninho"
       ],
@@ -2023,10 +2023,10 @@ window.MI_DATA = {
       ],
       "figurasMI": [
         "FelipeMj",
-        "Sebastian N.",
-        "Diego Fabian",
+        "Sebas N",
+        "Diego F",
         "Fernando",
-        "Josue V",
+        "Josué",
         "Nico",
         "Quintero",
         "Nik"
@@ -2075,7 +2075,7 @@ window.MI_DATA = {
         "Luis David",
         "Belman",
         "Karlos S",
-        "Josue V",
+        "Josué",
         "Joel Ac",
         "FelipeMj"
       ],
@@ -2309,7 +2309,7 @@ window.MI_DATA = {
     },
     {
       "num": 2,
-      "nombre": "Josue V",
+      "nombre": "Josue",
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
@@ -2360,7 +2360,7 @@ window.MI_DATA = {
     },
     {
       "num": 3,
-      "nombre": "David Osorio",
+      "nombre": "Osorio",
       "code": "CO",
       "pais": "Colombia",
       "flag": "🇨🇴",
@@ -2472,7 +2472,7 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/luccas.jpg",
       "fotoFull": "assets/players/luccas-full.jpg",
-      "salonFama": "leyenda",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Activo",
         "etapa": "2023 – 2027",
@@ -2576,7 +2576,7 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/exe.jpg",
       "fotoFull": "assets/players/exe-full.jpg",
-      "salonFama": "leyenda",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Activo",
         "etapa": "2 años en M.I",
@@ -2626,7 +2626,7 @@ window.MI_DATA = {
       ],
       "foto": "assets/players/valentino.jpg",
       "fotoFull": "assets/players/valentino-full.jpg",
-      "salonFama": "historico",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Semi-retirado",
         "etapa": "2022 – 2027",
@@ -2767,7 +2767,7 @@ window.MI_DATA = {
     },
     {
       "num": 12,
-      "nombre": "JAMG",
+      "nombre": "Jamg",
       "code": "MX",
       "pais": "México",
       "flag": "🇲🇽",
@@ -2874,14 +2874,14 @@ window.MI_DATA = {
     },
     {
       "num": 15,
-      "nombre": "Alan Amarilla",
+      "nombre": "Alan A",
       "code": "PY",
       "pais": "Paraguay",
       "flag": "🇵🇾",
       "roles": [],
       "foto": "assets/players/alan-a.jpg",
       "fotoFull": "assets/players/alan-a-full.jpg",
-      "salonFama": "leyenda",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Retirado",
         "etapa": "2018 – 2027",
@@ -3312,7 +3312,7 @@ window.MI_DATA = {
       "pais": "Colombia",
       "flag": "🇨🇴",
       "roles": [],
-      "salonFama": "historico"
+      "salonFama": "referente"
     },
     {
       "num": 30,
@@ -3333,43 +3333,12 @@ window.MI_DATA = {
     },
     {
       "num": 32,
-      "nombre": "Roney",
-      "code": "CR",
-      "pais": "Costa Rica",
-      "flag": "🇨🇷",
+      "nombre": "Carlinhos",
+      "code": "BO",
+      "pais": "Bolivia",
+      "flag": "🇧🇴",
       "roles": [],
-      "foto": "assets/players/roney.jpg",
-      "fotoFull": "assets/players/roney-full.jpg",
-      "salonFama": "referente",
-      "perfil": {
-        "estado": "Activo",
-        "etapa": "2026 – Presente",
-        "estilo": "Camaleónico (Sub-Táctica)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Haaland",
-        "rolVS": "Seguro de Vida",
-        "prime": {
-          "ATQ": 92,
-          "PAS": 93,
-          "REG": 92,
-          "DEF": 95,
-          "TAC": 96,
-          "CLU": 93
-        },
-        "habilidades": [
-          "🎼 Director de Orquesta",
-          "👟 Especialista en Pase de la Muerte",
-          "🛡️ Muralla en Marca Manual",
-          "🤼 Protección de Balón",
-          "♟️ Ajedrecista en Cancha",
-          "⏱️ Enfriador de Partidos",
-          "💎 Antifrágil",
-          "🎭 Rey del Teatro"
-        ],
-        "clanes": "Shelby → Ragnarok → Indestructibles → Black Leyends → Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Considerado uno de los mejores costarricenses en la historia del juego y uno de los competidores más versátiles de su generación. Dueño de un palmarés sólido forjado en grandes clanes de la comunidad, llegó a Master Invictus para aportar su jerarquía, sumar nuevos títulos y dejar su sello con la franja roja."
-      }
+      "salonFama": "referente"
     },
     {
       "num": 33,
@@ -3377,7 +3346,8 @@ window.MI_DATA = {
       "code": "CL",
       "pais": "Chile",
       "flag": "🇨🇱",
-      "roles": []
+      "roles": [],
+      "salonFama": "referente"
     },
     {
       "num": 34,
@@ -3524,7 +3494,7 @@ window.MI_DATA = {
       "pais": "Brasil",
       "flag": "🇧🇷",
       "roles": [],
-      "salonFama": "historico",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Semi-retirado",
         "etapa": "2021 – 2026",
@@ -3710,7 +3680,7 @@ window.MI_DATA = {
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
-      "salonFama": "leyenda",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Icono Honorífico",
         "etapa": "2020 – 2026",
@@ -3742,8 +3712,8 @@ window.MI_DATA = {
         "resena": "Sinónimo absoluto de regularidad peruana entre la era PES y eFootball. Llegó a Master Invictus en 2020 tras imponerse en su VS en una final contra nosotros, y el resto fue historia: prime demoledor en ambas eras, vitrina multicampeona y un ganador nato que, sin necesitar fútbol vistoso, convertía cada partido en victoria."
       }
     },
-    "Jhonatan Cardona": {
-      "nombre": "Jhonatan Cardona",
+    "Cardona": {
+      "nombre": "Cardona",
       "code": "CO",
       "pais": "Colombia",
       "flag": "🇨🇴",
@@ -3860,7 +3830,7 @@ window.MI_DATA = {
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
-      "salonFama": "leyenda",
+      "salonFama": "idolo",
       "perfil": {
         "estado": "Icono Honorífico",
         "etapa": "2021 – 2025",
@@ -4039,7 +4009,7 @@ window.MI_DATA = {
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",
-      "salonFama": "idolo",
+      "salonFama": "historico",
       "perfil": {
         "estado": "Icono Honorífico",
         "etapa": "2020 – 2025",
@@ -4106,6 +4076,44 @@ window.MI_DATA = {
         "clanes": "Master Invictus y múltiples clanes",
         "eras": "PES Clásico & eFootball",
         "resena": "Describir a Luiz Nub sería limitarlo: leyenda viva y uno de los mejores jugadores en la historia del juego. Aunque sus ciclos en PES y eFootball fueron breves y quizá no mostró aquí su techo absoluto, vestir la franja roja con su jerarquía fue un honor: le bastó su clase para dejar magia, campañas memorables y copas eternas."
+      }
+    },
+    "Roney": {
+      "nombre": "Roney",
+      "code": "CR",
+      "pais": "Costa Rica",
+      "flag": "🇨🇷",
+      "foto": "assets/players/roney.jpg",
+      "fotoFull": "assets/players/roney-full.jpg",
+      "salonFama": "referente",
+      "perfil": {
+        "estado": "Icono Honorífico",
+        "etapa": "2026",
+        "estilo": "Camaleónico (Sub-Táctica)",
+        "formacion": "4-2-2-2",
+        "fetiche": "Haaland",
+        "rolVS": "Seguro de Vida",
+        "prime": {
+          "ATQ": 91,
+          "PAS": 92,
+          "REG": 91,
+          "DEF": 94,
+          "TAC": 95,
+          "CLU": 92
+        },
+        "habilidades": [
+          "🎼 Director de Orquesta",
+          "👟 Especialista en Pase de la Muerte",
+          "🛡️ Muralla en Marca Manual",
+          "🤼 Protección de Balón",
+          "♟️ Ajedrecista en Cancha",
+          "⏱️ Enfriador de Partidos",
+          "💎 Antifrágil",
+          "🎭 Rey del Teatro"
+        ],
+        "clanes": "Shelby → Ragnarok → Indestructibles → Black Leyends → Master Invictus",
+        "eras": "PES Clásico & eFootball",
+        "resena": "Considerado uno de los mejores costarricenses en la historia del juego y uno de los competidores más versátiles de su generación. Dueño de un palmarés sólido forjado en grandes clanes de la comunidad, llegó a Master Invictus para aportar su jerarquía, sumar nuevos títulos y dejar su sello con la franja roja."
       }
     },
     "Juanca": {
@@ -4176,8 +4184,8 @@ window.MI_DATA = {
         "resena": "Carisma, entrega y oficio al servicio de la franja roja. Aunque alternó la titularidad durante su etapa en el club, cada vez que alcanzó su mejor versión respondió con victorias decisivas. Su paso fue breve, pero tan ganador y comprometido que se ganó para siempre el respeto de toda la afición."
       }
     },
-    "Brayan S": {
-      "nombre": "Brayan S",
+    "Brayan (UY)": {
+      "nombre": "Brayan (UY)",
       "code": "UY",
       "pais": "Uruguay",
       "flag": "🇺🇾",
@@ -4286,8 +4294,8 @@ window.MI_DATA = {
         "resena": "Quizá no haya sido el colombiano de carrera más extensa, pero pocos discuten que firmó el prime más demoledor en la historia de su país. Entre 2020 y 2022, Quintero fue una bestia temida por toda la comunidad: cuando un duelo definía el título, aparecía él y traía la copa a casa. Hecho para las noches más calientes —como esas estrellas que brillan con más fuerza antes de apagarse—, la hinchada lo consagró para siempre como ídolo eterno."
       }
     },
-    "Sebastian N.": {
-      "nombre": "Sebastian N.",
+    "Sebas N": {
+      "nombre": "Sebas N",
       "code": "PE",
       "pais": "Perú",
       "flag": "🇵🇪",

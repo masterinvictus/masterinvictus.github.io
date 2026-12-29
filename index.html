@@ -1751,6 +1751,269 @@
     .ms-meta { font-size: 0.78rem; color: var(--ink-muted); margin-top: 4px; }
     .ms-cta { display: inline-block; margin-top: 8px; font-size: 0.74rem; font-weight: 800; color: var(--red); }
 
+
+    /* ================= RANKING HISTÓRICO DE JUGADORES (ESTADÍSTICAS) ================= */
+    .rk-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--red);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+    }
+    .rk-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .rk-kpi {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--red);
+      border-radius: 12px;
+      padding: 13px 15px;
+      cursor: pointer;
+      transition: border-color 0.16s, transform 0.15s, box-shadow 0.16s;
+    }
+    .rk-kpi:hover { border-color: var(--red); transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+    .rk-kpi.gold { border-left-color: var(--gold); background: var(--gold-soft); }
+    .rk-kpi-lbl { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); }
+    .rk-kpi.gold .rk-kpi-lbl { color: var(--gold-text); }
+    .rk-kpi-val { font-family: var(--font-display); font-size: 1.9rem; font-weight: 800; line-height: 1.05; color: var(--red); margin-top: 2px; }
+    .rk-kpi.gold .rk-kpi-val { color: var(--ink); }
+    .rk-kpi-name { font-size: 0.82rem; font-weight: 800; color: var(--ink); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    .rk-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding: 14px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .rk-controls-top {
+      display: grid;
+      grid-template-columns: 1.4fr 0.9fr;
+      gap: 10px;
+    }
+    .rk-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .rk-era-pills, .rk-min-pills { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .rk-min-lbl { font-size: 0.72rem; font-weight: 800; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-right: 2px; }
+    .rk-mini-pill {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-soft);
+      transition: all 0.15s;
+    }
+    .rk-mini-pill:hover { border-color: var(--red); color: var(--red); }
+    .rk-mini-pill.active { background: var(--ink); border-color: var(--ink); color: var(--bg-page); }
+
+    .rk-status {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+    .rk-status strong { color: var(--ink); }
+
+    .rk-table-wrap {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .rk-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .rk-table thead th {
+      background: #0E0E15;
+      color: #E2E2EC;
+      font-size: 0.71rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 11px 10px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    [data-theme="dark"] .rk-table thead th { background: #1D1D2B; }
+    .rk-table thead th.col-name { text-align: left; }
+    .rk-table tbody tr {
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      transition: background 0.14s;
+    }
+    .rk-table tbody tr:last-child { border-bottom: none; }
+    .rk-table tbody tr:hover { background: var(--red-soft); }
+    .rk-table tbody td {
+      padding: 9px 10px;
+      text-align: center;
+      color: var(--ink);
+      vertical-align: middle;
+    }
+    .rk-table tbody td.col-name { text-align: left; }
+    .rk-pos {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 24px;
+      border-radius: 6px;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 800;
+      background: var(--bg-soft);
+      color: var(--ink-soft);
+    }
+    .rk-pos.top1 { background: linear-gradient(135deg, #F5CE62 0%, #C6972C 100%); color: #0D0D12; }
+    .rk-pos.top2 { background: #CBD5E1; color: #0D0D12; }
+    .rk-pos.top3 { background: #D9934F; color: #0D0D12; }
+
+    .rk-player-cell {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+    .rk-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      object-fit: cover;
+      object-position: top center;
+      border: 1.5px solid var(--red);
+      background: #000;
+      flex-shrink: 0;
+    }
+    .rk-pname { font-weight: 800; color: var(--ink); line-height: 1.2; }
+    .rk-pmob-sub { display: none; font-size: 0.7rem; color: var(--ink-muted); font-weight: 600; margin-top: 1px; }
+    .rk-era-badge {
+      display: inline-block;
+      font-size: 0.67rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--bg-muted);
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+    .rk-era-badge.both { background: var(--gold-soft); color: var(--gold-text); border: 1px solid rgba(198, 151, 44, 0.35); }
+    .rk-era-badge.ef { background: var(--red-soft); color: var(--red); }
+    .rk-dif.pos { color: var(--green); font-weight: 800; }
+    .rk-dif.neg { color: var(--red); font-weight: 700; }
+    .rk-idx-pill {
+      display: inline-block;
+      min-width: 50px;
+      padding: 3px 8px;
+      border-radius: 7px;
+      background: #0D0D14;
+      color: var(--gold-bright);
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 800;
+    }
+    .rk-more-wrap {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    /* Bloque Carrera Oficial en Modal de Jugador */
+    .pm-career-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 11px;
+    }
+    .pm-cstat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 10px;
+      text-align: center;
+    }
+    .pm-cstat.hi { border-color: rgba(198, 151, 44, 0.55); background: var(--gold-soft); }
+    .pm-cstat strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 800;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+    .pm-cstat.hi strong { color: var(--red); }
+    .pm-cstat span {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .pm-cstat small {
+      display: block;
+      font-size: 0.67rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+      margin-top: 1px;
+    }
+    .pm-season-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pm-season-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 9px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+    .pm-season-chip b { color: var(--red); }
+
+    @media (max-width: 900px) {
+      .rk-kpis { grid-template-columns: repeat(2, 1fr); }
+      .rk-controls-top { grid-template-columns: 1fr; }
+      .rk-hide-md { display: none; }
+    }
+    @media (max-width: 640px) {
+      .rk-panel { padding: 16px 13px; }
+      .rk-hide-sm { display: none; }
+      .rk-pmob-sub { display: block; }
+      .rk-table tbody td { padding: 8px 6px; font-size: 0.78rem; }
+      .rk-table thead th { padding: 9px 6px; font-size: 0.65rem; }
+      .pm-career-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .rk-kpis { grid-template-columns: 1fr; }
+    }
+
     /* ================= HISTORIA (HOMOGÉNEA) ================= */
     .res-dot.NJ { background: var(--bg-muted); color: var(--ink-muted); border: 1px solid var(--border); }
     .duel-row.nj { opacity: 0.72; }
@@ -4256,7 +4519,7 @@
           </div>
           <div class="kpi-card" data-go-tab="plantilla">
             <div class="kpi-value" id="kpiSquadVal">54</div>
-            <div class="kpi-label" id="kpiCountriesLbl">Jugadores · 11 Países</div>
+            <div class="kpi-label" id="kpiCountriesLbl">Jugadores · 12 Países</div>
             <div class="kpi-note">Plantilla internacional →</div>
           </div>
         </div>
@@ -4467,6 +4730,75 @@
           </div>
         </div>
 
+        <!-- RANKING HISTÓRICO DE JUGADORES (2020–2026) -->
+        <div class="rk-panel" id="rankingHistoricoPanel">
+          <h3 class="panel-title">📈 Ranking Histórico de Jugadores (2020–2026)</h3>
+          <p class="panel-sub">Rendimiento oficial acumulado por era y temporada · pincha cualquier jugador para abrir su ficha completa</p>
+
+          <div class="rk-kpis" id="rkKpis"></div>
+
+          <div class="rk-controls">
+            <div class="rk-controls-top">
+              <div class="search-wrap">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="rkSearch" class="input-field" placeholder="Buscar jugador en el ranking histórico..." />
+              </div>
+              <select id="rkSort" class="select-field" aria-label="Ordenar ranking histórico">
+                <option value="ind">Ordenar por: Índice</option>
+                <option value="pj">Ordenar por: Partidos (PJ)</option>
+                <option value="pg">Ordenar por: Victorias (PG)</option>
+                <option value="gf">Ordenar por: Goles a favor (GF)</option>
+                <option value="dif">Ordenar por: Diferencia (DIF)</option>
+                <option value="pts">Ordenar por: Puntos (PTS)</option>
+                <option value="pct">Ordenar por: Efectividad (%)</option>
+              </select>
+            </div>
+            <div class="rk-pills-row">
+              <div class="rk-era-pills" id="rkEraPills">
+                <button type="button" class="pill-btn active" data-rk-era="ALL">Todas (2020–26)</button>
+                <button type="button" class="pill-btn" data-rk-era="EF">eFootball</button>
+                <button type="button" class="pill-btn" data-rk-era="PES">PES Clásico</button>
+                <button type="button" class="pill-btn" data-rk-era="2026">2026</button>
+                <button type="button" class="pill-btn" data-rk-era="2025">2025</button>
+                <button type="button" class="pill-btn" data-rk-era="2024">2024</button>
+                <button type="button" class="pill-btn" data-rk-era="2023">2023</button>
+              </div>
+              <div class="rk-min-pills" id="rkMinPills">
+                <span class="rk-min-lbl">Mín. PJ:</span>
+                <button type="button" class="rk-mini-pill active" data-rk-min="0">0+</button>
+                <button type="button" class="rk-mini-pill" data-rk-min="20">20+</button>
+                <button type="button" class="rk-mini-pill" data-rk-min="50">50+</button>
+                <button type="button" class="rk-mini-pill" data-rk-min="100">100+</button>
+                <button type="button" class="rk-mini-pill" data-rk-min="200">200+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="rk-status" id="rkStatus"></div>
+
+          <div class="rk-table-wrap">
+            <table class="rk-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th class="col-name">Jugador</th>
+                  <th class="rk-hide-md">Era</th>
+                  <th>PJ</th>
+                  <th class="rk-hide-sm">G–E–P</th>
+                  <th class="rk-hide-md">GF / GC</th>
+                  <th class="rk-hide-md">DIF</th>
+                  <th class="rk-hide-sm">PTS</th>
+                  <th>%</th>
+                  <th>Índice</th>
+                </tr>
+              </thead>
+              <tbody id="rkTbody"></tbody>
+            </table>
+          </div>
+
+          <div class="rk-more-wrap" id="rkMoreWrap"></div>
+        </div>
+
         <!-- RANKING AUTOMÁTICO DE MULTICAMPEONATOS -->
         <div class="multi-panel">
           <h3 class="panel-title">🏆 Ranking de Multicampeonatos</h3>
@@ -4509,7 +4841,7 @@
               <strong>Master Invictus</strong> nació en <strong>2018</strong> por iniciativa del colombiano <strong>Ryu</strong>. Durante su primer semestre compitió bajo el irreverente nombre de <em>Fucking Master</em>, hasta que a mediados de ese año adoptó su identidad definitiva: <strong>MASTER INVICTUS</strong>.
             </p>
             <p>
-              Aquel año inaugural ya dejó <strong>9 títulos oficiales</strong> —abriendo la vitrina con el <strong>Trofeo #1</strong> (<em>4ta Edición Guerra de Clanes ASO-PES</em>)— junto a primeros líderes y leyendas del PES como <strong>Brayan C</strong> y <strong>Alan Amarilla</strong>. En 2019 llegaron dos pilares que defienden el escudo hasta hoy: <strong>David Osorio</strong> (mediados de año) y <strong>Josue V</strong> (finales de 2019), sumando 17 coronas más.
+              Aquel año inaugural ya dejó <strong>9 títulos oficiales</strong> —abriendo la vitrina con el <strong>Trofeo #1</strong> (<em>4ta Edición Guerra de Clanes ASO-PES</em>)— junto a primeros líderes y leyendas del PES como <strong>Brayan C</strong> y <strong>Alan A (Alan Amarilla)</strong>. En 2019 llegaron dos pilares que defienden el escudo hasta hoy: <strong>David Osorio</strong> (mediados de año) y <strong>Josué</strong> (finales de 2019), sumando 17 coronas más.
             </p>
           </article>
 
@@ -4520,7 +4852,7 @@
               Entre 2020 y 2022 se vivió la <strong>época dorada del PES Mobile</strong>: más de <strong>100 clanes</strong> compitiendo en torneos larguísimos que duraban meses y clásicos de máxima tensión frente a rivales históricos como <strong>Black Leyends</strong> y <strong>Ragnarok</strong>.
             </p>
             <p>
-              En ese escenario feroz, <strong>Josue V</strong> lideró al clan acompañado por <strong>David Osorio</strong> y <strong>FelipeMj</strong> (llegado a mediados de 2020 desde <em>Avengers</em>) como colíderes y analistas, diseñando fórmulas para imponerse semana tras semana. Así Master Invictus se consolidó como el equipo más ganador de esos años —superando el <strong>Trofeo #50</strong> (<em>Cup Latin Champions</em>, abril de 2021)— con emblemas de la era PES como <strong>Quintero, Obando, Sebastian N., Stronda y Bruninho</strong>.
+              En ese escenario feroz, <strong>Josué</strong> lideró al clan acompañado por <strong>Osorio</strong> y <strong>FelipeMj</strong> (llegado a mediados de 2020 desde <em>Avengers</em>) como colíderes y analistas, diseñando fórmulas para imponerse semana tras semana. Así Master Invictus se consolidó como el equipo más ganador de esos años —superando el <strong>Trofeo #50</strong> (<em>Cup Latin Champions</em>, abril de 2021)— con emblemas de la era PES como <strong>Quintero, Obando, Sebas N, Stronda y Bruninho</strong>.
             </p>
           </article>
 
@@ -4528,7 +4860,7 @@
             <div class="chapter-label">Capítulo III · 2023</div>
             <h3>Prueba de Fuego, Fieles y el Centenario (#100)</h3>
             <p>
-              El 2023 golpeó con un período de declive y recambio donde solo resistieron los verdaderamente fieles a la camiseta. <strong>Josue V</strong> cerró su gran ciclo al mando —permaneciendo siempre dentro de la institución— y los socios votaron a <strong>FelipeMj</strong> como nuevo líder del club.
+              El 2023 golpeó con un período de declive y recambio donde solo resistieron los verdaderamente fieles a la camiseta. <strong>Josué</strong> cerró su gran ciclo al mando —permaneciendo siempre dentro de la institución— y los socios votaron a <strong>FelipeMj</strong> como nuevo líder del club.
             </p>
             <p>
               Los comienzos fueron cuesta arriba: fue un año de menos conquistas (16 títulos), pero decisivo para reconstruir el vestuario y plantar cimientos de hierro. El premio a la resiliencia llegó el 13 de diciembre, venciendo 6-4 a Ragnarok en la <em>Olympus Cup</em> para conquistar el histórico <span class="story-jump" data-jump-hazana="100">Trofeo #100</span>.
@@ -4550,7 +4882,7 @@
             <div class="chapter-label">Capítulo V · 2025</div>
             <h3>El Prime Histórico: 102 Títulos (#200 y #250)</h3>
             <p>
-              El 2025 quedará grabado como la temporada más dominante jamás vista: <strong>102 títulos oficiales en un solo año</strong>, consolidando a <strong>FelipeMj</strong> como el líder con el palmarés más amplio de nuestra historia, respaldado por figuras de la nueva generación como <strong>Luccas, Diego K, Exe y Pedrinho</strong> y los eternos de ambas eras: <strong>Joel Ac, Jhonatan Cardona, Gabriel Souza y Blackwhite</strong>.
+              El 2025 quedará grabado como la temporada más dominante jamás vista: <strong>102 títulos oficiales en un solo año</strong>, consolidando a <strong>FelipeMj</strong> como el líder con el palmarés más amplio de nuestra historia, respaldado por figuras de la nueva generación como <strong>Luccas, Diego K, Exe y Pedrinho</strong> y los eternos de ambas eras: <strong>Joel Ac, Cardona, Gabriel Souza y Blackwhite</strong>.
             </p>
             <p>
               En esa misma temporada superamos las barreras históricas de los <strong>200</strong> y <strong>250 títulos</strong> —marcando los hitos con el <span class="story-jump" data-jump-hazana="200">Trofeo #200</span> (<em>The Messi Experience</em> ante Space Fear) y el <span class="story-jump" data-jump-hazana="250">Trofeo #250</span> (<em>Super Cup</em> ante Fenix)— y vivimos noches eternas como el <span class="story-jump" data-jump-hazana="201">Trofeo #201</span> ante Death Attack —con Luccas heroico en el desempate— y el <span class="story-jump" data-jump-hazana="251">Trofeo #251</span> en la Primera División de FIEM frente a PureSkill, donde el exjugador histórico <strong>Nik</strong> firmó una victoria decisiva 3-2 para la historia.
@@ -4615,6 +4947,9 @@
                 <span class="idol-chip">Sebastian N.</span>
                 <span class="idol-chip">Fernando</span>
                 <span class="idol-chip">Diego Fabian</span>
+                <span class="idol-chip">Penayo</span>
+                <span class="idol-chip">Dhiego N</span>
+                <span class="idol-chip">Jairo C</span>
               </div>
             </div>
 
@@ -4641,19 +4976,21 @@
                 <span class="idol-chip">Sebastian P</span>
                 <span class="idol-chip">Seat</span>
                 <span class="idol-chip">Steven E</span>
-                <span class="idol-chip">Jairo C</span>
                 <span class="idol-chip">Alejo</span>
                 <span class="idol-chip">Luiz Nub</span>
                 <span class="idol-chip">Renato</span>
                 <span class="idol-chip">Juanma</span>
                 <span class="idol-chip">Maykol</span>
                 <span class="idol-chip">Gustavo D</span>
-                <span class="idol-chip">Valentino</span>
-                <span class="idol-chip">Gabriel Souza</span>
-                <span class="idol-chip">Dhiego N</span>
-                <span class="idol-chip">Penayo</span>
                 <span class="idol-chip">Camilo B</span>
                 <span class="idol-chip">Jesus Espejo</span>
+                <span class="idol-chip">Valentino</span>
+                <span class="idol-chip">Gabriel Souza</span>
+                <span class="idol-chip">Pato</span>
+                <span class="idol-chip">Max</span>
+                <span class="idol-chip">Brayan S</span>
+                <span class="idol-chip">Yoseh Flores</span>
+                <span class="idol-chip">JV</span>
               </div>
             </div>
 
@@ -4664,13 +5001,11 @@
                 <span class="idol-chip">Kevin Fuentes</span>
                 <span class="idol-chip">CS</span>
                 <span class="idol-chip">David N</span>
-                <span class="idol-chip">Brayan S</span>
                 <span class="idol-chip">Paltozo</span>
                 <span class="idol-chip">Roney</span>
                 <span class="idol-chip">Eduardo</span>
                 <span class="idol-chip">Barbara</span>
                 <span class="idol-chip">Emanuel</span>
-                <span class="idol-chip">Pato</span>
                 <span class="idol-chip">Japa</span>
                 <span class="idol-chip">Villa</span>
                 <span class="idol-chip">Marcos Vasquez</span>
@@ -4679,7 +5014,6 @@
                 <span class="idol-chip">Samuel</span>
                 <span class="idol-chip">Diego S</span>
                 <span class="idol-chip">William</span>
-                <span class="idol-chip">Max</span>
                 <span class="idol-chip">Axel</span>
                 <span class="idol-chip">WL</span>
                 <span class="idol-chip">ANDRESPG</span>
@@ -4692,22 +5026,27 @@
                 <span class="idol-chip">Ariel N</span>
                 <span class="idol-chip">Alvaro</span>
                 <span class="idol-chip">Wilson Reyes</span>
-                <span class="idol-chip">Francisco</span>
                 <span class="idol-chip">Cesar</span>
                 <span class="idol-chip">Gu1</span>
                 <span class="idol-chip">Aldo</span>
                 <span class="idol-chip">JN Joga Easy</span>
                 <span class="idol-chip">TioSam</span>
-                <span class="idol-chip">Victor Allan</span>
-                <span class="idol-chip">JV</span>
                 <span class="idol-chip">Yester</span>
                 <span class="idol-chip">JoseAT</span>
                 <span class="idol-chip">Anderson B</span>
-                <span class="idol-chip">Yoseh Flores</span>
                 <span class="idol-chip">Thannyson</span>
                 <span class="idol-chip">LV7</span>
                 <span class="idol-chip">Sebastian God</span>
                 <span class="idol-chip">Frank</span>
+                <span class="idol-chip">Victor Allan</span>
+                <span class="idol-chip">Renzo</span>
+                <span class="idol-chip">Panda</span>
+                <span class="idol-chip">Jhon Alex</span>
+                <span class="idol-chip">RudMax</span>
+                <span class="idol-chip">Chriss R</span>
+                <span class="idol-chip">Braigton</span>
+                <span class="idol-chip">Yori</span>
+                <span class="idol-chip">Gerson</span>
               </div>
             </div>
           </div>
@@ -5184,28 +5523,40 @@
       }
       DATA.plantilla.forEach(p => {
         registerPlayerLookup(p.nombre, p);
-        const np = normText(p.nombre);
-        if (np === 'david osorio') {
-          ['Osorio', 'David O', 'David O.'].forEach(a => registerPlayerLookup(a, p));
-        }
-        if (np === 'josue v') {
-          ['Josue', 'Josué', 'Josue V.', 'Josué V.'].forEach(a => registerPlayerLookup(a, p));
-        }
-        if (np === 'alan amarilla') registerPlayerLookup('Alan A', p);
-        if (np === 'carlinhos' && p.code === 'BR') registerPlayerLookup('Carlinhos (BR)', p);
+        const kn = normText(p.nombre);
+        if (kn === 'david osorio') ['Osorio', 'David O', 'David O.'].forEach(a => registerPlayerLookup(a, p));
+        if (kn === 'josue v') ['Josue', 'Josué', 'Josue V.'].forEach(a => registerPlayerLookup(a, p));
+        if (kn === 'alan amarilla') registerPlayerLookup('Alan A', p);
+        if (kn === 'carlinhos') registerPlayerLookup('Carlinhos (BR)', p);
+        if (kn === 'jamg') registerPlayerLookup('Jamg', p);
       });
       HISTORIC_LIST.forEach(item => {
         registerPlayerLookup(item.nombre, item);
-        const ni = normText(item.nombre);
-        if (ni === 'jhonatan cardona') registerPlayerLookup('Cardona', item);
-        if (ni === 'sebastian n.') {
-          ['Sebas N', 'Sebastian N'].forEach(a => registerPlayerLookup(a, item));
-        }
-        if (ni === 'brayan s') registerPlayerLookup('Brayan (UY)', item);
+        const kn = normText(item.nombre);
+        if (kn === 'jhonatan cardona') registerPlayerLookup('Cardona', item);
+        if (kn === 'sebastian n.') registerPlayerLookup('Sebas N', item);
+        if (kn === 'brayan s') registerPlayerLookup('Brayan (UY)', item);
         if (item.perfil && item.perfil.apodo) {
           item.perfil.apodo.split(',').forEach(ap => registerPlayerLookup(ap.trim(), item));
         }
       });
+
+      // Mapa rápido de Estadísticas Históricas (2020–2026)
+      const STATS_BY_NORM = new Map();
+      (DATA.estadisticasHistoricas || []).forEach(st => {
+        STATS_BY_NORM.set(normText(st.n), st);
+      });
+      function getPlayerStats(pObj) {
+        if (!pObj || !pObj.nombre) return null;
+        const base = normText(pObj.nombre);
+        if (base === 'angel') return null; // Angel (directiva) es distinto de Angel V
+        if (STATS_BY_NORM.has(base)) return STATS_BY_NORM.get(base);
+        const aliases = typeof getPlayerAliases === 'function' ? getPlayerAliases(pObj) : [base];
+        for (const al of aliases) {
+          if (al !== 'angel' && STATS_BY_NORM.has(al)) return STATS_BY_NORM.get(al);
+        }
+        return null;
+      }
       (DATA.hazanas || []).forEach(h => {
         if (h.protagonista && h.protagonista.foto) {
           registerPlayerLookup(h.protagonista.nombre, {
@@ -5958,6 +6309,225 @@
         msGrid.appendChild(card);
       });
 
+      // ================= RANKING HISTÓRICO DE JUGADORES (2020–2026) =================
+      const HIST_STATS = DATA.estadisticasHistoricas || [];
+      const rkState = { era: 'ALL', minPj: 0, sort: 'ind', search: '', limit: 25 };
+
+      function getRkRows() {
+        const q = normText(rkState.search);
+        const rows = [];
+        HIST_STATS.forEach(st => {
+          let src = null;
+          let eraLbl = st.e;
+          if (rkState.era === 'ALL') {
+            src = st;
+          } else if (rkState.era === 'EF') {
+            if (!st.ef) return;
+            src = st.ef;
+            eraLbl = 'eFootball';
+          } else if (rkState.era === 'PES') {
+            if (!st.pes) return;
+            src = st.pes;
+            eraLbl = 'PES Clásico';
+          } else {
+            const yrObj = st.anios && st.anios[rkState.era];
+            if (!yrObj) return;
+            src = yrObj;
+            eraLbl = rkState.era;
+          }
+          if (!src || src.pj < rkState.minPj) return;
+          if (q && !normText(st.n).includes(q)) return;
+          rows.push({
+            n: st.n,
+            era: eraLbl,
+            rawEra: st.e,
+            pj: src.pj,
+            pg: src.pg,
+            pe: src.pe,
+            pp: src.pp,
+            gf: src.gf,
+            gc: src.gc,
+            dif: src.dif,
+            pts: src.pts,
+            pct: src.pct,
+            ind: src.ind
+          });
+        });
+
+        const key = rkState.sort;
+        rows.sort((a, b) => (b[key] - a[key]) || (b.pj - a.pj) || (b.pts - a.pts));
+        return rows;
+      }
+
+      function renderRankingKpis() {
+        const kpiWrap = document.getElementById('rkKpis');
+        if (!kpiWrap || !HIST_STATS.length) return;
+        const topInd = [...HIST_STATS].sort((a, b) => b.ind - a.ind)[0];
+        const topPj = [...HIST_STATS].sort((a, b) => b.pj - a.pj)[0];
+        const topGf = [...HIST_STATS].sort((a, b) => b.gf - a.gf)[0];
+        const topPg = [...HIST_STATS].sort((a, b) => b.pg - a.pg)[0];
+
+        const cards = [
+          { lbl: '🏆 Líder Índice Histórico', val: topInd.ind.toFixed(2), name: topInd.n, cls: 'gold' },
+          { lbl: '⚽ Más Partidos Jugados', val: `${topPj.pj} PJ`, name: topPj.n, cls: '' },
+          { lbl: '🔥 Máximo Goleador', val: `${topGf.gf} GF`, name: topGf.n, cls: '' },
+          { lbl: '✅ Más Victorias', val: `${topPg.pg} PG`, name: topPg.n, cls: '' }
+        ];
+        kpiWrap.innerHTML = cards.map(c => `
+          <div class="rk-kpi ${c.cls}" data-rk-open="${c.name.replace(/"/g, '&quot;')}" title="Abrir ficha de ${c.name.replace(/"/g, '&quot;')}">
+            <div class="rk-kpi-lbl">${c.lbl}</div>
+            <div class="rk-kpi-val">${c.val}</div>
+            <div class="rk-kpi-name">${c.name} →</div>
+          </div>
+        `).join('');
+        kpiWrap.querySelectorAll('[data-rk-open]').forEach(el => {
+          el.addEventListener('click', () => openIdealPlayerByName(el.dataset.rkOpen));
+        });
+      }
+
+      function renderRankingTable() {
+        const tbody = document.getElementById('rkTbody');
+        const statusEl = document.getElementById('rkStatus');
+        const moreWrap = document.getElementById('rkMoreWrap');
+        if (!tbody) return;
+
+        const rows = getRkRows();
+        const shown = rows.slice(0, rkState.limit);
+        const eraTitleMap = {
+          ALL: 'Todas las Eras (2020–2026)',
+          EF: 'Era eFootball (2023–2026)',
+          PES: 'Era PES Clásico (2020–2022)',
+          '2026': 'Temporada 2026',
+          '2025': 'Temporada 2025',
+          '2024': 'Temporada 2024',
+          '2023': 'Temporada 2023'
+        };
+        if (statusEl) {
+          statusEl.innerHTML = `<span>Mostrando <strong>${shown.length}</strong> de <strong>${rows.length}</strong> jugadores · ${eraTitleMap[rkState.era] || rkState.era}</span><span>Mínimo: <strong>${rkState.minPj}+ PJ</strong></span>`;
+        }
+
+        if (!shown.length) {
+          tbody.innerHTML = `<tr><td colspan="10" style="padding:26px;color:var(--ink-muted);">No hay jugadores que cumplan esos filtros.</td></tr>`;
+          if (moreWrap) moreWrap.innerHTML = '';
+          return;
+        }
+
+        tbody.innerHTML = shown.map((r, idx) => {
+          const pos = idx + 1;
+          const posCls = pos === 1 ? 'top1' : (pos === 2 ? 'top2' : (pos === 3 ? 'top3' : ''));
+          const pl = getPlayerByName(r.n);
+          const safeNm = r.n.replace(/"/g, '&quot;');
+          const avHtml = pl && pl.foto ? `<img src="${pl.foto}" alt="${safeNm}" class="rk-avatar" loading="lazy" />` : '';
+          const flagTxt = pl && pl.flag ? ` ${pl.flag}` : '';
+          const eraCls = r.era === 'PES + eF' ? 'both' : (r.era === 'Solo eF' || r.era === 'eFootball' ? 'ef' : '');
+          const difCls = r.dif > 0 ? 'pos' : (r.dif < 0 ? 'neg' : '');
+          const difTxt = r.dif > 0 ? `+${r.dif}` : `${r.dif}`;
+
+          return `
+            <tr data-rk-open="${safeNm}" title="Abrir ficha completa de ${safeNm}">
+              <td><span class="rk-pos ${posCls}">${pos}</span></td>
+              <td class="col-name">
+                <div class="rk-player-cell">
+                  ${avHtml}
+                  <div style="min-width:0;">
+                    <div class="rk-pname">${r.n}${flagTxt}</div>
+                    <div class="rk-pmob-sub">${r.era} · ${r.pg}G-${r.pe}E-${r.pp}P · ${r.gf} GF</div>
+                  </div>
+                </div>
+              </td>
+              <td class="rk-hide-md"><span class="rk-era-badge ${eraCls}">${r.era}</span></td>
+              <td><strong>${r.pj}</strong></td>
+              <td class="rk-hide-sm">${r.pg}–${r.pe}–${r.pp}</td>
+              <td class="rk-hide-md">${r.gf} / ${r.gc}</td>
+              <td class="rk-hide-md"><span class="rk-dif ${difCls}">${difTxt}</span></td>
+              <td class="rk-hide-sm"><strong>${r.pts}</strong></td>
+              <td><strong>${r.pct.toFixed(1)}%</strong></td>
+              <td><span class="rk-idx-pill">${r.ind.toFixed(2)}</span></td>
+            </tr>
+          `;
+        }).join('');
+
+        tbody.querySelectorAll('tr[data-rk-open]').forEach(tr => {
+          tr.addEventListener('click', () => openIdealPlayerByName(tr.dataset.rkOpen));
+        });
+
+        if (moreWrap) {
+          if (rows.length > rkState.limit) {
+            const rem = rows.length - rkState.limit;
+            moreWrap.innerHTML = `
+              <button type="button" class="btn-tool" id="rkShowMoreBtn">Ver +25 jugadores (${rem} restantes)</button>
+              <button type="button" class="btn-tool" id="rkShowAllBtn">Ver todos (${rows.length})</button>
+            `;
+            document.getElementById('rkShowMoreBtn').addEventListener('click', () => {
+              rkState.limit += 25;
+              renderRankingTable();
+            });
+            document.getElementById('rkShowAllBtn').addEventListener('click', () => {
+              rkState.limit = rows.length;
+              renderRankingTable();
+            });
+          } else if (rows.length > 25 && rkState.limit > 25) {
+            moreWrap.innerHTML = `<button type="button" class="btn-tool" id="rkCollapseBtn">Mostrar Top 25</button>`;
+            document.getElementById('rkCollapseBtn').addEventListener('click', () => {
+              rkState.limit = 25;
+              renderRankingTable();
+            });
+          } else {
+            moreWrap.innerHTML = '';
+          }
+        }
+      }
+
+      const rkSearchEl = document.getElementById('rkSearch');
+      if (rkSearchEl) {
+        rkSearchEl.addEventListener('input', e => {
+          rkState.search = e.target.value;
+          rkState.limit = 25;
+          renderRankingTable();
+        });
+      }
+      const rkSortEl = document.getElementById('rkSort');
+      if (rkSortEl) {
+        rkSortEl.addEventListener('change', e => {
+          rkState.sort = e.target.value;
+          rkState.limit = 25;
+          renderRankingTable();
+        });
+      }
+      const rkEraPillsEl = document.getElementById('rkEraPills');
+      if (rkEraPillsEl) {
+        rkEraPillsEl.addEventListener('click', e => {
+          const btn = e.target.closest('.pill-btn');
+          if (!btn) return;
+          rkEraPillsEl.querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          rkState.era = btn.dataset.rkEra;
+          rkState.limit = 25;
+          // En años individuales o eF puro, si estaba en 0+ sugerimos 20+ para evitar líderes de 1 partido
+          const isYear = ['2023', '2024', '2025', '2026', 'EF'].includes(rkState.era);
+          if (isYear && rkState.minPj === 0) {
+            rkState.minPj = 20;
+            document.querySelectorAll('#rkMinPills .rk-mini-pill').forEach(b => b.classList.toggle('active', Number(b.dataset.rkMin) === 20));
+          } else if (rkState.era === 'ALL' && rkState.minPj === 20) {
+            rkState.minPj = 0;
+            document.querySelectorAll('#rkMinPills .rk-mini-pill').forEach(b => b.classList.toggle('active', Number(b.dataset.rkMin) === 0));
+          }
+          renderRankingTable();
+        });
+      }
+      const rkMinPillsEl = document.getElementById('rkMinPills');
+      if (rkMinPillsEl) {
+        rkMinPillsEl.addEventListener('click', e => {
+          const btn = e.target.closest('.rk-mini-pill');
+          if (!btn) return;
+          rkMinPillsEl.querySelectorAll('.rk-mini-pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          rkState.minPj = Number(btn.dataset.rkMin);
+          rkState.limit = 25;
+          renderRankingTable();
+        });
+      }
+
       // ================= DIRECTIVA Y PLANTILLA (ESTILO TRANSFERMARKT) =================
       const juntaChips = document.getElementById('juntaChips');
       DATA.directiva.juntaDirectiva.forEach(name => {
@@ -6113,10 +6683,50 @@
           { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
           { x: 50, y: 89 }
         ],
+        '4-2-1-3': [
+          { x: 17, y: 16 }, { x: 50, y: 11 }, { x: 83, y: 16 },
+          { x: 50, y: 32 },
+          { x: 34, y: 49 }, { x: 66, y: 52 },
+          { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
+          { x: 50, y: 89 }
+        ],
+        '4-1-2-3': [
+          { x: 17, y: 16 }, { x: 50, y: 11 }, { x: 83, y: 16 },
+          { x: 33, y: 35 }, { x: 67, y: 35 },
+          { x: 50, y: 53 },
+          { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
+          { x: 50, y: 89 }
+        ],
+        '4-2-2-2 (MP)': [
+          { x: 36, y: 13 }, { x: 64, y: 13 },
+          { x: 28, y: 31 }, { x: 72, y: 31 },
+          { x: 36, y: 50 }, { x: 64, y: 50 },
+          { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
+          { x: 50, y: 89 }
+        ],
+        '4-2-2-2 (Int.)': [
+          { x: 36, y: 13 }, { x: 64, y: 13 },
+          { x: 15, y: 37 }, { x: 85, y: 37 },
+          { x: 37, y: 51 }, { x: 63, y: 51 },
+          { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
+          { x: 50, y: 89 }
+        ],
         '4-2-2-2': [
           { x: 36, y: 13 }, { x: 64, y: 13 },
           { x: 24, y: 31 }, { x: 76, y: 31 },
           { x: 36, y: 50 }, { x: 64, y: 50 },
+          { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
+          { x: 50, y: 89 }
+        ],
+        '4-3-3 Estrecho': [
+          { x: 28, y: 14 }, { x: 50, y: 24 }, { x: 72, y: 14 },
+          { x: 23, y: 45 }, { x: 50, y: 52 }, { x: 77, y: 45 },
+          { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
+          { x: 50, y: 89 }
+        ],
+        '4-3-3 Clásico': [
+          { x: 17, y: 16 }, { x: 50, y: 11 }, { x: 83, y: 16 },
+          { x: 24, y: 43 }, { x: 50, y: 51 }, { x: 76, y: 43 },
           { x: 14, y: 70 }, { x: 38, y: 72 }, { x: 62, y: 72 }, { x: 86, y: 70 },
           { x: 50, y: 89 }
         ],
@@ -7040,20 +7650,20 @@
         if (base === 'josue' || base === 'josue v') {
           ['josue', 'josue v', 'josue v.'].forEach(x => set.add(x));
         }
-        if (base === 'alan amarilla' || base === 'alan a') {
-          ['alan amarilla', 'alan a'].forEach(x => set.add(x));
+        if (base === 'alan a' || base === 'alan amarilla') {
+          ['alan a', 'alan amarilla'].forEach(x => set.add(x));
         }
-        if (base === 'jhonatan cardona' || base === 'cardona') {
-          ['jhonatan cardona', 'cardona'].forEach(x => set.add(x));
+        if (base === 'cardona' || base === 'jhonatan cardona') {
+          ['cardona', 'jhonatan cardona'].forEach(x => set.add(x));
         }
-        if (base === 'sebastian n.' || base === 'sebas n') {
-          ['sebastian n.', 'sebastian n', 'sebas n'].forEach(x => set.add(x));
+        if (base === 'sebas n' || base === 'sebastian n.') {
+          ['sebas n', 'sebastian n.'].forEach(x => set.add(x));
         }
-        if (base === 'diego fabian' || base === 'diego f') {
-          ['diego fabian', 'diego f'].forEach(x => set.add(x));
+        if (base === 'diego f' || base === 'diego fabian') {
+          ['diego f', 'diego fabian'].forEach(x => set.add(x));
         }
-        if (base === 'marcos vasquez' || base === 'marcos v') {
-          ['marcos vasquez', 'marcos v'].forEach(x => set.add(x));
+        if (base === 'marcos v' || base === 'marcos vasquez') {
+          ['marcos v', 'marcos vasquez'].forEach(x => set.add(x));
         }
         if (base === 'brayan s' || base === 'brayan (uy)') {
           ['brayan s', 'brayan (uy)'].forEach(x => set.add(x));
@@ -7082,7 +7692,7 @@
         if (base === 'felipemj' || base === 'felipe mj') {
           ['felipemj', 'felipe mj'].forEach(x => set.add(x));
         }
-        if (base === 'carlinhos') {
+        if (base === 'carlinhos' || base === 'carlinhos (br)') {
           ['carlinhos', 'carlinhos (br)'].forEach(x => set.add(x));
         }
         return set;
@@ -7573,6 +8183,67 @@
             `);
           }
 
+          const st = getPlayerStats(p);
+          if (st) {
+            const gfPerPj = st.pj > 0 ? (st.gf / st.pj).toFixed(2) : '0.00';
+            const gcPerPj = st.pj > 0 ? (st.gc / st.pj).toFixed(2) : '0.00';
+            const pjSub = (st.pjPes > 0 && st.pjEf > 0)
+              ? `PES: ${st.pjPes} · eF: ${st.pjEf}`
+              : st.e;
+            const difTxt = st.dif > 0 ? `+${st.dif}` : `${st.dif}`;
+            const seasonChips = [];
+            if (st.pes) {
+              seasonChips.push(`<span class="pm-season-chip"><b>PES 20–22:</b> ${st.pes.pj} PJ · ${st.pes.pct.toFixed(1)}%</span>`);
+            }
+            if (st.anios) {
+              ['2023', '2024', '2025', '2026'].forEach(yr => {
+                const y = st.anios[yr];
+                if (y) seasonChips.push(`<span class="pm-season-chip"><b>${yr}:</b> ${y.pj} PJ · ${y.pct.toFixed(1)}%</span>`);
+              });
+            }
+            sections.push(`
+              <div class="pm-section">
+                <div class="pm-sec-head">
+                  <div class="pm-sec-title">📈 Carrera Oficial en Master Invictus</div>
+                  <span class="pm-skill-hint">Ranking #${st.r} · ${st.e}</span>
+                </div>
+                <div class="pm-career-grid">
+                  <div class="pm-cstat hi">
+                    <strong>${st.ind.toFixed(2)}</strong>
+                    <span>Índice Histórico</span>
+                    <small>Puesto #${st.r} global</small>
+                  </div>
+                  <div class="pm-cstat">
+                    <strong>${st.pj}</strong>
+                    <span>Partidos (PJ)</span>
+                    <small>${pjSub}</small>
+                  </div>
+                  <div class="pm-cstat">
+                    <strong>${st.pct.toFixed(1)}%</strong>
+                    <span>Efectividad</span>
+                    <small>${st.pts} PTS</small>
+                  </div>
+                  <div class="pm-cstat">
+                    <strong>${st.pg}–${st.pe}–${st.pp}</strong>
+                    <span>G – E – P</span>
+                    <small>Marca oficial</small>
+                  </div>
+                  <div class="pm-cstat">
+                    <strong>${st.gf} / ${st.gc}</strong>
+                    <span>GF / GC</span>
+                    <small>DIF: ${difTxt}</small>
+                  </div>
+                  <div class="pm-cstat">
+                    <strong>${gfPerPj}</strong>
+                    <span>Goles / PJ</span>
+                    <small>GC/PJ: ${gcPerPj}</small>
+                  </div>
+                </div>
+                ${seasonChips.length ? `<div class="pm-season-chips">${seasonChips.join('')}</div>` : ''}
+              </div>
+            `);
+          }
+
           const fp = getPlayerMuseumFootprint(p);
           if (fp.matches.length || fp.classics.length) {
             const kpisHtml = fp.matches.length ? `
@@ -7699,6 +8370,8 @@
 
       // Render inicial
       enhanceHallOfFame();
+      renderRankingKpis();
+      renderRankingTable();
       syncRosterModeUI();
       renderRivKpis();
       renderRivalidades();
