@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v54 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v55 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -2321,7 +2321,7 @@ window.MI_DATA = {
       "salonFama": "leyenda",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2019 – 2027",
+        "etapa": "2019 – Presente",
         "apodo": "Godsue, Cholo",
         "estilo": "Fútbol Rock & Roll",
         "formacion": "4-2-2-2",
@@ -2373,7 +2373,7 @@ window.MI_DATA = {
       "salonFama": "leyenda",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2020 – 2027",
+        "etapa": "2019 – Presente",
         "apodo": "Godsorio, Pantoja",
         "estilo": "Posesión Total (Tiki-Taka)",
         "formacion": "4-1-2-3",
@@ -2425,7 +2425,7 @@ window.MI_DATA = {
       "salonFama": "leyenda",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2023 – 2027",
+        "etapa": "2023 – Presente",
         "estilo": "Posesión Total (Tiki-Taka)",
         "formacion": "4-2-2-2",
         "fetiche": "Zico",
@@ -2475,7 +2475,7 @@ window.MI_DATA = {
       "salonFama": "leyenda",
       "perfil": {
         "estado": "Activo",
-        "etapa": "2023 – 2027",
+        "etapa": "2023 – Presente",
         "apodo": "LM",
         "estilo": "Posesión Total (Tiki-Taka)",
         "formacion": "4-2-2-2",
@@ -2527,7 +2527,7 @@ window.MI_DATA = {
       "salonFama": "idolo",
       "perfil": {
         "estado": "Activo",
-        "etapa": "2024 – 2027",
+        "etapa": "2024 – Presente",
         "apodo": "DK, Koren",
         "estilo": "Posesión Asfixiante",
         "formacion": "4-2-2-2",
@@ -2579,7 +2579,7 @@ window.MI_DATA = {
       "salonFama": "leyenda",
       "perfil": {
         "estado": "Activo",
-        "etapa": "2 años en M.I",
+        "etapa": "2024 – Presente",
         "apodo": "Exeren",
         "estilo": "Contraataque Rápido",
         "formacion": "4-2-2-2",
@@ -2629,7 +2629,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2022 – 2027",
+        "etapa": "2022 – Presente",
         "apodo": "Monito",
         "estilo": "Posesión Vertical",
         "formacion": "4-3-1-2",
@@ -2676,7 +2676,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2024 – 2027",
+        "etapa": "2024 – Presente",
         "estilo": "Contraataque Rápido",
         "formacion": "4-3-3",
         "fetiche": "Mbappé",
@@ -2733,7 +2733,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Activo",
-        "etapa": "2024 – 2027",
+        "etapa": "2024 – Presente",
         "estilo": "Equilibrado / Control Total",
         "formacion": "4-3-3",
         "fetiche": "Vieira",
@@ -2762,7 +2762,7 @@ window.MI_DATA = {
         ],
         "clanes": "Elite Pes → Elite Jkz → Ragnarok → Master Invictus",
         "eras": "PES Clásico & eFootball",
-        "resena": "Histórico peruano injustamente infravalorado tanto por su juego como por su liderazgo. Siempre cumplidor y dueño de un nivel competitivo a toda prueba, hoy aporta su jerarquía en la Junta Directiva y pelea palmo a palmo la titularidad en los VS más exigentes del club. Un seguro de vida cuya experiencia engrandece a Master Invictus."
+        "resena": "Histórico peruano injustamente infravalorado tanto por su juego como por su liderazgo. Siempre cumplidor y dueño de un nivel competitivo a toda prueba, hoy pelea palmo a palmo la titularidad en los VS más exigentes del club. Un seguro de vida cuya experiencia engrandece a Master Invictus."
       }
     },
     {
@@ -2780,7 +2780,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Retirado",
-        "etapa": "2023 – 2027",
+        "etapa": "2023 – Presente",
         "apodo": "Gudin",
         "estilo": "Equilibrado / Control Total",
         "formacion": "4-3-1-2",
@@ -2837,7 +2837,7 @@ window.MI_DATA = {
       "salonFama": "referente",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2025 – 2027",
+        "etapa": "2025 – Presente",
         "estilo": "Bloque Medio y Transición Directa",
         "formacion": "4-3-1-2",
         "fetiche": "Mbappé",
@@ -2884,7 +2884,7 @@ window.MI_DATA = {
       "salonFama": "leyenda",
       "perfil": {
         "estado": "Retirado",
-        "etapa": "2018 – 2027",
+        "etapa": "2018 – Presente",
         "apodo": "Naranjilla",
         "estilo": "Ping-Pong Vertical",
         "formacion": "4-3-1-2",
@@ -2933,7 +2933,7 @@ window.MI_DATA = {
       "salonFama": "idolo",
       "perfil": {
         "estado": "Activo",
-        "etapa": "2023 – 2027",
+        "etapa": "2023 – Presente",
         "estilo": "Posesión Vertical",
         "formacion": "3-4-2-1",
         "fetiche": "Neymar",
@@ -2979,7 +2979,7 @@ window.MI_DATA = {
       "salonFama": "idolo",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2020 – 2027",
+        "etapa": "2020 – Presente",
         "apodo": "Obangod",
         "estilo": "Posesión Vertical",
         "formacion": "4-2-2-2",
@@ -3028,7 +3028,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2019 – 2027",
+        "etapa": "2019 – Presente",
         "estilo": "Catenaccio Moderno",
         "formacion": "4-3-1-2",
         "fetiche": "Messi",
@@ -3076,7 +3076,7 @@ window.MI_DATA = {
       "salonFama": "idolo",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2023 – 2027",
+        "etapa": "2023 – Presente",
         "estilo": "Posesión Vertical",
         "formacion": "4-2-2-2",
         "fetiche": "Rummenigge",
@@ -3124,7 +3124,7 @@ window.MI_DATA = {
       "salonFama": "leyenda",
       "perfil": {
         "estado": "Semi-retirado",
-        "etapa": "2023 – 2027",
+        "etapa": "2023 – Presente",
         "apodo": "Karlanga",
         "estilo": "Posesión Vertical",
         "formacion": "4-3-1-2",
@@ -3171,7 +3171,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Activo",
-        "etapa": "2024 – 2027",
+        "etapa": "2024 – Presente",
         "estilo": "Posesión Vertical",
         "formacion": "4-2-2-2",
         "fetiche": "Kaká",
@@ -3242,7 +3242,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Activo",
-        "etapa": "2020 – 2027",
+        "etapa": "2020 – Presente",
         "estilo": "Por las Bandas (Desborde y Centro)",
         "formacion": "4-3-3",
         "fetiche": "Eto'o",
@@ -3665,7 +3665,7 @@ window.MI_DATA = {
           "🧊 Inmune al Tilt"
         ],
         "clanes": "Master Invictus",
-        "eras": "PES Clásico",
+        "eras": "PES Clásico & eFootball",
         "resena": "Cuando preguntan por el brasileño más elegante que haya pisado PES, un solo nombre viene a la mente: Bruninho. Quizás no el más mediático ni el más laureado, pero sí el talento más fino y quien mejor encarnó el ADN de Master Invictus dentro de la cancha. Su huella futbolística lo consagró para siempre como ídolo eterno de la institución."
       }
     },
@@ -3777,7 +3777,7 @@ window.MI_DATA = {
           "⚡ Síndrome del 1-0 Abajo"
         ],
         "clanes": "Master Invictus → Joga Bonito",
-        "eras": "eFootball",
+        "eras": "PES Clásico & eFootball",
         "resena": "Uno de los colombianos con más fútbol cruyffista en las venas, dueño de un nivel que llegó a consolidarlo como el mejor de Colombia en la comunidad. Su huella trascendió la cancha: asumió el liderazgo en una etapa difícil, resistió en las buenas y en las malas y quedó grabado para siempre como ídolo multicampeón de Master Invictus."
       }
     },
@@ -3925,7 +3925,7 @@ window.MI_DATA = {
           "🎰 Victoria Fea"
         ],
         "clanes": "Master Invictus → Avengers → Master Invictus",
-        "eras": "PES Clásico",
+        "eras": "PES Clásico & eFootball",
         "resena": "Considerado por muchos el mejor ecuatoriano de la era PES. Sin necesidad de lujos ni juego vistoso, hizo del pragmatismo un arma letal y selló uno de los récords más salvajes de la historia: más de 30 finales disputadas por Master Invictus sin perder una sola. Titular indiscutido de nuestra era dorada y ganador eterno."
       }
     },
@@ -4082,7 +4082,7 @@ window.MI_DATA = {
       "salonFama": "historico",
       "perfil": {
         "estado": "Icono Honorífico",
-        "etapa": "2022 – 2027",
+        "etapa": "2022 – Presente",
         "estilo": "Posesión Total (Tiki-Taka)",
         "formacion": "4-2-2-2",
         "fetiche": "Matthäus",
@@ -4153,7 +4153,7 @@ window.MI_DATA = {
       "salonFama": "referente",
       "perfil": {
         "estado": "Icono Honorífico",
-        "etapa": "2024 – 2025",
+        "etapa": "2025 – 2026",
         "estilo": "Contraataque Rápido (Gegenpressing)",
         "formacion": "4-2-2-2",
         "fetiche": "Gullit",
@@ -4211,7 +4211,7 @@ window.MI_DATA = {
           "🎪 Magia de Potrero"
         ],
         "clanes": "Black Leyends → Master Invictus",
-        "eras": "PES Clásico",
+        "eras": "PES Clásico & eFootball",
         "resena": "Considerado casi sin discusión el mejor jugador uruguayo de todos los tiempos. Aunque su cúspide nació en Black Leyends, Master Invictus supo disfrutar el último tramo de su prime con grandes alegrías y fútbol de alto vuelo: un lujo reservado a los clubes más grandes, el orgullo de haber tenido en nuestras filas al máximo referente histórico de Uruguay."
       }
     },

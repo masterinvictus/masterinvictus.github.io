@@ -92,14 +92,15 @@
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; max-width: 100%; overflow-x: clip; }
     body {
       font-family: var(--font-sans);
       background: var(--bg-page);
       color: var(--ink);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
+      max-width: 100%;
+      overflow-x: clip;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
@@ -219,6 +220,20 @@
       gap: 8px;
       flex-shrink: 0;
     }
+    .nav-search-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--ink);
+      transition: all 0.18s;
+      flex-shrink: 0;
+    }
+    .nav-search-btn:hover { border-color: var(--red); color: var(--red); background: var(--red-soft); }
 
     /* Theme Switcher Pill */
     .theme-toggle {
@@ -372,6 +387,7 @@
       border-right: 1px solid rgba(200, 16, 46, 0.14);
       pointer-events: none;
     }
+    .hero-grid > *, .board-grid > *, .stats-grid > *, .riv-cols > *, .hazana-content > *, .chapters-grid > *, .idols-grid > *, .kit-grid > *, .pruebas-hero > * { min-width: 0; }
     .hero-grid {
       position: relative;
       z-index: 1;
@@ -1839,9 +1855,12 @@
     .rk-status strong { color: var(--ink); }
 
     .rk-table-wrap {
+      width: 100%;
+      max-width: 100%;
       border: 1px solid var(--border);
       border-radius: 12px;
-      overflow: hidden;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       background: var(--surface);
     }
     .rk-table {
@@ -2498,6 +2517,8 @@
     .xi-wrap.open { display: block; }
 
     .xi-selector-box {
+      width: 100%;
+      min-width: 0;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
@@ -2505,9 +2526,10 @@
       box-shadow: var(--shadow-sm);
       margin-bottom: 18px;
       display: grid;
-      grid-template-columns: 1.15fr 0.95fr;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
       gap: 14px;
     }
+    .xi-selector-box > * { min-width: 0; }
     .xi-era-group {
       background: var(--bg-soft);
       border: 1px solid var(--border);
@@ -2572,12 +2594,14 @@
     .xi-era-label {
       font-size: 0.7rem;
       font-weight: 800;
-      letter-spacing: 0.09em;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
       margin-bottom: 8px;
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
+      gap: 3px 8px;
       color: var(--ink-muted);
     }
     .xi-era-group.pes .xi-era-label strong { color: var(--gold-text); }
@@ -2616,6 +2640,9 @@
     }
 
     .xi-stage-card {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
@@ -2696,12 +2723,15 @@
     .xi-meta-pill.dt-pill.clickable:hover { background: var(--red); border-color: var(--red); }
 
     .xi-main-grid {
+      width: 100%;
+      min-width: 0;
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
       gap: 22px;
       padding: 22px;
       align-items: start;
     }
+    .xi-main-grid > * { min-width: 0; max-width: 100%; }
 
     /* Cancha Táctica Interactiva (Estadio HD) */
     .xi-pitch {
@@ -2913,11 +2943,15 @@
 
     /* Panel derecho: Premios de Temporada + Banco de Suplentes */
     .xi-side {
+      min-width: 0;
+      max-width: 100%;
       display: flex;
       flex-direction: column;
       gap: 16px;
     }
     .xi-side-box {
+      min-width: 0;
+      max-width: 100%;
       background: var(--bg-soft);
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -2932,9 +2966,10 @@
       color: var(--ink);
       margin-bottom: 11px;
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 4px 8px;
     }
     .xi-side-title span {
       font-family: var(--font-sans);
@@ -2994,6 +3029,7 @@
       margin-top: 1px;
     }
     .xi-award-val.pending { color: var(--ink-muted); font-weight: 600; font-style: italic; font-size: 0.82rem; }
+    .xi-award-card { min-width: 0; max-width: 100%; }
     .xi-award-card.multi {
       flex-direction: column;
       align-items: stretch;
@@ -3001,15 +3037,20 @@
       padding: 11px 12px;
     }
     .xi-award-rows {
+      min-width: 0;
+      max-width: 100%;
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 6px;
     }
     .xi-award-row {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
       display: flex;
       align-items: center;
-      gap: 8px;
-      padding: 5px 8px;
+      gap: 7px;
+      padding: 6px 8px;
       border-radius: 9px;
       background: var(--bg-soft);
       border: 1px solid var(--border);
@@ -3025,17 +3066,18 @@
     }
     .xi-award-row:hover { border-color: var(--red); transform: translateY(-1px); }
     .xi-award-tag {
-      font-size: 0.64rem;
+      font-size: 0.6rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      padding: 2px 7px;
+      padding: 2px 6px;
       border-radius: 999px;
       background: #0D0D14;
       color: var(--gold-bright);
       white-space: nowrap;
       flex-shrink: 0;
     }
+    .xi-award-row .chip-ovr { flex-shrink: 0; }
     .xi-award-mini-pic {
       width: 24px;
       height: 24px;
@@ -3067,14 +3109,15 @@
       gap: 8px;
     }
     .xi-bench-chip {
+      max-width: 100%;
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 5px 11px 5px 5px;
+      gap: 6px;
+      padding: 5px 10px 5px 5px;
       border-radius: 999px;
       background: var(--surface);
       border: 1px solid var(--border);
-      font-size: 0.79rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--ink);
       transition: border-color 0.16s, transform 0.15s;
@@ -3108,26 +3151,80 @@
     }
 
     @media (max-width: 1020px) {
-      .xi-selector-box, .xi-main-grid { grid-template-columns: 1fr; }
-      .xi-pitch { max-width: 620px; margin: 0 auto; }
+      .xi-selector-box, .xi-main-grid { grid-template-columns: minmax(0, 1fr); }
+      .xi-pitch { max-width: 600px; margin: 0 auto; }
     }
     @media (max-width: 640px) {
-      .xi-main-grid { padding: 14px; gap: 16px; }
-      .xi-stage-head { padding: 15px 16px; }
-      .xi-pitch { aspect-ratio: 3 / 4.35; min-height: 468px; border-radius: 14px; }
-      .xi-node { width: 72px; padding: 5px 3px 5px; border-radius: 10px; }
-      .xi-avatar { width: 32px; height: 32px; margin-top: 5px; margin-bottom: 3px; }
-      .xi-avatar svg { width: 22px; height: 22px; }
-      .xi-pos-badge { font-size: 0.61rem; padding: 1px 5px; top: -8px; }
-      .xi-ovr-tag { font-size: 0.6rem; top: 3px; right: 3px; }
-      .xi-node-name { font-size: 0.65rem; }
-      .xi-node.empty .xi-node-name { font-size: 0.59rem; }
-      .xi-node-sub { font-size: 0.56rem; }
+      .container { padding: 0 12px; }
+      .xi-selector-box { padding: 13px 12px; gap: 11px; }
+      .xi-main-grid { padding: 10px; gap: 14px; }
+      .xi-stage-head { padding: 14px 13px; gap: 10px; }
+      .xi-head-badges { width: 100%; gap: 6px; }
+      .xi-meta-pill { padding: 5px 10px; font-size: 0.72rem; }
+      .xi-pitch { aspect-ratio: 3 / 4.65; min-height: 492px; border-radius: 14px; }
+      .xi-node { width: 74px; padding: 5px 3px 5px; border-radius: 10px; }
+      .xi-avatar { width: 31px; height: 31px; margin-top: 5px; margin-bottom: 3px; }
+      .xi-avatar svg { width: 21px; height: 21px; }
+      .xi-pos-badge { font-size: 0.58rem; padding: 1px 5px; top: -8px; }
+      .xi-ovr-tag { font-size: 0.58rem; top: 3px; right: 3px; }
+      .xi-mvp-crown { font-size: 0.64rem; top: 3px; left: 4px; }
+      .xi-node-name {
+        font-size: 0.6rem;
+        line-height: 1.08;
+        white-space: normal;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        word-break: break-word;
+      }
+      .xi-node.empty .xi-node-name { font-size: 0.57rem; }
+      .xi-node-sub { font-size: 0.53rem; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .xi-side-box { padding: 12px 11px; }
+      .xi-award-card.multi { padding: 10px 9px; }
+      .xi-award-row {
+        display: grid;
+        grid-template-columns: 26px minmax(0, 1fr) auto;
+        grid-template-areas:
+          "tag tag ovr"
+          "pic name ovr";
+        column-gap: 8px;
+        row-gap: 4px;
+        align-items: center;
+        padding: 7px 9px;
+      }
+      .xi-award-tag {
+        grid-area: tag;
+        justify-self: start;
+        font-size: 0.58rem;
+        white-space: normal;
+        line-height: 1.2;
+      }
+      .xi-award-mini-pic { grid-area: pic; width: 26px; height: 26px; }
+      .xi-award-row-name {
+        grid-area: name;
+        white-space: normal;
+        overflow: visible;
+        text-overflow: unset;
+        line-height: 1.2;
+        font-size: 0.82rem;
+      }
+      .xi-award-row .chip-ovr { grid-area: ovr; margin-left: 0; }
+      .xi-bench-list { gap: 6px; }
+      .xi-bench-chip { font-size: 0.74rem; padding: 4px 8px 4px 4px; gap: 5px; }
+      .xi-bench-pic { width: 22px; height: 22px; }
+      .xi-info-footnote { font-size: 0.74rem; word-break: break-word; }
+      .cap-duels-compact { grid-template-columns: 1fr; }
+      .cap-score-hero { padding: 10px 8px; gap: 6px; }
+      .cap-big-score { font-size: 2rem; }
+      .cap-team-col strong { font-size: 0.96rem; }
+      .cap-team-col img { width: 40px; height: 40px; }
     }
-    @media (max-width: 390px) {
-      .xi-pitch { min-height: 445px; }
-      .xi-node { width: 64px; }
-      .xi-avatar { width: 28px; height: 28px; }
+    @media (max-width: 375px) {
+      .xi-pitch { min-height: 468px; }
+      .xi-node { width: 66px; }
+      .xi-avatar { width: 27px; height: 27px; }
+      .xi-node-name { font-size: 0.56rem; }
+      .xi-node-sub { font-size: 0.5rem; }
     }
 
     /* ================= MODO CAPTURA / TARJETA HD (POSTER MODAL) ================= */
@@ -3135,49 +3232,48 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 7px 13px;
+      padding: 7px 14px;
       border-radius: 999px;
-      font-size: 0.76rem;
+      font-size: 0.77rem;
       font-weight: 800;
-      letter-spacing: 0.03em;
-      background: linear-gradient(135deg, rgba(245, 206, 98, 0.22) 0%, rgba(200, 16, 46, 0.32) 100%);
-      border: 1.5px solid rgba(245, 206, 98, 0.62);
-      color: #FFF4CC;
+      letter-spacing: 0.02em;
+      background: linear-gradient(135deg, #F7D46E 0%, #D9A129 100%);
+      border: 1.5px solid #FFF2B8;
+      color: #0D0D12;
+      box-shadow: 0 4px 14px rgba(245, 206, 98, 0.32);
       cursor: pointer;
       white-space: nowrap;
-      transition: transform 0.15s, background 0.15s, box-shadow 0.15s;
+      transition: transform 0.15s, filter 0.15s, box-shadow 0.15s;
     }
     .btn-capture-pill:hover {
-      background: linear-gradient(135deg, #F5CE62 0%, #C6972C 100%);
-      color: #0D0D12;
+      filter: brightness(1.07);
       transform: translateY(-1px);
-      box-shadow: 0 6px 18px rgba(245, 206, 98, 0.3);
+      box-shadow: 0 6px 20px rgba(245, 206, 98, 0.45);
     }
     .btn-capture-pill.on-light {
-      background: var(--bg-soft);
-      border-color: var(--gold);
-      color: var(--ink);
-    }
-    .btn-capture-pill.on-light:hover {
-      background: var(--gold);
+      background: linear-gradient(135deg, #FFF3CC 0%, #F5CE62 100%);
+      border-color: #C6972C;
       color: #0D0D12;
+      box-shadow: 0 3px 10px rgba(198, 151, 44, 0.22);
     }
+    .btn-capture-pill.on-light:hover { filter: brightness(1.04); }
     .pm-capture-btn {
-      margin-top: 8px;
+      margin-top: 9px;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      padding: 5px 11px;
+      gap: 6px;
+      padding: 6px 13px;
       border-radius: 999px;
-      font-size: 0.71rem;
+      font-size: 0.74rem;
       font-weight: 800;
-      background: rgba(245, 206, 98, 0.16);
-      border: 1px solid rgba(245, 206, 98, 0.52);
-      color: var(--gold-bright);
+      background: linear-gradient(135deg, #F7D46E 0%, #D9A129 100%);
+      border: 1.5px solid #FFF2B8;
+      color: #0D0D12;
+      box-shadow: 0 4px 12px rgba(245, 206, 98, 0.28);
       cursor: pointer;
-      transition: all 0.15s;
+      transition: transform 0.15s, filter 0.15s;
     }
-    .pm-capture-btn:hover { background: var(--gold-bright); color: #0D0D12; }
+    .pm-capture-btn:hover { filter: brightness(1.07); transform: translateY(-1px); }
 
     .capture-modal {
       position: fixed;
@@ -3959,10 +4055,12 @@
       .theme-toggle, .btn-ig-nav { width: 34px; height: 34px; padding: 0; justify-content: center; }
       .radio-dock { right: 12px; bottom: 12px; width: calc(100vw - 24px); }
     }
-    @media (max-width: 380px) {
-      .container { padding: 0 12px; }
-      .brand-title { font-size: 0.98rem; }
-      .radio-nav-btn { padding: 0 8px; font-size: 0.72rem; }
+    @media (max-width: 400px) {
+      .brand-title { font-size: 0.96rem; }
+      .brand-sub { font-size: 0.56rem; }
+      .nav-search-btn, .theme-toggle, .btn-ig-nav { width: 32px; height: 32px; }
+      .radio-nav-btn { width: 34px; height: 32px; padding: 0; justify-content: center; }
+      .radio-nav-btn .radio-label { display: none; }
     }
 
     
@@ -4004,7 +4102,15 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
     @media (max-width: 768px) {
-      .scroll-top-btn { left: 12px; bottom: 14px; width: 38px; height: 38px; }
+      .scroll-top-btn {
+        left: 10px;
+        bottom: 12px;
+        width: 34px;
+        height: 34px;
+        font-size: 0.95rem;
+        background: rgba(16, 16, 23, 0.88);
+        backdrop-filter: blur(6px);
+      }
     }
 
     
@@ -4777,6 +4883,10 @@
     .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 18px; font-size: 0.78rem; color: #9393A2; }
 
     /* ================= RESPONSIVE ================= */
+    @media (max-width: 1380px) {
+      .radio-nav-btn .radio-mi-tag, .theme-toggle .theme-label, .btn-ig-nav span { display: none; }
+      .theme-toggle, .btn-ig-nav { width: 36px; height: 36px; padding: 0; justify-content: center; }
+    }
     @media (max-width: 1240px) {
       .nav-tabs { display: none; }
       .mobile-tabbar { display: flex; }
@@ -4836,6 +4946,294 @@
       .btn-primary, .btn-secondary, .btn-wa-big, .btn-ig-ghost { justify-content: center; width: 100%; }
       .pres-top { flex-direction: column; align-items: flex-start; }
     }
+
+    /* ================= BUSCADOR GLOBAL (Ctrl+K) ================= */
+    .gs-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1050;
+      background: rgba(6, 6, 11, 0.8);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 64px 14px 24px;
+    }
+    .gs-modal.open { display: flex; animation: fadeView 0.16s ease-out; }
+    .gs-dialog {
+      width: 100%;
+      max-width: 620px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-top: 4px solid var(--red);
+      border-radius: 18px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      max-height: 82vh;
+    }
+    .gs-input-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-soft);
+    }
+    .gs-input {
+      flex: 1;
+      min-width: 0;
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      outline: none;
+    }
+    .gs-close {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--ink-soft);
+    }
+    .gs-close:hover { border-color: var(--red); color: var(--red); }
+    .gs-results {
+      overflow-y: auto;
+      padding: 10px 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .gs-group-lbl {
+      font-size: 0.67rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--red);
+      padding: 7px 6px 2px;
+    }
+    .gs-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: var(--bg-soft);
+      text-align: left;
+      transition: border-color 0.14s, background 0.14s;
+    }
+    .gs-item:hover { border-color: var(--red); background: var(--red-soft); }
+    .gs-item-ico {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .gs-item-ico img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .gs-item-txt { min-width: 0; flex: 1; }
+    .gs-item-t { font-size: 0.86rem; font-weight: 800; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .gs-item-s { font-size: 0.72rem; color: var(--ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .gs-quick-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; }
+    .gs-quick-chip {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .gs-quick-chip:hover { border-color: var(--red); color: var(--red); }
+
+    /* ================= COMPARADOR 1vs1 (RANKING HISTÓRICO) ================= */
+    .cmp-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      border-radius: 12px;
+      background: linear-gradient(125deg, #101018 0%, #241016 100%);
+      border: 1.5px solid rgba(245, 206, 98, 0.35);
+      color: #FFFFFF;
+    }
+    .cmp-bar-lbl {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      white-space: nowrap;
+    }
+    .cmp-select {
+      flex: 1 1 145px;
+      min-width: 0;
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .cmp-select option { background: #14141E; color: #FFFFFF; }
+    .cmp-swap-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--gold-bright);
+      font-size: 0.9rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .cmp-swap-btn:hover { background: var(--red); border-color: var(--red); color: #FFFFFF; }
+    .cmp-go-btn {
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--red);
+      color: #FFFFFF;
+      font-size: 0.79rem;
+      font-weight: 800;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(200, 16, 46, 0.35);
+    }
+    .cmp-go-btn:hover { background: var(--red-dark); }
+
+    .cmp-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 970;
+      background: rgba(7, 7, 12, 0.86);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+    .cmp-modal.open { display: flex; animation: fadeView 0.18s ease-out; }
+    .cmp-dialog {
+      position: relative;
+      width: 100%;
+      max-width: 720px;
+      max-height: 92vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.6);
+    }
+    .cmp-head {
+      background: linear-gradient(125deg, #0D0D14 0%, #1F1219 52%, #480A16 100%);
+      color: #FFFFFF;
+      padding: 16px 46px 14px 16px;
+      border-bottom: 2px solid var(--gold);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .cmp-body {
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .cmp-duel-cards {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 10px;
+    }
+    .cmp-pcard {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 13px;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+    .cmp-pcard.a { border-left: 4px solid #22C55E; }
+    .cmp-pcard.b { border-right: 4px solid #60A5FA; justify-content: flex-end; text-align: right; flex-direction: row-reverse; }
+    .cmp-pcard img, .cmp-pcard-ph {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      object-fit: cover;
+      object-position: top center;
+      background: #14141E;
+      border: 2px solid var(--gold);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-bright);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+    .cmp-pname { font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; line-height: 1.05; color: var(--ink); word-break: break-word; }
+    .cmp-psub { font-size: 0.7rem; color: var(--ink-muted); font-weight: 700; margin-top: 2px; }
+    .cmp-vs-chip { font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; color: var(--red); }
+    .cmp-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+    .cmp-table tr { border-bottom: 1px solid var(--border); }
+    .cmp-table tr:last-child { border-bottom: none; }
+    .cmp-table td { padding: 7px 6px; text-align: center; }
+    .cmp-table td.lbl { color: var(--ink-muted); font-weight: 800; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; width: 36%; }
+    .cmp-table td.val { font-weight: 800; width: 32%; }
+    .cmp-table td.win-a { color: #16A34A; background: rgba(34, 197, 94, 0.1); }
+    .cmp-table td.win-b { color: #2563EB; background: rgba(96, 165, 250, 0.12); }
+    [data-theme="dark"] .cmp-table td.win-a { color: #4ADE80; }
+    [data-theme="dark"] .cmp-table td.win-b { color: #93C5FD; }
+    .cap-rk-list { display: flex; flex-direction: column; gap: 4px; }
+    .cap-rk-row {
+      display: grid;
+      grid-template-columns: 26px minmax(0, 1fr) auto auto auto;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 8px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.72rem;
+    }
+    .cap-rk-row b { color: var(--gold-bright); font-family: var(--font-display); font-size: 0.92rem; }
+    .cap-rk-row span.nm { font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    @media (max-width: 560px) {
+      .gs-modal { padding: 18px 10px; }
+      .cmp-duel-cards { grid-template-columns: 1fr; }
+      .cmp-vs-chip { text-align: center; font-size: 1rem; }
+      .cmp-pcard.b { flex-direction: row; text-align: left; justify-content: flex-start; border-right: 1.5px solid var(--border); border-left: 4px solid #60A5FA; }
+      .cmp-bar { padding: 10px; }
+    }
   </style>
 </head>
 <body>
@@ -4857,16 +5255,19 @@
         <button class="nav-tab active" data-tab="inicio">Inicio</button>
         <button class="nav-tab" data-tab="palmares">Palmarés <span class="tab-badge js-total-count">291</span></button>
         <button class="nav-tab" data-tab="hazanas">★ Hazañas</button>
-        <button class="nav-tab" data-tab="rivalidades">Rivalidades</button>
-        <button class="nav-tab" data-tab="estadisticas">Estadísticas</button>
-        <button class="nav-tab" data-tab="historia">Historia</button>
         <button class="nav-tab" data-tab="plantilla">Plantilla</button>
-        <button class="nav-tab" data-tab="pruebas">Pruebas</button>
+        <button class="nav-tab" data-tab="estadisticas">Estadísticas</button>
+        <button class="nav-tab" data-tab="rivalidades">Rivalidades</button>
+        <button class="nav-tab" data-tab="historia">Historia</button>
         <button class="nav-tab" data-tab="identidad">Identidad</button>
+        <button class="nav-tab" data-tab="pruebas">Pruebas</button>
       </nav>
 
       <div class="nav-right">
-                <button class="radio-nav-btn" id="radioNavBtn" aria-label="Abrir Radio Master Invictus" title="Radio 『M.I』 (50 temas)">
+        <button type="button" class="nav-search-btn" id="globalSearchBtn" aria-label="Buscador global (Ctrl+K)" title="Buscar jugadores, trofeos, hazañas o rivales (Ctrl+K)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="radio-nav-btn" id="radioNavBtn" aria-label="Abrir Radio Master Invictus" title="Radio 『M.I』 (50 temas)">
           <span class="radio-note" aria-hidden="true">🎵</span>
           <span class="radio-eq" aria-hidden="true"><i></i><i></i><i></i></span>
           <span class="radio-label">Radio <span class="radio-mi-tag">『M.I』</span></span>
@@ -4889,12 +5290,12 @@
       <button class="nav-tab active" data-tab="inicio">🏠 Inicio</button>
       <button class="nav-tab" data-tab="palmares">🏆 Palmarés (<span class="js-total-count">291</span>)</button>
       <button class="nav-tab" data-tab="hazanas">★ Hazañas</button>
-      <button class="nav-tab" data-tab="rivalidades">⚔️ Rivalidades</button>
-      <button class="nav-tab" data-tab="estadisticas">📊 Estadísticas</button>
-      <button class="nav-tab" data-tab="historia">📜 Historia</button>
       <button class="nav-tab" data-tab="plantilla">👥 Plantilla</button>
-      <button class="nav-tab" data-tab="pruebas">🎯 Pruebas</button>
+      <button class="nav-tab" data-tab="estadisticas">📊 Estadísticas</button>
+      <button class="nav-tab" data-tab="rivalidades">⚔️ Rivalidades</button>
+      <button class="nav-tab" data-tab="historia">📜 Historia</button>
       <button class="nav-tab" data-tab="identidad">👕 Identidad</button>
+      <button class="nav-tab" data-tab="pruebas">🎯 Pruebas</button>
     </nav>
   </header>
 
@@ -4998,7 +5399,7 @@
           <button class="hub-card" data-go-tab="plantilla">
             <div class="hub-icon">👥</div>
             <h3>Directiva y Plantilla</h3>
-            <p>Retratos oficiales estilo Transfermarkt, Junta Directiva, Cuerpo Técnico y los <span class="js-squad-count">54</span> guerreros del club.</p>
+            <p>Retratos, Iconos『M.I』, el <strong>11 Ideal</strong> interactivo y tarjetas <strong>📸 Foto / Captura</strong> para compartir.</p>
           </button>
           <button class="hub-card" data-go-tab="pruebas">
             <div class="hub-icon">🎯</div>
@@ -5177,6 +5578,15 @@
           <p class="panel-sub">Rendimiento oficial acumulado por era y temporada · pincha cualquier jugador para abrir su ficha completa</p>
 
           <div class="rk-kpis" id="rkKpis"></div>
+
+          <div class="cmp-bar" id="cmpBar">
+            <span class="cmp-bar-lbl">⚖️ Comparar 1vs1</span>
+            <select id="cmpSelA" class="cmp-select" aria-label="Jugador A"></select>
+            <button type="button" id="cmpSwapBtn" class="cmp-swap-btn" title="Invertir jugadores">⇄</button>
+            <select id="cmpSelB" class="cmp-select" aria-label="Jugador B"></select>
+            <button type="button" id="cmpGoBtn" class="cmp-go-btn">Comparar →</button>
+            <button type="button" id="rkCaptureBtn" class="btn-capture-pill" title="Abrir el Top 10 actual en formato tarjeta para captura">📸 Foto Top 10</button>
+          </div>
 
           <div class="rk-controls">
             <div class="rk-controls-top">
@@ -5488,6 +5898,7 @@
                 <span class="idol-chip">Braigton</span>
                 <span class="idol-chip">Yori</span>
                 <span class="idol-chip">Gerson</span>
+                <span class="idol-chip">Robinson</span>
               </div>
             </div>
           </div>
@@ -5795,10 +6206,37 @@
   <!-- ================= MODO CAPTURA / TARJETA HD MODAL ================= -->
   <div class="capture-modal" id="captureModal" role="dialog" aria-modal="true" aria-label="Modo Captura — Tarjeta lista para pantallazo">
     <div class="cap-toolbar">
-      <span>📸 Vista limpia lista para tomar captura de pantalla</span>
+      <span>📸 Tarjeta limpia: toma pantallazo (captura) para compartir</span>
       <button type="button" class="cap-close-btn" id="captureCloseBtn">✕ Cerrar</button>
     </div>
     <div id="capturePosterHost" style="width:100%;display:flex;justify-content:center;"></div>
+  </div>
+
+  <!-- ================= BUSCADOR GLOBAL MODAL (Ctrl+K) ================= -->
+  <div class="gs-modal" id="globalSearchModal" role="dialog" aria-modal="true" aria-label="Buscador global del Museo Master Invictus">
+    <div class="gs-dialog">
+      <div class="gs-input-bar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" style="color:var(--red);flex-shrink:0;"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="globalSearchInput" class="gs-input" placeholder="Buscar jugador, trofeo (#100), rival o hazaña..." autocomplete="off" />
+        <button type="button" class="gs-close" id="globalSearchClose">Esc</button>
+      </div>
+      <div class="gs-results" id="globalSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- ================= COMPARADOR 1vs1 MODAL ================= -->
+  <div class="cmp-modal" id="compareModal" role="dialog" aria-modal="true" aria-label="Comparador 1vs1 entre jugadores">
+    <div class="cmp-dialog">
+      <button class="pm-close" id="cmpCloseBtn" aria-label="Cerrar comparador">×</button>
+      <div class="cmp-head">
+        <div>
+          <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.1em;color:var(--gold-bright);text-transform:uppercase;">⚖️ Comparador Oficial 1vs1</div>
+          <div id="cmpHeadTitle" style="font-family:var(--font-display);font-size:1.55rem;font-weight:800;line-height:1.05;">Cara a Cara Histórico</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;" id="cmpHeadControls"></div>
+      </div>
+      <div class="cmp-body" id="cmpBody"></div>
+    </div>
   </div>
 
   <!-- ================= LIGHTBOX MODAL ================= -->
@@ -5840,8 +6278,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v54) -->
-  <script src="data.js?v=54"></script>
+  <!-- Base de datos externa (v55) -->
+  <script src="data.js?v=55"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -5872,7 +6310,7 @@
       });
 
       // ================= CORE DATA SETUP =================
-      const VALID_TABS = ['inicio', 'palmares', 'hazanas', 'rivalidades', 'estadisticas', 'historia', 'plantilla', 'pruebas', 'identidad'];
+      const VALID_TABS = ['inicio', 'palmares', 'hazanas', 'plantilla', 'estadisticas', 'rivalidades', 'historia', 'identidad', 'pruebas'];
       const total = DATA.palmares.length;
 
       // Normalización sin tildes para búsquedas y agrupaciones
@@ -6165,8 +6603,15 @@
       document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
       lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
       document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          if (typeof openGlobalSearch === 'function') openGlobalSearch();
+          return;
+        }
         if (e.key === 'Escape') {
-          if (typeof isCaptureOpen === 'function' && isCaptureOpen()) closeCaptureModal();
+          if (typeof isGlobalSearchOpen === 'function' && isGlobalSearchOpen()) closeGlobalSearch();
+          else if (typeof isCaptureOpen === 'function' && isCaptureOpen()) closeCaptureModal();
+          else if (typeof isCompareOpen === 'function' && isCompareOpen()) closeCompareModal();
           else if (lightbox.classList.contains('open')) closeLightbox();
           else if (typeof isPmInfoOpen === 'function' && isPmInfoOpen()) closePmInfo();
           else if (typeof closePlayerModal === 'function') closePlayerModal();
@@ -6592,7 +7037,7 @@
                   📱 Ver Captura Original de WhatsApp
                 </button>
                 <button class="btn-capture-pill on-light" data-cap-hazana="${h.trophyNro}" title="Abrir tarjeta resumen de esta final lista para captura">
-                  📸 Modo Captura
+                  📸 Foto / Captura
                 </button>
                 <button class="btn-back-pal" data-back-nro="${h.trophyNro}">
                   ← Ubicar #${h.trophyNro} en el Palmarés
@@ -7138,60 +7583,60 @@
           { x: 35, y: 11 }, { x: 65, y: 11 },
           { x: 50, y: 29 },
           { x: 20, y: 47 }, { x: 50, y: 50 }, { x: 80, y: 47 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '4-2-1-3': [
           { x: 17, y: 13 }, { x: 50, y: 10 }, { x: 83, y: 13 },
           { x: 50, y: 31 },
           { x: 33, y: 49 }, { x: 67, y: 51 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '4-1-2-3': [
           { x: 17, y: 13 }, { x: 50, y: 10 }, { x: 83, y: 13 },
           { x: 32, y: 33 }, { x: 68, y: 33 },
           { x: 50, y: 51 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '4-2-2-2 (MP)': [
           { x: 35, y: 11 }, { x: 65, y: 11 },
           { x: 26, y: 30 }, { x: 74, y: 30 },
           { x: 35, y: 49 }, { x: 65, y: 49 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '4-2-2-2 (Int.)': [
           { x: 35, y: 11 }, { x: 65, y: 11 },
           { x: 15, y: 35 }, { x: 85, y: 35 },
           { x: 36, y: 50 }, { x: 64, y: 50 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '4-2-2-2': [
           { x: 35, y: 11 }, { x: 65, y: 11 },
           { x: 24, y: 30 }, { x: 76, y: 30 },
           { x: 35, y: 49 }, { x: 65, y: 49 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '4-3-3 Estrecho': [
           { x: 26, y: 12 }, { x: 50, y: 26 }, { x: 74, y: 12 },
           { x: 20, y: 46 }, { x: 50, y: 51 }, { x: 80, y: 46 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '4-3-3 Clásico': [
           { x: 17, y: 14 }, { x: 50, y: 10 }, { x: 83, y: 14 },
           { x: 22, y: 43 }, { x: 50, y: 50 }, { x: 78, y: 43 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '4-3-3': [
           { x: 17, y: 14 }, { x: 50, y: 10 }, { x: 83, y: 14 },
           { x: 22, y: 43 }, { x: 50, y: 50 }, { x: 78, y: 43 },
-          { x: 13, y: 69 }, { x: 37, y: 71 }, { x: 63, y: 71 }, { x: 87, y: 69 },
+          { x: 13, y: 69 }, { x: 37.5, y: 71 }, { x: 62.5, y: 71 }, { x: 87, y: 69 },
           { x: 50, y: 89 }
         ],
         '3-1-3-3': [
@@ -7445,7 +7890,7 @@
                 <button type="button" class="xi-meta-pill trophies" data-xi-trophies-year="${isHist ? 'ALL' : current.anio}" title="Ver los ${seasonTrophies} títulos en el Palmarés">🏆 ${seasonTrophies} Títulos →</button>
                 <span class="xi-meta-pill">📐 ${current.formacion}</span>
                 ${dtHtml}
-                <button type="button" class="btn-capture-pill" id="xiCaptureBtn" title="Abrir tarjeta limpia del 11 Ideal para tomar captura">📸 Modo Captura</button>
+                <button type="button" class="btn-capture-pill" id="xiCaptureBtn" title="Abrir tarjeta limpia del 11 Ideal para tomar captura">📸 Foto / Captura</button>
               </div>
             </div>
 
@@ -7903,7 +8348,7 @@
             ${h2hStripHtml}
             <div class="riv-body">
               <div style="display:flex;justify-content:flex-end;margin-bottom:10px;">
-                <button type="button" class="btn-capture-pill on-light" data-cap-riv="1" title="Abrir tarjeta del clásico lista para captura">📸 Modo Captura</button>
+                <button type="button" class="btn-capture-pill on-light" data-cap-riv="1" title="Abrir tarjeta del clásico lista para captura">📸 Foto / Captura</button>
               </div>
               <p class="riv-summary">${r.resumen}</p>
               <div class="riv-cols">
@@ -8589,7 +9034,7 @@
                 ${subNameLine}
                 ${perfil && perfil.etapa ? `<div class="pm-etapa">📅 ${perfil.etapa}</div>` : (p.pais ? `<div class="pm-etapa">${p.flag} ${p.pais}</div>` : '')}
                 ${rolesHtml}
-                <button type="button" class="pm-capture-btn" id="pmCaptureBtn" title="Abrir ficha resumida en formato tarjeta para tomar captura">📸 Modo Captura</button>
+                <button type="button" class="pm-capture-btn" id="pmCaptureBtn" title="Abrir ficha resumida en formato tarjeta para tomar captura">📸 Foto / Captura</button>
               </div>
             </div>
             ${ovrHtml}
@@ -8921,7 +9366,7 @@
       function closeCaptureModal() {
         if (!captureModal) return;
         captureModal.classList.remove('open');
-        if (!lightbox.classList.contains('open') && (!playerModal || !playerModal.classList.contains('open'))) {
+        if (!lightbox.classList.contains('open') && (!playerModal || !playerModal.classList.contains('open')) && (!compareModal || !compareModal.classList.contains('open'))) {
           document.body.style.overflow = '';
         }
       }
@@ -9138,6 +9583,43 @@
           html = buildPosterShell('Historial VS Oficial', body, false);
         }
 
+        else if (kind === 'rkTop10') {
+          const { rows, subtitle, sortLbl } = payload;
+          const rowsHtml = rows.slice(0, 10).map((r, i) => `
+            <div class="cap-rk-row">
+              <b>#${i + 1}</b>
+              <span class="nm">${r.n}</span>
+              <span style="color:#C2C2D4;">${r.pj} PJ</span>
+              <span style="color:#4ADE80;font-weight:700;">${r.pct.toFixed(1)}%</span>
+              <b>${r.ind.toFixed(1)}</b>
+            </div>`).join('');
+          const body = `
+            <div style="text-align:center;">
+              <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.1em;color:var(--gold-bright);text-transform:uppercase;">📈 Ranking Histórico Oficial</div>
+              <div style="font-family:var(--font-display);font-size:1.55rem;font-weight:800;line-height:1.05;margin-top:2px;">TOP 10 · ${subtitle}</div>
+              <div style="font-size:0.7rem;color:#C2C2D2;margin-top:2px;">${sortLbl}</div>
+            </div>
+            <div class="cap-rk-list">${rowsHtml}</div>
+          `;
+          html = buildPosterShell('Top 10 Ranking', body, false);
+        } else if (kind === 'compare') {
+          const { stA, stB, pA, pB, radarHtml, rowsHtml } = payload;
+          const imgA = pA && pA.foto ? `<img src="${pA.foto}" alt="${stA.n}" style="width:44px;height:44px;border-radius:10px;object-fit:cover;object-position:top center;border:2px solid #22C55E;" />` : `<div class="cmp-pcard-ph" style="width:44px;height:44px;border-color:#22C55E;color:#4ADE80;">${stA.n.slice(0,2).toUpperCase()}</div>`;
+          const imgB = pB && pB.foto ? `<img src="${pB.foto}" alt="${stB.n}" style="width:44px;height:44px;border-radius:10px;object-fit:cover;object-position:top center;border:2px solid #60A5FA;" />` : `<div class="cmp-pcard-ph" style="width:44px;height:44px;border-color:#60A5FA;color:#93C5FD;">${stB.n.slice(0,2).toUpperCase()}</div>`;
+          const body = `
+            <div class="cap-score-hero" style="padding:10px;">
+              <div class="cap-team-col">${imgA}<strong style="color:#4ADE80;">${stA.n}</strong><span style="font-size:0.62rem;color:#C2C2D2;">#${stA.r} · Índ. ${stA.ind.toFixed(1)}</span></div>
+              <div class="cap-big-score" style="font-size:1.55rem;color:#FFFFFF;">VS</div>
+              <div class="cap-team-col">${imgB}<strong style="color:#93C5FD;">${stB.n}</strong><span style="font-size:0.62rem;color:#C2C2D2;">#${stB.r} · Índ. ${stB.ind.toFixed(1)}</span></div>
+            </div>
+            ${radarHtml ? `<div class="cap-radar-wrap">${radarHtml}</div>` : ''}
+            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:11px;padding:6px 8px;color:#FFFFFF;">
+              <table class="cmp-table" style="font-size:0.74rem;color:#FFFFFF;">${rowsHtml}</table>
+            </div>
+          `;
+          html = buildPosterShell('Cara a Cara 1vs1', body, false);
+        }
+
         capturePosterHost.innerHTML = html;
         // Disable clicks inside cloned XI pitch nodes in capture mode so screenshot is clean
         capturePosterHost.querySelectorAll('.xi-node').forEach(n => { n.style.pointerEvents = 'none'; });
@@ -9145,9 +9627,277 @@
         document.body.style.overflow = 'hidden';
       }
 
+      // ================= COMPARADOR RÁPIDO 1vs1 (RANKING HISTÓRICO) =================
+      const cmpSelA = document.getElementById('cmpSelA');
+      const cmpSelB = document.getElementById('cmpSelB');
+      const cmpSwapBtn = document.getElementById('cmpSwapBtn');
+      const cmpGoBtn = document.getElementById('cmpGoBtn');
+      const rkCaptureBtn = document.getElementById('rkCaptureBtn');
+      const compareModal = document.getElementById('compareModal');
+      const cmpCloseBtn = document.getElementById('cmpCloseBtn');
+      const cmpBody = document.getElementById('cmpBody');
+      const cmpHeadTitle = document.getElementById('cmpHeadTitle');
+      const cmpHeadControls = document.getElementById('cmpHeadControls');
+
+      function isCompareOpen() {
+        return !!(compareModal && compareModal.classList.contains('open'));
+      }
+      function closeCompareModal() {
+        if (!compareModal) return;
+        compareModal.classList.remove('open');
+        if (!lightbox.classList.contains('open') && (!playerModal || !playerModal.classList.contains('open')) && !isCaptureOpen()) {
+          document.body.style.overflow = '';
+        }
+      }
+      if (cmpCloseBtn) cmpCloseBtn.addEventListener('click', closeCompareModal);
+      if (compareModal) compareModal.addEventListener('click', e => { if (e.target === compareModal) closeCompareModal(); });
+
+      function initCompareSelects() {
+        if (!cmpSelA || !cmpSelB || !HIST_STATS.length) return;
+        const opts = HIST_STATS.map(s => `<option value="${s.n.replace(/"/g, '&quot;')}">#${s.r} · ${s.n} (${s.pj} PJ · ${s.ind.toFixed(1)})</option>`).join('');
+        cmpSelA.innerHTML = opts;
+        cmpSelB.innerHTML = opts;
+        if (HIST_STATS[0]) cmpSelA.value = HIST_STATS[0].n;
+        if (HIST_STATS[1]) cmpSelB.value = HIST_STATS[1].n;
+      }
+
+      function buildCmpTableRows(stA, stB) {
+        const gfA = stA.pj > 0 ? stA.gf / stA.pj : 0, gfB = stB.pj > 0 ? stB.gf / stB.pj : 0;
+        const gcA = stA.pj > 0 ? stA.gc / stA.pj : 0, gcB = stB.pj > 0 ? stB.gc / stB.pj : 0;
+        const metrics = [
+          { lbl: 'Ranking', a: stA.r, b: stB.r, fmt: v => `#${v}`, lowerWins: true },
+          { lbl: 'Índice', a: stA.ind, b: stB.ind, fmt: v => v.toFixed(2) },
+          { lbl: 'Partidos (PJ)', a: stA.pj, b: stB.pj, fmt: v => String(v) },
+          { lbl: 'Victorias (PG)', a: stA.pg, b: stB.pg, fmt: v => String(v) },
+          { lbl: 'Empates (PE)', a: stA.pe, b: stB.pe, fmt: v => String(v), neutral: true },
+          { lbl: 'Derrotas (PP)', a: stA.pp, b: stB.pp, fmt: v => String(v), lowerWins: true },
+          { lbl: 'Goles Favor', a: stA.gf, b: stB.gf, fmt: v => String(v) },
+          { lbl: 'Goles Contra', a: stA.gc, b: stB.gc, fmt: v => String(v), lowerWins: true },
+          { lbl: 'Diferencia', a: stA.dif, b: stB.dif, fmt: v => v > 0 ? `+${v}` : String(v) },
+          { lbl: 'Puntos (PTS)', a: stA.pts, b: stB.pts, fmt: v => String(v) },
+          { lbl: 'Efectividad', a: stA.pct, b: stB.pct, fmt: v => `${v.toFixed(1)}%` },
+          { lbl: 'GF / PJ', a: gfA, b: gfB, fmt: v => v.toFixed(2) },
+          { lbl: 'GC / PJ', a: gcA, b: gcB, fmt: v => v.toFixed(2), lowerWins: true }
+        ];
+        return metrics.map(m => {
+          let clsA = '', clsB = '';
+          if (!m.neutral && m.a !== m.b) {
+            const aWins = m.lowerWins ? (m.a < m.b) : (m.a > m.b);
+            if (aWins) clsA = 'win-a'; else clsB = 'win-b';
+          }
+          return `<tr><td class="val ${clsA}">${m.fmt(m.a)}</td><td class="lbl">${m.lbl}</td><td class="val ${clsB}">${m.fmt(m.b)}</td></tr>`;
+        }).join('');
+      }
+
+      function openCompareModal(nameA, nameB) {
+        const stA = HIST_STATS.find(s => normText(s.n) === normText(nameA));
+        const stB = HIST_STATS.find(s => normText(s.n) === normText(nameB));
+        if (!stA || !stB || !compareModal) return;
+        const pA = getPlayerByName(stA.n) || null;
+        const pB = getPlayerByName(stB.n) || null;
+        const hasRadA = !!(pA && pA.perfil && (pA.perfil.prime || pA.perfil.actual));
+        const hasRadB = !!(pB && pB.perfil && (pB.perfil.prime || pB.perfil.actual));
+        const bothActual = !!(hasRadA && hasRadB && pA.perfil.actual && pB.perfil.actual);
+        let cmpMode = 'prime';
+
+        function drawCmp() {
+          cmpHeadTitle.textContent = `${stA.n} vs ${stB.n}`;
+          let radarHtml = '';
+          if (hasRadA && hasRadB) {
+            const sA = (cmpMode === 'actual' && pA.perfil.actual) ? pA.perfil.actual : (pA.perfil.prime || pA.perfil.actual);
+            const sB = (cmpMode === 'actual' && pB.perfil.actual) ? pB.perfil.actual : (pB.perfil.prime || pB.perfil.actual);
+            radarHtml = renderRadarSVG(sA, sB);
+          }
+
+          const rowsHtml = buildCmpTableRows(stA, stB);
+          const modeBtns = bothActual
+            ? `<button type="button" class="pm-mode-btn ${cmpMode === 'prime' ? 'active' : ''}" data-cmp-mode="prime">★ Prime</button>
+               <button type="button" class="pm-mode-btn ${cmpMode === 'actual' ? 'active' : ''}" data-cmp-mode="actual">⚡ Actual</button>`
+            : '';
+          cmpHeadControls.innerHTML = `${modeBtns}<button type="button" class="btn-capture-pill" id="cmpCaptureBtn">📸 Foto / Captura</button>`;
+
+          const avA = pA && pA.foto ? `<img src="${pA.foto}" alt="${stA.n}" />` : `<div class="cmp-pcard-ph">${stA.n.slice(0,2).toUpperCase()}</div>`;
+          const avB = pB && pB.foto ? `<img src="${pB.foto}" alt="${stB.n}" />` : `<div class="cmp-pcard-ph">${stB.n.slice(0,2).toUpperCase()}</div>`;
+          const ovrA = hasRadA ? ` · ★ ${calcOvr((cmpMode === 'actual' && pA.perfil.actual) ? pA.perfil.actual : (pA.perfil.prime || pA.perfil.actual))}` : '';
+          const ovrB = hasRadB ? ` · ★ ${calcOvr((cmpMode === 'actual' && pB.perfil.actual) ? pB.perfil.actual : (pB.perfil.prime || pB.perfil.actual))}` : '';
+
+          const erasBlock = (stA.pes || stB.pes || stA.ef || stB.ef) ? `
+            <div class="pm-section" style="padding:12px;">
+              <div class="pm-sec-title" style="font-size:1.05rem;margin-bottom:8px;">📅 Desglose por Era</div>
+              <table class="cmp-table" style="font-size:0.78rem;">
+                <tr>
+                  <td class="val">${stA.pes ? `${stA.pes.pj} PJ · ${stA.pes.pct.toFixed(1)}%` : '—'}</td>
+                  <td class="lbl">PES Clásico</td>
+                  <td class="val">${stB.pes ? `${stB.pes.pj} PJ · ${stB.pes.pct.toFixed(1)}%` : '—'}</td>
+                </tr>
+                <tr>
+                  <td class="val">${stA.ef ? `${stA.ef.pj} PJ · ${stA.ef.pct.toFixed(1)}%` : '—'}</td>
+                  <td class="lbl">eFootball</td>
+                  <td class="val">${stB.ef ? `${stB.ef.pj} PJ · ${stB.ef.pct.toFixed(1)}%` : '—'}</td>
+                </tr>
+              </table>
+            </div>` : '';
+
+          cmpBody.innerHTML = `
+            <div class="cmp-duel-cards">
+              <div class="cmp-pcard a" style="cursor:pointer;" data-cmp-open="${stA.n.replace(/"/g, '&quot;')}">${avA}<div style="min-width:0;"><div class="cmp-pname">${stA.n}${pA && pA.flag ? ' ' + pA.flag : ''}</div><div class="cmp-psub">Rank #${stA.r} · ${stA.e}${ovrA}</div></div></div>
+              <div class="cmp-vs-chip">VS</div>
+              <div class="cmp-pcard b" style="cursor:pointer;" data-cmp-open="${stB.n.replace(/"/g, '&quot;')}">${avB}<div style="min-width:0;"><div class="cmp-pname">${stB.n}${pB && pB.flag ? ' ' + pB.flag : ''}</div><div class="cmp-psub">Rank #${stB.r} · ${stB.e}${ovrB}</div></div></div>
+            </div>
+            ${radarHtml
+              ? `<div class="pm-radar-card" style="padding:12px;"><div class="pm-compare-header"><div class="pm-cmp-pill"><span class="pm-cmp-dot" style="background:#22C55E;"></span>${stA.n} (${cmpMode === 'actual' ? 'Actual' : 'Prime'})</div><div class="pm-cmp-pill"><span class="pm-cmp-dot" style="background:#60A5FA;"></span>${stB.n} (${cmpMode === 'actual' ? 'Actual' : 'Prime'})</div></div>${radarHtml}</div>`
+              : `<div class="pm-pending-box" style="padding:12px;">Radar hexagonal disponible solo cuando ambos jugadores cuentan con ficha de atributos cargada. Abajo tienes su comparativa estadística completa.</div>`}
+            <div class="pm-section" style="padding:12px;">
+              <div class="pm-sec-title" style="font-size:1.05rem;margin-bottom:8px;">📊 Estadísticas Históricas (2020–2026)</div>
+              <table class="cmp-table">${rowsHtml}</table>
+            </div>
+            ${erasBlock}
+          `;
+
+          cmpHeadControls.querySelectorAll('[data-cmp-mode]').forEach(btn => {
+            btn.addEventListener('click', () => { cmpMode = btn.dataset.cmpMode; drawCmp(); });
+          });
+          const capBtn = document.getElementById('cmpCaptureBtn');
+          if (capBtn) {
+            capBtn.addEventListener('click', () => openCaptureModal('compare', { stA, stB, pA, pB, radarHtml, rowsHtml }));
+          }
+          cmpBody.querySelectorAll('[data-cmp-open]').forEach(card => {
+            card.addEventListener('click', () => { closeCompareModal(); openIdealPlayerByName(card.dataset.cmpOpen); });
+          });
+        }
+
+        drawCmp();
+        compareModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      if (cmpSwapBtn) cmpSwapBtn.addEventListener('click', () => {
+        const tmp = cmpSelA.value; cmpSelA.value = cmpSelB.value; cmpSelB.value = tmp;
+      });
+      if (cmpGoBtn) cmpGoBtn.addEventListener('click', () => openCompareModal(cmpSelA.value, cmpSelB.value));
+      if (rkCaptureBtn) rkCaptureBtn.addEventListener('click', () => {
+        const rows = getRkRows();
+        if (!rows.length) return;
+        const eraNames = { ALL: 'Todas las Eras (2020–26)', EF: 'Era eFootball', PES: 'Era PES Clásico', '2026': '2026', '2025': '2025', '2024': '2024', '2023': '2023' };
+        const sortEl = document.getElementById('rkSort');
+        const sortLbl = sortEl ? `${sortEl.options[sortEl.selectedIndex].text} · Mín. ${rkState.minPj}+ PJ` : '';
+        openCaptureModal('rkTop10', { rows, subtitle: eraNames[rkState.era] || rkState.era, sortLbl });
+      });
+
+      // ================= BUSCADOR GLOBAL (Ctrl+K) =================
+      const gsBtn = document.getElementById('globalSearchBtn');
+      const gsModal = document.getElementById('globalSearchModal');
+      const gsInput = document.getElementById('globalSearchInput');
+      const gsClose = document.getElementById('globalSearchClose');
+      const gsResults = document.getElementById('globalSearchResults');
+
+      function isGlobalSearchOpen() { return !!(gsModal && gsModal.classList.contains('open')); }
+      function openGlobalSearch() {
+        if (!gsModal) return;
+        gsModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        renderGlobalSearch(gsInput.value || '');
+        setTimeout(() => gsInput.focus(), 40);
+      }
+      function closeGlobalSearch() {
+        if (!gsModal) return;
+        gsModal.classList.remove('open');
+        if (!lightbox.classList.contains('open') && (!playerModal || !playerModal.classList.contains('open')) && !isCompareOpen() && !isCaptureOpen()) {
+          document.body.style.overflow = '';
+        }
+      }
+      if (gsBtn) gsBtn.addEventListener('click', openGlobalSearch);
+      if (gsClose) gsClose.addEventListener('click', closeGlobalSearch);
+      if (gsModal) gsModal.addEventListener('click', e => { if (e.target === gsModal) closeGlobalSearch(); });
+
+      function renderGlobalSearch(rawQ) {
+        if (!gsResults) return;
+        const q = normText(rawQ);
+        if (!q) {
+          const quick = ['FelipeMj', 'Luccas', 'Robinson', '#100', '#250', 'Ragnarok', 'Copa Krypton'];
+          gsResults.innerHTML = `
+            <div class="gs-group-lbl">Búsquedas rápidas</div>
+            <div class="gs-quick-chips">${quick.map(x => `<button type="button" class="gs-quick-chip" data-gs-q="${x}">${x}</button>`).join('')}</div>
+            <div style="font-size:0.75rem;color:var(--ink-muted);padding:8px 6px;">Busca en <strong>${DATA.plantilla.length}</strong> jugadores, <strong>${HISTORIC_LIST.length}</strong> iconos, <strong>${HIST_STATS.length}</strong> del ranking, <strong>${total}</strong> títulos, <strong>${(DATA.hazanas || []).length}</strong> hazañas y <strong>${RIVALIDADES.length}</strong> clásicos.</div>`;
+          gsResults.querySelectorAll('[data-gs-q]').forEach(btn => {
+            btn.addEventListener('click', () => { gsInput.value = btn.dataset.gsQ; renderGlobalSearch(btn.dataset.gsQ); });
+          });
+          return;
+        }
+
+        const out = [];
+        const seenP = new Set();
+        const pMatches = [];
+        [...DATA.plantilla, ...HISTORIC_LIST].forEach(p => {
+          const k = normText(p.nombre);
+          if (seenP.has(k)) return;
+          const hay = normText(`${p.nombre} ${p.pais || ''} ${(p.roles || []).join(' ')} ${(p.perfil && p.perfil.apodo) || ''}`);
+          if (hay.includes(q)) { seenP.add(k); pMatches.push(p); }
+        });
+        if (pMatches.length) {
+          out.push(`<div class="gs-group-lbl">Jugadores e Iconos (${pMatches.length})</div>`);
+          pMatches.slice(0, 6).forEach(p => {
+            const ico = p.foto ? `<img src="${p.foto}" alt="${p.nombre}" />` : (p.isHistoric ? '★' : `#${p.num}`);
+            const sub = `${p.flag || ''} ${p.pais || ''}${p.isHistoric ? ' · Icono『M.I』' : ' · Plantel Actual'}`;
+            out.push(`<button type="button" class="gs-item" data-gs-action="player" data-gs-val="${p.nombre.replace(/"/g, '&quot;')}"><span class="gs-item-ico">${ico}</span><span class="gs-item-txt"><div class="gs-item-t">${p.nombre}</div><div class="gs-item-s">${sub}</div></span></button>`);
+          });
+        }
+
+        const rMatches = HIST_STATS.filter(s => !seenP.has(normText(s.n)) && normText(s.n).includes(q));
+        if (rMatches.length) {
+          out.push(`<div class="gs-group-lbl">Ranking Histórico (${rMatches.length})</div>`);
+          rMatches.slice(0, 5).forEach(s => {
+            out.push(`<button type="button" class="gs-item" data-gs-action="player" data-gs-val="${s.n.replace(/"/g, '&quot;')}"><span class="gs-item-ico">📈</span><span class="gs-item-txt"><div class="gs-item-t">${s.n}</div><div class="gs-item-s">#${s.r} histórico · ${s.pj} PJ · ${s.pct.toFixed(1)}% · Índice ${s.ind.toFixed(2)}</div></span></button>`);
+          });
+        }
+
+        const hMatches = (DATA.hazanas || []).filter(hz => normText(`#${hz.trophyNro} ${hz.torneo} ${hz.rival} ${hz.federacion} ${hz.protagonista.nombre}`).includes(q));
+        if (hMatches.length) {
+          out.push(`<div class="gs-group-lbl">Hazañas y Finales (${hMatches.length})</div>`);
+          hMatches.slice(0, 5).forEach(hz => {
+            out.push(`<button type="button" class="gs-item" data-gs-action="hazana" data-gs-val="${hz.trophyNro}"><span class="gs-item-ico">⚔️</span><span class="gs-item-txt"><div class="gs-item-t">Trofeo #${hz.trophyNro} · ${hz.torneo}</div><div class="gs-item-s">vs ${hz.rival} (${hz.marcadorMI}-${hz.marcadorRival}) · ${hz.fecha}</div></span></button>`);
+          });
+        }
+
+        const rvMatches = RIVALIDADES.filter(r => normText(`${r.nombre} ${r.categoria} ${r.era}`).includes(q));
+        if (rvMatches.length) {
+          out.push(`<div class="gs-group-lbl">Rivalidades (${rvMatches.length})</div>`);
+          rvMatches.slice(0, 5).forEach(r => {
+            out.push(`<button type="button" class="gs-item" data-gs-action="rival" data-gs-val="${r.nombre.replace(/"/g, '&quot;')}"><span class="gs-item-ico">🔥</span><span class="gs-item-txt"><div class="gs-item-t">${r.nombre}</div><div class="gs-item-s">${r.g}G · ${r.e}E · ${r.p}P · ${r.categoria}</div></span></button>`);
+          });
+        }
+
+        const tMatches = ALL_TROPHIES.filter(t => normText(`#${t.nro} ${t.torneo} ${t.fed} ${t.fecha} ${t.anio}`).includes(q));
+        if (tMatches.length) {
+          out.push(`<div class="gs-group-lbl">Palmarés (${tMatches.length})</div>`);
+          tMatches.slice(0, 6).forEach(t => {
+            out.push(`<button type="button" class="gs-item" data-gs-action="trophy" data-gs-val="${t.nro}" data-gs-yr="${t.anio}"><span class="gs-item-ico">🏆</span><span class="gs-item-txt"><div class="gs-item-t">#${t.nro} · ${t.torneo}</div><div class="gs-item-s">${t.fed ? t.fed + ' · ' : ''}${t.fecha || t.anio}</div></span></button>`);
+          });
+        }
+
+        gsResults.innerHTML = out.length ? out.join('') : `<div style="padding:20px;text-align:center;color:var(--ink-muted);font-size:0.86rem;">Sin resultados para «${rawQ}». Prueba con otro nombre, torneo o número (ej. <code>#100</code>).</div>`;
+        gsResults.querySelectorAll('[data-gs-action]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const act = btn.dataset.gsAction, val = btn.dataset.gsVal;
+            closeGlobalSearch();
+            if (act === 'player') openIdealPlayerByName(val);
+            else if (act === 'hazana') goToHazana(Number(val));
+            else if (act === 'rival') {
+              const rs = document.getElementById('rivSearch');
+              if (rs) { rs.value = val; rivQuery = val; renderRivalidades(); }
+              switchTab('rivalidades');
+            } else if (act === 'trophy') {
+              jumpToPalmaresFilter({ year: Number(btn.dataset.gsYr), highlightNro: Number(val) });
+            }
+          });
+        });
+      }
+      if (gsInput) gsInput.addEventListener('input', e => renderGlobalSearch(e.target.value));
+
       // Render inicial
       enhanceHallOfFame();
       renderRankingKpis();
+      initCompareSelects();
       renderRankingTable();
       syncRosterModeUI();
       renderRivKpis();
