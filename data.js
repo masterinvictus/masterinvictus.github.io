@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v57 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v58 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -4636,735 +4636,879 @@ window.MI_DATA = {
   // Fichas de perfil y radar para iconos históricos
   perfilesHistoricos: {
     "Stronda": {
-      "nombre": "Stronda",
-      "code": "BR",
-      "pais": "Brasil",
-      "flag": "🇧🇷",
-      "foto": "assets/players/stronda.jpg",
-      "fotoFull": "assets/players/stronda-full.jpg",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2020 – 2022",
-        "apodo": "Strondapro",
-        "estilo": "Contraataque Rápido (Gegenpressing)",
-        "formacion": "4-3-1-2",
-        "fetiche": "Rummenigge",
-        "rolVS": "Cerrador / Desempates",
-        "prime": {
-          "ATQ": 99,
-          "PAS": 94,
-          "REG": 95,
-          "DEF": 96,
-          "TAC": 96,
-          "CLU": 99
-        },
-        "habilidades": [
-          "📐 Pase Puñalada",
-          "✂️ Cazador de Líneas de Pase",
-          "🎭 Amague Letal",
-          "🎯 Definición Letal",
-          "⚡ Contragolpe Relámpago",
-          "🔋 Maestro de los Revulsivos",
-          "❄️ Sangre Fría en Finales",
-          "📈 Regularidad de Hierro"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "PES Clásico",
-        "resena": "Desembarcó en Master Invictus en la cumbre de su carrera, reconocido en el top 3 mundial y como el jugador más ganador a nivel individual. Sus dos temporadas con la franja roja dejaron incontables triunfos, decenas de títulos y una jerarquía pocas veces vista: para muchos el mejor del mundo en la era PES y el brasileño más ganador de su época."
-      }
+        "nombre": "Stronda",
+        "code": "BR",
+        "pais": "Brasil",
+        "flag": "🇧🇷",
+        "foto": "assets/players/stronda.jpg",
+        "fotoFull": "assets/players/stronda-full.jpg",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2022",
+            "apodo": "Strondapro",
+            "estilo": "Contraataque Rápido (Gegenpressing)",
+            "formacion": "4-3-1-2",
+            "fetiche": "Rummenigge",
+            "rolVS": "Cerrador / Desempates",
+            "prime": {
+                "ATQ": 99,
+                "PAS": 94,
+                "REG": 95,
+                "DEF": 96,
+                "TAC": 96,
+                "CLU": 99
+            },
+            "habilidades": [
+                "📐 Pase Puñalada",
+                "✂️ Cazador de Líneas de Pase",
+                "🎭 Amague Letal",
+                "🎯 Definición Letal",
+                "⚡ Contragolpe Relámpago",
+                "🔋 Maestro de los Revulsivos",
+                "❄️ Sangre Fría en Finales",
+                "📈 Regularidad de Hierro"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico",
+            "resena": "Desembarcó en Master Invictus en la cumbre de su carrera, reconocido en el top 3 mundial y como el jugador más ganador a nivel individual. Sus dos temporadas con la franja roja dejaron incontables triunfos, decenas de títulos y una jerarquía pocas veces vista: para muchos el mejor del mundo en la era PES y el brasileño más ganador de su época."
+        }
     },
     "Bruninho": {
-      "nombre": "Bruninho",
-      "code": "BR",
-      "pais": "Brasil",
-      "flag": "🇧🇷",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2020 – 2023",
-        "estilo": "Posesión por Bandas y Bloque Ordenado",
-        "formacion": "4-2-2-2",
-        "fetiche": "Nedved",
-        "rolVS": "Seguro de Vida",
-        "prime": {
-          "ATQ": 95,
-          "PAS": 97,
-          "REG": 95,
-          "DEF": 93,
-          "TAC": 97,
-          "CLU": 95
-        },
-        "habilidades": [
-          "🎼 Director de Orquesta",
-          "🧊 Posesión Asfixiante",
-          "🧭 Salida Limpia desde el Fondo",
-          "👟 Especialista en Pase de la Muerte",
-          "🌪️ Gambeta en Baldosa",
-          "❄️ Efecto Bola de Nieve",
-          "🧠 Lectura de Entretiempo",
-          "🧊 Inmune al Tilt"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Cuando preguntan por el brasileño más elegante que haya pisado PES, un solo nombre viene a la mente: Bruninho. Quizás no el más mediático ni el más laureado, pero sí el talento más fino y quien mejor encarnó el ADN de Master Invictus dentro de la cancha. Su huella futbolística lo consagró para siempre como ídolo eterno de la institución."
-      }
+        "nombre": "Bruninho",
+        "code": "BR",
+        "pais": "Brasil",
+        "flag": "🇧🇷",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2023",
+            "estilo": "Posesión por Bandas y Bloque Ordenado",
+            "formacion": "4-2-2-2",
+            "fetiche": "Nedved",
+            "rolVS": "Seguro de Vida",
+            "prime": {
+                "ATQ": 95,
+                "PAS": 97,
+                "REG": 95,
+                "DEF": 93,
+                "TAC": 97,
+                "CLU": 95
+            },
+            "habilidades": [
+                "🎼 Director de Orquesta",
+                "🧊 Posesión Asfixiante",
+                "🧭 Salida Limpia desde el Fondo",
+                "👟 Especialista en Pase de la Muerte",
+                "🌪️ Gambeta en Baldosa",
+                "❄️ Efecto Bola de Nieve",
+                "🧠 Lectura de Entretiempo",
+                "🧊 Inmune al Tilt"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Cuando preguntan por el brasileño más elegante que haya pisado PES, un solo nombre viene a la mente: Bruninho. Quizás no el más mediático ni el más laureado, pero sí el talento más fino y quien mejor encarnó el ADN de Master Invictus dentro de la cancha. Su huella futbolística lo consagró para siempre como ídolo eterno de la institución."
+        }
     },
     "Nik": {
-      "nombre": "Nik",
-      "code": "PE",
-      "pais": "Perú",
-      "flag": "🇵🇪",
-      "foto": "assets/players/nik.jpg",
-      "fotoFull": "assets/players/nik-full.jpg",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2022 – 2025",
-        "estilo": "Contraataque Rápido (Gegenpressing)",
-        "formacion": "4-3-1-2",
-        "fetiche": "Rummenigge",
-        "rolVS": "Seguro de Vida",
-        "prime": {
-          "ATQ": 97,
-          "PAS": 95,
-          "REG": 94,
-          "DEF": 96,
-          "TAC": 96,
-          "CLU": 97
-        },
-        "habilidades": [
-          "🔥 Gegenpressing Asfixiante",
-          "🛡️ Muralla en Marca Manual",
-          "🕺 Maestro del Doble Toque",
-          "❄️ Efecto Bola de Nieve",
-          "📋 Experto en Instrucciones",
-          "🦚 Ego de Galáctico",
-          "🎭 Rey del Teatro",
-          "🎲 Factor Caos"
-        ],
-        "clanes": "Master Invictus y varios clanes",
-        "eras": "eFootball",
-        "resena": "Considerado el mejor peruano de la era eFootball y uno de los jugadores más temibles del mundo en su prime. Aunque defendió la franja roja en ciclos intermitentes, siempre entregó su versión más letal: múltiples victorias, finales decisivas y trofeos llevan su firma, dejando claro que fue en Master Invictus donde mejor rindió y más ganó."
-      }
+        "nombre": "Nik",
+        "code": "PE",
+        "pais": "Perú",
+        "flag": "🇵🇪",
+        "foto": "assets/players/nik.jpg",
+        "fotoFull": "assets/players/nik-full.jpg",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2022 – 2025",
+            "estilo": "Contraataque Rápido (Gegenpressing)",
+            "formacion": "4-3-1-2",
+            "fetiche": "Rummenigge",
+            "rolVS": "Seguro de Vida",
+            "prime": {
+                "ATQ": 97,
+                "PAS": 95,
+                "REG": 94,
+                "DEF": 96,
+                "TAC": 96,
+                "CLU": 97
+            },
+            "habilidades": [
+                "🔥 Gegenpressing Asfixiante",
+                "🛡️ Muralla en Marca Manual",
+                "🕺 Maestro del Doble Toque",
+                "❄️ Efecto Bola de Nieve",
+                "📋 Experto en Instrucciones",
+                "🦚 Ego de Galáctico",
+                "🎭 Rey del Teatro",
+                "🎲 Factor Caos"
+            ],
+            "clanes": "Master Invictus y varios clanes",
+            "eras": "eFootball",
+            "resena": "Considerado el mejor peruano de la era eFootball y uno de los jugadores más temibles del mundo en su prime. Aunque defendió la franja roja en ciclos intermitentes, siempre entregó su versión más letal: múltiples victorias, finales decisivas y trofeos llevan su firma, dejando claro que fue en Master Invictus donde mejor rindió y más ganó."
+        }
     },
     "Blackwhite": {
-      "nombre": "Blackwhite",
-      "code": "PE",
-      "pais": "Perú",
-      "flag": "🇵🇪",
-      "salonFama": "leyenda",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2020 – 2026",
-        "nombreReal": "Jorge",
-        "estilo": "Contraataque Largo",
-        "formacion": "4-3-1-2",
-        "fetiche": "Rummenigge",
-        "rolVS": "Abridor de Serie",
-        "prime": {
-          "ATQ": 97,
-          "PAS": 93,
-          "REG": 92,
-          "DEF": 97,
-          "TAC": 92,
-          "CLU": 95
-        },
-        "habilidades": [
-          "🕺 Maestro del Doble Toque",
-          "✨ Dominio de Rummenigge",
-          "🎯 Definición Letal",
-          "⚡ Contragolpe Relámpago",
-          "🦅 Olfato de Área",
-          "🏆 Bicampeón de Eras",
-          "🍀 Factor Konami",
-          "🧱 Antifútbol Letal"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Sinónimo absoluto de regularidad peruana entre la era PES y eFootball. Llegó a Master Invictus en 2020 tras imponerse en su VS en una final contra nosotros, y el resto fue historia: prime demoledor en ambas eras, vitrina multicampeona y un ganador nato que, sin necesitar fútbol vistoso, convertía cada partido en victoria."
-      }
+        "nombre": "Blackwhite",
+        "code": "PE",
+        "pais": "Perú",
+        "flag": "🇵🇪",
+        "salonFama": "leyenda",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2026",
+            "nombreReal": "Jorge",
+            "estilo": "Contraataque Largo",
+            "formacion": "4-3-1-2",
+            "fetiche": "Rummenigge",
+            "rolVS": "Abridor de Serie",
+            "prime": {
+                "ATQ": 97,
+                "PAS": 93,
+                "REG": 92,
+                "DEF": 97,
+                "TAC": 92,
+                "CLU": 95
+            },
+            "habilidades": [
+                "🕺 Maestro del Doble Toque",
+                "✨ Dominio de Rummenigge",
+                "🎯 Definición Letal",
+                "⚡ Contragolpe Relámpago",
+                "🦅 Olfato de Área",
+                "🏆 Bicampeón de Eras",
+                "🍀 Factor Konami",
+                "🧱 Antifútbol Letal"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Sinónimo absoluto de regularidad peruana entre la era PES y eFootball. Llegó a Master Invictus en 2020 tras imponerse en su VS en una final contra nosotros, y el resto fue historia: prime demoledor en ambas eras, vitrina multicampeona y un ganador nato que, sin necesitar fútbol vistoso, convertía cada partido en victoria."
+        }
     },
     "Jhonatan Cardona": {
-      "nombre": "Jhonatan Cardona",
-      "code": "CO",
-      "pais": "Colombia",
-      "flag": "🇨🇴",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2022 – 2026",
-        "nombreReal": "Jhonatan",
-        "estilo": "Posesión Total (Tiki-Taka)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Messi",
-        "rolVS": "Todoterreno",
-        "prime": {
-          "ATQ": 94,
-          "PAS": 97,
-          "REG": 93,
-          "DEF": 93,
-          "TAC": 94,
-          "CLU": 95
-        },
-        "habilidades": [
-          "🪄 ADN Fútbol Total",
-          "🎼 Director de Orquesta",
-          "🕺 Maestro del Doble Toque",
-          "🌪️ Gambeta en Baldosa",
-          "♟️ Ajedrecista en Cancha",
-          "⚔️ Cazador de Clásicos",
-          "👑 Líder de Era",
-          "⚡ Síndrome del 1-0 Abajo"
-        ],
-        "clanes": "Master Invictus → Joga Bonito",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Uno de los colombianos con más fútbol cruyffista en las venas, dueño de un nivel que llegó a consolidarlo como el mejor de Colombia en la comunidad. Su huella trascendió la cancha: asumió el liderazgo en una etapa difícil, resistió en las buenas y en las malas y quedó grabado para siempre como ídolo multicampeón de Master Invictus."
-      }
+        "nombre": "Jhonatan Cardona",
+        "code": "CO",
+        "pais": "Colombia",
+        "flag": "🇨🇴",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2022 – 2026",
+            "nombreReal": "Jhonatan",
+            "estilo": "Posesión Total (Tiki-Taka)",
+            "formacion": "4-2-2-2",
+            "fetiche": "Messi",
+            "rolVS": "Todoterreno",
+            "prime": {
+                "ATQ": 94,
+                "PAS": 97,
+                "REG": 93,
+                "DEF": 93,
+                "TAC": 94,
+                "CLU": 95
+            },
+            "habilidades": [
+                "🪄 ADN Fútbol Total",
+                "🎼 Director de Orquesta",
+                "🕺 Maestro del Doble Toque",
+                "🌪️ Gambeta en Baldosa",
+                "♟️ Ajedrecista en Cancha",
+                "⚔️ Cazador de Clásicos",
+                "👑 Líder de Era",
+                "⚡ Síndrome del 1-0 Abajo"
+            ],
+            "clanes": "Master Invictus → Joga Bonito",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Uno de los colombianos con más fútbol cruyffista en las venas, dueño de un nivel que llegó a consolidarlo como el mejor de Colombia en la comunidad. Su huella trascendió la cancha: asumió el liderazgo en una etapa difícil, resistió en las buenas y en las malas y quedó grabado para siempre como ídolo multicampeón de Master Invictus."
+        }
     },
     "Brayan C": {
-      "nombre": "Brayan C",
-      "code": "CO",
-      "pais": "Colombia",
-      "flag": "🇨🇴",
-      "foto": "assets/players/brayan-c.jpg",
-      "fotoFull": "assets/players/brayan-c-full.jpg",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2018 – 2025",
-        "apodo": "Brayan Ronaldo",
-        "estilo": "Posesión Asfixiante",
-        "formacion": "4-2-2-2",
-        "fetiche": "Batistuta",
-        "rolVS": "Estratega en Cancha",
-        "prime": {
-          "ATQ": 94,
-          "PAS": 98,
-          "REG": 93,
-          "DEF": 95,
-          "TAC": 97,
-          "CLU": 91
-        },
-        "habilidades": [
-          "🪄 ADN Fútbol Total",
-          "🎼 Director de Orquesta",
-          "🧊 Posesión Asfixiante",
-          "✈️ Rey del Juego Aéreo",
-          "🌪️ Gambeta en Baldosa",
-          "🤼 Protección de Balón",
-          "🦚 Ego de Galáctico",
-          "🎭 Rey del Teatro"
-        ],
-        "clanes": "Fucking Master → Master Invictus → Avengers → Master Invictus → Joga Bonito",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Pionero y fundador de Master Invictus, reinó sin discusión como el mejor colombiano de PES 2018, 2019 y la primera mitad de 2020. En su prime absoluto era sinónimo de derrota asegurada para cualquier rival de la comunidad: uno de los talentos más descomunales que dio el juego y piedra angular de nuestra historia."
-      }
+        "nombre": "Brayan C",
+        "code": "CO",
+        "pais": "Colombia",
+        "flag": "🇨🇴",
+        "foto": "assets/players/brayan-c.jpg",
+        "fotoFull": "assets/players/brayan-c-full.jpg",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2018 – 2025",
+            "apodo": "Brayan Ronaldo",
+            "estilo": "Posesión Asfixiante",
+            "formacion": "4-2-2-2",
+            "fetiche": "Batistuta",
+            "rolVS": "Estratega en Cancha",
+            "prime": {
+                "ATQ": 94,
+                "PAS": 98,
+                "REG": 93,
+                "DEF": 95,
+                "TAC": 97,
+                "CLU": 91
+            },
+            "habilidades": [
+                "🪄 ADN Fútbol Total",
+                "🎼 Director de Orquesta",
+                "🧊 Posesión Asfixiante",
+                "✈️ Rey del Juego Aéreo",
+                "🌪️ Gambeta en Baldosa",
+                "🤼 Protección de Balón",
+                "🦚 Ego de Galáctico",
+                "🎭 Rey del Teatro"
+            ],
+            "clanes": "Fucking Master → Master Invictus → Avengers → Master Invictus → Joga Bonito",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Pionero y fundador de Master Invictus, reinó sin discusión como el mejor colombiano de PES 2018, 2019 y la primera mitad de 2020. En su prime absoluto era sinónimo de derrota asegurada para cualquier rival de la comunidad: uno de los talentos más descomunales que dio el juego y piedra angular de nuestra historia."
+        }
     },
     "Pedrinho": {
-      "nombre": "Pedrinho",
-      "code": "BR",
-      "pais": "Brasil",
-      "flag": "🇧🇷",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2024 – 2025",
-        "apodo": "Pedrintakaa",
-        "estilo": "Posesión por Bandas y Bloque Ordenado",
-        "formacion": "4-2-2-2",
-        "fetiche": "Lahm",
-        "rolVS": "Cerrador / Desempates",
-        "prime": {
-          "ATQ": 94,
-          "PAS": 94,
-          "REG": 94,
-          "DEF": 93,
-          "TAC": 92,
-          "CLU": 93
-        },
-        "habilidades": [
-          "↩️ Recorte hacia Adentro",
-          "🛡️ Muralla en Marca Manual",
-          "🕺 Maestro del Doble Toque",
-          "🎮 Domador del Super-Cancel",
-          "⚡ Especialista en Desempates",
-          "📈 Regularidad de Hierro",
-          "🦅 Salto a la Élite",
-          "🌋 Modo Berserker"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "eFootball",
-        "resena": "Llegó desde un club de media tabla en la exigente LBE brasileña y en Master Invictus terminó de pulir su inmenso potencial hasta alcanzar su prime absoluto. Durante meses fue el estandarte en cancha del equipo: dueño de las instancias decisivas y los desempates, se proyectó con la franja roja a la élite intercontinental."
-      }
+        "nombre": "Pedrinho",
+        "code": "BR",
+        "pais": "Brasil",
+        "flag": "🇧🇷",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2024 – 2025",
+            "apodo": "Pedrintakaa",
+            "estilo": "Posesión por Bandas y Bloque Ordenado",
+            "formacion": "4-2-2-2",
+            "fetiche": "Lahm",
+            "rolVS": "Cerrador / Desempates",
+            "prime": {
+                "ATQ": 94,
+                "PAS": 94,
+                "REG": 94,
+                "DEF": 93,
+                "TAC": 92,
+                "CLU": 93
+            },
+            "habilidades": [
+                "↩️ Recorte hacia Adentro",
+                "🛡️ Muralla en Marca Manual",
+                "🕺 Maestro del Doble Toque",
+                "🎮 Domador del Super-Cancel",
+                "⚡ Especialista en Desempates",
+                "📈 Regularidad de Hierro",
+                "🦅 Salto a la Élite",
+                "🌋 Modo Berserker"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "eFootball",
+            "resena": "Llegó desde un club de media tabla en la exigente LBE brasileña y en Master Invictus terminó de pulir su inmenso potencial hasta alcanzar su prime absoluto. Durante meses fue el estandarte en cancha del equipo: dueño de las instancias decisivas y los desempates, se proyectó con la franja roja a la élite intercontinental."
+        }
     },
     "Luis David": {
-      "nombre": "Luis David",
-      "code": "PE",
-      "pais": "Perú",
-      "flag": "🇵🇪",
-      "salonFama": "leyenda",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2021 – 2025",
-        "apodo": "ReadyForIt",
-        "estilo": "Contraataque Rápido (Gegenpressing)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Kaká",
-        "rolVS": "Todoterreno",
-        "prime": {
-          "ATQ": 95,
-          "PAS": 94,
-          "REG": 93,
-          "DEF": 94,
-          "TAC": 92,
-          "CLU": 94
-        },
-        "habilidades": [
-          "⚡ Ping-Pong al Primer Toque",
-          "🛡️ Muralla en Marca Manual",
-          "🕺 Maestro del Doble Toque",
-          "💎 Antifrágil",
-          "🏆 Bicampeón de Eras",
-          "🤝 Pilar de Vestuario",
-          "⚡ Síndrome del 1-0 Abajo"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Inició su cosecha ganadora en el cierre de PES, pero alcanzó su cumbre en eFootball defendiendo la franja roja durante los inolvidables 2024 y 2025. Pilar de la era dorada —ya sea cumpliendo en silencio o definiendo series calientes—, Luis David se ganó un lugar entre los mejores peruanos de todos los tiempos."
-      }
+        "nombre": "Luis David",
+        "code": "PE",
+        "pais": "Perú",
+        "flag": "🇵🇪",
+        "salonFama": "leyenda",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2021 – 2025",
+            "apodo": "ReadyForIt",
+            "estilo": "Contraataque Rápido (Gegenpressing)",
+            "formacion": "4-2-2-2",
+            "fetiche": "Kaká",
+            "rolVS": "Todoterreno",
+            "prime": {
+                "ATQ": 95,
+                "PAS": 94,
+                "REG": 93,
+                "DEF": 94,
+                "TAC": 92,
+                "CLU": 94
+            },
+            "habilidades": [
+                "⚡ Ping-Pong al Primer Toque",
+                "🛡️ Muralla en Marca Manual",
+                "🕺 Maestro del Doble Toque",
+                "💎 Antifrágil",
+                "🏆 Bicampeón de Eras",
+                "🤝 Pilar de Vestuario",
+                "⚡ Síndrome del 1-0 Abajo"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Inició su cosecha ganadora en el cierre de PES, pero alcanzó su cumbre en eFootball defendiendo la franja roja durante los inolvidables 2024 y 2025. Pilar de la era dorada —ya sea cumpliendo en silencio o definiendo series calientes—, Luis David se ganó un lugar entre los mejores peruanos de todos los tiempos."
+        }
     },
     "Ayman": {
-      "nombre": "Ayman",
-      "code": "EC",
-      "pais": "Ecuador",
-      "flag": "🇪🇨",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2020 – 2023",
-        "estilo": "Camaleónico (Sub-Táctica)",
-        "formacion": "4-3-1-2",
-        "fetiche": "Rashford",
-        "rolVS": "Todoterreno",
-        "prime": {
-          "ATQ": 95,
-          "PAS": 89,
-          "REG": 89,
-          "DEF": 95,
-          "TAC": 93,
-          "CLU": 99
-        },
-        "habilidades": [
-          "📐 Pase Puñalada",
-          "⚡ Improvisación Pura",
-          "⚡ Contragolpe Relámpago",
-          "❄️ Sangre Fría en Finales",
-          "🍀 Factor Konami",
-          "📶 Domador del Lag",
-          "🧱 Antifútbol Letal",
-          "🎰 Victoria Fea"
-        ],
-        "clanes": "Master Invictus → Avengers → Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Considerado por muchos el mejor ecuatoriano de la era PES. Sin necesidad de lujos ni juego vistoso, hizo del pragmatismo un arma letal y selló uno de los récords más salvajes de la historia: más de 30 finales disputadas por Master Invictus sin perder una sola. Titular indiscutido de nuestra era dorada y ganador eterno."
-      }
+        "nombre": "Ayman",
+        "code": "EC",
+        "pais": "Ecuador",
+        "flag": "🇪🇨",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2023",
+            "estilo": "Camaleónico (Sub-Táctica)",
+            "formacion": "4-3-1-2",
+            "fetiche": "Rashford",
+            "rolVS": "Todoterreno",
+            "prime": {
+                "ATQ": 95,
+                "PAS": 89,
+                "REG": 89,
+                "DEF": 95,
+                "TAC": 93,
+                "CLU": 99
+            },
+            "habilidades": [
+                "📐 Pase Puñalada",
+                "⚡ Improvisación Pura",
+                "⚡ Contragolpe Relámpago",
+                "❄️ Sangre Fría en Finales",
+                "🍀 Factor Konami",
+                "📶 Domador del Lag",
+                "🧱 Antifútbol Letal",
+                "🎰 Victoria Fea"
+            ],
+            "clanes": "Master Invictus → Avengers → Master Invictus",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Considerado por muchos el mejor ecuatoriano de la era PES. Sin necesidad de lujos ni juego vistoso, hizo del pragmatismo un arma letal y selló uno de los récords más salvajes de la historia: más de 30 finales disputadas por Master Invictus sin perder una sola. Titular indiscutido de nuestra era dorada y ganador eterno."
+        }
     },
     "Armando": {
-      "nombre": "Armando",
-      "code": "VE",
-      "pais": "Venezuela",
-      "flag": "🇻🇪",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2020 – 2023",
-        "apodo": "Veneco",
-        "estilo": "Fútbol Rock & Roll (Ida y Vuelta)",
-        "formacion": "4-3-1-2",
-        "fetiche": "Cristiano Ronaldo",
-        "rolVS": "Comodín de Emergencia",
-        "prime": {
-          "ATQ": 85,
-          "PAS": 82,
-          "REG": 78,
-          "DEF": 83,
-          "TAC": 88,
-          "CLU": 82
-        },
-        "habilidades": [
-          "🎯 Amo de la Pelota Parada",
-          "🏆 Bicampeón de Eras",
-          "🤝 Pilar de Vestuario",
-          "🎲 Factor Caos",
-          "🕵️ Arquitecto en las Sombras"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "PES Clásico",
-        "resena": "Pieza vital de la era dorada en PES: cumplidor en cancha e insuperable como director deportivo desde las sombras. Bajo su ojo clínico llegaron figuras como Stronda y Bruninho, combinando la retención de la cantera con leyendas consagradas y jóvenes promesas. Un legado silencioso, eterno e inolvidable para el verdadero hincha."
-      }
+        "nombre": "Armando",
+        "code": "VE",
+        "pais": "Venezuela",
+        "flag": "🇻🇪",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2023",
+            "apodo": "Veneco",
+            "estilo": "Fútbol Rock & Roll (Ida y Vuelta)",
+            "formacion": "4-3-1-2",
+            "fetiche": "Cristiano Ronaldo",
+            "rolVS": "Comodín de Emergencia",
+            "prime": {
+                "ATQ": 85,
+                "PAS": 82,
+                "REG": 78,
+                "DEF": 83,
+                "TAC": 88,
+                "CLU": 82
+            },
+            "habilidades": [
+                "🎯 Amo de la Pelota Parada",
+                "🏆 Bicampeón de Eras",
+                "🤝 Pilar de Vestuario",
+                "🎲 Factor Caos",
+                "🕵️ Arquitecto en las Sombras"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico",
+            "resena": "Pieza vital de la era dorada en PES: cumplidor en cancha e insuperable como director deportivo desde las sombras. Bajo su ojo clínico llegaron figuras como Stronda y Bruninho, combinando la retención de la cantera con leyendas consagradas y jóvenes promesas. Un legado silencioso, eterno e inolvidable para el verdadero hincha."
+        }
     },
     "Eraldinho": {
-      "nombre": "Eraldinho",
-      "code": "BR",
-      "pais": "Brasil",
-      "flag": "🇧🇷",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2023 – 2025",
-        "estilo": "Posesión Total (Tiki-Taka)",
-        "formacion": "4-2-1-3",
-        "fetiche": "Cruyff",
-        "rolVS": "Abridor de Serie",
-        "prime": {
-          "ATQ": 93,
-          "PAS": 95,
-          "REG": 94,
-          "DEF": 93,
-          "TAC": 93,
-          "CLU": 92
-        },
-        "habilidades": [
-          "🧭 Salida Limpia desde el Fondo",
-          "🌊 Maestro de las Bandas",
-          "✂️ Cazador de Líneas de Pase",
-          "🕺 Maestro del Doble Toque",
-          "🎭 Amague Letal",
-          "🌀 Especialista en Rosca",
-          "🤝 Pilar de Vestuario",
-          "🧊 Inmune al Tilt"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "eFootball",
-        "resena": "Llegó como una promesa desde Brasil y pulverizó cualquier expectativa, tanto en la cancha como por su calidad humana. Sin egos y siempre dispuesto desde la titularidad o el banco, en su prime comandó al club hacia múltiples títulos a puro fútbol cruyffista, inteligente y elegante, dejando copas y un recuerdo imborrable."
-      }
+        "nombre": "Eraldinho",
+        "code": "BR",
+        "pais": "Brasil",
+        "flag": "🇧🇷",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2023 – 2025",
+            "estilo": "Posesión Total (Tiki-Taka)",
+            "formacion": "4-2-1-3",
+            "fetiche": "Cruyff",
+            "rolVS": "Abridor de Serie",
+            "prime": {
+                "ATQ": 93,
+                "PAS": 95,
+                "REG": 94,
+                "DEF": 93,
+                "TAC": 93,
+                "CLU": 92
+            },
+            "habilidades": [
+                "🧭 Salida Limpia desde el Fondo",
+                "🌊 Maestro de las Bandas",
+                "✂️ Cazador de Líneas de Pase",
+                "🕺 Maestro del Doble Toque",
+                "🎭 Amague Letal",
+                "🌀 Especialista en Rosca",
+                "🤝 Pilar de Vestuario",
+                "🧊 Inmune al Tilt"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "eFootball",
+            "resena": "Llegó como una promesa desde Brasil y pulverizó cualquier expectativa, tanto en la cancha como por su calidad humana. Sin egos y siempre dispuesto desde la titularidad o el banco, en su prime comandó al club hacia múltiples títulos a puro fútbol cruyffista, inteligente y elegante, dejando copas y un recuerdo imborrable."
+        }
     },
     "Velhinho": {
-      "nombre": "Velhinho",
-      "code": "BR",
-      "pais": "Brasil",
-      "flag": "🇧🇷",
-      "salonFama": "historico",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2023 – 2024",
-        "nombreReal": "Eugenio",
-        "estilo": "Posesión Asfixiante",
-        "formacion": "4-2-2-2",
-        "fetiche": "Messi",
-        "rolVS": "Seguro de Vida",
-        "prime": {
-          "ATQ": 90,
-          "PAS": 96,
-          "REG": 92,
-          "DEF": 94,
-          "TAC": 97,
-          "CLU": 92
-        },
-        "habilidades": [
-          "🎼 Director de Orquesta",
-          "🧊 Posesión Asfixiante",
-          "🧭 Salida Limpia desde el Fondo",
-          "👟 Especialista en Pase de la Muerte",
-          "🧱 Bloque Compacto",
-          "🌪️ Gambeta en Baldosa",
-          "⏱️ Enfriador de Partidos",
-          "🤝 Pilar de Vestuario"
-        ],
-        "clanes": "Master Invictus → TM Forze → HPF",
-        "eras": "eFootball",
-        "resena": "Velhinho veía el fútbol como muy pocos: con inteligencia, pausa, toque y cálculo quirúrgico. Profesional, regular y humilde a pesar de llegar desde la élite brasileña, se adaptó de inmediato para responder frente a los rivales más exigentes. Un jugador de época al que la hinchada recuerda con cariño y la sensación de que su techo aún daba para más."
-      }
+        "nombre": "Velhinho",
+        "code": "BR",
+        "pais": "Brasil",
+        "flag": "🇧🇷",
+        "salonFama": "historico",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2023 – 2024",
+            "nombreReal": "Eugenio",
+            "estilo": "Posesión Asfixiante",
+            "formacion": "4-2-2-2",
+            "fetiche": "Messi",
+            "rolVS": "Seguro de Vida",
+            "prime": {
+                "ATQ": 90,
+                "PAS": 96,
+                "REG": 92,
+                "DEF": 94,
+                "TAC": 97,
+                "CLU": 92
+            },
+            "habilidades": [
+                "🎼 Director de Orquesta",
+                "🧊 Posesión Asfixiante",
+                "🧭 Salida Limpia desde el Fondo",
+                "👟 Especialista en Pase de la Muerte",
+                "🧱 Bloque Compacto",
+                "🌪️ Gambeta en Baldosa",
+                "⏱️ Enfriador de Partidos",
+                "🤝 Pilar de Vestuario"
+            ],
+            "clanes": "Master Invictus → TM Forze → HPF",
+            "eras": "eFootball",
+            "resena": "Velhinho veía el fútbol como muy pocos: con inteligencia, pausa, toque y cálculo quirúrgico. Profesional, regular y humilde a pesar de llegar desde la élite brasileña, se adaptó de inmediato para responder frente a los rivales más exigentes. Un jugador de época al que la hinchada recuerda con cariño y la sensación de que su techo aún daba para más."
+        }
     },
     "Fernando": {
-      "nombre": "Fernando",
-      "code": "PE",
-      "pais": "Perú",
-      "flag": "🇵🇪",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2020 – 2025",
-        "apodo": "Fernandito",
-        "estilo": "Posesión Total (Tiki-Taka)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Messi",
-        "rolVS": "Especialista en Ida y Vuelta",
-        "prime": {
-          "ATQ": 93,
-          "PAS": 95,
-          "REG": 93,
-          "DEF": 93,
-          "TAC": 92,
-          "CLU": 94
-        },
-        "habilidades": [
-          "🧭 Salida Limpia desde el Fondo",
-          "🎪 Definición de Lujo",
-          "🔋 Maestro de los Revulsivos",
-          "💎 Antifrágil",
-          "🏆 Bicampeón de Eras",
-          "🦅 Salto a la Élite",
-          "⚡ Síndrome del 1-0 Abajo"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Uno de los jugadores más queridos que han pasado por Master Invictus. Dueño de un carisma enorme dentro y fuera de la cancha que contagiaba al vestuario, dio el salto de la cantera al mundo para mostrar en su mejor versión un fútbol vistoso, cruyffista y ganador. Campeón de dos eras con sitial eterno en nuestro museo."
-      }
+        "nombre": "Fernando",
+        "code": "PE",
+        "pais": "Perú",
+        "flag": "🇵🇪",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2025",
+            "apodo": "Fernandito",
+            "estilo": "Posesión Total (Tiki-Taka)",
+            "formacion": "4-2-2-2",
+            "fetiche": "Messi",
+            "rolVS": "Especialista en Ida y Vuelta",
+            "prime": {
+                "ATQ": 93,
+                "PAS": 95,
+                "REG": 93,
+                "DEF": 93,
+                "TAC": 92,
+                "CLU": 94
+            },
+            "habilidades": [
+                "🧭 Salida Limpia desde el Fondo",
+                "🎪 Definición de Lujo",
+                "🔋 Maestro de los Revulsivos",
+                "💎 Antifrágil",
+                "🏆 Bicampeón de Eras",
+                "🦅 Salto a la Élite",
+                "⚡ Síndrome del 1-0 Abajo"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Uno de los jugadores más queridos que han pasado por Master Invictus. Dueño de un carisma enorme dentro y fuera de la cancha que contagiaba al vestuario, dio el salto de la cantera al mundo para mostrar en su mejor versión un fútbol vistoso, cruyffista y ganador. Campeón de dos eras con sitial eterno en nuestro museo."
+        }
     },
     "Luiz Nub": {
-      "nombre": "Luiz Nub",
-      "code": "BR",
-      "pais": "Brasil",
-      "flag": "🇧🇷",
-      "foto": "assets/players/luiz-nub.jpg",
-      "fotoFull": "assets/players/luiz-nub.jpg",
-      "salonFama": "historico",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2022 – Presente",
-        "estilo": "Posesión Total (Tiki-Taka)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Matthäus",
-        "rolVS": "Cerrador / Desempates",
-        "prime": {
-          "ATQ": 98,
-          "PAS": 97,
-          "REG": 95,
-          "DEF": 96,
-          "TAC": 97,
-          "CLU": 96
-        },
-        "habilidades": [
-          "🎼 Director de Orquesta",
-          "🧭 Salida Limpia desde el Fondo",
-          "👟 Especialista en Pase de la Muerte",
-          "🛡️ Muralla en Marca Manual",
-          "🌪️ Gambeta en Baldosa",
-          "❄️ Efecto Bola de Nieve",
-          "🧠 Lectura de Entretiempo",
-          "📈 Regularidad de Hierro"
-        ],
-        "clanes": "Master Invictus y múltiples clanes",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Describir a Luiz Nub sería limitarlo: leyenda viva y uno de los mejores jugadores en la historia del juego. Aunque sus ciclos en PES y eFootball fueron breves y quizá no mostró aquí su techo absoluto, vestir la franja roja con su jerarquía fue un honor: le bastó su clase para dejar magia, campañas memorables y copas eternas."
-      }
+        "nombre": "Luiz Nub",
+        "code": "BR",
+        "pais": "Brasil",
+        "flag": "🇧🇷",
+        "foto": "assets/players/luiz-nub.jpg",
+        "fotoFull": "assets/players/luiz-nub.jpg",
+        "salonFama": "historico",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2022 – Presente",
+            "estilo": "Posesión Total (Tiki-Taka)",
+            "formacion": "4-2-2-2",
+            "fetiche": "Matthäus",
+            "rolVS": "Cerrador / Desempates",
+            "prime": {
+                "ATQ": 98,
+                "PAS": 97,
+                "REG": 95,
+                "DEF": 96,
+                "TAC": 97,
+                "CLU": 96
+            },
+            "habilidades": [
+                "🎼 Director de Orquesta",
+                "🧭 Salida Limpia desde el Fondo",
+                "👟 Especialista en Pase de la Muerte",
+                "🛡️ Muralla en Marca Manual",
+                "🌪️ Gambeta en Baldosa",
+                "❄️ Efecto Bola de Nieve",
+                "🧠 Lectura de Entretiempo",
+                "📈 Regularidad de Hierro"
+            ],
+            "clanes": "Master Invictus y múltiples clanes",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Describir a Luiz Nub sería limitarlo: leyenda viva y uno de los mejores jugadores en la historia del juego. Aunque sus ciclos en PES y eFootball fueron breves y quizá no mostró aquí su techo absoluto, vestir la franja roja con su jerarquía fue un honor: le bastó su clase para dejar magia, campañas memorables y copas eternas."
+        }
     },
     "Juanca": {
-      "nombre": "Juanca",
-      "code": "EC",
-      "pais": "Ecuador",
-      "flag": "🇪🇨",
-      "salonFama": "referente",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2021 – 2022",
-        "estilo": "Posesión Vertical",
-        "formacion": "4-2-2-2",
-        "fetiche": "Messi",
-        "rolVS": "Especialista en Relámpagos",
-        "prime": {
-          "ATQ": 92,
-          "PAS": 94,
-          "REG": 91,
-          "DEF": 95,
-          "TAC": 95,
-          "CLU": 93
-        },
-        "habilidades": [
-          "🎼 Director de Orquesta",
-          "🧱 Bloque Compacto",
-          "🎭 Amague Letal",
-          "⚡ Improvisación Pura",
-          "🔋 Maestro de los Revulsivos",
-          "📋 Experto en Instrucciones",
-          "🎲 Factor Caos"
-        ],
-        "clanes": "Master Invictus → Ragnarok → Nameless y varios más",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Uno de los mejores ecuatorianos entre PES y eFootball. Se consolidó en Master Invictus levantando títulos importantes de la era PES y, desde entonces, forjó una carrera exitosa sostenida por una regularidad envidiable que lo mantuvo compitiendo en la élite por más de cuatro años."
-      }
+        "nombre": "Juanca",
+        "code": "EC",
+        "pais": "Ecuador",
+        "flag": "🇪🇨",
+        "salonFama": "referente",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2021 – 2022",
+            "estilo": "Posesión Vertical",
+            "formacion": "4-2-2-2",
+            "fetiche": "Messi",
+            "rolVS": "Especialista en Relámpagos",
+            "prime": {
+                "ATQ": 92,
+                "PAS": 94,
+                "REG": 91,
+                "DEF": 95,
+                "TAC": 95,
+                "CLU": 93
+            },
+            "habilidades": [
+                "🎼 Director de Orquesta",
+                "🧱 Bloque Compacto",
+                "🎭 Amague Letal",
+                "⚡ Improvisación Pura",
+                "🔋 Maestro de los Revulsivos",
+                "📋 Experto en Instrucciones",
+                "🎲 Factor Caos"
+            ],
+            "clanes": "Master Invictus → Ragnarok → Nameless y varios más",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Uno de los mejores ecuatorianos entre PES y eFootball. Se consolidó en Master Invictus levantando títulos importantes de la era PES y, desde entonces, forjó una carrera exitosa sostenida por una regularidad envidiable que lo mantuvo compitiendo en la élite por más de cuatro años."
+        }
     },
     "WL": {
-      "nombre": "WL",
-      "code": "BR",
-      "pais": "Brasil",
-      "flag": "🇧🇷",
-      "salonFama": "referente",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2025 – 2026",
-        "estilo": "Contraataque Rápido (Gegenpressing)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Gullit",
-        "rolVS": "Comodín de Emergencia",
-        "prime": {
-          "ATQ": 92,
-          "PAS": 90,
-          "REG": 89,
-          "DEF": 90,
-          "TAC": 91,
-          "CLU": 92
-        },
-        "habilidades": [
-          "⚡ Ping-Pong al Primer Toque",
-          "🔥 Gegenpressing Asfixiante",
-          "💥 Bombardero (Disparo Impresionante)",
-          "🔄 Espíritu de Remontada",
-          "🤝 Pilar de Vestuario"
-        ],
-        "clanes": "Master Invictus → Darkness Spartans",
-        "eras": "eFootball",
-        "resena": "Carisma, entrega y oficio al servicio de la franja roja. Aunque alternó la titularidad durante su etapa en el club, cada vez que alcanzó su mejor versión respondió con victorias decisivas. Su paso fue breve, pero tan ganador y comprometido que se ganó para siempre el respeto de toda la afición."
-      }
+        "nombre": "WL",
+        "code": "BR",
+        "pais": "Brasil",
+        "flag": "🇧🇷",
+        "salonFama": "referente",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2025 – 2026",
+            "estilo": "Contraataque Rápido (Gegenpressing)",
+            "formacion": "4-2-2-2",
+            "fetiche": "Gullit",
+            "rolVS": "Comodín de Emergencia",
+            "prime": {
+                "ATQ": 92,
+                "PAS": 90,
+                "REG": 89,
+                "DEF": 90,
+                "TAC": 91,
+                "CLU": 92
+            },
+            "habilidades": [
+                "⚡ Ping-Pong al Primer Toque",
+                "🔥 Gegenpressing Asfixiante",
+                "💥 Bombardero (Disparo Impresionante)",
+                "🔄 Espíritu de Remontada",
+                "🤝 Pilar de Vestuario"
+            ],
+            "clanes": "Master Invictus → Darkness Spartans",
+            "eras": "eFootball",
+            "resena": "Carisma, entrega y oficio al servicio de la franja roja. Aunque alternó la titularidad durante su etapa en el club, cada vez que alcanzó su mejor versión respondió con victorias decisivas. Su paso fue breve, pero tan ganador y comprometido que se ganó para siempre el respeto de toda la afición."
+        }
     },
     "Brayan S": {
-      "nombre": "Brayan S",
-      "code": "UY",
-      "pais": "Uruguay",
-      "flag": "🇺🇾",
-      "salonFama": "historico",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2022 – 2024",
-        "apodo": "Brayan Uruguasho",
-        "estilo": "Posesión Total (Tiki-Taka)",
-        "formacion": "4-3-1-2",
-        "fetiche": "Cruyff",
-        "rolVS": "Abridor de Serie",
-        "prime": {
-          "ATQ": 94,
-          "PAS": 95,
-          "REG": 95,
-          "DEF": 93,
-          "TAC": 96,
-          "CLU": 94
-        },
-        "habilidades": [
-          "🪄 ADN Fútbol Total",
-          "🛑 Destructor de Contras",
-          "🕺 Maestro del Doble Toque",
-          "🎭 Amague Letal",
-          "🎪 Definición de Lujo",
-          "🧠 Lectura de Entretiempo",
-          "📈 Regularidad de Hierro",
-          "🎪 Magia de Potrero"
-        ],
-        "clanes": "Black Leyends → Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Considerado casi sin discusión el mejor jugador uruguayo de todos los tiempos. Aunque su cúspide nació en Black Leyends, Master Invictus supo disfrutar el último tramo de su prime con grandes alegrías y fútbol de alto vuelo: un lujo reservado a los clubes más grandes, el orgullo de haber tenido en nuestras filas al máximo referente histórico de Uruguay."
-      }
+        "nombre": "Brayan S",
+        "code": "UY",
+        "pais": "Uruguay",
+        "flag": "🇺🇾",
+        "salonFama": "historico",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2022 – 2024",
+            "apodo": "Brayan Uruguasho",
+            "estilo": "Posesión Total (Tiki-Taka)",
+            "formacion": "4-3-1-2",
+            "fetiche": "Cruyff",
+            "rolVS": "Abridor de Serie",
+            "prime": {
+                "ATQ": 94,
+                "PAS": 95,
+                "REG": 95,
+                "DEF": 93,
+                "TAC": 96,
+                "CLU": 94
+            },
+            "habilidades": [
+                "🪄 ADN Fútbol Total",
+                "🛑 Destructor de Contras",
+                "🕺 Maestro del Doble Toque",
+                "🎭 Amague Letal",
+                "🎪 Definición de Lujo",
+                "🧠 Lectura de Entretiempo",
+                "📈 Regularidad de Hierro",
+                "🎪 Magia de Potrero"
+            ],
+            "clanes": "Black Leyends → Master Invictus",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Considerado casi sin discusión el mejor jugador uruguayo de todos los tiempos. Aunque su cúspide nació en Black Leyends, Master Invictus supo disfrutar el último tramo de su prime con grandes alegrías y fútbol de alto vuelo: un lujo reservado a los clubes más grandes, el orgullo de haber tenido en nuestras filas al máximo referente histórico de Uruguay."
+        }
     },
     "David N": {
-      "nombre": "David N",
-      "code": "CR",
-      "pais": "Costa Rica",
-      "flag": "🇨🇷",
-      "salonFama": "referente",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2022 – 2024",
-        "apodo": "Navarro",
-        "estilo": "Camaleónico (Sub-Táctica)",
-        "formacion": "4-2-2-2",
-        "fetiche": "Rummenigge",
-        "rolVS": "Seguro de Vida",
-        "prime": {
-          "ATQ": 93,
-          "PAS": 93,
-          "REG": 90,
-          "DEF": 95,
-          "TAC": 95,
-          "CLU": 93
-        },
-        "habilidades": [
-          "📐 Pase Puñalada",
-          "👟 Especialista en Pase de la Muerte",
-          "🧱 Bloque Compacto",
-          "🔒 Secador de Cracks",
-          "🌪️ Gambeta en Baldosa",
-          "❄️ Efecto Bola de Nieve",
-          "♟️ Ajedrecista en Cancha",
-          "💎 Antifrágil"
-        ],
-        "clanes": "LCDP → Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Sumando PES y eFootball, integra sin discusión el top 3 histórico de Costa Rica y la élite de toda la comunidad. Tras vivir su prime en LCDP, desembarcó en Master Invictus para ganarse la titularidad a pura jerarquía, oficio y experiencia, conquistando múltiples títulos en épocas difíciles —justo allí donde se miden los verdaderos cracks."
-      }
+        "nombre": "David N",
+        "code": "CR",
+        "pais": "Costa Rica",
+        "flag": "🇨🇷",
+        "salonFama": "referente",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2022 – 2024",
+            "apodo": "Navarro",
+            "estilo": "Camaleónico (Sub-Táctica)",
+            "formacion": "4-2-2-2",
+            "fetiche": "Rummenigge",
+            "rolVS": "Seguro de Vida",
+            "prime": {
+                "ATQ": 93,
+                "PAS": 93,
+                "REG": 90,
+                "DEF": 95,
+                "TAC": 95,
+                "CLU": 93
+            },
+            "habilidades": [
+                "📐 Pase Puñalada",
+                "👟 Especialista en Pase de la Muerte",
+                "🧱 Bloque Compacto",
+                "🔒 Secador de Cracks",
+                "🌪️ Gambeta en Baldosa",
+                "❄️ Efecto Bola de Nieve",
+                "♟️ Ajedrecista en Cancha",
+                "💎 Antifrágil"
+            ],
+            "clanes": "LCDP → Master Invictus",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Sumando PES y eFootball, integra sin discusión el top 3 histórico de Costa Rica y la élite de toda la comunidad. Tras vivir su prime en LCDP, desembarcó en Master Invictus para ganarse la titularidad a pura jerarquía, oficio y experiencia, conquistando múltiples títulos en épocas difíciles —justo allí donde se miden los verdaderos cracks."
+        }
     },
     "Quintero": {
-      "nombre": "Quintero",
-      "code": "CO",
-      "pais": "Colombia",
-      "flag": "🇨🇴",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2020 – 2023",
-        "estilo": "Contraataque Rápido (Gegenpressing)",
-        "formacion": "4-3-1-2",
-        "fetiche": "Rashford",
-        "rolVS": "Cerrador / Desempates",
-        "prime": {
-          "ATQ": 98,
-          "PAS": 94,
-          "REG": 93,
-          "DEF": 94,
-          "TAC": 90,
-          "CLU": 98
-        },
-        "habilidades": [
-          "📐 Pase Puñalada",
-          "⚡ Ping-Pong al Primer Toque",
-          "🔥 Gegenpressing Asfixiante",
-          "🎯 Definición Letal",
-          "⚡ Contragolpe Relámpago",
-          "❄️ Efecto Bola de Nieve",
-          "❄️ Sangre Fría en Finales",
-          "🧱 Antifútbol Letal"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "PES Clásico",
-        "resena": "Quizá no haya sido el colombiano de carrera más extensa, pero pocos discuten que firmó el prime más demoledor en la historia de su país. Entre 2020 y 2022, Quintero fue una bestia temida por toda la comunidad: cuando un duelo definía el título, aparecía él y traía la copa a casa. Hecho para las noches más calientes —como esas estrellas que brillan con más fuerza antes de apagarse—, la hinchada lo consagró para siempre como ídolo eterno."
-      }
+        "nombre": "Quintero",
+        "code": "CO",
+        "pais": "Colombia",
+        "flag": "🇨🇴",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2023",
+            "estilo": "Contraataque Rápido (Gegenpressing)",
+            "formacion": "4-3-1-2",
+            "fetiche": "Rashford",
+            "rolVS": "Cerrador / Desempates",
+            "prime": {
+                "ATQ": 98,
+                "PAS": 94,
+                "REG": 93,
+                "DEF": 94,
+                "TAC": 90,
+                "CLU": 98
+            },
+            "habilidades": [
+                "📐 Pase Puñalada",
+                "⚡ Ping-Pong al Primer Toque",
+                "🔥 Gegenpressing Asfixiante",
+                "🎯 Definición Letal",
+                "⚡ Contragolpe Relámpago",
+                "❄️ Efecto Bola de Nieve",
+                "❄️ Sangre Fría en Finales",
+                "🧱 Antifútbol Letal"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico",
+            "resena": "Quizá no haya sido el colombiano de carrera más extensa, pero pocos discuten que firmó el prime más demoledor en la historia de su país. Entre 2020 y 2022, Quintero fue una bestia temida por toda la comunidad: cuando un duelo definía el título, aparecía él y traía la copa a casa. Hecho para las noches más calientes —como esas estrellas que brillan con más fuerza antes de apagarse—, la hinchada lo consagró para siempre como ídolo eterno."
+        }
     },
     "Sebastian N.": {
-      "nombre": "Sebastian N.",
-      "code": "PE",
-      "pais": "Perú",
-      "flag": "🇵🇪",
-      "salonFama": "idolo",
-      "perfil": {
-        "estado": "Icono Honorífico",
-        "etapa": "2020 – 2024",
-        "estilo": "Contraataque Largo",
-        "formacion": "4-3-1-2",
-        "fetiche": "Kaká",
-        "rolVS": "Todoterreno",
-        "prime": {
-          "ATQ": 96,
-          "PAS": 94,
-          "REG": 92,
-          "DEF": 94,
-          "TAC": 92,
-          "CLU": 97
-        },
-        "habilidades": [
-          "⚡ Ping-Pong al Primer Toque",
-          "🔒 Secador de Cracks",
-          "🎯 Definición Letal",
-          "🦅 Olfato de Área",
-          "🔋 Maestro de los Revulsivos",
-          "📈 Regularidad de Hierro",
-          "🤝 Pilar de Vestuario",
-          "🎰 Victoria Fea"
-        ],
-        "clanes": "Master Invictus",
-        "eras": "PES Clásico & eFootball",
-        "resena": "Sin discusión dentro del top 3 de peruanos de toda la era PES —y para muchos dueño del prime más imponente de todos—, faltan palabras para dimensionar lo que fue en su apogeo. Títulos, victorias memorables y cátedra de fútbol lo instalaron entre los grandes nombres de la historia de PES; tras sostener un nivel competitivo en los inicios de eFootball, se ganó un sitial eterno en el Salón de la Fama de Master Invictus."
-      }
+        "nombre": "Sebastian N.",
+        "code": "PE",
+        "pais": "Perú",
+        "flag": "🇵🇪",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2024",
+            "estilo": "Contraataque Largo",
+            "formacion": "4-3-1-2",
+            "fetiche": "Kaká",
+            "rolVS": "Todoterreno",
+            "prime": {
+                "ATQ": 96,
+                "PAS": 94,
+                "REG": 92,
+                "DEF": 94,
+                "TAC": 92,
+                "CLU": 97
+            },
+            "habilidades": [
+                "⚡ Ping-Pong al Primer Toque",
+                "🔒 Secador de Cracks",
+                "🎯 Definición Letal",
+                "🦅 Olfato de Área",
+                "🔋 Maestro de los Revulsivos",
+                "📈 Regularidad de Hierro",
+                "🤝 Pilar de Vestuario",
+                "🎰 Victoria Fea"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico & eFootball",
+            "resena": "Sin discusión dentro del top 3 de peruanos de toda la era PES —y para muchos dueño del prime más imponente de todos—, faltan palabras para dimensionar lo que fue en su apogeo. Títulos, victorias memorables y cátedra de fútbol lo instalaron entre los grandes nombres de la historia de PES; tras sostener un nivel competitivo en los inicios de eFootball, se ganó un sitial eterno en el Salón de la Fama de Master Invictus."
+        }
+    },
+    "Penayo": {
+        "nombre": "Penayo",
+        "code": "PY",
+        "pais": "Paraguay",
+        "flag": "🇵🇾",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2020 – 2022",
+            "nombreReal": "Jorge Penayo",
+            "estilo": "Contraataque Largo",
+            "formacion": "4-3-1-2",
+            "fetiche": "Mbappé",
+            "rolVS": "Especialista en Ida y Vuelta",
+            "prime": {
+                "ATQ": 92,
+                "PAS": 94,
+                "REG": 88,
+                "DEF": 95,
+                "TAC": 93,
+                "CLU": 93
+            },
+            "habilidades": [
+                "✈️ Rey del Juego Aéreo",
+                "🚨 Antídoto Anti-Saque",
+                "⚡ Contragolpe Relámpago",
+                "🔋 Maestro de los Revulsivos",
+                "🔄 Espíritu de Remontada",
+                "🤝 Pilar de Vestuario",
+                "🎰 Victoria Fea"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "PES Clásico",
+            "resena": "Uno de los futbolistas más infravalorados de la era PES y de los mejores paraguayos que dejó aquella generación. Sin buscar reflectores, a base de regularidad incansable, solidez defensiva y un contragolpe práctico que desarmaba a cualquiera, se adueñó de la titularidad en los años más exigentes del club y firmó 188 batallas oficiales que lo consagraron para siempre en la historia de Master Invictus."
+        }
+    },
+    "Diego Fabian": {
+        "nombre": "Diego Fabian",
+        "code": "PE",
+        "pais": "Perú",
+        "flag": "🇵🇪",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2022 – 2026",
+            "apodo": "Jerarquía F",
+            "estilo": "Contraataque Rápido",
+            "formacion": "4-2-2-2",
+            "fetiche": "Rummenigge",
+            "rolVS": "Comodín de Emergencia",
+            "prime": {
+                "ATQ": 93,
+                "PAS": 91,
+                "REG": 89,
+                "DEF": 90,
+                "TAC": 93,
+                "CLU": 88
+            },
+            "habilidades": [
+                "⚡ Ping-Pong al Primer Toque",
+                "👟 Especialista en Pase de la Muerte",
+                "🦅 Olfato de Área",
+                "🤝 Pilar de Vestuario",
+                "⚡ Síndrome del 1-0 Abajo"
+            ],
+            "clanes": "Ragnarok → Master Invictus",
+            "eras": "eFootball",
+            "resena": "Uno de los jugadores más carismáticos y queridos que ha dado Perú. Fiel al escudo sin una sola queja —desde la titularidad o esperando su turno en el banco—, entregó sus mejores años a Master Invictus tanto en tiempos de reconstrucción como en el prime histórico del clan. Con casi 400 partidos oficiales y un aporte inmenso dentro y fuera de la cancha, Jerarquía F es sin discusión un jugador de época."
+        }
+    },
+    "Dhiego N": {
+        "nombre": "Dhiego N",
+        "code": "BR",
+        "pais": "Brasil",
+        "flag": "🇧🇷",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2024 – 2025",
+            "apodo": "Auuuu",
+            "estilo": "Fútbol Rock & Roll (Ida y Vuelta)",
+            "formacion": "5-3-2",
+            "fetiche": "Gullit",
+            "rolVS": "Abridor de Serie",
+            "prime": {
+                "ATQ": 95,
+                "PAS": 92,
+                "REG": 93,
+                "DEF": 93,
+                "TAC": 91,
+                "CLU": 96
+            },
+            "habilidades": [
+                "📐 Pase Puñalada",
+                "🔥 Gegenpressing Asfixiante",
+                "🎯 Definición Letal",
+                "⚡ Contragolpe Relámpago",
+                "❄️ Efecto Bola de Nieve",
+                "❄️ Sangre Fría en Finales",
+                "🍀 Factor Konami",
+                "🧱 Antifútbol Letal"
+            ],
+            "clanes": "Master Invictus",
+            "eras": "eFootball",
+            "resena": "Uno de los fichajes más electrizantes de la era eFootball. Llegó como joven promesa y jamás le pesó la camiseta: explotó de inmediato hasta firmar uno de los primes más demoledores de 2024 y consagrarse como jugador revelación del club. Su contraataque feroz, práctico e intenso convertía cada cruce en una pesadilla y dejaba huella en cada final que disputó."
+        }
+    },
+    "Jairo C": {
+        "nombre": "Jairo C",
+        "code": "PE",
+        "pais": "Perú",
+        "flag": "🇵🇪",
+        "salonFama": "idolo",
+        "perfil": {
+            "estado": "Icono Honorífico",
+            "etapa": "2023 – 2026",
+            "estilo": "Posesión Asfixiante",
+            "formacion": "4-2-2-2",
+            "fetiche": "Messi",
+            "rolVS": "Seguro de Vida",
+            "prime": {
+                "ATQ": 93,
+                "PAS": 96,
+                "REG": 92,
+                "DEF": 95,
+                "TAC": 96,
+                "CLU": 95
+            },
+            "habilidades": [
+                "🪄 ADN Fútbol Total",
+                "🎼 Director de Orquesta",
+                "👟 Especialista en Pase de la Muerte",
+                "🕺 Maestro del Doble Toque",
+                "♟️ Ajedrecista en Cancha",
+                "📈 Regularidad de Hierro",
+                "🔄 Espíritu de Remontada",
+                "🎭 Rey del Teatro"
+            ],
+            "clanes": "Muito Jogo → Ragnarok → Master Invictus",
+            "eras": "eFootball",
+            "resena": "En su prime de PES fue un verdugo al que nos tocó sufrir demasiadas veces en la vereda contraria, pero cuando vistió la franja roja demostró de qué están hechos los grandes. Sin reclamar focos mediáticos ni vivir del pasado, nos entregó una versión sobresaliente en eFootball durante más de tres años consecutivos y 320 partidos oficiales, abriéndose camino con clase y dignidad para grabar su nombre para siempre en el mejor clan de la historia."
+        }
     }
+
   },
 
   // 11 Ideal: XI Histórico 3-1-3-3 + 9 Temporadas (PES 2018–2022 & eFootball 2023–2026)
@@ -6902,7 +7046,7 @@ window.MI_DATA = {
   ],
 
   // ================= HISTORIAL COMPLETO VS. CLANES (PES + eFOOTBALL + GLOBAL) =================
-  historialClanes: {"resumen": {"global": {"clanes": 67, "series": 2702, "g": 1672, "e": 236, "p": 794, "pct": 64.8, "favor": 63}, "ef": {"clanes": 66, "series": 2065, "g": 1265, "e": 185, "p": 615, "pct": 64.2, "favor": 60, "vsTot": 13419, "vsG": 6403, "vsE": 2300, "vsP": 4716, "gf": 23141, "gc": 19493, "dif": 3648, "finales": 314, "titulos": 207, "subcamp": 107, "efFinales": 65.9, "defPJ": 143, "defPG": 87, "defPct": 60.8}, "pes": {"clanes": 26, "series": 608, "g": 395, "e": 44, "p": 169, "pct": 67.4, "favor": 26}, "efPorAnio": [{"anio": 2023, "series": 286, "g": 172, "e": 21, "p": 93, "pct": 62.6, "vsTot": 2678, "gf": 4245, "gc": 3829, "dif": 416, "defPJ": 9, "defPG": 6, "finales": 16, "titulos": 16}, {"anio": 2024, "series": 650, "g": 388, "e": 49, "p": 213, "pct": 62.2, "vsTot": 4728, "gf": 7515, "gc": 6366, "dif": 1149, "defPJ": 48, "defPG": 30, "finales": 56, "titulos": 56}, {"anio": 2025, "series": 829, "g": 519, "e": 85, "p": 225, "pct": 66.0, "vsTot": 4488, "gf": 8263, "gc": 6752, "dif": 1511, "defPJ": 59, "defPG": 34, "finales": 102, "titulos": 102}, {"anio": 2026, "series": 300, "g": 186, "e": 30, "p": 84, "pct": 65.3, "vsTot": 1525, "gf": 3118, "gc": 2546, "dif": 572, "defPJ": 27, "defPG": 17, "finales": 33, "titulos": 33}]}, "clanes": [{"nombre": "Black Leyends", "alias": "", "sigla": "BKL", "era": "PES + eF", "rivalidadId": "black-leyends", "logo": "assets/rival-black-leyends.jpg", "notaGlobal": "Archivo histórico completo (incluye cruces previos a jul. 2023)", "global": {"ser": 148, "g": 71, "e": 15, "p": 62, "pct": 51.4, "finMI": 21, "finRiv": 14}, "ef": {"ser": 31, "g": 19, "e": 2, "p": 10, "pct": 63.4, "vsg": 111, "vse": 57, "vsp": 89, "gf": 394, "gc": 368, "dif": 26, "finMI": 2, "finRiv": 0}, "pes": {"ser": 91, "g": 44, "e": 7, "p": 40, "pct": 50.9, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Josue V", "pj": 10, "pg": 7, "pe": 1, "pp": 2, "pct": 73.3}, {"n": "Paltozo", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 7, "pg": 4, "pe": 2, "pp": 1, "pct": 66.7}, {"n": "Nik", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Marcos Vasquez", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Luccas", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasRivalEF": [{"n": "Paltozo", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Yvl", "pj": 13, "pg": 6, "pe": 3, "pp": 4, "pct": 53.8}, {"n": "Fabian C", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Dary", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Aczino", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Valmir", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}], "figurasPES": ["David Osorio", "Quintero", "Sebastian N.", "FelipeMj", "Joel Ac", "Ayman", "Luis David", "Josue V"], "figurasRival": ["Arellano", "Paltozo", "Samuel", "Dary Werner", "Brian A", "Juan Jimenez", "Kelly", "Guiguiba"]}, {"nombre": "Niupi Team", "alias": "", "sigla": "NT", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 141, "g": 83, "e": 13, "p": 45, "pct": 61.9, "finMI": 9, "finRiv": 3}, "ef": {"ser": 102, "g": 57, "e": 9, "p": 36, "pct": 58.8, "vsg": 271, "vse": 86, "vsp": 227, "gf": 992, "gc": 906, "dif": 86, "finMI": 7, "finRiv": 3}, "pes": {"ser": 39, "g": 26, "e": 4, "p": 9, "pct": 70.1, "finMI": 2, "finRiv": 0}, "figurasEF": [{"n": "Jhonatan Cardona", "pj": 14, "pg": 11, "pe": 0, "pp": 3, "pct": 78.6}, {"n": "Fernando", "pj": 12, "pg": 8, "pe": 3, "pp": 1, "pct": 75.0}, {"n": "Joel Ac", "pj": 15, "pg": 9, "pe": 2, "pp": 4, "pct": 64.4}, {"n": "Alan Amarilla", "pj": 15, "pg": 9, "pe": 2, "pp": 4, "pct": 64.4}, {"n": "Pato", "pj": 6, "pg": 6, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 7, "pg": 6, "pe": 1, "pp": 0, "pct": 90.5}, {"n": "Nik", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Gu1", "pj": 12, "pg": 7, "pe": 0, "pp": 5, "pct": 58.3}], "figurasRivalEF": [{"n": "Jairo", "pj": 16, "pg": 9, "pe": 1, "pp": 6, "pct": 58.3}, {"n": "Bryan", "pj": 7, "pg": 6, "pe": 1, "pp": 0, "pct": 90.5}, {"n": "Canoles", "pj": 12, "pg": 7, "pe": 2, "pp": 3, "pct": 63.9}, {"n": "Alejandro", "pj": 17, "pg": 8, "pe": 2, "pp": 7, "pct": 51.0}, {"n": "Suricato", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Leo", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}], "figurasPES": [], "figurasRival": []}, {"nombre": "Ragnarok", "alias": "", "sigla": "RGK", "era": "PES + eF", "rivalidadId": "ragnarok", "logo": "assets/rival-ragnarok.jpg", "notaGlobal": "Archivo histórico completo (incluye era Olympus y previos a jul. 2023)", "global": {"ser": 132, "g": 67, "e": 9, "p": 56, "pct": 53.0, "finMI": 15, "finRiv": 12}, "ef": {"ser": 81, "g": 35, "e": 4, "p": 42, "pct": 44.9, "vsg": 190, "vse": 105, "vsp": 228, "gf": 714, "gc": 770, "dif": -56, "finMI": 4, "finRiv": 11}, "pes": {"ser": 48, "g": 28, "e": 4, "p": 16, "pct": 61.1, "finMI": 8, "finRiv": 2}, "figurasEF": [{"n": "Brayan C", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Belman", "pj": 13, "pg": 7, "pe": 2, "pp": 4, "pct": 59.0}, {"n": "Jessinho", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Arthur", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "JV", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Gustavo D", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Gu1", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}], "figurasRivalEF": [{"n": "Juninho", "pj": 40, "pg": 28, "pe": 7, "pp": 5, "pct": 75.8}, {"n": "Alexandre", "pj": 42, "pg": 24, "pe": 10, "pp": 8, "pct": 65.1}, {"n": "Diego A", "pj": 22, "pg": 18, "pe": 3, "pp": 1, "pct": 86.4}, {"n": "Shem", "pj": 23, "pg": 18, "pe": 1, "pp": 4, "pct": 79.7}, {"n": "Khevin", "pj": 17, "pg": 13, "pe": 2, "pp": 2, "pct": 80.4}, {"n": "Pedro", "pj": 12, "pg": 9, "pe": 1, "pp": 2, "pct": 77.8}], "figurasPES": ["Jhonatan Cardona", "FelipeMj", "Quintero", "Blackwhite", "Eraldinho", "Pedrinho", "Belman", "Joel Ac", "Brayan C"], "figurasRival": ["Juninho", "Oigres", "Medrado", "Alexandre", "Liu", "Jairo C", "Nicolas H", "Pedro"]}, {"nombre": "Falcons", "alias": "", "sigla": "F", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 118, "g": 92, "e": 11, "p": 15, "pct": 81.1, "finMI": 2, "finRiv": 0}, "ef": {"ser": 118, "g": 92, "e": 11, "p": 15, "pct": 81.1, "vsg": 391, "vse": 129, "vsp": 178, "gf": 1410, "gc": 898, "dif": 512, "finMI": 2, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Blackwhite", "pj": 20, "pg": 14, "pe": 1, "pp": 5, "pct": 71.7}, {"n": "Luccas", "pj": 13, "pg": 11, "pe": 1, "pp": 1, "pct": 87.2}, {"n": "Nik", "pj": 9, "pg": 9, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 11, "pg": 9, "pe": 2, "pp": 0, "pct": 87.9}, {"n": "Pedrinho", "pj": 13, "pg": 9, "pe": 3, "pp": 1, "pct": 76.9}, {"n": "Diego K", "pj": 19, "pg": 10, "pe": 4, "pp": 5, "pct": 59.6}, {"n": "Dhiego N", "pj": 8, "pg": 7, "pe": 1, "pp": 0, "pct": 91.7}, {"n": "Fernando", "pj": 10, "pg": 7, "pe": 3, "pp": 0, "pct": 80.0}], "figurasRivalEF": [{"n": "Luis", "pj": 31, "pg": 16, "pe": 4, "pp": 11, "pct": 55.9}, {"n": "Camilo", "pj": 15, "pg": 7, "pe": 2, "pp": 6, "pct": 51.1}, {"n": "Gustavo", "pj": 8, "pg": 4, "pe": 3, "pp": 1, "pct": 62.5}, {"n": "Dudu", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Lelin", "pj": 5, "pg": 3, "pe": 0, "pp": 2, "pct": 60.0}, {"n": "Moura", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "DAS", "alias": "Darkness Spartans", "sigla": "DAS", "era": "Solo eF", "rivalidadId": "darkness-spartans", "logo": "assets/rival-darkness-spartans.jpg", "notaGlobal": "", "global": {"ser": 105, "g": 54, "e": 11, "p": 40, "pct": 54.9, "finMI": 15, "finRiv": 13}, "ef": {"ser": 105, "g": 54, "e": 11, "p": 40, "pct": 54.9, "vsg": 264, "vse": 125, "vsp": 257, "gf": 1161, "gc": 1105, "dif": 56, "finMI": 12, "finRiv": 13}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 34, "pg": 18, "pe": 7, "pp": 9, "pct": 59.8}, {"n": "Joel Ac", "pj": 24, "pg": 13, "pe": 3, "pp": 8, "pct": 58.3}, {"n": "Jhonatan Cardona", "pj": 14, "pg": 7, "pe": 3, "pp": 4, "pct": 57.1}, {"n": "Abdiel", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 10, "pg": 5, "pe": 5, "pp": 0, "pct": 66.7}, {"n": "Belman", "pj": 9, "pg": 5, "pe": 2, "pp": 2, "pct": 63.0}, {"n": "Pedrinho", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Andres", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}], "figurasRivalEF": [{"n": "Juan", "pj": 37, "pg": 24, "pe": 4, "pp": 9, "pct": 68.5}, {"n": "Jason", "pj": 21, "pg": 12, "pe": 6, "pp": 3, "pct": 66.7}, {"n": "Kaio", "pj": 19, "pg": 12, "pe": 2, "pp": 5, "pct": 66.7}, {"n": "Will", "pj": 14, "pg": 7, "pe": 4, "pp": 3, "pct": 59.5}, {"n": "Nicocavs", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nico", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}], "figurasPES": [], "figurasRival": ["Juan", "Nicocavs", "Luckz", "Navas", "Kaio", "Patukzn", "Jeffry", "Theylor"]}, {"nombre": "Indestructibles", "alias": "", "sigla": "I", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 104, "g": 60, "e": 6, "p": 38, "pct": 59.6, "finMI": 6, "finRiv": 4}, "ef": {"ser": 104, "g": 60, "e": 6, "p": 38, "pct": 59.6, "vsg": 323, "vse": 149, "vsp": 271, "gf": 1164, "gc": 1093, "dif": 71, "finMI": 6, "finRiv": 4}, "pes": null, "figurasEF": [{"n": "Eraldinho", "pj": 23, "pg": 14, "pe": 4, "pp": 5, "pct": 66.7}, {"n": "Pedrinho", "pj": 20, "pg": 11, "pe": 5, "pp": 4, "pct": 63.3}, {"n": "Nik", "pj": 14, "pg": 9, "pe": 2, "pp": 3, "pct": 69.0}, {"n": "Alan Amarilla", "pj": 16, "pg": 8, "pe": 4, "pp": 4, "pct": 58.3}, {"n": "Dhiego N", "pj": 11, "pg": 7, "pe": 2, "pp": 2, "pct": 69.7}, {"n": "Blackwhite", "pj": 12, "pg": 7, "pe": 2, "pp": 3, "pct": 63.9}, {"n": "LV7", "pj": 8, "pg": 6, "pe": 0, "pp": 2, "pct": 75.0}, {"n": "Luccas", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Cárdenas", "pj": 16, "pg": 13, "pe": 0, "pp": 3, "pct": 81.2}, {"n": "Mago", "pj": 15, "pg": 8, "pe": 5, "pp": 2, "pct": 64.4}, {"n": "Carlos Leon", "pj": 12, "pg": 8, "pe": 0, "pp": 4, "pct": 66.7}, {"n": "Fabricio", "pj": 11, "pg": 7, "pe": 1, "pp": 3, "pct": 66.7}, {"n": "Pastrana", "pj": 8, "pg": 6, "pe": 0, "pp": 2, "pct": 75.0}, {"n": "Nik", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}], "figurasPES": [], "figurasRival": []}, {"nombre": "Shelby", "alias": "", "sigla": "SHB", "era": "PES + eF", "rivalidadId": "shelby", "logo": "assets/rival-shelby.jpg", "notaGlobal": "", "global": {"ser": 93, "g": 49, "e": 7, "p": 37, "pct": 55.2, "finMI": 4, "finRiv": 5}, "ef": {"ser": 64, "g": 31, "e": 4, "p": 29, "pct": 50.5, "vsg": 188, "vse": 80, "vsp": 181, "gf": 689, "gc": 662, "dif": 27, "finMI": 3, "finRiv": 3}, "pes": {"ser": 29, "g": 18, "e": 3, "p": 8, "pct": 65.5, "finMI": 1, "finRiv": 3}, "figurasEF": [{"n": "Luccas", "pj": 17, "pg": 10, "pe": 1, "pp": 6, "pct": 60.8}, {"n": "Joel Ac", "pj": 13, "pg": 8, "pe": 3, "pp": 2, "pct": 69.2}, {"n": "FelipeMj", "pj": 13, "pg": 8, "pe": 2, "pp": 3, "pct": 66.7}, {"n": "Jairo C", "pj": 6, "pg": 6, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Seat", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}, {"n": "Luis David", "pj": 9, "pg": 6, "pe": 0, "pp": 3, "pct": 66.7}, {"n": "Gu1", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Nico", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}], "figurasRivalEF": [{"n": "Luckz", "pj": 13, "pg": 10, "pe": 0, "pp": 3, "pct": 76.9}, {"n": "Diego", "pj": 10, "pg": 7, "pe": 1, "pp": 2, "pct": 73.3}, {"n": "Pietrø", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Leo", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "One", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Criss", "pj": 12, "pg": 5, "pe": 3, "pp": 4, "pct": 50.0}], "figurasPES": ["Karlos S", "Obando", "Luis David", "FelipeMj", "Blackwhite", "David Osorio", "Exe", "Bruninho"], "figurasRival": ["Mago", "Diego Muniz", "Roney", "One", "Leo", "Mayorquin", "Andrés G", "Luckz"]}, {"nombre": "SOW", "alias": "", "sigla": "S", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 88, "g": 45, "e": 7, "p": 36, "pct": 53.8, "finMI": 2, "finRiv": 4}, "ef": {"ser": 88, "g": 45, "e": 7, "p": 36, "pct": 53.8, "vsg": 293, "vse": 119, "vsp": 274, "gf": 1064, "gc": 988, "dif": 76, "finMI": 2, "finRiv": 4}, "pes": null, "figurasEF": [{"n": "Pedrinho", "pj": 20, "pg": 14, "pe": 2, "pp": 4, "pct": 73.3}, {"n": "Dhiego N", "pj": 11, "pg": 9, "pe": 1, "pp": 1, "pct": 84.8}, {"n": "FelipeMj", "pj": 16, "pg": 8, "pe": 4, "pp": 4, "pct": 58.3}, {"n": "Karlos S", "pj": 11, "pg": 7, "pe": 1, "pp": 3, "pct": 66.7}, {"n": "Belman", "pj": 13, "pg": 7, "pe": 3, "pp": 3, "pct": 61.5}, {"n": "MF", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 11, "pg": 6, "pe": 2, "pp": 3, "pct": 60.6}, {"n": "Carlos SP", "pj": 5, "pg": 4, "pe": 1, "pp": 0, "pct": 86.7}], "figurasRivalEF": [{"n": "Diego Alonso", "pj": 33, "pg": 26, "pe": 4, "pp": 3, "pct": 82.8}, {"n": "Ruan", "pj": 21, "pg": 12, "pe": 2, "pp": 7, "pct": 60.3}, {"n": "Cristian", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Luis Ortiz", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Vielman", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gustagol", "pj": 12, "pg": 6, "pe": 1, "pp": 5, "pct": 52.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "LDS", "alias": "", "sigla": "L", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 83, "g": 59, "e": 8, "p": 16, "pct": 74.3, "finMI": 0, "finRiv": 0}, "ef": {"ser": 62, "g": 43, "e": 6, "p": 13, "pct": 72.6, "vsg": 213, "vse": 86, "vsp": 142, "gf": 767, "gc": 598, "dif": 169, "finMI": 0, "finRiv": 0}, "pes": {"ser": 21, "g": 16, "e": 2, "p": 3, "pct": 79.4, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Eraldinho", "pj": 10, "pg": 10, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Belman", "pj": 17, "pg": 10, "pe": 1, "pp": 6, "pct": 60.8}, {"n": "Nik", "pj": 6, "pg": 6, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Karlos S", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}, {"n": "Exe", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Luis David", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}, {"n": "Gabriel Souza", "pj": 7, "pg": 4, "pe": 3, "pp": 0, "pct": 71.4}], "figurasRivalEF": [{"n": "Dalson", "pj": 19, "pg": 11, "pe": 4, "pp": 4, "pct": 64.9}, {"n": "Jr7", "pj": 12, "pg": 7, "pe": 3, "pp": 2, "pct": 66.7}, {"n": "Julio", "pj": 13, "pg": 7, "pe": 2, "pp": 4, "pct": 59.0}, {"n": "Enrique", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}, {"n": "Manuel", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Bryan", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}], "figurasPES": [], "figurasRival": []}, {"nombre": "Furia Nocturna", "alias": "", "sigla": "FN", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 79, "g": 63, "e": 7, "p": 9, "pct": 82.7, "finMI": 2, "finRiv": 0}, "ef": {"ser": 57, "g": 46, "e": 5, "p": 6, "pct": 83.6, "vsg": 185, "vse": 62, "vsp": 79, "gf": 608, "gc": 373, "dif": 235, "finMI": 2, "finRiv": 0}, "pes": {"ser": 22, "g": 17, "e": 2, "p": 3, "pct": 80.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "David Osorio", "pj": 8, "pg": 7, "pe": 0, "pp": 1, "pct": 87.5}, {"n": "Exe", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Jhonatan Cardona", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Nik", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}, {"n": "Joel Ac", "pj": 10, "pg": 5, "pe": 4, "pp": 1, "pct": 63.3}, {"n": "Blackwhite", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Marcos Vasquez", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Pato", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Alan", "pj": 12, "pg": 7, "pe": 1, "pp": 4, "pct": 61.1}, {"n": "Kevin", "pj": 8, "pg": 3, "pe": 4, "pp": 1, "pct": 54.2}, {"n": "Josmar", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Rommel", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Potoy", "pj": 5, "pg": 2, "pe": 2, "pp": 1, "pct": 53.3}, {"n": "Goncalo", "pj": 6, "pg": 2, "pe": 3, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "New Gods", "alias": "", "sigla": "NG", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 77, "g": 56, "e": 10, "p": 11, "pct": 77.1, "finMI": 3, "finRiv": 0}, "ef": {"ser": 77, "g": 56, "e": 10, "p": 11, "pct": 77.1, "vsg": 265, "vse": 88, "vsp": 157, "gf": 917, "gc": 679, "dif": 238, "finMI": 3, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 6, "pg": 6, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "David Osorio", "pj": 9, "pg": 6, "pe": 2, "pp": 1, "pct": 74.1}, {"n": "Josue V", "pj": 7, "pg": 5, "pe": 2, "pp": 0, "pct": 81.0}, {"n": "Exe", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "William", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Belman", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "LV7", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Omar", "pj": 12, "pg": 7, "pe": 2, "pp": 3, "pct": 63.9}, {"n": "Fabián", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Daniel", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Olivera", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Gian", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Meneses", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Team Secret", "alias": "", "sigla": "TS", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 76, "g": 52, "e": 6, "p": 18, "pct": 71.1, "finMI": 2, "finRiv": 1}, "ef": {"ser": 76, "g": 52, "e": 6, "p": 18, "pct": 71.1, "vsg": 227, "vse": 77, "vsp": 145, "gf": 800, "gc": 634, "dif": 166, "finMI": 2, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Joel Ac", "pj": 12, "pg": 8, "pe": 3, "pp": 1, "pct": 75.0}, {"n": "Luccas", "pj": 10, "pg": 8, "pe": 0, "pp": 2, "pct": 80.0}, {"n": "Exe", "pj": 12, "pg": 8, "pe": 2, "pp": 2, "pct": 72.2}, {"n": "Jhonatan Cardona", "pj": 7, "pg": 6, "pe": 1, "pp": 0, "pct": 90.5}, {"n": "Dhiego N", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "FelipeMj", "pj": 8, "pg": 5, "pe": 3, "pp": 0, "pct": 75.0}, {"n": "Blackwhite", "pj": 10, "pg": 6, "pe": 0, "pp": 4, "pct": 60.0}, {"n": "William", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Raquelson", "pj": 15, "pg": 8, "pe": 4, "pp": 3, "pct": 62.2}, {"n": "David", "pj": 9, "pg": 6, "pe": 2, "pp": 1, "pct": 74.1}, {"n": "Rabelo", "pj": 10, "pg": 5, "pe": 2, "pp": 3, "pct": 56.7}, {"n": "Fran", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Deivid", "pj": 8, "pg": 4, "pe": 1, "pp": 3, "pct": 54.2}, {"n": "José C", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "MPG", "alias": "", "sigla": "M", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 71, "g": 50, "e": 6, "p": 15, "pct": 73.2, "finMI": 5, "finRiv": 2}, "ef": {"ser": 60, "g": 41, "e": 5, "p": 14, "pct": 71.1, "vsg": 188, "vse": 43, "vsp": 114, "gf": 633, "gc": 460, "dif": 173, "finMI": 5, "finRiv": 2}, "pes": {"ser": 11, "g": 9, "e": 1, "p": 1, "pct": 84.8, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Joel Ac", "pj": 16, "pg": 9, "pe": 3, "pp": 4, "pct": 62.5}, {"n": "Diego K", "pj": 10, "pg": 7, "pe": 2, "pp": 1, "pct": 76.7}, {"n": "Jairo C", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Alan Amarilla", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Luis Fernando", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 11, "pg": 5, "pe": 4, "pp": 2, "pct": 57.6}, {"n": "Criss Castro", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Karlos S", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}], "figurasRivalEF": [{"n": "Javier", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}, {"n": "Ronald", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Aldair", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "David", "pj": 11, "pg": 5, "pe": 4, "pp": 2, "pct": 57.6}, {"n": "Ramírez", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Jhonatan", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "PureSkill", "alias": "", "sigla": "PSK", "era": "PES + eF", "rivalidadId": "pureskill", "logo": "assets/rival-pureskill.jpg", "notaGlobal": "", "global": {"ser": 69, "g": 46, "e": 10, "p": 13, "pct": 71.5, "finMI": 7, "finRiv": 3}, "ef": {"ser": 41, "g": 25, "e": 8, "p": 8, "pct": 67.5, "vsg": 145, "vse": 49, "vsp": 100, "gf": 542, "gc": 466, "dif": 76, "finMI": 3, "finRiv": 2}, "pes": {"ser": 28, "g": 21, "e": 2, "p": 5, "pct": 77.4, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Luccas", "pj": 11, "pg": 9, "pe": 2, "pp": 0, "pct": 87.9}, {"n": "Nico", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "FelipeMj", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}, {"n": "Joel Ac", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Gabriel Souza", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Seat", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Anderson B", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Gustavo", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Gabriel", "pj": 12, "pg": 6, "pe": 0, "pp": 6, "pct": 50.0}, {"n": "Ilians", "pj": 10, "pg": 5, "pe": 1, "pp": 4, "pct": 53.3}, {"n": "Erick N", "pj": 11, "pg": 5, "pe": 2, "pp": 4, "pct": 51.5}, {"n": "Rick", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}], "figurasPES": ["FelipeMj", "Sebastian N.", "Diego Fabian", "Fernando", "Josue V", "Nico", "Quintero", "Nik"], "figurasRival": ["Ilians", "Mathias", "Dionisio", "Biel", "Gabriel"]}, {"nombre": "LCDP", "alias": "", "sigla": "LCDP", "era": "PES + eF", "rivalidadId": "lcdp", "logo": "assets/rival-lcdp.jpg", "notaGlobal": "", "global": {"ser": 65, "g": 37, "e": 4, "p": 24, "pct": 59.0, "finMI": 7, "finRiv": 5}, "ef": {"ser": 8, "g": 5, "e": 2, "p": 1, "pct": 70.8, "vsg": 36, "vse": 16, "vsp": 22, "gf": 88, "gc": 72, "dif": 16, "finMI": 0, "finRiv": 0}, "pes": {"ser": 57, "g": 32, "e": 2, "p": 23, "pct": 57.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Karlos S", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Diego Fabian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sergio David", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Renato", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo B", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Barbosa", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Steward", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Edu", "pj": 7, "pg": 3, "pe": 3, "pp": 1, "pct": 57.1}, {"n": "Jhonny", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": ["Gabriel Souza", "Obando", "Luis David", "Belman", "Karlos S", "Josue V", "Joel Ac", "FelipeMj"], "figurasRival": ["Andrespg", "Jhonny", "Edu", "Diegby", "Criss", "Stiven R", "David N", "Yester"]}, {"nombre": "Mictlan", "alias": "", "sigla": "M", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 64, "g": 44, "e": 5, "p": 15, "pct": 71.4, "finMI": 4, "finRiv": 1}, "ef": {"ser": 64, "g": 44, "e": 5, "p": 15, "pct": 71.4, "vsg": 200, "vse": 60, "vsp": 112, "gf": 711, "gc": 514, "dif": 197, "finMI": 4, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 10, "pg": 8, "pe": 2, "pp": 0, "pct": 86.7}, {"n": "Blackwhite", "pj": 11, "pg": 8, "pe": 2, "pp": 1, "pct": 78.8}, {"n": "Jhonatan Cardona", "pj": 9, "pg": 7, "pe": 0, "pp": 2, "pct": 77.8}, {"n": "Cesar", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Belman", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Yori", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}], "figurasRivalEF": [{"n": "Gere", "pj": 10, "pg": 6, "pe": 2, "pp": 2, "pct": 66.7}, {"n": "Cabelo", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Ademilton", "pj": 8, "pg": 4, "pe": 2, "pp": 2, "pct": 58.3}, {"n": "Santi", "pj": 6, "pg": 3, "pe": 1, "pp": 2, "pct": 55.6}, {"n": "Kevin M", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Mercado", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "Death Cadets", "alias": "", "sigla": "DC", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 62, "g": 36, "e": 3, "p": 23, "pct": 59.7, "finMI": 7, "finRiv": 3}, "ef": {"ser": 62, "g": 36, "e": 3, "p": 23, "pct": 59.7, "vsg": 192, "vse": 66, "vsp": 147, "gf": 681, "gc": 595, "dif": 86, "finMI": 7, "finRiv": 3}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 17, "pg": 14, "pe": 2, "pp": 1, "pct": 86.3}, {"n": "Luccas", "pj": 20, "pg": 13, "pe": 2, "pp": 5, "pct": 68.3}, {"n": "Abdiel", "pj": 12, "pg": 8, "pe": 1, "pp": 3, "pct": 69.4}, {"n": "Nik", "pj": 14, "pg": 8, "pe": 1, "pp": 5, "pct": 59.5}, {"n": "Dhiego N", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Joel Ac", "pj": 12, "pg": 7, "pe": 0, "pp": 5, "pct": 58.3}, {"n": "Blackwhite", "pj": 10, "pg": 6, "pe": 0, "pp": 4, "pct": 60.0}, {"n": "Luiz Nub", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "KM", "pj": 20, "pg": 11, "pe": 2, "pp": 7, "pct": 58.3}, {"n": "Omar", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}, {"n": "Manu", "pj": 15, "pg": 7, "pe": 2, "pp": 6, "pct": 51.1}, {"n": "Victor", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Teo", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "JV", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}], "figurasPES": [], "figurasRival": []}, {"nombre": "PlayPES", "alias": "", "sigla": "P", "era": "Solo PES", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 55, "g": 33, "e": 3, "p": 19, "pct": 61.8, "finMI": 0, "finRiv": 0}, "ef": null, "pes": {"ser": 55, "g": 33, "e": 3, "p": 19, "pct": 61.8, "finMI": null, "finRiv": null}, "figurasEF": [], "figurasRivalEF": [], "figurasPES": [], "figurasRival": []}, {"nombre": "Elite JKZ", "alias": "", "sigla": "EJ", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 55, "g": 22, "e": 0, "p": 33, "pct": 40.0, "finMI": 3, "finRiv": 12}, "ef": {"ser": 55, "g": 22, "e": 0, "p": 33, "pct": 40.0, "vsg": 160, "vse": 63, "vsp": 198, "gf": 605, "gc": 684, "dif": -79, "finMI": 3, "finRiv": 12}, "pes": null, "figurasEF": [{"n": "Nik", "pj": 13, "pg": 9, "pe": 1, "pp": 3, "pct": 71.8}, {"n": "Luccas", "pj": 11, "pg": 8, "pe": 0, "pp": 3, "pct": 72.7}, {"n": "Dhiego N", "pj": 12, "pg": 7, "pe": 1, "pp": 4, "pct": 61.1}, {"n": "Mauro", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Jessinho", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "TioSam", "pj": 6, "pg": 3, "pe": 1, "pp": 2, "pct": 55.6}, {"n": "Luis Flores", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Axel", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Luiz nub", "pj": 28, "pg": 18, "pe": 7, "pp": 3, "pct": 72.6}, {"n": "Pastrana", "pj": 20, "pg": 14, "pe": 5, "pp": 1, "pct": 78.3}, {"n": "Diego", "pj": 16, "pg": 11, "pe": 1, "pp": 4, "pct": 70.8}, {"n": "Mago", "pj": 13, "pg": 9, "pe": 0, "pp": 4, "pct": 69.2}, {"n": "Guillerme", "pj": 13, "pg": 8, "pe": 2, "pp": 3, "pct": 66.7}, {"n": "Cesar", "pj": 13, "pg": 8, "pe": 1, "pp": 4, "pct": 64.1}], "figurasPES": [], "figurasRival": []}, {"nombre": "Nueva Generación", "alias": "", "sigla": "NG", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 53, "g": 32, "e": 6, "p": 15, "pct": 64.2, "finMI": 0, "finRiv": 0}, "ef": {"ser": 23, "g": 12, "e": 3, "p": 8, "pct": 56.5, "vsg": 87, "vse": 58, "vsp": 71, "gf": 319, "gc": 270, "dif": 49, "finMI": 0, "finRiv": 0}, "pes": {"ser": 30, "g": 20, "e": 3, "p": 7, "pct": 70.0, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Gustavo D", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "CS", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Camilo B", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Yori", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Kendel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Josue V", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Base", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Checho", "pj": 13, "pg": 6, "pe": 4, "pp": 3, "pct": 56.4}, {"n": "Jose", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Lemar", "pj": 9, "pg": 4, "pe": 3, "pp": 2, "pct": 55.6}, {"n": "Roldensky", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Yender", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Hat Tr3ck", "alias": "", "sigla": "HT", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 53, "g": 31, "e": 3, "p": 19, "pct": 60.4, "finMI": 4, "finRiv": 0}, "ef": {"ser": 53, "g": 31, "e": 3, "p": 19, "pct": 60.4, "vsg": 171, "vse": 53, "vsp": 135, "gf": 587, "gc": 530, "dif": 57, "finMI": 4, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Luis David", "pj": 11, "pg": 10, "pe": 1, "pp": 0, "pct": 93.9}, {"n": "Nik", "pj": 10, "pg": 7, "pe": 2, "pp": 1, "pct": 76.7}, {"n": "Alan Amarilla", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Eraldinho", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Luccas", "pj": 10, "pg": 6, "pe": 0, "pp": 4, "pct": 60.0}, {"n": "FelipeMj", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Ariel N", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Gustavo D", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasRivalEF": [{"n": "Goku", "pj": 28, "pg": 16, "pe": 2, "pp": 10, "pct": 59.5}, {"n": "Calm", "pj": 13, "pg": 9, "pe": 2, "pp": 2, "pct": 74.4}, {"n": "Mello", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}, {"n": "Thiago", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Thony", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Jefer", "pj": 6, "pg": 4, "pe": 0, "pp": 2, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "La Elite", "alias": "", "sigla": "LE", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 48, "g": 30, "e": 8, "p": 10, "pct": 68.1, "finMI": 0, "finRiv": 0}, "ef": {"ser": 22, "g": 12, "e": 6, "p": 4, "pct": 63.6, "vsg": 84, "vse": 39, "vsp": 67, "gf": 279, "gc": 270, "dif": 9, "finMI": 0, "finRiv": 0}, "pes": {"ser": 26, "g": 18, "e": 2, "p": 6, "pct": 71.8, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Luis David", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Pedrinho", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo B", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "FelipeMj", "pj": 6, "pg": 3, "pe": 2, "pp": 1, "pct": 61.1}, {"n": "Arthur", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Yori", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pezao", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Favio", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Lucas Ferreira", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Fabio", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Bryan", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jere", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Gladiators", "alias": "", "sigla": "G", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 43, "g": 33, "e": 4, "p": 6, "pct": 79.8, "finMI": 1, "finRiv": 0}, "ef": {"ser": 29, "g": 21, "e": 4, "p": 4, "pct": 77.0, "vsg": 83, "vse": 22, "vsp": 35, "gf": 295, "gc": 186, "dif": 109, "finMI": 1, "finRiv": 0}, "pes": {"ser": 14, "g": 12, "e": 0, "p": 2, "pct": 85.7, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Edson", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Ronaldo", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Blackwhite", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Joel Ac", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Jhonatan Cardona", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "William", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Stiven", "pj": 11, "pg": 5, "pe": 2, "pp": 4, "pct": 51.5}, {"n": "Yefri", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Ale", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}, {"n": "Farid", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Marcio", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Hellfish", "alias": "", "sigla": "H", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 41, "g": 26, "e": 4, "p": 11, "pct": 66.7, "finMI": 6, "finRiv": 3}, "ef": {"ser": 41, "g": 26, "e": 4, "p": 11, "pct": 66.7, "vsg": 133, "vse": 46, "vsp": 87, "gf": 454, "gc": 367, "dif": 87, "finMI": 6, "finRiv": 3}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 9, "pg": 7, "pe": 1, "pp": 1, "pct": 81.5}, {"n": "Exe", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Joel Ac", "pj": 13, "pg": 7, "pe": 2, "pp": 4, "pct": 59.0}, {"n": "Blackwhite", "pj": 12, "pg": 6, "pe": 3, "pp": 3, "pct": 58.3}, {"n": "Nik", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}, {"n": "James B", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Karlos S", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}], "figurasRivalEF": [{"n": "Pituzera", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Fernando", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "KM", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "NIK", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Murcia", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Motta", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasPES": [], "figurasRival": []}, {"nombre": "Space Fear", "alias": "", "sigla": "SF", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 40, "g": 19, "e": 4, "p": 17, "pct": 50.8, "finMI": 3, "finRiv": 3}, "ef": {"ser": 40, "g": 19, "e": 4, "p": 17, "pct": 50.8, "vsg": 103, "vse": 29, "vsp": 87, "gf": 385, "gc": 365, "dif": 20, "finMI": 3, "finRiv": 3}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 22, "pg": 12, "pe": 4, "pp": 6, "pct": 60.6}, {"n": "Exe", "pj": 16, "pg": 9, "pe": 3, "pp": 4, "pct": 62.5}, {"n": "Blackwhite", "pj": 12, "pg": 8, "pe": 2, "pp": 2, "pct": 72.2}, {"n": "Abdiel", "pj": 10, "pg": 7, "pe": 1, "pp": 2, "pct": 73.3}, {"n": "Rique", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Joel Ac", "pj": 12, "pg": 6, "pe": 2, "pp": 4, "pct": 55.6}, {"n": "Edson", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Seat", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasRivalEF": [{"n": "Cesar", "pj": 19, "pg": 13, "pe": 2, "pp": 4, "pct": 71.9}, {"n": "Mago", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Kgol", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Ednaldo", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Laxx", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Harol", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Red Devils", "alias": "", "sigla": "RD", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 39, "g": 20, "e": 4, "p": 15, "pct": 54.7, "finMI": 3, "finRiv": 4}, "ef": {"ser": 39, "g": 20, "e": 4, "p": 15, "pct": 54.7, "vsg": 87, "vse": 24, "vsp": 84, "gf": 371, "gc": 368, "dif": 3, "finMI": 3, "finRiv": 4}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 9, "pg": 7, "pe": 0, "pp": 2, "pct": 77.8}, {"n": "Luccas", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Exe", "pj": 12, "pg": 6, "pe": 3, "pp": 3, "pct": 58.3}, {"n": "Andres", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Jes", "pj": 7, "pg": 4, "pe": 2, "pp": 1, "pct": 66.7}, {"n": "William", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Jessinho", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Eduardo", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Santy", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Sotto", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Juanca", "pj": 9, "pg": 4, "pe": 1, "pp": 4, "pct": 48.1}, {"n": "Pedro", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "ViciousX", "alias": "", "sigla": "V", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 39, "g": 18, "e": 4, "p": 17, "pct": 49.6, "finMI": 1, "finRiv": 3}, "ef": {"ser": 39, "g": 18, "e": 4, "p": 17, "pct": 49.6, "vsg": 98, "vse": 23, "vsp": 97, "gf": 387, "gc": 384, "dif": 3, "finMI": 1, "finRiv": 3}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 14, "pg": 9, "pe": 3, "pp": 2, "pct": 71.4}, {"n": "William", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Edson", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Diego K", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Jhonatan Cardona", "pj": 5, "pg": 3, "pe": 0, "pp": 2, "pct": 60.0}, {"n": "David Osorio", "pj": 5, "pg": 3, "pe": 0, "pp": 2, "pct": 60.0}, {"n": "Rique", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Jesus", "pj": 7, "pg": 7, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Antonio", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}, {"n": "Jean", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cupincha", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Henry", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Tec", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}], "figurasPES": [], "figurasRival": []}, {"nombre": "Leones de América", "alias": "", "sigla": "LDA", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 38, "g": 28, "e": 4, "p": 6, "pct": 77.2, "finMI": 0, "finRiv": 1}, "ef": {"ser": 31, "g": 21, "e": 4, "p": 6, "pct": 72.0, "vsg": 95, "vse": 31, "vsp": 48, "gf": 290, "gc": 181, "dif": 109, "finMI": 0, "finRiv": 1}, "pes": {"ser": 7, "g": 7, "e": 0, "p": 0, "pct": 100.0, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Blackwhite", "pj": 8, "pg": 7, "pe": 1, "pp": 0, "pct": 91.7}, {"n": "Nik", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Rique", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Diego Fabian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joakin", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Coluchi", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 8, "pg": 4, "pe": 2, "pp": 2, "pct": 58.3}], "figurasRivalEF": [{"n": "Rafa", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Frank", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pazos", "pj": 8, "pg": 4, "pe": 2, "pp": 2, "pct": 58.3}, {"n": "Carlos", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Diego", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}, {"n": "Vina", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "GDA", "alias": "", "sigla": "G", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 36, "g": 19, "e": 6, "p": 11, "pct": 58.3, "finMI": 4, "finRiv": 1}, "ef": {"ser": 36, "g": 19, "e": 6, "p": 11, "pct": 58.3, "vsg": 99, "vse": 26, "vsp": 77, "gf": 359, "gc": 292, "dif": 67, "finMI": 4, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 11, "pg": 8, "pe": 0, "pp": 3, "pct": 72.7}, {"n": "Alan Amarilla", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Pato", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Braigton", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Blackwhite", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Criss Castro", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Luccas", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Ivan", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Uziel", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Paidojo", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Alejo", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Legionarios", "alias": "", "sigla": "L", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 29, "g": 22, "e": 2, "p": 5, "pct": 78.2, "finMI": 0, "finRiv": 0}, "ef": {"ser": 18, "g": 12, "e": 2, "p": 4, "pct": 70.4, "vsg": 75, "vse": 23, "vsp": 45, "gf": 243, "gc": 154, "dif": 89, "finMI": 0, "finRiv": 0}, "pes": {"ser": 11, "g": 10, "e": 0, "p": 1, "pct": 90.9, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Blackwhite", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Thannyson", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Karlos S", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gustavo D", "pj": 5, "pg": 3, "pe": 2, "pp": 0, "pct": 73.3}, {"n": "FelipeMj", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Wilson Reyes", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "The Manija", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}, {"n": "Kevin", "pj": 11, "pg": 6, "pe": 0, "pp": 5, "pct": 54.5}, {"n": "Ronald", "pj": 8, "pg": 4, "pe": 3, "pp": 1, "pct": 62.5}, {"n": "Alex", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Fernando", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "HPF", "alias": "", "sigla": "H", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 29, "g": 17, "e": 1, "p": 11, "pct": 59.8, "finMI": 2, "finRiv": 0}, "ef": {"ser": 29, "g": 17, "e": 1, "p": 11, "pct": 59.8, "vsg": 95, "vse": 43, "vsp": 78, "gf": 314, "gc": 306, "dif": 8, "finMI": 2, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "FelipeMj", "pj": 10, "pg": 7, "pe": 0, "pp": 3, "pct": 70.0}, {"n": "Abdiel", "pj": 7, "pg": 5, "pe": 2, "pp": 0, "pct": 81.0}, {"n": "Dhiego N", "pj": 9, "pg": 5, "pe": 4, "pp": 0, "pct": 70.4}, {"n": "Jhonatan Cardona", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Pedrinho", "pj": 12, "pg": 6, "pe": 2, "pp": 4, "pct": 55.6}, {"n": "Eraldinho", "pj": 7, "pg": 4, "pe": 2, "pp": 1, "pct": 66.7}, {"n": "Velhinho", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Enzo", "pj": 30, "pg": 13, "pe": 7, "pp": 10, "pct": 51.1}, {"n": "Kgol", "pj": 10, "pg": 6, "pe": 3, "pp": 1, "pct": 70.0}, {"n": "Godson", "pj": 16, "pg": 8, "pe": 0, "pp": 8, "pct": 50.0}, {"n": "Adams", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Eugenio", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}], "figurasPES": [], "figurasRival": []}, {"nombre": "PGNG", "alias": "", "sigla": "P", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 27, "g": 18, "e": 2, "p": 7, "pct": 69.1, "finMI": 1, "finRiv": 0}, "ef": {"ser": 7, "g": 6, "e": 0, "p": 1, "pct": 85.7, "vsg": 39, "vse": 14, "vsp": 24, "gf": 126, "gc": 93, "dif": 33, "finMI": 1, "finRiv": 0}, "pes": {"ser": 20, "g": 12, "e": 2, "p": 6, "pct": 63.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Luis David", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "FelipeMj", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Karlos S", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Josue V", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Juanma", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Belman", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Pepe", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "DGR", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Tincho", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Sasavi", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Magic Soccer", "alias": "", "sigla": "MS", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 27, "g": 17, "e": 1, "p": 9, "pct": 64.2, "finMI": 0, "finRiv": 0}, "ef": {"ser": 7, "g": 4, "e": 0, "p": 3, "pct": 57.1, "vsg": 28, "vse": 10, "vsp": 23, "gf": 103, "gc": 97, "dif": 6, "finMI": 0, "finRiv": 0}, "pes": {"ser": 20, "g": 13, "e": 1, "p": 6, "pct": 66.7, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Josue V", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Belman", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Sebastian N.", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Emanuel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Karlos S", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "LV7", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Kervin", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Marcelo", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Andinn", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "TM Forze", "alias": "", "sigla": "FRZ", "era": "Solo eF", "rivalidadId": "tm-forze", "logo": "assets/rival-forze.jpg", "notaGlobal": "", "global": {"ser": 26, "g": 13, "e": 0, "p": 13, "pct": 50.0, "finMI": 2, "finRiv": 1}, "ef": {"ser": 26, "g": 13, "e": 0, "p": 13, "pct": 50.0, "vsg": 64, "vse": 19, "vsp": 68, "gf": 279, "gc": 281, "dif": -2, "finMI": 2, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 15, "pg": 9, "pe": 2, "pp": 4, "pct": 64.4}, {"n": "FelipeMj", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Pastrana", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Luiz Nub", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nico", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pedrinho", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Calcina", "pj": 14, "pg": 11, "pe": 0, "pp": 3, "pct": 78.6}, {"n": "Coringa", "pj": 9, "pg": 6, "pe": 2, "pp": 1, "pct": 74.1}, {"n": "Eugênio", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "William", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Israel", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}], "figurasPES": [], "figurasRival": ["Calcina", "Meriño", "Mago", "Akon", "Coringa", "Eugenio"]}, {"nombre": "TBL", "alias": "", "sigla": "T", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 25, "g": 15, "e": 2, "p": 8, "pct": 62.7, "finMI": 3, "finRiv": 0}, "ef": {"ser": 25, "g": 15, "e": 2, "p": 8, "pct": 62.7, "vsg": 67, "vse": 19, "vsp": 50, "gf": 243, "gc": 223, "dif": 20, "finMI": 3, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "FelipeMj", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Blackwhite", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Andres", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Gabriel Souza", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nico", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "GB7", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Keno", "pj": 10, "pg": 4, "pe": 3, "pp": 3, "pct": 50.0}, {"n": "Kyno", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Felistal", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Verdugo", "pj": 6, "pg": 3, "pe": 1, "pp": 2, "pct": 55.6}, {"n": "Detch", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Bugaba Legends", "alias": "", "sigla": "BL", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 23, "g": 17, "e": 2, "p": 4, "pct": 76.8, "finMI": 0, "finRiv": 0}, "ef": {"ser": 9, "g": 7, "e": 1, "p": 1, "pct": 81.5, "vsg": 45, "vse": 18, "vsp": 26, "gf": 159, "gc": 113, "dif": 46, "finMI": 0, "finRiv": 0}, "pes": {"ser": 14, "g": 10, "e": 1, "p": 3, "pct": 73.8, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "FelipeMj", "pj": 7, "pg": 6, "pe": 1, "pp": 0, "pct": 90.5}, {"n": "David Osorio", "pj": 5, "pg": 4, "pe": 1, "pp": 0, "pct": 86.7}, {"n": "Yori", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Diego Fabian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian N.", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Pato", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}], "figurasRivalEF": [{"n": "Menarco", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Manuel. A", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Darin", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}, {"n": "Jesus", "pj": 6, "pg": 3, "pe": 0, "pp": 3, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Sayang", "alias": "", "sigla": "S", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 23, "g": 17, "e": 1, "p": 5, "pct": 75.4, "finMI": 0, "finRiv": 0}, "ef": {"ser": 8, "g": 6, "e": 1, "p": 1, "pct": 79.2, "vsg": 22, "vse": 3, "vsp": 15, "gf": 103, "gc": 79, "dif": 24, "finMI": 0, "finRiv": 0}, "pes": {"ser": 15, "g": 11, "e": 0, "p": 4, "pct": 73.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Diego K", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Brayan C", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jhonatan Cardona", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Seat", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Farley", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Karrillo", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Jesus", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}, {"n": "Anderson", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Crazthack", "alias": "", "sigla": "C", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 22, "g": 11, "e": 2, "p": 9, "pct": 53.0, "finMI": 0, "finRiv": 0}, "ef": {"ser": 13, "g": 5, "e": 1, "p": 7, "pct": 41.0, "vsg": 44, "vse": 25, "vsp": 55, "gf": 169, "gc": 206, "dif": -37, "finMI": 0, "finRiv": 0}, "pes": {"ser": 9, "g": 6, "e": 1, "p": 2, "pct": 70.4, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Andryck", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo B", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Cris Riquelme", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Thallys Xavier", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Fernando Alonso", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasRivalEF": [{"n": "Miguel", "pj": 11, "pg": 10, "pe": 0, "pp": 1, "pct": 90.9}, {"n": "Nacho", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Chris", "pj": 11, "pg": 5, "pe": 3, "pp": 3, "pct": 54.5}, {"n": "Gely", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Calr", "pj": 6, "pg": 3, "pe": 3, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Black Legends", "alias": "", "sigla": "BL", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 21, "g": 13, "e": 1, "p": 7, "pct": 63.5, "finMI": 1, "finRiv": 1}, "ef": {"ser": 21, "g": 13, "e": 1, "p": 7, "pct": 63.5, "vsg": 65, "vse": 18, "vsp": 47, "gf": 227, "gc": 204, "dif": 23, "finMI": 1, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Pedrinho", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Ariel N", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Luis David", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Samuel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Vergara", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Abdiel", "pj": 5, "pg": 3, "pe": 0, "pp": 2, "pct": 60.0}], "figurasRivalEF": [{"n": "Lukas", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pulgar", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Black Momo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Johnnis", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Dudu", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "GOAT FC", "alias": "", "sigla": "GF", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 21, "g": 12, "e": 4, "p": 5, "pct": 63.5, "finMI": 1, "finRiv": 0}, "ef": {"ser": 21, "g": 12, "e": 4, "p": 5, "pct": 63.5, "vsg": 51, "vse": 14, "vsp": 34, "gf": 181, "gc": 154, "dif": 27, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Alan Amarilla", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pedrinho", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "FelipeMj", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Axel", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Base", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jhonatan Cardona", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Pops", "pj": 9, "pg": 5, "pe": 0, "pp": 4, "pct": 55.6}, {"n": "Lucas", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Guichard", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Olivier", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Yungstrap", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Skullbreaker", "alias": "", "sigla": "S", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 20, "g": 12, "e": 3, "p": 5, "pct": 65.0, "finMI": 1, "finRiv": 0}, "ef": {"ser": 20, "g": 12, "e": 3, "p": 5, "pct": 65.0, "vsg": 57, "vse": 21, "vsp": 36, "gf": 231, "gc": 173, "dif": 58, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Diego K", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Blackwhite", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "William", "pj": 6, "pg": 3, "pe": 3, "pp": 0, "pct": 66.7}, {"n": "Jairo C", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nacho", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Rique", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Nacho", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luchito", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Juaned", "pj": 8, "pg": 4, "pe": 2, "pp": 2, "pct": 58.3}, {"n": "Luis", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Orlando", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "TM Persas", "alias": "", "sigla": "TP", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 18, "g": 15, "e": 3, "p": 0, "pct": 88.9, "finMI": 1, "finRiv": 0}, "ef": {"ser": 18, "g": 15, "e": 3, "p": 0, "pct": 88.9, "vsg": 58, "vse": 13, "vsp": 22, "gf": 207, "gc": 115, "dif": 92, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Joel Ac", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Gu1", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Andres", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Axel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jairo C", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Gabriel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gerson", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Cristian", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Leitho", "pj": 5, "pg": 2, "pe": 0, "pp": 3, "pct": 40.0}, {"n": "Lenin", "pj": 3, "pg": 1, "pe": 1, "pp": 1, "pct": 44.4}], "figurasPES": [], "figurasRival": []}, {"nombre": "Dragon Legends", "alias": "", "sigla": "DL", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 18, "g": 16, "e": 0, "p": 2, "pct": 88.9, "finMI": 0, "finRiv": 0}, "ef": {"ser": 5, "g": 5, "e": 0, "p": 0, "pct": 100.0, "vsg": 23, "vse": 4, "vsp": 12, "gf": 68, "gc": 50, "dif": 18, "finMI": 0, "finRiv": 0}, "pes": {"ser": 13, "g": 11, "e": 0, "p": 2, "pct": 84.6, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Karlos S", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Brayan C", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Joel Ac", "pj": 5, "pg": 3, "pe": 2, "pp": 0, "pct": 73.3}, {"n": "Fernando", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jhonatan Cardona", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pedrinho", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Abdiel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Dukuray", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pablo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alberto", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "Annihilators", "alias": "", "sigla": "A", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 18, "g": 13, "e": 1, "p": 4, "pct": 74.1, "finMI": 0, "finRiv": 0}, "ef": {"ser": 18, "g": 13, "e": 1, "p": 4, "pct": 74.1, "vsg": 62, "vse": 31, "vsp": 43, "gf": 214, "gc": 178, "dif": 36, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Angel V", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "JV", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Thannyson", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}, {"n": "Maykol", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Chriss R", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Sebastian N.", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Karlos S", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasRivalEF": [{"n": "Juárez", "pj": 5, "pg": 4, "pe": 1, "pp": 0, "pct": 86.7}, {"n": "Diego", "pj": 6, "pg": 4, "pe": 2, "pp": 0, "pct": 77.8}, {"n": "MAX", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Alonso", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Dozy", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Atletas Canábicos", "alias": "", "sigla": "AC", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 17, "g": 13, "e": 2, "p": 2, "pct": 80.4, "finMI": 2, "finRiv": 1}, "ef": {"ser": 17, "g": 13, "e": 2, "p": 2, "pct": 80.4, "vsg": 58, "vse": 10, "vsp": 29, "gf": 211, "gc": 151, "dif": 60, "finMI": 2, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Wilson Reyes", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Seat", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Blackwhite", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Exe", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Base", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Moisesspty", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Juan", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Moises", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Gaby", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Moisespty", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Guerreros (GRS)", "alias": "", "sigla": "G(", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 17, "g": 9, "e": 1, "p": 7, "pct": 54.9, "finMI": 1, "finRiv": 0}, "ef": {"ser": 17, "g": 9, "e": 1, "p": 7, "pct": 54.9, "vsg": 52, "vse": 19, "vsp": 48, "gf": 190, "gc": 173, "dif": 17, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Dhiego N", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nik", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Axel", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Luis David", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Thannyson", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Paltozo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gu1", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Cayo", "pj": 11, "pg": 5, "pe": 6, "pp": 0, "pct": 63.6}, {"n": "Doony", "pj": 12, "pg": 6, "pe": 3, "pp": 3, "pct": 58.3}, {"n": "Danielo", "pj": 5, "pg": 4, "pe": 1, "pp": 0, "pct": 86.7}, {"n": "Hariel", "pj": 12, "pg": 6, "pe": 0, "pp": 6, "pct": 50.0}, {"n": "Adams", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Death Attack", "alias": "", "sigla": "DA", "era": "Solo eF", "rivalidadId": "death-attack", "logo": "assets/rival-death-attack.jpg", "notaGlobal": "", "global": {"ser": 16, "g": 12, "e": 2, "p": 2, "pct": 79.2, "finMI": 1, "finRiv": 0}, "ef": {"ser": 16, "g": 12, "e": 2, "p": 2, "pct": 79.2, "vsg": 49, "vse": 5, "vsp": 22, "gf": 151, "gc": 107, "dif": 44, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Dhiego N", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pastrana", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Rique", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Diego Fabian", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Alan Amarilla", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Alejandro", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Akir", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gabriel", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Mendonca", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Will", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}], "figurasPES": [], "figurasRival": ["Kaio", "Sotto", "Mendonca", "Titinho", "Gabriel P", "Will"]}, {"nombre": "Clandestino", "alias": "", "sigla": "C", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 15, "g": 11, "e": 0, "p": 4, "pct": 73.3, "finMI": 2, "finRiv": 0}, "ef": {"ser": 15, "g": 11, "e": 0, "p": 4, "pct": 73.3, "vsg": 48, "vse": 19, "vsp": 31, "gf": 167, "gc": 131, "dif": 36, "finMI": 2, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Dhiego N", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "GB7", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Blackwhite", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Diego Fabian", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pineda", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Arthur", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Nicolas", "pj": 9, "pg": 5, "pe": 3, "pp": 1, "pct": 66.7}, {"n": "Alan", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Fernando", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}, {"n": "Ariza", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Daniel V", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "The Kings", "alias": "", "sigla": "TK", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 15, "g": 10, "e": 1, "p": 4, "pct": 68.9, "finMI": 1, "finRiv": 0}, "ef": {"ser": 15, "g": 10, "e": 1, "p": 4, "pct": 68.9, "vsg": 42, "vse": 8, "vsp": 28, "gf": 172, "gc": 128, "dif": 44, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "David Osorio", "pj": 8, "pg": 6, "pe": 0, "pp": 2, "pct": 75.0}, {"n": "Diego K", "pj": 10, "pg": 5, "pe": 3, "pp": 2, "pct": 60.0}, {"n": "Alan Amarilla", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Joel Ac", "pj": 7, "pg": 4, "pe": 2, "pp": 1, "pct": 66.7}, {"n": "Gu1", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Richard", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}], "figurasRivalEF": [{"n": "Ponassi", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Javier", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "David", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Rafa", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Diego", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Egyptian Wolf", "alias": "", "sigla": "EW", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 14, "g": 11, "e": 2, "p": 1, "pct": 83.3, "finMI": 0, "finRiv": 0}, "ef": {"ser": 7, "g": 7, "e": 0, "p": 0, "pct": 100.0, "vsg": 39, "vse": 7, "vsp": 6, "gf": 135, "gc": 54, "dif": 81, "finMI": 0, "finRiv": 0}, "pes": {"ser": 7, "g": 4, "e": 2, "p": 1, "pct": 66.7, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Karlos S", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nico", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gabriel Souza", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian N.", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Fabio Decoud", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Edwin", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Abdiel", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Sergio", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Cazadores", "alias": "", "sigla": "C", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 14, "g": 11, "e": 0, "p": 3, "pct": 78.6, "finMI": 1, "finRiv": 0}, "ef": {"ser": 6, "g": 4, "e": 0, "p": 2, "pct": 66.7, "vsg": 26, "vse": 19, "vsp": 14, "gf": 91, "gc": 76, "dif": 15, "finMI": 1, "finRiv": 0}, "pes": {"ser": 8, "g": 7, "e": 0, "p": 1, "pct": 87.5, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Gabriel Souza", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 6, "pg": 3, "pe": 2, "pp": 1, "pct": 61.1}, {"n": "Karlos S", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo B", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Caique", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nik", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Saimer", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Joaquin", "pj": 11, "pg": 5, "pe": 2, "pp": 4, "pct": 51.5}, {"n": "Wicho", "pj": 11, "pg": 5, "pe": 2, "pp": 4, "pct": 51.5}, {"n": "SÁ", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Sudametrica", "alias": "", "sigla": "S", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 14, "g": 9, "e": 2, "p": 3, "pct": 69.0, "finMI": 0, "finRiv": 0}, "ef": {"ser": 14, "g": 9, "e": 2, "p": 3, "pct": 69.0, "vsg": 33, "vse": 19, "vsp": 21, "gf": 118, "gc": 99, "dif": 19, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Jairo C", "pj": 5, "pg": 3, "pe": 2, "pp": 0, "pct": 73.3}, {"n": "Abdiel", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Gu1", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "William", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Ariel N", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Edwin Glez", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Jhosep", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Bley T", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}, {"n": "Victor", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Steven", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Groove Street", "alias": "", "sigla": "GS", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 13, "g": 10, "e": 1, "p": 2, "pct": 79.5, "finMI": 0, "finRiv": 0}, "ef": {"ser": 8, "g": 5, "e": 1, "p": 2, "pct": 66.7, "vsg": 37, "vse": 15, "vsp": 24, "gf": 138, "gc": 111, "dif": 27, "finMI": 0, "finRiv": 0}, "pes": {"ser": 5, "g": 5, "e": 0, "p": 0, "pct": 100.0, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Alvaro", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Iuri Campelo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Karlos S", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Joss", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Linerte", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Yahir", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Privado", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Teremar Massive", "alias": "", "sigla": "TM", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 13, "g": 8, "e": 1, "p": 4, "pct": 64.1, "finMI": 0, "finRiv": 0}, "ef": {"ser": 9, "g": 6, "e": 0, "p": 3, "pct": 66.7, "vsg": 40, "vse": 14, "vsp": 31, "gf": 137, "gc": 139, "dif": -2, "finMI": 0, "finRiv": 0}, "pes": {"ser": 4, "g": 2, "e": 1, "p": 1, "pct": 58.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Belman", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "CS", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian N.", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Victor", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "David", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Jose Jiménez", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Yeral", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "La Cantera", "alias": "", "sigla": "LC", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 12, "g": 10, "e": 1, "p": 1, "pct": 86.1, "finMI": 1, "finRiv": 0}, "ef": {"ser": 12, "g": 10, "e": 1, "p": 1, "pct": 86.1, "vsg": 59, "vse": 22, "vsp": 34, "gf": 208, "gc": 148, "dif": 60, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "FelipeMj", "pj": 8, "pg": 6, "pe": 2, "pp": 0, "pct": 83.3}, {"n": "Karlos S", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Luis David", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Maykol", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasRivalEF": [{"n": "Camilo", "pj": 15, "pg": 8, "pe": 3, "pp": 4, "pct": 60.0}, {"n": "Keider", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pulga", "pj": 6, "pg": 3, "pe": 2, "pp": 1, "pct": 61.1}, {"n": "Luis", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Ander", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Toronto", "alias": "", "sigla": "T", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 12, "g": 5, "e": 2, "p": 5, "pct": 47.2, "finMI": 1, "finRiv": 0}, "ef": {"ser": 12, "g": 5, "e": 2, "p": 5, "pct": 47.2, "vsg": 31, "vse": 7, "vsp": 26, "gf": 118, "gc": 105, "dif": 13, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 6, "pg": 4, "pe": 0, "pp": 2, "pct": 66.7}, {"n": "Luccas", "pj": 6, "pg": 4, "pe": 0, "pp": 2, "pct": 66.7}, {"n": "Exe", "pj": 6, "pg": 4, "pe": 0, "pp": 2, "pct": 66.7}, {"n": "David Osorio", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Panda", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Richard", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasRivalEF": [{"n": "Victor", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "TM Leñadores", "alias": "", "sigla": "TL", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 10, "g": 7, "e": 2, "p": 1, "pct": 76.7, "finMI": 1, "finRiv": 0}, "ef": {"ser": 10, "g": 7, "e": 2, "p": 1, "pct": 76.7, "vsg": 28, "vse": 8, "vsp": 13, "gf": 118, "gc": 80, "dif": 38, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jhonatan Cardona", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego K", "pj": 5, "pg": 3, "pe": 2, "pp": 0, "pct": 73.3}, {"n": "Josue V", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Theylor", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Juampi", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Carlos", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Mateus", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Lions of War", "alias": "", "sigla": "LOW", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 10, "g": 7, "e": 1, "p": 2, "pct": 73.3, "finMI": 0, "finRiv": 1}, "ef": {"ser": 6, "g": 4, "e": 0, "p": 2, "pct": 66.7, "vsg": 24, "vse": 7, "vsp": 18, "gf": 121, "gc": 90, "dif": 31, "finMI": 0, "finRiv": 1}, "pes": {"ser": 4, "g": 3, "e": 1, "p": 0, "pct": 83.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Byron", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Sebastian N.", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Luis David", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "LV7", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Hector Gauto", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Ricardo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Angel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Bruno", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Keith", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "LEGOP", "alias": "", "sigla": "L", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 7, "g": 5, "e": 1, "p": 1, "pct": 76.2, "finMI": 0, "finRiv": 0}, "ef": {"ser": 7, "g": 5, "e": 1, "p": 1, "pct": 76.2, "vsg": 31, "vse": 12, "vsp": 21, "gf": 109, "gc": 86, "dif": 23, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Renato", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Belman", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Alvaro", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Luis David", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Fabian", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Johnnis", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasRivalEF": [{"n": "Jeferson", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Juligol", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Edgar", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Chris", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "El Congreso", "alias": "", "sigla": "EC", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 6, "g": 5, "e": 0, "p": 1, "pct": 83.3, "finMI": 0, "finRiv": 0}, "ef": {"ser": 6, "g": 5, "e": 0, "p": 1, "pct": 83.3, "vsg": 25, "vse": 2, "vsp": 14, "gf": 91, "gc": 66, "dif": 25, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Kev", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Diego K", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Jhonatan Cardona", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Exe", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Benja", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Joseph", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Walter", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "John", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Latasia", "alias": "", "sigla": "L", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 6, "g": 5, "e": 0, "p": 1, "pct": 83.3, "finMI": 1, "finRiv": 0}, "ef": {"ser": 6, "g": 5, "e": 0, "p": 1, "pct": 83.3, "vsg": 19, "vse": 4, "vsp": 8, "gf": 54, "gc": 35, "dif": 19, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Diego K", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Richard", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Andres", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "JoseAT", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Enyer", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Nezu", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Neymar", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Lanzini", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Legion of Kings", "alias": "", "sigla": "LOK", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 6, "g": 3, "e": 0, "p": 3, "pct": 50.0, "finMI": 0, "finRiv": 0}, "ef": {"ser": 6, "g": 3, "e": 0, "p": 3, "pct": 50.0, "vsg": 22, "vse": 9, "vsp": 21, "gf": 93, "gc": 89, "dif": 4, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Pato", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Karlos S", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gabriel Souza", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian N.", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "LV7", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasRivalEF": [{"n": "Bastian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jairo", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Gabriel", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Vinijr", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "PrimeSquad", "alias": "", "sigla": "P", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 5, "g": 4, "e": 1, "p": 0, "pct": 86.7, "finMI": 2, "finRiv": 0}, "ef": {"ser": 5, "g": 4, "e": 1, "p": 0, "pct": 86.7, "vsg": 13, "vse": 1, "vsp": 5, "gf": 35, "gc": 20, "dif": 15, "finMI": 2, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Luccas", "pj": 3, "pg": 1, "pe": 2, "pp": 0, "pct": 55.6}, {"n": "Diego K", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}, {"n": "Andres", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasRivalEF": [{"n": "George", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Zill", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Top Performance", "alias": "", "sigla": "TP", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 5, "g": 3, "e": 2, "p": 0, "pct": 73.3, "finMI": 1, "finRiv": 0}, "ef": {"ser": 5, "g": 3, "e": 2, "p": 0, "pct": 73.3, "vsg": 14, "vse": 1, "vsp": 4, "gf": 37, "gc": 22, "dif": 15, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Seat", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}, {"n": "Alan Amarilla", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Andres", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Joel Ac", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Piero", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Serisawa", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Yonatan", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Isabella", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Latam Stars", "alias": "", "sigla": "LS", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 5, "g": 3, "e": 1, "p": 1, "pct": 66.7, "finMI": 0, "finRiv": 0}, "ef": {"ser": 5, "g": 3, "e": 1, "p": 1, "pct": 66.7, "vsg": 12, "vse": 3, "vsp": 7, "gf": 43, "gc": 38, "dif": 5, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Gabriel Souza", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Aldo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Blackwhite", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Ronaldo", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "William", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Braigton", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasRivalEF": [{"n": "Piero", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Willy", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Ignacio", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Carlos", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Red Shot", "alias": "", "sigla": "RS", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 4, "g": 4, "e": 0, "p": 0, "pct": 100.0, "finMI": 0, "finRiv": 0}, "ef": {"ser": 4, "g": 4, "e": 0, "p": 0, "pct": 100.0, "vsg": 15, "vse": 2, "vsp": 4, "gf": 47, "gc": 30, "dif": 17, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Aldo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Seat", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jes", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Panda", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Obando", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Richard", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Jeremy", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Jhoel", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "VictorZB", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Lucas", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "SKUR", "alias": "", "sigla": "S", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 4, "g": 4, "e": 0, "p": 0, "pct": 100.0, "finMI": 3, "finRiv": 0}, "ef": {"ser": 4, "g": 4, "e": 0, "p": 0, "pct": 100.0, "vsg": 9, "vse": 1, "vsp": 0, "gf": 24, "gc": 11, "dif": 13, "finMI": 3, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luiz Nub", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "JoseAT", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Andres", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Abdiel", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Fabiano", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Dr Vicco", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Solayman", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}]},
+  historialClanes: {"resumen": {"global": {"clanes": 67, "series": 2702, "g": 1672, "e": 236, "p": 794, "pct": 64.8, "favor": 63}, "ef": {"clanes": 66, "series": 2065, "g": 1265, "e": 185, "p": 615, "pct": 64.2, "favor": 60, "vsTot": 13419, "vsG": 6403, "vsE": 2300, "vsP": 4716, "gf": 23141, "gc": 19493, "dif": 3648, "finales": 314, "titulos": 207, "subcamp": 107, "efFinales": 65.9, "defPJ": 143, "defPG": 87, "defPct": 60.8}, "pes": {"clanes": 26, "series": 608, "g": 395, "e": 44, "p": 169, "pct": 67.4, "favor": 26}, "efPorAnio": [{"anio": 2023, "series": 286, "g": 172, "e": 21, "p": 93, "pct": 62.6, "vsTot": 2678, "gf": 4245, "gc": 3829, "dif": 416, "defPJ": 9, "defPG": 6, "finales": 16, "titulos": 16}, {"anio": 2024, "series": 650, "g": 388, "e": 49, "p": 213, "pct": 62.2, "vsTot": 4728, "gf": 7515, "gc": 6366, "dif": 1149, "defPJ": 48, "defPG": 30, "finales": 56, "titulos": 56}, {"anio": 2025, "series": 829, "g": 519, "e": 85, "p": 225, "pct": 66.0, "vsTot": 4488, "gf": 8263, "gc": 6752, "dif": 1511, "defPJ": 59, "defPG": 34, "finales": 102, "titulos": 102}, {"anio": 2026, "series": 300, "g": 186, "e": 30, "p": 84, "pct": 65.3, "vsTot": 1525, "gf": 3118, "gc": 2546, "dif": 572, "defPJ": 27, "defPG": 17, "finales": 33, "titulos": 33}]}, "clanes": [{"nombre": "Black Leyends", "alias": "", "sigla": "BKL", "era": "PES + eF", "rivalidadId": "black-leyends", "logo": "assets/rival-black-leyends.jpg", "notaGlobal": "Archivo histórico completo (incluye cruces previos a jul. 2023)", "global": {"ser": 148, "g": 71, "e": 15, "p": 62, "pct": 51.4, "finMI": 21, "finRiv": 14}, "ef": {"ser": 31, "g": 19, "e": 2, "p": 10, "pct": 63.4, "vsg": 111, "vse": 57, "vsp": 89, "gf": 394, "gc": 368, "dif": 26, "finMI": 2, "finRiv": 0}, "pes": {"ser": 91, "g": 44, "e": 7, "p": 40, "pct": 50.9, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Josue V", "pj": 10, "pg": 7, "pe": 1, "pp": 2, "pct": 73.3}, {"n": "Paltozo", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 7, "pg": 4, "pe": 2, "pp": 1, "pct": 66.7}, {"n": "Nik", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Marcos Vasquez", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Luccas", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasRivalEF": [{"n": "Paltozo", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Yvl", "pj": 13, "pg": 6, "pe": 3, "pp": 4, "pct": 53.8}, {"n": "Fabian C", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Dary", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Aczino", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Valmir", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}], "figurasPES": ["David Osorio", "Quintero", "Sebastian N.", "FelipeMj", "Joel Ac", "Ayman", "Luis David", "Josue V"], "figurasRival": ["Arellano", "Paltozo", "Samuel", "Dary Werner", "Brian A", "Juan Jimenez", "Kelly", "Guiguiba"]}, {"nombre": "Niupi Team", "alias": "", "sigla": "NT", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 141, "g": 83, "e": 13, "p": 45, "pct": 61.9, "finMI": 9, "finRiv": 3}, "ef": {"ser": 102, "g": 57, "e": 9, "p": 36, "pct": 58.8, "vsg": 271, "vse": 86, "vsp": 227, "gf": 992, "gc": 906, "dif": 86, "finMI": 7, "finRiv": 3}, "pes": {"ser": 39, "g": 26, "e": 4, "p": 9, "pct": 70.1, "finMI": 2, "finRiv": 0}, "figurasEF": [{"n": "Jhonatan Cardona", "pj": 14, "pg": 11, "pe": 0, "pp": 3, "pct": 78.6}, {"n": "Fernando", "pj": 12, "pg": 8, "pe": 3, "pp": 1, "pct": 75.0}, {"n": "Joel Ac", "pj": 15, "pg": 9, "pe": 2, "pp": 4, "pct": 64.4}, {"n": "Alan Amarilla", "pj": 15, "pg": 9, "pe": 2, "pp": 4, "pct": 64.4}, {"n": "Pato", "pj": 6, "pg": 6, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 7, "pg": 6, "pe": 1, "pp": 0, "pct": 90.5}, {"n": "Nik", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Gu1", "pj": 12, "pg": 7, "pe": 0, "pp": 5, "pct": 58.3}], "figurasRivalEF": [{"n": "Jairo", "pj": 16, "pg": 9, "pe": 1, "pp": 6, "pct": 58.3}, {"n": "Bryan", "pj": 7, "pg": 6, "pe": 1, "pp": 0, "pct": 90.5}, {"n": "Canoles", "pj": 12, "pg": 7, "pe": 2, "pp": 3, "pct": 63.9}, {"n": "Alejandro", "pj": 17, "pg": 8, "pe": 2, "pp": 7, "pct": 51.0}, {"n": "Suricato", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Leo", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}], "figurasPES": [], "figurasRival": []}, {"nombre": "Ragnarok", "alias": "", "sigla": "RGK", "era": "PES + eF", "rivalidadId": "ragnarok", "logo": "assets/rival-ragnarok.jpg", "notaGlobal": "Archivo histórico completo (incluye era Olympus y previos a jul. 2023)", "global": {"ser": 132, "g": 67, "e": 9, "p": 56, "pct": 53.0, "finMI": 15, "finRiv": 12}, "ef": {"ser": 81, "g": 35, "e": 4, "p": 42, "pct": 44.9, "vsg": 190, "vse": 105, "vsp": 228, "gf": 714, "gc": 770, "dif": -56, "finMI": 4, "finRiv": 11}, "pes": {"ser": 48, "g": 28, "e": 4, "p": 16, "pct": 61.1, "finMI": 8, "finRiv": 2}, "figurasEF": [{"n": "Brayan C", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Belman", "pj": 13, "pg": 7, "pe": 2, "pp": 4, "pct": 59.0}, {"n": "Jessinho", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Arthur", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "JV", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Gustavo D", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Gu1", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}], "figurasRivalEF": [{"n": "Juninho", "pj": 40, "pg": 28, "pe": 7, "pp": 5, "pct": 75.8}, {"n": "Alexandre", "pj": 42, "pg": 24, "pe": 10, "pp": 8, "pct": 65.1}, {"n": "Diego A", "pj": 22, "pg": 18, "pe": 3, "pp": 1, "pct": 86.4}, {"n": "Shem", "pj": 23, "pg": 18, "pe": 1, "pp": 4, "pct": 79.7}, {"n": "Khevin", "pj": 17, "pg": 13, "pe": 2, "pp": 2, "pct": 80.4}, {"n": "Pedro", "pj": 12, "pg": 9, "pe": 1, "pp": 2, "pct": 77.8}], "figurasPES": ["Jhonatan Cardona", "FelipeMj", "Quintero", "Blackwhite", "Eraldinho", "Pedrinho", "Belman", "Joel Ac", "Brayan C"], "figurasRival": ["Juninho", "Oigres", "Medrado", "Alexandre", "Liu", "Jairo C", "Nicolas H", "Pedro"]}, {"nombre": "Falcons", "alias": "", "sigla": "F", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 118, "g": 92, "e": 11, "p": 15, "pct": 81.1, "finMI": 2, "finRiv": 0}, "ef": {"ser": 118, "g": 92, "e": 11, "p": 15, "pct": 81.1, "vsg": 391, "vse": 129, "vsp": 178, "gf": 1410, "gc": 898, "dif": 512, "finMI": 2, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Blackwhite", "pj": 20, "pg": 14, "pe": 1, "pp": 5, "pct": 71.7}, {"n": "Luccas", "pj": 13, "pg": 11, "pe": 1, "pp": 1, "pct": 87.2}, {"n": "Nik", "pj": 9, "pg": 9, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 11, "pg": 9, "pe": 2, "pp": 0, "pct": 87.9}, {"n": "Pedrinho", "pj": 13, "pg": 9, "pe": 3, "pp": 1, "pct": 76.9}, {"n": "Diego K", "pj": 19, "pg": 10, "pe": 4, "pp": 5, "pct": 59.6}, {"n": "Dhiego N", "pj": 8, "pg": 7, "pe": 1, "pp": 0, "pct": 91.7}, {"n": "Fernando", "pj": 10, "pg": 7, "pe": 3, "pp": 0, "pct": 80.0}], "figurasRivalEF": [{"n": "Luis", "pj": 31, "pg": 16, "pe": 4, "pp": 11, "pct": 55.9}, {"n": "Camilo", "pj": 15, "pg": 7, "pe": 2, "pp": 6, "pct": 51.1}, {"n": "Gustavo", "pj": 8, "pg": 4, "pe": 3, "pp": 1, "pct": 62.5}, {"n": "Dudu", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Lelin", "pj": 5, "pg": 3, "pe": 0, "pp": 2, "pct": 60.0}, {"n": "Moura", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "Darkness Spartans", "alias": "", "sigla": "DAS", "era": "Solo eF", "rivalidadId": "darkness-spartans", "logo": "assets/rival-darkness-spartans.jpg", "notaGlobal": "", "global": {"ser": 105, "g": 54, "e": 11, "p": 40, "pct": 54.9, "finMI": 15, "finRiv": 13}, "ef": {"ser": 105, "g": 54, "e": 11, "p": 40, "pct": 54.9, "vsg": 264, "vse": 125, "vsp": 257, "gf": 1161, "gc": 1105, "dif": 56, "finMI": 12, "finRiv": 13}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 34, "pg": 18, "pe": 7, "pp": 9, "pct": 59.8}, {"n": "Joel Ac", "pj": 24, "pg": 13, "pe": 3, "pp": 8, "pct": 58.3}, {"n": "Jhonatan Cardona", "pj": 14, "pg": 7, "pe": 3, "pp": 4, "pct": 57.1}, {"n": "Abdiel", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 10, "pg": 5, "pe": 5, "pp": 0, "pct": 66.7}, {"n": "Belman", "pj": 9, "pg": 5, "pe": 2, "pp": 2, "pct": 63.0}, {"n": "Pedrinho", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Andres", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}], "figurasRivalEF": [{"n": "Juan", "pj": 37, "pg": 24, "pe": 4, "pp": 9, "pct": 68.5}, {"n": "Jason", "pj": 21, "pg": 12, "pe": 6, "pp": 3, "pct": 66.7}, {"n": "Kaio", "pj": 19, "pg": 12, "pe": 2, "pp": 5, "pct": 66.7}, {"n": "Will", "pj": 14, "pg": 7, "pe": 4, "pp": 3, "pct": 59.5}, {"n": "Nicocavs", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nico", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}], "figurasPES": [], "figurasRival": ["Juan", "Nicocavs", "Luckz", "Navas", "Kaio", "Patukzn", "Jeffry", "Theylor"]}, {"nombre": "Indestructibles", "alias": "", "sigla": "I", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 104, "g": 60, "e": 6, "p": 38, "pct": 59.6, "finMI": 6, "finRiv": 4}, "ef": {"ser": 104, "g": 60, "e": 6, "p": 38, "pct": 59.6, "vsg": 323, "vse": 149, "vsp": 271, "gf": 1164, "gc": 1093, "dif": 71, "finMI": 6, "finRiv": 4}, "pes": null, "figurasEF": [{"n": "Eraldinho", "pj": 23, "pg": 14, "pe": 4, "pp": 5, "pct": 66.7}, {"n": "Pedrinho", "pj": 20, "pg": 11, "pe": 5, "pp": 4, "pct": 63.3}, {"n": "Nik", "pj": 14, "pg": 9, "pe": 2, "pp": 3, "pct": 69.0}, {"n": "Alan Amarilla", "pj": 16, "pg": 8, "pe": 4, "pp": 4, "pct": 58.3}, {"n": "Dhiego N", "pj": 11, "pg": 7, "pe": 2, "pp": 2, "pct": 69.7}, {"n": "Blackwhite", "pj": 12, "pg": 7, "pe": 2, "pp": 3, "pct": 63.9}, {"n": "LV7", "pj": 8, "pg": 6, "pe": 0, "pp": 2, "pct": 75.0}, {"n": "Luccas", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Cárdenas", "pj": 16, "pg": 13, "pe": 0, "pp": 3, "pct": 81.2}, {"n": "Mago", "pj": 15, "pg": 8, "pe": 5, "pp": 2, "pct": 64.4}, {"n": "Carlos Leon", "pj": 12, "pg": 8, "pe": 0, "pp": 4, "pct": 66.7}, {"n": "Fabricio", "pj": 11, "pg": 7, "pe": 1, "pp": 3, "pct": 66.7}, {"n": "Pastrana", "pj": 8, "pg": 6, "pe": 0, "pp": 2, "pct": 75.0}, {"n": "Nik", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}], "figurasPES": [], "figurasRival": []}, {"nombre": "Shelby", "alias": "", "sigla": "SHB", "era": "PES + eF", "rivalidadId": "shelby", "logo": "assets/rival-shelby.jpg", "notaGlobal": "", "global": {"ser": 93, "g": 49, "e": 7, "p": 37, "pct": 55.2, "finMI": 4, "finRiv": 5}, "ef": {"ser": 64, "g": 31, "e": 4, "p": 29, "pct": 50.5, "vsg": 188, "vse": 80, "vsp": 181, "gf": 689, "gc": 662, "dif": 27, "finMI": 3, "finRiv": 3}, "pes": {"ser": 29, "g": 18, "e": 3, "p": 8, "pct": 65.5, "finMI": 1, "finRiv": 3}, "figurasEF": [{"n": "Luccas", "pj": 17, "pg": 10, "pe": 1, "pp": 6, "pct": 60.8}, {"n": "Joel Ac", "pj": 13, "pg": 8, "pe": 3, "pp": 2, "pct": 69.2}, {"n": "FelipeMj", "pj": 13, "pg": 8, "pe": 2, "pp": 3, "pct": 66.7}, {"n": "Jairo C", "pj": 6, "pg": 6, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Seat", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}, {"n": "Luis David", "pj": 9, "pg": 6, "pe": 0, "pp": 3, "pct": 66.7}, {"n": "Gu1", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Nico", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}], "figurasRivalEF": [{"n": "Luckz", "pj": 13, "pg": 10, "pe": 0, "pp": 3, "pct": 76.9}, {"n": "Diego", "pj": 10, "pg": 7, "pe": 1, "pp": 2, "pct": 73.3}, {"n": "Pietrø", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Leo", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "One", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Criss", "pj": 12, "pg": 5, "pe": 3, "pp": 4, "pct": 50.0}], "figurasPES": ["Karlos S", "Obando", "Luis David", "FelipeMj", "Blackwhite", "David Osorio", "Exe", "Bruninho"], "figurasRival": ["Mago", "Diego Muniz", "Roney", "One", "Leo", "Mayorquin", "Andrés G", "Luckz"]}, {"nombre": "SOW", "alias": "", "sigla": "S", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 88, "g": 45, "e": 7, "p": 36, "pct": 53.8, "finMI": 2, "finRiv": 4}, "ef": {"ser": 88, "g": 45, "e": 7, "p": 36, "pct": 53.8, "vsg": 293, "vse": 119, "vsp": 274, "gf": 1064, "gc": 988, "dif": 76, "finMI": 2, "finRiv": 4}, "pes": null, "figurasEF": [{"n": "Pedrinho", "pj": 20, "pg": 14, "pe": 2, "pp": 4, "pct": 73.3}, {"n": "Dhiego N", "pj": 11, "pg": 9, "pe": 1, "pp": 1, "pct": 84.8}, {"n": "FelipeMj", "pj": 16, "pg": 8, "pe": 4, "pp": 4, "pct": 58.3}, {"n": "Karlos S", "pj": 11, "pg": 7, "pe": 1, "pp": 3, "pct": 66.7}, {"n": "Belman", "pj": 13, "pg": 7, "pe": 3, "pp": 3, "pct": 61.5}, {"n": "MF", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 11, "pg": 6, "pe": 2, "pp": 3, "pct": 60.6}, {"n": "Carlos SP", "pj": 5, "pg": 4, "pe": 1, "pp": 0, "pct": 86.7}], "figurasRivalEF": [{"n": "Diego Alonso", "pj": 33, "pg": 26, "pe": 4, "pp": 3, "pct": 82.8}, {"n": "Ruan", "pj": 21, "pg": 12, "pe": 2, "pp": 7, "pct": 60.3}, {"n": "Cristian", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Luis Ortiz", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Vielman", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gustagol", "pj": 12, "pg": 6, "pe": 1, "pp": 5, "pct": 52.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "LDS", "alias": "", "sigla": "L", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 83, "g": 59, "e": 8, "p": 16, "pct": 74.3, "finMI": 0, "finRiv": 0}, "ef": {"ser": 62, "g": 43, "e": 6, "p": 13, "pct": 72.6, "vsg": 213, "vse": 86, "vsp": 142, "gf": 767, "gc": 598, "dif": 169, "finMI": 0, "finRiv": 0}, "pes": {"ser": 21, "g": 16, "e": 2, "p": 3, "pct": 79.4, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Eraldinho", "pj": 10, "pg": 10, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Belman", "pj": 17, "pg": 10, "pe": 1, "pp": 6, "pct": 60.8}, {"n": "Nik", "pj": 6, "pg": 6, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Karlos S", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}, {"n": "Exe", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Luis David", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}, {"n": "Gabriel Souza", "pj": 7, "pg": 4, "pe": 3, "pp": 0, "pct": 71.4}], "figurasRivalEF": [{"n": "Dalson", "pj": 19, "pg": 11, "pe": 4, "pp": 4, "pct": 64.9}, {"n": "Jr7", "pj": 12, "pg": 7, "pe": 3, "pp": 2, "pct": 66.7}, {"n": "Julio", "pj": 13, "pg": 7, "pe": 2, "pp": 4, "pct": 59.0}, {"n": "Enrique", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}, {"n": "Manuel", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Bryan", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}], "figurasPES": [], "figurasRival": []}, {"nombre": "Furia Nocturna", "alias": "", "sigla": "FN", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 79, "g": 63, "e": 7, "p": 9, "pct": 82.7, "finMI": 2, "finRiv": 0}, "ef": {"ser": 57, "g": 46, "e": 5, "p": 6, "pct": 83.6, "vsg": 185, "vse": 62, "vsp": 79, "gf": 608, "gc": 373, "dif": 235, "finMI": 2, "finRiv": 0}, "pes": {"ser": 22, "g": 17, "e": 2, "p": 3, "pct": 80.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "David Osorio", "pj": 8, "pg": 7, "pe": 0, "pp": 1, "pct": 87.5}, {"n": "Exe", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Jhonatan Cardona", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Nik", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}, {"n": "Joel Ac", "pj": 10, "pg": 5, "pe": 4, "pp": 1, "pct": 63.3}, {"n": "Blackwhite", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Marcos Vasquez", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Pato", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Alan", "pj": 12, "pg": 7, "pe": 1, "pp": 4, "pct": 61.1}, {"n": "Kevin", "pj": 8, "pg": 3, "pe": 4, "pp": 1, "pct": 54.2}, {"n": "Josmar", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Rommel", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Potoy", "pj": 5, "pg": 2, "pe": 2, "pp": 1, "pct": 53.3}, {"n": "Goncalo", "pj": 6, "pg": 2, "pe": 3, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "New Gods", "alias": "", "sigla": "NG", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 77, "g": 56, "e": 10, "p": 11, "pct": 77.1, "finMI": 3, "finRiv": 0}, "ef": {"ser": 77, "g": 56, "e": 10, "p": 11, "pct": 77.1, "vsg": 265, "vse": 88, "vsp": 157, "gf": 917, "gc": 679, "dif": 238, "finMI": 3, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 6, "pg": 6, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "David Osorio", "pj": 9, "pg": 6, "pe": 2, "pp": 1, "pct": 74.1}, {"n": "Josue V", "pj": 7, "pg": 5, "pe": 2, "pp": 0, "pct": 81.0}, {"n": "Exe", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "William", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Belman", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "LV7", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Omar", "pj": 12, "pg": 7, "pe": 2, "pp": 3, "pct": 63.9}, {"n": "Fabián", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Daniel", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Olivera", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Gian", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Meneses", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Team Secret", "alias": "", "sigla": "TS", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 76, "g": 52, "e": 6, "p": 18, "pct": 71.1, "finMI": 2, "finRiv": 1}, "ef": {"ser": 76, "g": 52, "e": 6, "p": 18, "pct": 71.1, "vsg": 227, "vse": 77, "vsp": 145, "gf": 800, "gc": 634, "dif": 166, "finMI": 2, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Joel Ac", "pj": 12, "pg": 8, "pe": 3, "pp": 1, "pct": 75.0}, {"n": "Luccas", "pj": 10, "pg": 8, "pe": 0, "pp": 2, "pct": 80.0}, {"n": "Exe", "pj": 12, "pg": 8, "pe": 2, "pp": 2, "pct": 72.2}, {"n": "Jhonatan Cardona", "pj": 7, "pg": 6, "pe": 1, "pp": 0, "pct": 90.5}, {"n": "Dhiego N", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "FelipeMj", "pj": 8, "pg": 5, "pe": 3, "pp": 0, "pct": 75.0}, {"n": "Blackwhite", "pj": 10, "pg": 6, "pe": 0, "pp": 4, "pct": 60.0}, {"n": "William", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Raquelson", "pj": 15, "pg": 8, "pe": 4, "pp": 3, "pct": 62.2}, {"n": "David", "pj": 9, "pg": 6, "pe": 2, "pp": 1, "pct": 74.1}, {"n": "Rabelo", "pj": 10, "pg": 5, "pe": 2, "pp": 3, "pct": 56.7}, {"n": "Fran", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Deivid", "pj": 8, "pg": 4, "pe": 1, "pp": 3, "pct": 54.2}, {"n": "José C", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "MPG", "alias": "", "sigla": "M", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 71, "g": 50, "e": 6, "p": 15, "pct": 73.2, "finMI": 5, "finRiv": 2}, "ef": {"ser": 60, "g": 41, "e": 5, "p": 14, "pct": 71.1, "vsg": 188, "vse": 43, "vsp": 114, "gf": 633, "gc": 460, "dif": 173, "finMI": 5, "finRiv": 2}, "pes": {"ser": 11, "g": 9, "e": 1, "p": 1, "pct": 84.8, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Joel Ac", "pj": 16, "pg": 9, "pe": 3, "pp": 4, "pct": 62.5}, {"n": "Diego K", "pj": 10, "pg": 7, "pe": 2, "pp": 1, "pct": 76.7}, {"n": "Jairo C", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Alan Amarilla", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Luis Fernando", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 11, "pg": 5, "pe": 4, "pp": 2, "pct": 57.6}, {"n": "Criss Castro", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Karlos S", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}], "figurasRivalEF": [{"n": "Javier", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}, {"n": "Ronald", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Aldair", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "David", "pj": 11, "pg": 5, "pe": 4, "pp": 2, "pct": 57.6}, {"n": "Ramírez", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Jhonatan", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "PureSkill", "alias": "", "sigla": "PSK", "era": "PES + eF", "rivalidadId": "pureskill", "logo": "assets/rival-pureskill.jpg", "notaGlobal": "", "global": {"ser": 69, "g": 46, "e": 10, "p": 13, "pct": 71.5, "finMI": 7, "finRiv": 3}, "ef": {"ser": 41, "g": 25, "e": 8, "p": 8, "pct": 67.5, "vsg": 145, "vse": 49, "vsp": 100, "gf": 542, "gc": 466, "dif": 76, "finMI": 3, "finRiv": 2}, "pes": {"ser": 28, "g": 21, "e": 2, "p": 5, "pct": 77.4, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Luccas", "pj": 11, "pg": 9, "pe": 2, "pp": 0, "pct": 87.9}, {"n": "Nico", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "FelipeMj", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}, {"n": "Joel Ac", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Gabriel Souza", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Seat", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Anderson B", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Gustavo", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Gabriel", "pj": 12, "pg": 6, "pe": 0, "pp": 6, "pct": 50.0}, {"n": "Ilians", "pj": 10, "pg": 5, "pe": 1, "pp": 4, "pct": 53.3}, {"n": "Erick N", "pj": 11, "pg": 5, "pe": 2, "pp": 4, "pct": 51.5}, {"n": "Rick", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}], "figurasPES": ["FelipeMj", "Sebastian N.", "Diego Fabian", "Fernando", "Josue V", "Nico", "Quintero", "Nik"], "figurasRival": ["Ilians", "Mathias", "Dionisio", "Biel", "Gabriel"]}, {"nombre": "LCDP", "alias": "", "sigla": "LCDP", "era": "PES + eF", "rivalidadId": "lcdp", "logo": "assets/rival-lcdp.jpg", "notaGlobal": "", "global": {"ser": 65, "g": 37, "e": 4, "p": 24, "pct": 59.0, "finMI": 7, "finRiv": 5}, "ef": {"ser": 8, "g": 5, "e": 2, "p": 1, "pct": 70.8, "vsg": 36, "vse": 16, "vsp": 22, "gf": 88, "gc": 72, "dif": 16, "finMI": 0, "finRiv": 0}, "pes": {"ser": 57, "g": 32, "e": 2, "p": 23, "pct": 57.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Karlos S", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Diego Fabian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sergio David", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Renato", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo B", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Barbosa", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Steward", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Edu", "pj": 7, "pg": 3, "pe": 3, "pp": 1, "pct": 57.1}, {"n": "Jhonny", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": ["Gabriel Souza", "Obando", "Luis David", "Belman", "Karlos S", "Josue V", "Joel Ac", "FelipeMj"], "figurasRival": ["Andrespg", "Jhonny", "Edu", "Diegby", "Criss", "Stiven R", "David N", "Yester"]}, {"nombre": "Mictlan", "alias": "", "sigla": "M", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 64, "g": 44, "e": 5, "p": 15, "pct": 71.4, "finMI": 4, "finRiv": 1}, "ef": {"ser": 64, "g": 44, "e": 5, "p": 15, "pct": 71.4, "vsg": 200, "vse": 60, "vsp": 112, "gf": 711, "gc": 514, "dif": 197, "finMI": 4, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 10, "pg": 8, "pe": 2, "pp": 0, "pct": 86.7}, {"n": "Blackwhite", "pj": 11, "pg": 8, "pe": 2, "pp": 1, "pct": 78.8}, {"n": "Jhonatan Cardona", "pj": 9, "pg": 7, "pe": 0, "pp": 2, "pct": 77.8}, {"n": "Cesar", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Belman", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Yori", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}], "figurasRivalEF": [{"n": "Gere", "pj": 10, "pg": 6, "pe": 2, "pp": 2, "pct": 66.7}, {"n": "Cabelo", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Ademilton", "pj": 8, "pg": 4, "pe": 2, "pp": 2, "pct": 58.3}, {"n": "Santi", "pj": 6, "pg": 3, "pe": 1, "pp": 2, "pct": 55.6}, {"n": "Kevin M", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Mercado", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "Death Cadets", "alias": "", "sigla": "DC", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 62, "g": 36, "e": 3, "p": 23, "pct": 59.7, "finMI": 7, "finRiv": 3}, "ef": {"ser": 62, "g": 36, "e": 3, "p": 23, "pct": 59.7, "vsg": 192, "vse": 66, "vsp": 147, "gf": 681, "gc": 595, "dif": 86, "finMI": 7, "finRiv": 3}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 17, "pg": 14, "pe": 2, "pp": 1, "pct": 86.3}, {"n": "Luccas", "pj": 20, "pg": 13, "pe": 2, "pp": 5, "pct": 68.3}, {"n": "Abdiel", "pj": 12, "pg": 8, "pe": 1, "pp": 3, "pct": 69.4}, {"n": "Nik", "pj": 14, "pg": 8, "pe": 1, "pp": 5, "pct": 59.5}, {"n": "Dhiego N", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Joel Ac", "pj": 12, "pg": 7, "pe": 0, "pp": 5, "pct": 58.3}, {"n": "Blackwhite", "pj": 10, "pg": 6, "pe": 0, "pp": 4, "pct": 60.0}, {"n": "Luiz Nub", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "KM", "pj": 20, "pg": 11, "pe": 2, "pp": 7, "pct": 58.3}, {"n": "Omar", "pj": 9, "pg": 6, "pe": 1, "pp": 2, "pct": 70.4}, {"n": "Manu", "pj": 15, "pg": 7, "pe": 2, "pp": 6, "pct": 51.1}, {"n": "Victor", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Teo", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "JV", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}], "figurasPES": [], "figurasRival": []}, {"nombre": "PlayPES", "alias": "", "sigla": "P", "era": "Solo PES", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 55, "g": 33, "e": 3, "p": 19, "pct": 61.8, "finMI": 0, "finRiv": 0}, "ef": null, "pes": {"ser": 55, "g": 33, "e": 3, "p": 19, "pct": 61.8, "finMI": null, "finRiv": null}, "figurasEF": [], "figurasRivalEF": [], "figurasPES": [], "figurasRival": []}, {"nombre": "Elite JKZ", "alias": "", "sigla": "EJ", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 55, "g": 22, "e": 0, "p": 33, "pct": 40.0, "finMI": 3, "finRiv": 12}, "ef": {"ser": 55, "g": 22, "e": 0, "p": 33, "pct": 40.0, "vsg": 160, "vse": 63, "vsp": 198, "gf": 605, "gc": 684, "dif": -79, "finMI": 3, "finRiv": 12}, "pes": null, "figurasEF": [{"n": "Nik", "pj": 13, "pg": 9, "pe": 1, "pp": 3, "pct": 71.8}, {"n": "Luccas", "pj": 11, "pg": 8, "pe": 0, "pp": 3, "pct": 72.7}, {"n": "Dhiego N", "pj": 12, "pg": 7, "pe": 1, "pp": 4, "pct": 61.1}, {"n": "Mauro", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Jessinho", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "TioSam", "pj": 6, "pg": 3, "pe": 1, "pp": 2, "pct": 55.6}, {"n": "Luis Flores", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Axel", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Luiz nub", "pj": 28, "pg": 18, "pe": 7, "pp": 3, "pct": 72.6}, {"n": "Pastrana", "pj": 20, "pg": 14, "pe": 5, "pp": 1, "pct": 78.3}, {"n": "Diego", "pj": 16, "pg": 11, "pe": 1, "pp": 4, "pct": 70.8}, {"n": "Mago", "pj": 13, "pg": 9, "pe": 0, "pp": 4, "pct": 69.2}, {"n": "Guillerme", "pj": 13, "pg": 8, "pe": 2, "pp": 3, "pct": 66.7}, {"n": "Cesar", "pj": 13, "pg": 8, "pe": 1, "pp": 4, "pct": 64.1}], "figurasPES": [], "figurasRival": []}, {"nombre": "Nueva Generación", "alias": "", "sigla": "NG", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 53, "g": 32, "e": 6, "p": 15, "pct": 64.2, "finMI": 0, "finRiv": 0}, "ef": {"ser": 23, "g": 12, "e": 3, "p": 8, "pct": 56.5, "vsg": 87, "vse": 58, "vsp": 71, "gf": 319, "gc": 270, "dif": 49, "finMI": 0, "finRiv": 0}, "pes": {"ser": 30, "g": 20, "e": 3, "p": 7, "pct": 70.0, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Gustavo D", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "CS", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Camilo B", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Yori", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Kendel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Josue V", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Base", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Checho", "pj": 13, "pg": 6, "pe": 4, "pp": 3, "pct": 56.4}, {"n": "Jose", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Lemar", "pj": 9, "pg": 4, "pe": 3, "pp": 2, "pct": 55.6}, {"n": "Roldensky", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Yender", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Hat Tr3ck", "alias": "", "sigla": "HT", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 53, "g": 31, "e": 3, "p": 19, "pct": 60.4, "finMI": 4, "finRiv": 0}, "ef": {"ser": 53, "g": 31, "e": 3, "p": 19, "pct": 60.4, "vsg": 171, "vse": 53, "vsp": 135, "gf": 587, "gc": 530, "dif": 57, "finMI": 4, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Luis David", "pj": 11, "pg": 10, "pe": 1, "pp": 0, "pct": 93.9}, {"n": "Nik", "pj": 10, "pg": 7, "pe": 2, "pp": 1, "pct": 76.7}, {"n": "Alan Amarilla", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Eraldinho", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Luccas", "pj": 10, "pg": 6, "pe": 0, "pp": 4, "pct": 60.0}, {"n": "FelipeMj", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Ariel N", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Gustavo D", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasRivalEF": [{"n": "Goku", "pj": 28, "pg": 16, "pe": 2, "pp": 10, "pct": 59.5}, {"n": "Calm", "pj": 13, "pg": 9, "pe": 2, "pp": 2, "pct": 74.4}, {"n": "Mello", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}, {"n": "Thiago", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Thony", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Jefer", "pj": 6, "pg": 4, "pe": 0, "pp": 2, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "La Elite", "alias": "", "sigla": "LE", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 48, "g": 30, "e": 8, "p": 10, "pct": 68.1, "finMI": 0, "finRiv": 0}, "ef": {"ser": 22, "g": 12, "e": 6, "p": 4, "pct": 63.6, "vsg": 84, "vse": 39, "vsp": 67, "gf": 279, "gc": 270, "dif": 9, "finMI": 0, "finRiv": 0}, "pes": {"ser": 26, "g": 18, "e": 2, "p": 6, "pct": 71.8, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Luis David", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Pedrinho", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo B", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "FelipeMj", "pj": 6, "pg": 3, "pe": 2, "pp": 1, "pct": 61.1}, {"n": "Arthur", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Yori", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pezao", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Favio", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Lucas Ferreira", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Fabio", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Bryan", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jere", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Gladiators", "alias": "", "sigla": "G", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 43, "g": 33, "e": 4, "p": 6, "pct": 79.8, "finMI": 1, "finRiv": 0}, "ef": {"ser": 29, "g": 21, "e": 4, "p": 4, "pct": 77.0, "vsg": 83, "vse": 22, "vsp": 35, "gf": 295, "gc": 186, "dif": 109, "finMI": 1, "finRiv": 0}, "pes": {"ser": 14, "g": 12, "e": 0, "p": 2, "pct": 85.7, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Edson", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Ronaldo", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Blackwhite", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Joel Ac", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Jhonatan Cardona", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "William", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Stiven", "pj": 11, "pg": 5, "pe": 2, "pp": 4, "pct": 51.5}, {"n": "Yefri", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Ale", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}, {"n": "Farid", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Marcio", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Hellfish", "alias": "", "sigla": "H", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 41, "g": 26, "e": 4, "p": 11, "pct": 66.7, "finMI": 6, "finRiv": 3}, "ef": {"ser": 41, "g": 26, "e": 4, "p": 11, "pct": 66.7, "vsg": 133, "vse": 46, "vsp": 87, "gf": 454, "gc": 367, "dif": 87, "finMI": 6, "finRiv": 3}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 9, "pg": 7, "pe": 1, "pp": 1, "pct": 81.5}, {"n": "Exe", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Joel Ac", "pj": 13, "pg": 7, "pe": 2, "pp": 4, "pct": 59.0}, {"n": "Blackwhite", "pj": 12, "pg": 6, "pe": 3, "pp": 3, "pct": 58.3}, {"n": "Nik", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}, {"n": "James B", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Karlos S", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}], "figurasRivalEF": [{"n": "Pituzera", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Fernando", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "KM", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "NIK", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Murcia", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Motta", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasPES": [], "figurasRival": []}, {"nombre": "Space Fear", "alias": "", "sigla": "SF", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 40, "g": 19, "e": 4, "p": 17, "pct": 50.8, "finMI": 3, "finRiv": 3}, "ef": {"ser": 40, "g": 19, "e": 4, "p": 17, "pct": 50.8, "vsg": 103, "vse": 29, "vsp": 87, "gf": 385, "gc": 365, "dif": 20, "finMI": 3, "finRiv": 3}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 22, "pg": 12, "pe": 4, "pp": 6, "pct": 60.6}, {"n": "Exe", "pj": 16, "pg": 9, "pe": 3, "pp": 4, "pct": 62.5}, {"n": "Blackwhite", "pj": 12, "pg": 8, "pe": 2, "pp": 2, "pct": 72.2}, {"n": "Abdiel", "pj": 10, "pg": 7, "pe": 1, "pp": 2, "pct": 73.3}, {"n": "Rique", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Joel Ac", "pj": 12, "pg": 6, "pe": 2, "pp": 4, "pct": 55.6}, {"n": "Edson", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Seat", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasRivalEF": [{"n": "Cesar", "pj": 19, "pg": 13, "pe": 2, "pp": 4, "pct": 71.9}, {"n": "Mago", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Kgol", "pj": 8, "pg": 6, "pe": 1, "pp": 1, "pct": 79.2}, {"n": "Ednaldo", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Laxx", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Harol", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Red Devils", "alias": "", "sigla": "RD", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 39, "g": 20, "e": 4, "p": 15, "pct": 54.7, "finMI": 3, "finRiv": 4}, "ef": {"ser": 39, "g": 20, "e": 4, "p": 15, "pct": 54.7, "vsg": 87, "vse": 24, "vsp": 84, "gf": 371, "gc": 368, "dif": 3, "finMI": 3, "finRiv": 4}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 9, "pg": 7, "pe": 0, "pp": 2, "pct": 77.8}, {"n": "Luccas", "pj": 10, "pg": 6, "pe": 1, "pp": 3, "pct": 63.3}, {"n": "Exe", "pj": 12, "pg": 6, "pe": 3, "pp": 3, "pct": 58.3}, {"n": "Andres", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Jes", "pj": 7, "pg": 4, "pe": 2, "pp": 1, "pct": 66.7}, {"n": "William", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Jessinho", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Eduardo", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Santy", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Sotto", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Juanca", "pj": 9, "pg": 4, "pe": 1, "pp": 4, "pct": 48.1}, {"n": "Pedro", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "ViciousX", "alias": "", "sigla": "V", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 39, "g": 18, "e": 4, "p": 17, "pct": 49.6, "finMI": 1, "finRiv": 3}, "ef": {"ser": 39, "g": 18, "e": 4, "p": 17, "pct": 49.6, "vsg": 98, "vse": 23, "vsp": 97, "gf": 387, "gc": 384, "dif": 3, "finMI": 1, "finRiv": 3}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 14, "pg": 9, "pe": 3, "pp": 2, "pct": 71.4}, {"n": "William", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Edson", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Diego K", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Jhonatan Cardona", "pj": 5, "pg": 3, "pe": 0, "pp": 2, "pct": 60.0}, {"n": "David Osorio", "pj": 5, "pg": 3, "pe": 0, "pp": 2, "pct": 60.0}, {"n": "Rique", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Jesus", "pj": 7, "pg": 7, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Antonio", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}, {"n": "Jean", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cupincha", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Henry", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Tec", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}], "figurasPES": [], "figurasRival": []}, {"nombre": "Leones de América", "alias": "", "sigla": "LDA", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 38, "g": 28, "e": 4, "p": 6, "pct": 77.2, "finMI": 0, "finRiv": 1}, "ef": {"ser": 31, "g": 21, "e": 4, "p": 6, "pct": 72.0, "vsg": 95, "vse": 31, "vsp": 48, "gf": 290, "gc": 181, "dif": 109, "finMI": 0, "finRiv": 1}, "pes": {"ser": 7, "g": 7, "e": 0, "p": 0, "pct": 100.0, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Blackwhite", "pj": 8, "pg": 7, "pe": 1, "pp": 0, "pct": 91.7}, {"n": "Nik", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Rique", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Diego Fabian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joakin", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Coluchi", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 8, "pg": 4, "pe": 2, "pp": 2, "pct": 58.3}], "figurasRivalEF": [{"n": "Rafa", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Frank", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pazos", "pj": 8, "pg": 4, "pe": 2, "pp": 2, "pct": 58.3}, {"n": "Carlos", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Diego", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}, {"n": "Vina", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "GDA", "alias": "", "sigla": "G", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 36, "g": 19, "e": 6, "p": 11, "pct": 58.3, "finMI": 4, "finRiv": 1}, "ef": {"ser": 36, "g": 19, "e": 6, "p": 11, "pct": 58.3, "vsg": 99, "vse": 26, "vsp": 77, "gf": 359, "gc": 292, "dif": 67, "finMI": 4, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 11, "pg": 8, "pe": 0, "pp": 3, "pct": 72.7}, {"n": "Alan Amarilla", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Pato", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Braigton", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Blackwhite", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Criss Castro", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Luccas", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Ivan", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Uziel", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Paidojo", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Alejo", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Legionarios", "alias": "", "sigla": "L", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 29, "g": 22, "e": 2, "p": 5, "pct": 78.2, "finMI": 0, "finRiv": 0}, "ef": {"ser": 18, "g": 12, "e": 2, "p": 4, "pct": 70.4, "vsg": 75, "vse": 23, "vsp": 45, "gf": 243, "gc": 154, "dif": 89, "finMI": 0, "finRiv": 0}, "pes": {"ser": 11, "g": 10, "e": 0, "p": 1, "pct": 90.9, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Blackwhite", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Thannyson", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Karlos S", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gustavo D", "pj": 5, "pg": 3, "pe": 2, "pp": 0, "pct": 73.3}, {"n": "FelipeMj", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Wilson Reyes", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "The Manija", "pj": 7, "pg": 5, "pe": 1, "pp": 1, "pct": 76.2}, {"n": "Kevin", "pj": 11, "pg": 6, "pe": 0, "pp": 5, "pct": 54.5}, {"n": "Ronald", "pj": 8, "pg": 4, "pe": 3, "pp": 1, "pct": 62.5}, {"n": "Alex", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Fernando", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "HPF", "alias": "", "sigla": "H", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 29, "g": 17, "e": 1, "p": 11, "pct": 59.8, "finMI": 2, "finRiv": 0}, "ef": {"ser": 29, "g": 17, "e": 1, "p": 11, "pct": 59.8, "vsg": 95, "vse": 43, "vsp": 78, "gf": 314, "gc": 306, "dif": 8, "finMI": 2, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "FelipeMj", "pj": 10, "pg": 7, "pe": 0, "pp": 3, "pct": 70.0}, {"n": "Abdiel", "pj": 7, "pg": 5, "pe": 2, "pp": 0, "pct": 81.0}, {"n": "Dhiego N", "pj": 9, "pg": 5, "pe": 4, "pp": 0, "pct": 70.4}, {"n": "Jhonatan Cardona", "pj": 6, "pg": 5, "pe": 0, "pp": 1, "pct": 83.3}, {"n": "Pedrinho", "pj": 12, "pg": 6, "pe": 2, "pp": 4, "pct": 55.6}, {"n": "Eraldinho", "pj": 7, "pg": 4, "pe": 2, "pp": 1, "pct": 66.7}, {"n": "Velhinho", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Enzo", "pj": 30, "pg": 13, "pe": 7, "pp": 10, "pct": 51.1}, {"n": "Kgol", "pj": 10, "pg": 6, "pe": 3, "pp": 1, "pct": 70.0}, {"n": "Godson", "pj": 16, "pg": 8, "pe": 0, "pp": 8, "pct": 50.0}, {"n": "Adams", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Eugenio", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}], "figurasPES": [], "figurasRival": []}, {"nombre": "PGNG", "alias": "", "sigla": "P", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 27, "g": 18, "e": 2, "p": 7, "pct": 69.1, "finMI": 1, "finRiv": 0}, "ef": {"ser": 7, "g": 6, "e": 0, "p": 1, "pct": 85.7, "vsg": 39, "vse": 14, "vsp": 24, "gf": 126, "gc": 93, "dif": 33, "finMI": 1, "finRiv": 0}, "pes": {"ser": 20, "g": 12, "e": 2, "p": 6, "pct": 63.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Luis David", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "FelipeMj", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Karlos S", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Josue V", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Juanma", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Belman", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Pepe", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "DGR", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Tincho", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Sasavi", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Magic Soccer", "alias": "", "sigla": "MS", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 27, "g": 17, "e": 1, "p": 9, "pct": 64.2, "finMI": 0, "finRiv": 0}, "ef": {"ser": 7, "g": 4, "e": 0, "p": 3, "pct": 57.1, "vsg": 28, "vse": 10, "vsp": 23, "gf": 103, "gc": 97, "dif": 6, "finMI": 0, "finRiv": 0}, "pes": {"ser": 20, "g": 13, "e": 1, "p": 6, "pct": 66.7, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Josue V", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Belman", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Sebastian N.", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Emanuel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Karlos S", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "LV7", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Kervin", "pj": 6, "pg": 5, "pe": 1, "pp": 0, "pct": 88.9}, {"n": "Marcelo", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Andinn", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "TM Forze", "alias": "", "sigla": "FRZ", "era": "Solo eF", "rivalidadId": "tm-forze", "logo": "assets/rival-forze.jpg", "notaGlobal": "", "global": {"ser": 26, "g": 13, "e": 0, "p": 13, "pct": 50.0, "finMI": 2, "finRiv": 1}, "ef": {"ser": 26, "g": 13, "e": 0, "p": 13, "pct": 50.0, "vsg": 64, "vse": 19, "vsp": 68, "gf": 279, "gc": 281, "dif": -2, "finMI": 2, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Luccas", "pj": 15, "pg": 9, "pe": 2, "pp": 4, "pct": 64.4}, {"n": "FelipeMj", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 9, "pg": 5, "pe": 1, "pp": 3, "pct": 59.3}, {"n": "Pastrana", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Luiz Nub", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nico", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pedrinho", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Calcina", "pj": 14, "pg": 11, "pe": 0, "pp": 3, "pct": 78.6}, {"n": "Coringa", "pj": 9, "pg": 6, "pe": 2, "pp": 1, "pct": 74.1}, {"n": "Eugênio", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "William", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Israel", "pj": 8, "pg": 5, "pe": 1, "pp": 2, "pct": 66.7}], "figurasPES": [], "figurasRival": ["Calcina", "Meriño", "Mago", "Akon", "Coringa", "Eugenio"]}, {"nombre": "TBL", "alias": "", "sigla": "T", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 25, "g": 15, "e": 2, "p": 8, "pct": 62.7, "finMI": 3, "finRiv": 0}, "ef": {"ser": 25, "g": 15, "e": 2, "p": 8, "pct": 62.7, "vsg": 67, "vse": 19, "vsp": 50, "gf": 243, "gc": 223, "dif": 20, "finMI": 3, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "FelipeMj", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Blackwhite", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Andres", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Gabriel Souza", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nico", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "GB7", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Keno", "pj": 10, "pg": 4, "pe": 3, "pp": 3, "pct": 50.0}, {"n": "Kyno", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Felistal", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Verdugo", "pj": 6, "pg": 3, "pe": 1, "pp": 2, "pct": 55.6}, {"n": "Detch", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Bugaba Legends", "alias": "", "sigla": "BL", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 23, "g": 17, "e": 2, "p": 4, "pct": 76.8, "finMI": 0, "finRiv": 0}, "ef": {"ser": 9, "g": 7, "e": 1, "p": 1, "pct": 81.5, "vsg": 45, "vse": 18, "vsp": 26, "gf": 159, "gc": 113, "dif": 46, "finMI": 0, "finRiv": 0}, "pes": {"ser": 14, "g": 10, "e": 1, "p": 3, "pct": 73.8, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "FelipeMj", "pj": 7, "pg": 6, "pe": 1, "pp": 0, "pct": 90.5}, {"n": "David Osorio", "pj": 5, "pg": 4, "pe": 1, "pp": 0, "pct": 86.7}, {"n": "Yori", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Diego Fabian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian N.", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Pato", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}], "figurasRivalEF": [{"n": "Menarco", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Manuel. A", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Darin", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}, {"n": "Jesus", "pj": 6, "pg": 3, "pe": 0, "pp": 3, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Sayang", "alias": "", "sigla": "S", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 23, "g": 17, "e": 1, "p": 5, "pct": 75.4, "finMI": 0, "finRiv": 0}, "ef": {"ser": 8, "g": 6, "e": 1, "p": 1, "pct": 79.2, "vsg": 22, "vse": 3, "vsp": 15, "gf": 103, "gc": 79, "dif": 24, "finMI": 0, "finRiv": 0}, "pes": {"ser": 15, "g": 11, "e": 0, "p": 4, "pct": 73.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Diego K", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Brayan C", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jhonatan Cardona", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Seat", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Farley", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Karrillo", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Jesus", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}, {"n": "Anderson", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Crazthack", "alias": "", "sigla": "C", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 22, "g": 11, "e": 2, "p": 9, "pct": 53.0, "finMI": 0, "finRiv": 0}, "ef": {"ser": 13, "g": 5, "e": 1, "p": 7, "pct": 41.0, "vsg": 44, "vse": 25, "vsp": 55, "gf": 169, "gc": 206, "dif": -37, "finMI": 0, "finRiv": 0}, "pes": {"ser": 9, "g": 6, "e": 1, "p": 2, "pct": 70.4, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Andryck", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo B", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Cris Riquelme", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Thallys Xavier", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Fernando Alonso", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasRivalEF": [{"n": "Miguel", "pj": 11, "pg": 10, "pe": 0, "pp": 1, "pct": 90.9}, {"n": "Nacho", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "Chris", "pj": 11, "pg": 5, "pe": 3, "pp": 3, "pct": 54.5}, {"n": "Gely", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Calr", "pj": 6, "pg": 3, "pe": 3, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Black Legends", "alias": "", "sigla": "BL", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 21, "g": 13, "e": 1, "p": 7, "pct": 63.5, "finMI": 1, "finRiv": 1}, "ef": {"ser": 21, "g": 13, "e": 1, "p": 7, "pct": 63.5, "vsg": 65, "vse": 18, "vsp": 47, "gf": 227, "gc": 204, "dif": 23, "finMI": 1, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 7, "pg": 5, "pe": 0, "pp": 2, "pct": 71.4}, {"n": "Pedrinho", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Ariel N", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Luis David", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Samuel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Vergara", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Abdiel", "pj": 5, "pg": 3, "pe": 0, "pp": 2, "pct": 60.0}], "figurasRivalEF": [{"n": "Lukas", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pulgar", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Black Momo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Johnnis", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Dudu", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "GOAT FC", "alias": "", "sigla": "GF", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 21, "g": 12, "e": 4, "p": 5, "pct": 63.5, "finMI": 1, "finRiv": 0}, "ef": {"ser": 21, "g": 12, "e": 4, "p": 5, "pct": 63.5, "vsg": 51, "vse": 14, "vsp": 34, "gf": 181, "gc": 154, "dif": 27, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Alan Amarilla", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pedrinho", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "FelipeMj", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Axel", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Base", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jhonatan Cardona", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Pops", "pj": 9, "pg": 5, "pe": 0, "pp": 4, "pct": 55.6}, {"n": "Lucas", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Guichard", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Olivier", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Yungstrap", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Skullbreaker", "alias": "", "sigla": "S", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 20, "g": 12, "e": 3, "p": 5, "pct": 65.0, "finMI": 1, "finRiv": 0}, "ef": {"ser": 20, "g": 12, "e": 3, "p": 5, "pct": 65.0, "vsg": 57, "vse": 21, "vsp": 36, "gf": 231, "gc": 173, "dif": 58, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Diego K", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Blackwhite", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "William", "pj": 6, "pg": 3, "pe": 3, "pp": 0, "pct": 66.7}, {"n": "Jairo C", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nacho", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Rique", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Nacho", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luchito", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Juaned", "pj": 8, "pg": 4, "pe": 2, "pp": 2, "pct": 58.3}, {"n": "Luis", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Orlando", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "TM Persas", "alias": "", "sigla": "TP", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 18, "g": 15, "e": 3, "p": 0, "pct": 88.9, "finMI": 1, "finRiv": 0}, "ef": {"ser": 18, "g": 15, "e": 3, "p": 0, "pct": 88.9, "vsg": 58, "vse": 13, "vsp": 22, "gf": 207, "gc": 115, "dif": 92, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Joel Ac", "pj": 5, "pg": 5, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Gu1", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Andres", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Axel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jairo C", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Gabriel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gerson", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Cristian", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Leitho", "pj": 5, "pg": 2, "pe": 0, "pp": 3, "pct": 40.0}, {"n": "Lenin", "pj": 3, "pg": 1, "pe": 1, "pp": 1, "pct": 44.4}], "figurasPES": [], "figurasRival": []}, {"nombre": "Dragon Legends", "alias": "", "sigla": "DL", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 18, "g": 16, "e": 0, "p": 2, "pct": 88.9, "finMI": 0, "finRiv": 0}, "ef": {"ser": 5, "g": 5, "e": 0, "p": 0, "pct": 100.0, "vsg": 23, "vse": 4, "vsp": 12, "gf": 68, "gc": 50, "dif": 18, "finMI": 0, "finRiv": 0}, "pes": {"ser": 13, "g": 11, "e": 0, "p": 2, "pct": 84.6, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Karlos S", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Brayan C", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Joel Ac", "pj": 5, "pg": 3, "pe": 2, "pp": 0, "pct": 73.3}, {"n": "Fernando", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jhonatan Cardona", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pedrinho", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Abdiel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Dukuray", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pablo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alberto", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "Annihilators", "alias": "", "sigla": "A", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 18, "g": 13, "e": 1, "p": 4, "pct": 74.1, "finMI": 0, "finRiv": 0}, "ef": {"ser": 18, "g": 13, "e": 1, "p": 4, "pct": 74.1, "vsg": 62, "vse": 31, "vsp": 43, "gf": 214, "gc": 178, "dif": 36, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Angel V", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "JV", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Thannyson", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}, {"n": "Maykol", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Chriss R", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Sebastian N.", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Karlos S", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasRivalEF": [{"n": "Juárez", "pj": 5, "pg": 4, "pe": 1, "pp": 0, "pct": 86.7}, {"n": "Diego", "pj": 6, "pg": 4, "pe": 2, "pp": 0, "pct": 77.8}, {"n": "MAX", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Alonso", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Dozy", "pj": 4, "pg": 2, "pe": 2, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Atletas Canábicos", "alias": "", "sigla": "AC", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 17, "g": 13, "e": 2, "p": 2, "pct": 80.4, "finMI": 2, "finRiv": 1}, "ef": {"ser": 17, "g": 13, "e": 2, "p": 2, "pct": 80.4, "vsg": 58, "vse": 10, "vsp": 29, "gf": 211, "gc": 151, "dif": 60, "finMI": 2, "finRiv": 1}, "pes": null, "figurasEF": [{"n": "Wilson Reyes", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Seat", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Blackwhite", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Exe", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Base", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Moisesspty", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Juan", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Moises", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Gaby", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Moisespty", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Guerreros", "alias": "", "sigla": "GRS", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 17, "g": 9, "e": 1, "p": 7, "pct": 54.9, "finMI": 1, "finRiv": 0}, "ef": {"ser": 17, "g": 9, "e": 1, "p": 7, "pct": 54.9, "vsg": 52, "vse": 19, "vsp": 48, "gf": 190, "gc": 173, "dif": 17, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Dhiego N", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nik", "pj": 7, "pg": 4, "pe": 1, "pp": 2, "pct": 61.9}, {"n": "Axel", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Luis David", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Thannyson", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Paltozo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gu1", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Cayo", "pj": 11, "pg": 5, "pe": 6, "pp": 0, "pct": 63.6}, {"n": "Doony", "pj": 12, "pg": 6, "pe": 3, "pp": 3, "pct": 58.3}, {"n": "Danielo", "pj": 5, "pg": 4, "pe": 1, "pp": 0, "pct": 86.7}, {"n": "Hariel", "pj": 12, "pg": 6, "pe": 0, "pp": 6, "pct": 50.0}, {"n": "Adams", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Death Attack", "alias": "", "sigla": "DA", "era": "Solo eF", "rivalidadId": "death-attack", "logo": "assets/rival-death-attack.jpg", "notaGlobal": "", "global": {"ser": 16, "g": 12, "e": 2, "p": 2, "pct": 79.2, "finMI": 1, "finRiv": 0}, "ef": {"ser": 16, "g": 12, "e": 2, "p": 2, "pct": 79.2, "vsg": 49, "vse": 5, "vsp": 22, "gf": 151, "gc": 107, "dif": 44, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Dhiego N", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pastrana", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Rique", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Diego Fabian", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Alan Amarilla", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Alejandro", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Akir", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gabriel", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Mendonca", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Will", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}], "figurasPES": [], "figurasRival": ["Kaio", "Sotto", "Mendonca", "Titinho", "Gabriel P", "Will"]}, {"nombre": "Clandestino", "alias": "", "sigla": "C", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 15, "g": 11, "e": 0, "p": 4, "pct": 73.3, "finMI": 2, "finRiv": 0}, "ef": {"ser": 15, "g": 11, "e": 0, "p": 4, "pct": 73.3, "vsg": 48, "vse": 19, "vsp": 31, "gf": 167, "gc": 131, "dif": 36, "finMI": 2, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Dhiego N", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "GB7", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Blackwhite", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Diego Fabian", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pineda", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Arthur", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Nicolas", "pj": 9, "pg": 5, "pe": 3, "pp": 1, "pct": 66.7}, {"n": "Alan", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Fernando", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}, {"n": "Ariza", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Daniel V", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "The Kings", "alias": "", "sigla": "TK", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 15, "g": 10, "e": 1, "p": 4, "pct": 68.9, "finMI": 1, "finRiv": 0}, "ef": {"ser": 15, "g": 10, "e": 1, "p": 4, "pct": 68.9, "vsg": 42, "vse": 8, "vsp": 28, "gf": 172, "gc": 128, "dif": 44, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "pct": 85.7}, {"n": "David Osorio", "pj": 8, "pg": 6, "pe": 0, "pp": 2, "pct": 75.0}, {"n": "Diego K", "pj": 10, "pg": 5, "pe": 3, "pp": 2, "pct": 60.0}, {"n": "Alan Amarilla", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "pct": 80.0}, {"n": "Joel Ac", "pj": 7, "pg": 4, "pe": 2, "pp": 1, "pct": 66.7}, {"n": "Gu1", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Richard", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}], "figurasRivalEF": [{"n": "Ponassi", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Javier", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "David", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Rafa", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Diego", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Egyptian Wolf", "alias": "", "sigla": "EW", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 14, "g": 11, "e": 2, "p": 1, "pct": 83.3, "finMI": 0, "finRiv": 0}, "ef": {"ser": 7, "g": 7, "e": 0, "p": 0, "pct": 100.0, "vsg": 39, "vse": 7, "vsp": 6, "gf": 135, "gc": 54, "dif": 81, "finMI": 0, "finRiv": 0}, "pes": {"ser": 7, "g": 4, "e": 2, "p": 1, "pct": 66.7, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Karlos S", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nico", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gabriel Souza", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian N.", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Fabio Decoud", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Edwin", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Abdiel", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Sergio", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Cazadores", "alias": "", "sigla": "C", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 14, "g": 11, "e": 0, "p": 3, "pct": 78.6, "finMI": 1, "finRiv": 0}, "ef": {"ser": 6, "g": 4, "e": 0, "p": 2, "pct": 66.7, "vsg": 26, "vse": 19, "vsp": 14, "gf": 91, "gc": 76, "dif": 15, "finMI": 1, "finRiv": 0}, "pes": {"ser": 8, "g": 7, "e": 0, "p": 1, "pct": 87.5, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Gabriel Souza", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 6, "pg": 3, "pe": 2, "pp": 1, "pct": 61.1}, {"n": "Karlos S", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Camilo B", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Caique", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Nik", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Saimer", "pj": 8, "pg": 5, "pe": 0, "pp": 3, "pct": 62.5}, {"n": "Joaquin", "pj": 11, "pg": 5, "pe": 2, "pp": 4, "pct": 51.5}, {"n": "Wicho", "pj": 11, "pg": 5, "pe": 2, "pp": 4, "pct": 51.5}, {"n": "SÁ", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Sudametrica", "alias": "", "sigla": "S", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 14, "g": 9, "e": 2, "p": 3, "pct": 69.0, "finMI": 0, "finRiv": 0}, "ef": {"ser": 14, "g": 9, "e": 2, "p": 3, "pct": 69.0, "vsg": 33, "vse": 19, "vsp": 21, "gf": 118, "gc": 99, "dif": 19, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Jairo C", "pj": 5, "pg": 3, "pe": 2, "pp": 0, "pct": 73.3}, {"n": "Abdiel", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Gu1", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "William", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Ariel N", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasRivalEF": [{"n": "Edwin Glez", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Jhosep", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Bley T", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}, {"n": "Victor", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Steven", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Groove Street", "alias": "", "sigla": "GS", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 13, "g": 10, "e": 1, "p": 2, "pct": 79.5, "finMI": 0, "finRiv": 0}, "ef": {"ser": 8, "g": 5, "e": 1, "p": 2, "pct": 66.7, "vsg": 37, "vse": 15, "vsp": 24, "gf": 138, "gc": 111, "dif": 27, "finMI": 0, "finRiv": 0}, "pes": {"ser": 5, "g": 5, "e": 0, "p": 0, "pct": 100.0, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Alvaro", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Iuri Campelo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Karlos S", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luis David", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Joss", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Linerte", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Yahir", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Privado", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Teremar Massive", "alias": "", "sigla": "TM", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 13, "g": 8, "e": 1, "p": 4, "pct": 64.1, "finMI": 0, "finRiv": 0}, "ef": {"ser": 9, "g": 6, "e": 0, "p": 3, "pct": 66.7, "vsg": 40, "vse": 14, "vsp": 31, "gf": 137, "gc": 139, "dif": -2, "finMI": 0, "finRiv": 0}, "pes": {"ser": 4, "g": 2, "e": 1, "p": 1, "pct": 58.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Belman", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "CS", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian N.", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Victor", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "David", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "Jose Jiménez", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Yeral", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}], "figurasPES": [], "figurasRival": []}, {"nombre": "La Cantera", "alias": "", "sigla": "LC", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 12, "g": 10, "e": 1, "p": 1, "pct": 86.1, "finMI": 1, "finRiv": 0}, "ef": {"ser": 12, "g": 10, "e": 1, "p": 1, "pct": 86.1, "vsg": 59, "vse": 22, "vsp": 34, "gf": 208, "gc": 148, "dif": 60, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "FelipeMj", "pj": 8, "pg": 6, "pe": 2, "pp": 0, "pct": 83.3}, {"n": "Karlos S", "pj": 6, "pg": 4, "pe": 1, "pp": 1, "pct": 72.2}, {"n": "Luis David", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Maykol", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Eraldinho", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}], "figurasRivalEF": [{"n": "Camilo", "pj": 15, "pg": 8, "pe": 3, "pp": 4, "pct": 60.0}, {"n": "Keider", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Pulga", "pj": 6, "pg": 3, "pe": 2, "pp": 1, "pct": 61.1}, {"n": "Luis", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Ander", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Toronto", "alias": "", "sigla": "T", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 12, "g": 5, "e": 2, "p": 5, "pct": 47.2, "finMI": 1, "finRiv": 0}, "ef": {"ser": 12, "g": 5, "e": 2, "p": 5, "pct": 47.2, "vsg": 31, "vse": 7, "vsp": 26, "gf": 118, "gc": 105, "dif": 13, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 6, "pg": 4, "pe": 0, "pp": 2, "pct": 66.7}, {"n": "Luccas", "pj": 6, "pg": 4, "pe": 0, "pp": 2, "pct": 66.7}, {"n": "Exe", "pj": 6, "pg": 4, "pe": 0, "pp": 2, "pct": 66.7}, {"n": "David Osorio", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Panda", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Richard", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasRivalEF": [{"n": "Victor", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "TM Leñadores", "alias": "", "sigla": "TL", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 10, "g": 7, "e": 2, "p": 1, "pct": 76.7, "finMI": 1, "finRiv": 0}, "ef": {"ser": 10, "g": 7, "e": 2, "p": 1, "pct": 76.7, "vsg": 28, "vse": 8, "vsp": 13, "gf": 118, "gc": 80, "dif": 38, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jhonatan Cardona", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego K", "pj": 5, "pg": 3, "pe": 2, "pp": 0, "pct": 73.3}, {"n": "Josue V", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Theylor", "pj": 4, "pg": 4, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Juampi", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Carlos", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Mateus", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Lions of War", "alias": "", "sigla": "LOW", "era": "PES + eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 10, "g": 7, "e": 1, "p": 2, "pct": 73.3, "finMI": 0, "finRiv": 1}, "ef": {"ser": 6, "g": 4, "e": 0, "p": 2, "pct": 66.7, "vsg": 24, "vse": 7, "vsp": 18, "gf": 121, "gc": 90, "dif": 31, "finMI": 0, "finRiv": 1}, "pes": {"ser": 4, "g": 3, "e": 1, "p": 0, "pct": 83.3, "finMI": null, "finRiv": null}, "figurasEF": [{"n": "Byron", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "FelipeMj", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Sebastian N.", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Luis David", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "LV7", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Hector Gauto", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Ricardo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Angel", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Bruno", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Keith", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "LEGOP", "alias": "", "sigla": "L", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 7, "g": 5, "e": 1, "p": 1, "pct": 76.2, "finMI": 0, "finRiv": 0}, "ef": {"ser": 7, "g": 5, "e": 1, "p": 1, "pct": 76.2, "vsg": 31, "vse": 12, "vsp": 21, "gf": 109, "gc": 86, "dif": 23, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Renato", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Belman", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Alvaro", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Luis David", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Fabian", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Johnnis", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasRivalEF": [{"n": "Jeferson", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Juligol", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Edgar", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Chris", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "El Congreso", "alias": "", "sigla": "EC", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 6, "g": 5, "e": 0, "p": 1, "pct": 83.3, "finMI": 0, "finRiv": 0}, "ef": {"ser": 6, "g": 5, "e": 0, "p": 1, "pct": 83.3, "vsg": 25, "vse": 2, "vsp": 14, "gf": 91, "gc": 66, "dif": 25, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Kev", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luccas", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Diego K", "pj": 4, "pg": 3, "pe": 0, "pp": 1, "pct": 75.0}, {"n": "Jhonatan Cardona", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Edson", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Exe", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}], "figurasRivalEF": [{"n": "Benja", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Joseph", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Walter", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "John", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Latasia", "alias": "", "sigla": "L", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 6, "g": 5, "e": 0, "p": 1, "pct": 83.3, "finMI": 1, "finRiv": 0}, "ef": {"ser": 6, "g": 5, "e": 0, "p": 1, "pct": 83.3, "vsg": 19, "vse": 4, "vsp": 8, "gf": 54, "gc": 35, "dif": 19, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Diego K", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Richard", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Andres", "pj": 5, "pg": 3, "pe": 1, "pp": 1, "pct": 66.7}, {"n": "JoseAT", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Exe", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Alan Amarilla", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Enyer", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Nezu", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Neymar", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Lanzini", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Legion of Kings", "alias": "", "sigla": "LOK", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 6, "g": 3, "e": 0, "p": 3, "pct": 50.0, "finMI": 0, "finRiv": 0}, "ef": {"ser": 6, "g": 3, "e": 0, "p": 3, "pct": 50.0, "vsg": 22, "vse": 9, "vsp": 21, "gf": 93, "gc": 89, "dif": 4, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Pato", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Karlos S", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Gabriel Souza", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Sebastian N.", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "LV7", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasRivalEF": [{"n": "Bastian", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jairo", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Gabriel", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Vinijr", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "PrimeSquad", "alias": "", "sigla": "P", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 5, "g": 4, "e": 1, "p": 0, "pct": 86.7, "finMI": 2, "finRiv": 0}, "ef": {"ser": 5, "g": 4, "e": 1, "p": 0, "pct": 86.7, "vsg": 13, "vse": 1, "vsp": 5, "gf": 35, "gc": 20, "dif": 15, "finMI": 2, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Joel Ac", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Luccas", "pj": 3, "pg": 1, "pe": 2, "pp": 0, "pct": 55.6}, {"n": "Diego K", "pj": 4, "pg": 2, "pe": 0, "pp": 2, "pct": 50.0}, {"n": "Andres", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasRivalEF": [{"n": "George", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Zill", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Top Performance", "alias": "", "sigla": "TP", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 5, "g": 3, "e": 2, "p": 0, "pct": 73.3, "finMI": 1, "finRiv": 0}, "ef": {"ser": 5, "g": 3, "e": 2, "p": 0, "pct": 73.3, "vsg": 14, "vse": 1, "vsp": 4, "gf": 37, "gc": 22, "dif": 15, "finMI": 1, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Edson", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Seat", "pj": 4, "pg": 2, "pe": 1, "pp": 1, "pct": 58.3}, {"n": "Alan Amarilla", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Andres", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Joel Ac", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Cesar", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Piero", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Serisawa", "pj": 3, "pg": 2, "pe": 0, "pp": 1, "pct": 66.7}, {"n": "Yonatan", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "Isabella", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "Latam Stars", "alias": "", "sigla": "LS", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 5, "g": 3, "e": 1, "p": 1, "pct": 66.7, "finMI": 0, "finRiv": 0}, "ef": {"ser": 5, "g": 3, "e": 1, "p": 1, "pct": 66.7, "vsg": 12, "vse": 3, "vsp": 7, "gf": 43, "gc": 38, "dif": 5, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Gabriel Souza", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Aldo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Blackwhite", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Ronaldo", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "William", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Braigton", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}], "figurasRivalEF": [{"n": "Piero", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Willy", "pj": 3, "pg": 2, "pe": 1, "pp": 0, "pct": 77.8}, {"n": "Ignacio", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Carlos", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}], "figurasPES": [], "figurasRival": []}, {"nombre": "Red Shot", "alias": "", "sigla": "RS", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 4, "g": 4, "e": 0, "p": 0, "pct": 100.0, "finMI": 0, "finRiv": 0}, "ef": {"ser": 4, "g": 4, "e": 0, "p": 0, "pct": 100.0, "vsg": 15, "vse": 2, "vsp": 4, "gf": 47, "gc": 30, "dif": 17, "finMI": 0, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Aldo", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Seat", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Jes", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Panda", "pj": 2, "pg": 1, "pe": 1, "pp": 0, "pct": 66.7}, {"n": "Obando", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Richard", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Jeremy", "pj": 4, "pg": 3, "pe": 1, "pp": 0, "pct": 83.3}, {"n": "Jhoel", "pj": 2, "pg": 1, "pe": 0, "pp": 1, "pct": 50.0}, {"n": "VictorZB", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Lucas", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}, {"nombre": "SKUR", "alias": "", "sigla": "S", "era": "Solo eF", "rivalidadId": null, "logo": null, "notaGlobal": "", "global": {"ser": 4, "g": 4, "e": 0, "p": 0, "pct": 100.0, "finMI": 3, "finRiv": 0}, "ef": {"ser": 4, "g": 4, "e": 0, "p": 0, "pct": 100.0, "vsg": 9, "vse": 1, "vsp": 0, "gf": 24, "gc": 11, "dif": 13, "finMI": 3, "finRiv": 0}, "pes": null, "figurasEF": [{"n": "Exe", "pj": 3, "pg": 3, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Luiz Nub", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "JoseAT", "pj": 2, "pg": 2, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Diego Fabian", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Andres", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Abdiel", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasRivalEF": [{"n": "Fabiano", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Dr Vicco", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}, {"n": "Solayman", "pj": 1, "pg": 1, "pe": 0, "pp": 0, "pct": 100.0}], "figurasPES": [], "figurasRival": []}]},
 
   // ================= RANKING DE DEFINITORIOS / DESEMPATES (2023-2026) =================
   definitorios: {"totales": {"pj": 143, "pg": 87, "pp": 56, "pct": 60.8, "gf": 310, "gc": 243, "rey": "Luccas"}, "porAnio": {"ALL": [{"n": "Luccas", "pj": 30, "pg": 18, "pp": 12, "pct": 60.0, "gf": 55, "gc": 56}, {"n": "Nik", "pj": 21, "pg": 15, "pp": 6, "pct": 71.4, "gf": 51, "gc": 32}, {"n": "Exe", "pj": 8, "pg": 5, "pp": 3, "pct": 62.5, "gf": 31, "gc": 13}, {"n": "Luis David", "pj": 8, "pg": 5, "pp": 3, "pct": 62.5, "gf": 13, "gc": 10}, {"n": "Luiz Nub", "pj": 5, "pg": 4, "pp": 1, "pct": 80.0, "gf": 11, "gc": 5}, {"n": "Blackwhite", "pj": 7, "pg": 4, "pp": 3, "pct": 57.1, "gf": 12, "gc": 9}, {"n": "Pedrinho", "pj": 7, "pg": 4, "pp": 3, "pct": 57.1, "gf": 10, "gc": 11}, {"n": "Edson", "pj": 3, "pg": 3, "pp": 0, "pct": 100.0, "gf": 15, "gc": 6}, {"n": "Diego Fabian", "pj": 4, "pg": 3, "pp": 1, "pct": 75.0, "gf": 11, "gc": 5}, {"n": "Josue V", "pj": 6, "pg": 3, "pp": 3, "pct": 50.0, "gf": 10, "gc": 7}, {"n": "Abdiel", "pj": 3, "pg": 2, "pp": 1, "pct": 66.7, "gf": 5, "gc": 3}, {"n": "Eraldinho", "pj": 3, "pg": 2, "pp": 1, "pct": 66.7, "gf": 4, "gc": 1}, {"n": "Diego K", "pj": 4, "pg": 2, "pp": 2, "pct": 50.0, "gf": 5, "gc": 10}, {"n": "JAMG", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 7, "gc": 0}, {"n": "William", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 7, "gc": 2}, {"n": "Gerson", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 4, "gc": 3}, {"n": "Alan Amarilla", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 0}, {"n": "Belman", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 2}, {"n": "FelipeMj", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 2}, {"n": "Gustavo D", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 0}, {"n": "Jean Franco", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 1}, {"n": "Jes", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 1}, {"n": "Murilo", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 0}, {"n": "Alvaro", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 2, "gc": 1}, {"n": "Jairo C", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 1, "gc": 0}, {"n": "Poder", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 1, "gc": 0}, {"n": "Joel Ac", "pj": 2, "pg": 1, "pp": 1, "pct": 50.0, "gf": 9, "gc": 13}, {"n": "TioSam", "pj": 2, "pg": 1, "pp": 1, "pct": 50.0, "gf": 4, "gc": 4}, {"n": "WL", "pj": 2, "pg": 1, "pp": 1, "pct": 50.0, "gf": 2, "gc": 2}, {"n": "Cesar", "pj": 4, "pg": 1, "pp": 3, "pct": 25.0, "gf": 4, "gc": 6}, {"n": "Gu1", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 4, "gc": 5}, {"n": "Jhonatan Cardona", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 2, "gc": 3}, {"n": "JN Joga Easy", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 2, "gc": 4}, {"n": "Jorge H", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 2, "gc": 4}, {"n": "Felipe Coelho", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 2}, {"n": "Karlos S", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 2}, {"n": "Pato", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 2}, {"n": "Sin nombre (MI)", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 2}, {"n": "Victor Allan", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 3}, {"n": "Mati", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 0, "gc": 1}, {"n": "Obando", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 0, "gc": 10}], "2026": [{"n": "Luccas", "pj": 11, "pg": 8, "pp": 3, "pct": 72.7, "gf": 28, "gc": 20}, {"n": "Edson", "pj": 3, "pg": 3, "pp": 0, "pct": 100.0, "gf": 15, "gc": 6}, {"n": "Diego K", "pj": 4, "pg": 2, "pp": 2, "pct": 50.0, "gf": 5, "gc": 10}, {"n": "FelipeMj", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 2}, {"n": "Jes", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 1}, {"n": "WL", "pj": 2, "pg": 1, "pp": 1, "pct": 50.0, "gf": 2, "gc": 2}, {"n": "Exe", "pj": 4, "pg": 1, "pp": 3, "pct": 25.0, "gf": 8, "gc": 10}, {"n": "Pato", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 2}], "2025": [{"n": "Luccas", "pj": 17, "pg": 8, "pp": 9, "pct": 47.1, "gf": 24, "gc": 35}, {"n": "Nik", "pj": 10, "pg": 6, "pp": 4, "pct": 60.0, "gf": 29, "gc": 25}, {"n": "Exe", "pj": 4, "pg": 4, "pp": 0, "pct": 100.0, "gf": 23, "gc": 3}, {"n": "Luiz Nub", "pj": 5, "pg": 4, "pp": 1, "pct": 80.0, "gf": 11, "gc": 5}, {"n": "Blackwhite", "pj": 4, "pg": 3, "pp": 1, "pct": 75.0, "gf": 9, "gc": 4}, {"n": "Abdiel", "pj": 3, "pg": 2, "pp": 1, "pct": 66.7, "gf": 5, "gc": 3}, {"n": "William", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 7, "gc": 2}, {"n": "Alan A", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 0}, {"n": "Jean Franco", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 1}, {"n": "Murilo", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 0}, {"n": "Luis David", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 2, "gc": 1}, {"n": "Joel Ac", "pj": 2, "pg": 1, "pp": 1, "pct": 50.0, "gf": 9, "gc": 13}, {"n": "Cesar", "pj": 4, "pg": 1, "pp": 3, "pct": 25.0, "gf": 4, "gc": 6}, {"n": "Gu1", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 4, "gc": 5}, {"n": "Cardona", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 2, "gc": 3}, {"n": "Jn Joga Easy", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 2, "gc": 4}, {"n": "Mati", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 0, "gc": 1}, {"n": "Obando", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 0, "gc": 10}], "2024": [{"n": "Nik", "pj": 11, "pg": 9, "pp": 2, "pct": 81.8, "gf": 22, "gc": 7}, {"n": "Luis David", "pj": 7, "pg": 4, "pp": 3, "pct": 57.1, "gf": 11, "gc": 9}, {"n": "Pedrinho", "pj": 7, "pg": 4, "pp": 3, "pct": 57.1, "gf": 10, "gc": 11}, {"n": "Luccas", "pj": 2, "pg": 2, "pp": 0, "pct": 100.0, "gf": 3, "gc": 1}, {"n": "Eraldinho", "pj": 3, "pg": 2, "pp": 1, "pct": 66.7, "gf": 4, "gc": 1}, {"n": "Josue V", "pj": 4, "pg": 2, "pp": 2, "pct": 50.0, "gf": 7, "gc": 4}, {"n": "Gustavo D", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 0}, {"n": "Belman", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 3, "gc": 2}, {"n": "Gerson", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 4, "gc": 3}, {"n": "Jairo C", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 1, "gc": 0}, {"n": "Poder", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 1, "gc": 0}, {"n": "TioSam", "pj": 2, "pg": 1, "pp": 1, "pct": 50.0, "gf": 4, "gc": 4}, {"n": "Blackwhite", "pj": 3, "pg": 1, "pp": 2, "pct": 33.3, "gf": 3, "gc": 5}, {"n": "Felipe Coelho", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 2}, {"n": "Karlos S", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 2}, {"n": "Jorge H", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 2, "gc": 4}, {"n": "Victor Allan", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 3}], "2023": [{"n": "Diego Fabian", "pj": 4, "pg": 3, "pp": 1, "pct": 75.0, "gf": 11, "gc": 5}, {"n": "JAMG", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 7, "gc": 0}, {"n": "Alvaro", "pj": 1, "pg": 1, "pp": 0, "pct": 100.0, "gf": 2, "gc": 1}, {"n": "Josue V", "pj": 2, "pg": 1, "pp": 1, "pct": 50.0, "gf": 3, "gc": 3}, {"n": "Sin nombre (MI)", "pj": 1, "pg": 0, "pp": 1, "pct": 0.0, "gf": 1, "gc": 2}]}},

@@ -6405,7 +6405,7 @@
             👥 Plantel Actual <span class="rm-count" id="rmActualCount">54</span>
           </button>
           <button type="button" class="roster-mode-tab iconos-tab" data-roster-mode="iconos" role="tab" aria-selected="false">
-            ★ Iconos『M.I』 <span class="rm-count" id="rmIconosCount">20</span>
+            ★ Iconos『M.I』 <span class="rm-count" id="rmIconosCount">24</span>
           </button>
           <button type="button" class="roster-mode-tab ideal-tab" data-roster-mode="once-ideal" role="tab" aria-selected="false">
             ⚽ 11 Ideal <span class="rm-count" id="rmIdealCount">10</span>
@@ -6738,8 +6738,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v55) -->
-  <script src="data.js?v=57"></script>
+  <!-- Base de datos externa (v58) -->
+  <script src="data.js?v=58"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -6884,6 +6884,9 @@
         if (kn === 'jhonatan cardona') registerPlayerLookup('Cardona', item);
         if (kn === 'sebastian n.') registerPlayerLookup('Sebas N', item);
         if (kn === 'brayan s') registerPlayerLookup('Brayan (UY)', item);
+        if (kn === 'diego fabian') registerPlayerLookup('Diego F', item);
+        if (kn === 'penayo') registerPlayerLookup('Jorge Penayo', item);
+        if (item.perfil && item.perfil.nombreReal) registerPlayerLookup(item.perfil.nombreReal, item);
         if (item.perfil && item.perfil.apodo) {
           item.perfil.apodo.split(',').forEach(ap => registerPlayerLookup(ap.trim(), item));
         }
@@ -8480,7 +8483,7 @@
           if (q) {
             const hofKey = p.salonFama || HOF_TIER_BY_NAME.get(normText(p.nombre));
             const hofInfo = hofKey ? HOF_META[hofKey] : null;
-            const hay = normText(`${p.nombre} ${p.pais} ${(p.roles || []).join(' ')} ${hofInfo ? hofInfo.search : ''} ${p.num ? '#' + p.num : 'icono'}`);
+            const hay = normText(`${p.nombre} ${(p.perfil && p.perfil.nombreReal) || ''} ${(p.perfil && p.perfil.apodo) || ''} ${p.pais} ${(p.roles || []).join(' ')} ${hofInfo ? hofInfo.search : ''} ${p.num ? '#' + p.num : 'icono'}`);
             if (!hay.includes(q)) return false;
           }
           return true;
@@ -8857,8 +8860,6 @@
           btn.classList.add('active');
           rivCatFilter = btn.dataset.rivFilter;
           renderRivalidades();
-      renderHistorialClanes();
-      renderDefinitorios();
         });
       }
       const rivSearchEl = document.getElementById('rivSearch');
@@ -10103,7 +10104,7 @@
         } else if (kind === 'palmares') {
           const cs = (window.MI_DATA && window.MI_DATA.clubStats) || {};
           const byYr = {};
-          PALMARES.forEach(t => { byYr[t.anio] = (byYr[t.anio] || 0) + 1; });
+          ALL_TROPHIES.forEach(t => { byYr[t.anio] = (byYr[t.anio] || 0) + 1; });
           const yrs = [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
           const maxY = Math.max(...yrs.map(y => byYr[y] || 0), 1);
           const barsHtml = yrs.map(y => {
@@ -10438,7 +10439,7 @@
           gsResults.innerHTML = `
             <div class="gs-group-lbl">Búsquedas rápidas</div>
             <div class="gs-quick-chips">${quick.map(x => `<button type="button" class="gs-quick-chip" data-gs-q="${x}">${x}</button>`).join('')}</div>
-            <div style="font-size:0.75rem;color:var(--ink-muted);padding:8px 6px;">Busca en <strong>${DATA.plantilla.length}</strong> jugadores, <strong>${HISTORIC_LIST.length}</strong> iconos, <strong>${HIST_STATS.length}</strong> del ranking, <strong>${total}</strong> títulos, <strong>${(DATA.hazanas || []).length}</strong> hazañas y <strong>${RIVALIDADES.length}</strong> clásicos.</div>`;
+            <div style="font-size:0.75rem;color:var(--ink-muted);padding:8px 6px;">Busca en <strong>${DATA.plantilla.length}</strong> jugadores, <strong>${HISTORIC_LIST.length}</strong> iconos, <strong>${HIST_STATS.length}</strong> del ranking, <strong>${total}</strong> títulos, <strong>${(DATA.hazanas || []).length}</strong> hazañas <strong>${RIVALIDADES.length}</strong> clásicos y <strong>${((DATA.historialClanes && DATA.historialClanes.clanes) || []).length}</strong> clanes históricos.</div>`;
           gsResults.querySelectorAll('[data-gs-q]').forEach(btn => {
             btn.addEventListener('click', () => { gsInput.value = btn.dataset.gsQ; renderGlobalSearch(btn.dataset.gsQ); });
           });
@@ -10451,7 +10452,7 @@
         [...DATA.plantilla, ...HISTORIC_LIST].forEach(p => {
           const k = normText(p.nombre);
           if (seenP.has(k)) return;
-          const hay = normText(`${p.nombre} ${p.pais || ''} ${(p.roles || []).join(' ')} ${(p.perfil && p.perfil.apodo) || ''}`);
+          const hay = normText(`${p.nombre} ${(p.perfil && p.perfil.nombreReal) || ''} ${p.pais || ''} ${(p.roles || []).join(' ')} ${(p.perfil && p.perfil.apodo) || ''}`);
           if (hay.includes(q)) { seenP.add(k); pMatches.push(p); }
         });
         if (pMatches.length) {
@@ -10479,11 +10480,20 @@
           });
         }
 
-        const rvMatches = RIVALIDADES.filter(r => normText(`${r.nombre} ${r.categoria} ${r.era}`).includes(q));
+        const rvMatches = RIVALIDADES.filter(r => normText(`${r.nombre} ${r.sigla || ''} ${r.categoria} ${r.era}`).includes(q));
         if (rvMatches.length) {
-          out.push(`<div class="gs-group-lbl">Rivalidades (${rvMatches.length})</div>`);
+          out.push(`<div class="gs-group-lbl">Clásicos Destacados (${rvMatches.length})</div>`);
           rvMatches.slice(0, 5).forEach(r => {
             out.push(`<button type="button" class="gs-item" data-gs-action="rival" data-gs-val="${r.nombre.replace(/"/g, '&quot;')}"><span class="gs-item-ico">🔥</span><span class="gs-item-txt"><div class="gs-item-t">${r.nombre}</div><div class="gs-item-s">${r.g}G · ${r.e}E · ${r.p}P · ${r.categoria}</div></span></button>`);
+          });
+        }
+
+        const hcAll = (DATA.historialClanes && DATA.historialClanes.clanes) || [];
+        const hcMatches = hcAll.filter(c => normText(`${c.nombre} ${c.sigla || ''}`).includes(q));
+        if (hcMatches.length) {
+          out.push(`<div class="gs-group-lbl">Archivo Completo vs. Clanes (${hcMatches.length})</div>`);
+          hcMatches.slice(0, 5).forEach(c => {
+            out.push(`<button type="button" class="gs-item" data-gs-action="hc" data-gs-val="${c.nombre.replace(/"/g, '&quot;')}"><span class="gs-item-ico">⚔️</span><span class="gs-item-txt"><div class="gs-item-t">${c.nombre}</div><div class="gs-item-s">${c.era} · ${c.global.g}G-${c.global.e}E-${c.global.p}P (${c.global.pct.toFixed(1)}%)</div></span></button>`);
           });
         }
 
@@ -10506,6 +10516,10 @@
               const rs = document.getElementById('rivSearch');
               if (rs) { rs.value = val; rivQuery = val; renderRivalidades(); }
               switchTab('rivalidades');
+            } else if (act === 'hc') {
+              const hcs = document.getElementById('hcSearch');
+              if (hcs) { hcs.value = val; hcQuery = val; hcExpanded = val; renderHistorialClanes(); }
+              switchTab('rivalidades', { scrollToEl: 'historialClanesPanel' });
             } else if (act === 'trophy') {
               jumpToPalmaresFilter({ year: Number(btn.dataset.gsYr), highlightNro: Number(val) });
             }
@@ -10659,7 +10673,7 @@
               ...(c.figurasPES || []),
               ...(c.figurasRival || [])
             ].join(' ');
-            const hay = normText(`${c.nombre} ${c.alias || ''} ${c.era} ${figs}`);
+            const hay = normText(`${c.nombre} ${c.sigla || ''} ${c.alias || ''} ${c.era} ${figs}`);
             if (!hay.includes(q)) return false;
           }
           return true;
@@ -10930,6 +10944,8 @@
       syncRosterModeUI();
       renderRivKpis();
       renderRivalidades();
+      renderHistorialClanes();
+      renderDefinitorios();
       renderYearPills();
       renderPalmares();
       renderCountryPills();
