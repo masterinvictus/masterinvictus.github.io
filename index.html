@@ -5234,7 +5234,368 @@
       .cmp-pcard.b { flex-direction: row; text-align: left; justify-content: flex-start; border-right: 1.5px solid var(--border); border-left: 4px solid #60A5FA; }
       .cmp-bar { padding: 10px; }
     }
+  
+    /* ================= v57: HISTORIAL CLANES (3 ERAS), DEFINITORIOS & ESTUDIO IG ================= */
+    .hc-panel, .def-panel {
+      margin-top: 34px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hc-head-row, .def-head-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .hc-era-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .hc-era-tab {
+      border: 1.5px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--ink);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 9px 15px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .hc-era-tab:hover { border-color: var(--red); color: var(--red); }
+    .hc-era-tab.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(200, 16, 46, 0.25);
+    }
+    .hc-era-note {
+      background: var(--bg-soft);
+      border-left: 3.5px solid var(--red);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+      margin-bottom: 16px;
+    }
+    .hc-era-note strong { color: var(--ink); }
+    .hc-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .hc-kpi {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .hc-kpi.dark {
+      background: linear-gradient(135deg, #16161F 0%, #2B111C 100%);
+      border-color: rgba(212, 160, 23, 0.45);
+      color: #FFFFFF;
+    }
+    .hc-kpi-val {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+    .hc-kpi.dark .hc-kpi-val { color: #F5CE62; }
+    .hc-kpi-lbl {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+    .hc-kpi.dark .hc-kpi-lbl { color: #E2E2EE; }
+    .hc-kpi-sub { font-size: 0.72rem; color: var(--ink-muted); margin-top: 2px; }
+    .hc-kpi.dark .hc-kpi-sub { color: #B8B8CA; }
+    .hc-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .hc-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .hc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+    .hc-table th {
+      background: #14141D;
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 10px 10px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    .hc-table th.col-left, .hc-table td.col-left { text-align: left; }
+    .hc-table td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      vertical-align: middle;
+      color: var(--ink);
+    }
+    .hc-table tr.hc-row { cursor: pointer; transition: background 0.14s ease; }
+    .hc-table tr.hc-row:hover { background: var(--red-soft); }
+    .hc-table tr.hc-row.expanded { background: var(--red-soft); }
+    .hc-clan-name { font-weight: 800; color: var(--ink); display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .hc-era-pill {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+    .hc-era-pill.both { background: var(--gold-soft); color: var(--gold-text); border: 1px solid rgba(198, 151, 44, 0.4); }
+    .hc-era-pill.ef { background: rgba(37, 99, 235, 0.12); color: #2563EB; border: 1px solid rgba(37, 99, 235, 0.3); }
+    [data-theme="dark"] .hc-era-pill.ef { color: #93C5FD; }
+    .hc-era-pill.pes { background: rgba(147, 51, 234, 0.12); color: #7E22CE; border: 1px solid rgba(147, 51, 234, 0.3); }
+    [data-theme="dark"] .hc-era-pill.pes { color: #D8B4FE; }
+    .hc-bal-pos { color: var(--green); font-weight: 800; }
+    .hc-bal-neg { color: var(--red); font-weight: 800; }
+    .hc-bal-eq { color: var(--gold-text); font-weight: 800; }
+    .hc-ig-mini {
+      border: 1px solid rgba(200, 16, 46, 0.38);
+      background: var(--red-soft);
+      color: var(--red);
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .hc-ig-mini:hover { background: var(--red); color: #FFFFFF; }
+    .hc-detail-row td {
+      background: var(--bg-soft);
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1.5px solid var(--border);
+    }
+    .hc-detail-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      align-items: start;
+    }
+    .hc-detail-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .hc-detail-box h5 {
+      margin: 0 0 8px;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+    }
+    .hc-fig-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .hc-fig-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .hc-fig-chip.mi-click { cursor: pointer; transition: all 0.14s ease; }
+    .hc-fig-chip.mi-click:hover { border-color: var(--red); color: var(--red); transform: translateY(-1px); }
+    .hc-fig-chip span { color: var(--ink-muted); font-weight: 600; font-size: 0.68rem; }
+    .hc-fig-chip.pes-chip { background: rgba(147, 51, 234, 0.1); border-color: rgba(147, 51, 234, 0.28); color: #7E22CE; }
+    [data-theme="dark"] .hc-fig-chip.pes-chip { color: #D8B4FE; }
+    .hc-fig-chip.riv-chip { background: var(--red-soft); border-color: rgba(200, 16, 46, 0.28); color: var(--ink); }
+    .hc-fig-chip.riv-chip b { color: var(--red); font-weight: 800; }
+
+    /* Upgraded IG Studio Toolbar + Formats (4:5 Feed & 9:16 Story) */
+    .cap-toolbar { flex-wrap: wrap; gap: 8px; }
+    .cap-fmt-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .cap-fmt-btn {
+      border: 0;
+      background: transparent;
+      color: #D4D4E4;
+      font-family: inherit;
+      font-size: 0.73rem;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .cap-fmt-btn.active { background: #C8102E; color: #FFFFFF; }
+    .cap-dl-btn {
+      border: 0;
+      background: linear-gradient(135deg, #D4A017 0%, #F5CE62 100%);
+      color: #14141D;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.14s ease, opacity 0.14s ease;
+    }
+    .cap-dl-btn:hover { transform: translateY(-1px); }
+    .cap-dl-btn:disabled { opacity: 0.65; cursor: wait; }
+
+    .cap-poster.ig-feed {
+      width: 540px;
+      max-width: 100%;
+      min-height: 675px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cap-poster.ig-feed .cap-body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 12px; }
+    .cap-poster.ig-story {
+      width: 440px;
+      max-width: 100%;
+      min-height: 782px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cap-poster.ig-story .cap-body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+
+    .cap-hero-banner {
+      text-align: center;
+      padding: 14px 12px;
+      background: linear-gradient(135deg, rgba(200, 16, 46, 0.28) 0%, rgba(212, 160, 23, 0.14) 100%);
+      border: 1px solid rgba(212, 160, 23, 0.35);
+      border-radius: 14px;
+    }
+    .cap-hero-kicker { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #F5CE62; }
+    .cap-hero-big { font-family: var(--font-display); font-size: 2.35rem; font-weight: 800; color: #FFFFFF; line-height: 1.08; margin: 4px 0; }
+    .cap-hero-sub { font-size: 0.78rem; color: #D4D4E4; }
+    .cap-stat-grid-2x3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    .cap-big-tile {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 11px 10px;
+      text-align: center;
+    }
+    .cap-big-tile strong { display: block; font-family: var(--font-display); font-size: 1.55rem; color: #FFFFFF; line-height: 1.1; }
+    .cap-big-tile.gold strong { color: #F5CE62; }
+    .cap-big-tile span { display: block; font-size: 0.68rem; color: #B8B8CA; margin-top: 3px; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 700; }
+    .cap-list-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .cap-list-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.03);
+      font-size: 0.78rem;
+      color: #FFFFFF;
+    }
+    .cap-list-row.top1 { background: rgba(212, 160, 23, 0.16); border: 1px solid rgba(212, 160, 23, 0.35); }
+    .cap-list-rank { width: 22px; font-weight: 900; color: #F5CE62; text-align: center; flex-shrink: 0; }
+    .cap-list-name { font-weight: 800; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .cap-list-stat { font-weight: 800; color: #E2E2F0; font-size: 0.74rem; white-space: nowrap; }
+    .cap-list-pct { font-weight: 900; color: #4ADE80; font-size: 0.74rem; width: 46px; text-align: right; flex-shrink: 0; }
+    .cap-list-pct.neg { color: #F87171; }
+    .cap-vs-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 14px 12px;
+      background: linear-gradient(135deg, rgba(200, 16, 46, 0.24) 0%, rgba(20, 20, 30, 0.9) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      text-align: center;
+    }
+    .cap-vs-side { flex: 1; min-width: 0; }
+    .cap-vs-side strong { display: block; font-size: 0.92rem; color: #FFFFFF; margin-top: 4px; }
+    .cap-vs-side span { font-size: 0.65rem; color: #C2C2D2; }
+    .cap-vs-badge {
+      width: 48px; height: 48px; margin: 0 auto;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.08);
+      border: 1.5px solid rgba(212,160,23,0.45);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 0.9rem; color: #F5CE62;
+      overflow: hidden;
+    }
+    .cap-vs-badge img { width: 100%; height: 100%; object-fit: cover; }
+    .cap-vs-center { flex-shrink: 0; padding: 0 6px; }
+    .cap-vs-record { font-family: var(--font-display); font-size: 1.85rem; font-weight: 900; color: #F5CE62; line-height: 1.05; }
+    .cap-vs-sub { font-size: 0.65rem; color: #D4D4E4; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .cap-yr-bars {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 6px;
+      height: 118px;
+      padding: 12px 10px 6px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+    }
+    .cap-yr-col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 3px; }
+    .cap-yr-num { font-size: 0.64rem; font-weight: 800; color: #F5CE62; }
+    .cap-yr-bar { width: 100%; max-width: 24px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #E11D48 0%, #881337 100%); min-height: 4px; }
+    .cap-yr-bar.peak { background: linear-gradient(180deg, #F5CE62 0%, #B45309 100%); }
+    .cap-yr-lbl { font-size: 0.6rem; color: #B8B8CA; font-weight: 700; }
+
+    @media (max-width: 720px) {
+      .hc-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hc-hide-sm { display: none; }
+    }
+
   </style>
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
 </head>
 <body>
 
@@ -5330,6 +5691,7 @@
                 <button class="btn-secondary" data-go-tab="pruebas">
                   🎯 Pruebas al Clan
                 </button>
+                <button type="button" class="btn-secondary" id="heroClubIgBtn">📸 Tarjeta IG del Club</button>
               </div>
             </div>
 
@@ -5438,6 +5800,7 @@
               Filtra por temporada, federación o era. Pincha los títulos con ficha especial (<strong>#36, #70, #100, #118, #150, #174, #193, #200, #201, #232, #250 y #251</strong>) para abrir directamente su crónica y acta completa en <strong>Hazañas</strong>.
             </p>
           </div>
+          <button type="button" class="btn-capture-pill" id="palmaresIgBtn" title="Descargar tarjeta IG de los 291 títulos">📸 Tarjeta IG: 291 🏆</button>
         </div>
 
         <div class="filter-panel">
@@ -5538,6 +5901,56 @@
         </div>
 
         <div class="riv-list" id="rivList"></div>
+
+        <!-- HISTORIAL COMPLETO VS. CLANES (3 ERAS: GLOBAL / eFOOTBALL / PES CLÁSICO) -->
+        <div class="hc-panel" id="historialClanesPanel">
+          <div class="hc-head-row">
+            <div>
+              <h3 class="panel-title">⚔️ Archivo Completo vs. Clanes (2018–2026)</h3>
+              <p class="panel-sub">Historial consolidado de los 67 clanes oficiales dividido por era · haz clic en cualquier fila para ver figuras destacadas de Master Invictus y del rival, o exporta su tarjeta para Instagram</p>
+            </div>
+            <button type="button" class="btn-capture-pill" id="hcTopIgBtn" title="Exportar Top 8 Rivales de esta era para Instagram">📸 Tarjeta IG: Top Rivales</button>
+          </div>
+
+          <div class="hc-era-tabs" id="hcEraTabs">
+            <button type="button" class="hc-era-tab active" data-hc-era="GLOBAL">🌐 Global (PES + eF)</button>
+            <button type="button" class="hc-era-tab" data-hc-era="EF">⚡ Era eFootball (2023–2026)</button>
+            <button type="button" class="hc-era-tab" data-hc-era="PES">🏛️ Era PES Clásico (2018–2022)</button>
+          </div>
+
+          <div class="hc-era-note" id="hcEraNote"></div>
+          <div class="hc-kpi-grid" id="hcKpiGrid"></div>
+
+          <div class="hc-controls">
+            <div class="search-wrap" style="flex:1;min-width:210px;">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="text" id="hcSearch" class="input-field" placeholder="Buscar clan rival o jugador destacado (M.I o rival)..." />
+            </div>
+            <select id="hcSort" class="select-field" aria-label="Ordenar historial de clanes">
+              <option value="ser">Ordenar por: Más series</option>
+              <option value="pct">Ordenar por: % Efectividad</option>
+              <option value="g">Ordenar por: Más victorias</option>
+              <option value="fin">Ordenar por: Más finales</option>
+              <option value="az">Ordenar por: Nombre A–Z</option>
+            </select>
+            <div class="riv-filter-pills" id="hcBalPills">
+              <button type="button" class="pill-btn active" data-hc-bal="ALL">Todos</button>
+              <button type="button" class="pill-btn" data-hc-bal="FAVOR">✅ A favor</button>
+              <button type="button" class="pill-btn" data-hc-bal="CONTRA">⚔️ Parejo / En contra</button>
+              <button type="button" class="pill-btn" data-hc-bal="BOTH">🏛️+⚡ Ambas eras</button>
+            </div>
+          </div>
+
+          <div class="rk-status" id="hcStatus"></div>
+
+          <div class="hc-table-wrap">
+            <table class="hc-table">
+              <thead id="hcThead"></thead>
+              <tbody id="hcTbody"></tbody>
+            </table>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -5648,6 +6061,46 @@
           </div>
 
           <div class="rk-more-wrap" id="rkMoreWrap"></div>
+        </div>
+
+                <!-- RANKING HISTÓRICO DE DEFINITORIOS / DESEMPATES (2023–2026) -->
+        <div class="def-panel" id="definitoriosPanel">
+          <div class="def-head-row">
+            <div>
+              <h3 class="panel-title">🔥 Reyes del Definitorio · Desempates (2023–2026)</h3>
+              <p class="panel-sub">Partidos decisivos a todo o nada en series empatadas · pincha un jugador para abrir su ficha completa</p>
+            </div>
+            <button type="button" class="btn-capture-pill" id="defIgBtn" title="Exportar tarjeta IG de los Reyes del Definitorio">📸 Tarjeta IG: Definitorios</button>
+          </div>
+
+          <div class="hc-kpi-grid" id="defKpiGrid"></div>
+
+          <div class="rk-era-pills" id="defYearPills" style="margin-bottom:14px;">
+            <button type="button" class="pill-btn active" data-def-yr="ALL">Histórico (2023–26)</button>
+            <button type="button" class="pill-btn" data-def-yr="2026">2026</button>
+            <button type="button" class="pill-btn" data-def-yr="2025">2025</button>
+            <button type="button" class="pill-btn" data-def-yr="2024">2024</button>
+            <button type="button" class="pill-btn" data-def-yr="2023">2023</button>
+          </div>
+
+          <div class="hc-table-wrap">
+            <table class="hc-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th class="col-left">Jugador</th>
+                  <th>PJ</th>
+                  <th>PG</th>
+                  <th>PP</th>
+                  <th>% Efect.</th>
+                  <th class="hc-hide-sm">GF / GC</th>
+                  <th class="hc-hide-sm">DIF</th>
+                </tr>
+              </thead>
+              <tbody id="defTbody"></tbody>
+            </table>
+          </div>
+          <div class="rk-more-wrap" id="defMoreWrap"></div>
         </div>
 
         <!-- RANKING AUTOMÁTICO DE MULTICAMPEONATOS -->
@@ -6206,8 +6659,15 @@
   <!-- ================= MODO CAPTURA / TARJETA HD MODAL ================= -->
   <div class="capture-modal" id="captureModal" role="dialog" aria-modal="true" aria-label="Modo Captura — Tarjeta lista para pantallazo">
     <div class="cap-toolbar">
-      <span>📸 Tarjeta limpia: toma pantallazo (captura) para compartir</span>
-      <button type="button" class="cap-close-btn" id="captureCloseBtn">✕ Cerrar</button>
+      <div class="cap-fmt-group" id="capFmtGroup">
+        <button type="button" class="cap-fmt-btn active" data-cap-fmt="auto">🖥️ Auto</button>
+        <button type="button" class="cap-fmt-btn" data-cap-fmt="feed">📱 Feed 4:5</button>
+        <button type="button" class="cap-fmt-btn" data-cap-fmt="story">📲 Historia 9:16</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <button type="button" class="cap-dl-btn" id="captureDownloadBtn">⬇️ Descargar PNG HD</button>
+        <button type="button" class="cap-close-btn" id="captureCloseBtn">✕ Cerrar</button>
+      </div>
     </div>
     <div id="capturePosterHost" style="width:100%;display:flex;justify-content:center;"></div>
   </div>
@@ -6279,7 +6739,7 @@
   </footer>
 
   <!-- Base de datos externa (v55) -->
-  <script src="data.js?v=55"></script>
+  <script src="data.js?v=57"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -8397,6 +8857,8 @@
           btn.classList.add('active');
           rivCatFilter = btn.dataset.rivFilter;
           renderRivalidades();
+      renderHistorialClanes();
+      renderDefinitorios();
         });
       }
       const rivSearchEl = document.getElementById('rivSearch');
@@ -9392,7 +9854,7 @@
             </div>
             <div class="cap-body">${bodyHtml}</div>
             <div class="cap-foot">
-              <span>masterinvictus.github.io</span>
+              <span>@master_invictus · masterinvictus.github.io</span>
               <strong>★ ${total} TÍTULOS OFICIALES</strong>
             </div>
           </div>
@@ -9618,9 +10080,167 @@
             </div>
           `;
           html = buildPosterShell('Cara a Cara 1vs1', body, false);
+
+        } else if (kind === 'club') {
+          const cs = (window.MI_DATA && window.MI_DATA.clubStats) || {};
+          const hcG = (window.MI_DATA && window.MI_DATA.historialClanes && window.MI_DATA.historialClanes.resumen.global) || {};
+          const body = `
+            <div class="cap-hero-banner">
+              <div class="cap-hero-kicker">Archivo Oficial · 2018 – 2026</div>
+              <div class="cap-hero-big">${cs.titulosTotal || total} TÍTULOS</div>
+              <div class="cap-hero-sub">${cs.titulosPES || 84} Era PES Clásico · ${cs.titulosEF || 207} Era eFootball · Récord ${cs.picoAnual || 102} en ${cs.picoAnio || 2025}</div>
+            </div>
+            <div class="cap-stat-grid-2x3">
+              <div class="cap-big-tile gold"><strong>${(cs.seriesGlobal || hcG.series || 2702).toLocaleString('es-CL')}</strong><span>Series vs Clanes (${cs.efSeriesGlobal || 64.8}%)</span></div>
+              <div class="cap-big-tile"><strong>${hcG.favor || 63} / ${hcG.clanes || 67}</strong><span>Clanes con Historial a Favor</span></div>
+              <div class="cap-big-tile"><strong>${(cs.pjJugadores || 16537).toLocaleString('es-CL')}</strong><span>Partidos Jugados Oficiales</span></div>
+              <div class="cap-big-tile gold"><strong>${cs.efFinalesEF || 65.9}%</strong><span>Efectividad en Finales (${cs.titulosEF || 207}/${cs.finalesEF || 314})</span></div>
+              <div class="cap-big-tile"><strong>${cs.defPG || 87} / ${cs.defPJ || 143}</strong><span>Definitorios Ganados (${cs.defPct || 60.8}%)</span></div>
+              <div class="cap-big-tile"><strong>${(cs.vsEF || 13419).toLocaleString('es-CL')}</strong><span>Cruces VS Era eFootball</span></div>
+            </div>
+          `;
+          html = buildPosterShell('El Club en Números', body, false);
+        } else if (kind === 'palmares') {
+          const cs = (window.MI_DATA && window.MI_DATA.clubStats) || {};
+          const byYr = {};
+          PALMARES.forEach(t => { byYr[t.anio] = (byYr[t.anio] || 0) + 1; });
+          const yrs = [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+          const maxY = Math.max(...yrs.map(y => byYr[y] || 0), 1);
+          const barsHtml = yrs.map(y => {
+            const c = byYr[y] || 0;
+            const hPct = Math.max(8, Math.round((c / maxY) * 100));
+            return `<div class="cap-yr-col"><span class="cap-yr-num">${c}</span><div class="cap-yr-bar${c === maxY ? ' peak' : ''}" style="height:${hPct}%;"></div><span class="cap-yr-lbl">${String(y).slice(2)}</span></div>`;
+          }).join('');
+          const body = `
+            <div class="cap-hero-banner">
+              <div class="cap-hero-kicker">Palmarés Oficial Certificado</div>
+              <div class="cap-hero-big">🏆 ${total} CAMPEONATOS</div>
+              <div class="cap-hero-sub">9 temporadas consecutivas conquistando títulos (2018–2026)</div>
+            </div>
+            <div class="cap-grid-3">
+              <div class="cap-stat-tile"><strong>${cs.titulosPES || 84} 🏆</strong><span>PES Clásico (18–22)</span></div>
+              <div class="cap-stat-tile"><strong>${cs.titulosEF || 207} 🏆</strong><span>eFootball (23–26)</span></div>
+              <div class="cap-stat-tile"><strong>${cs.efFinalesEF || 65.9}%</strong><span>Finales Ganadas</span></div>
+            </div>
+            <div class="cap-yr-bars">${barsHtml}</div>
+          `;
+          html = buildPosterShell('Palmarés Oficial', body, false);
+        } else if (kind === 'definitorios') {
+          const yr = (payload && payload.year) || 'ALL';
+          const defData = (window.MI_DATA && window.MI_DATA.definitorios) || { totales: {}, porAnio: {} };
+          const list = (defData.porAnio && defData.porAnio[yr]) || [];
+          const label = yr === 'ALL' ? 'Histórico 2023–2026' : `Temporada ${yr}`;
+          const totPJ = list.reduce((s, x) => s + x.pj, 0);
+          const totPG = list.reduce((s, x) => s + x.pg, 0);
+          const totPct = totPJ ? ((totPG / totPJ) * 100).toFixed(1) : '0.0';
+          const rowsHtml = list.slice(0, 7).map((x, idx) => `
+            <div class="cap-list-row${idx === 0 ? ' top1' : ''}">
+              <span class="cap-list-rank">${idx === 0 ? '👑' : (idx + 1)}</span>
+              <span class="cap-list-name">${x.n}</span>
+              <span class="cap-list-stat">${x.pg}G–${x.pp}P (${x.pj} PJ)</span>
+              <span class="cap-list-pct${x.pct < 50 ? ' neg' : ''}">${x.pct.toFixed(1)}%</span>
+            </div>
+          `).join('');
+          const body = `
+            <div class="cap-hero-banner">
+              <div class="cap-hero-kicker">Sangre Fría · ${label}</div>
+              <div class="cap-hero-big">🔥 REYES DEL DEFINITORIO</div>
+              <div class="cap-hero-sub">${totPJ} desempates disputados · ${totPG} ganados (${totPct}% efectividad)</div>
+            </div>
+            <div class="cap-list-box">${rowsHtml}</div>
+          `;
+          html = buildPosterShell('Definitorios · ' + label, body, false);
+        } else if (kind === 'clanesTop') {
+          const era = (payload && payload.era) || 'GLOBAL';
+          const hc = (window.MI_DATA && window.MI_DATA.historialClanes) || { resumen: {}, clanes: [] };
+          const eraKey = era === 'EF' ? 'ef' : (era === 'PES' ? 'pes' : 'global');
+          const eraTitle = era === 'EF' ? 'Era eFootball (2023–2026)' : (era === 'PES' ? 'Era PES Clásico (2018–2022)' : 'Global (PES + eFootball)');
+          const res = hc.resumen[eraKey] || {};
+          const items = hc.clanes.filter(c => c[eraKey]).sort((a, b) => b[eraKey].ser - a[eraKey].ser).slice(0, 8);
+          const rowsHtml = items.map((c, idx) => {
+            const st = c[eraKey];
+            return `
+              <div class="cap-list-row${idx === 0 ? ' top1' : ''}">
+                <span class="cap-list-rank">${idx + 1}</span>
+                <span class="cap-list-name">${c.nombre}</span>
+                <span class="cap-list-stat">${st.g}G–${st.e}E–${st.p}P</span>
+                <span class="cap-list-pct${st.g < st.p ? ' neg' : ''}">${st.pct.toFixed(1)}%</span>
+              </div>
+            `;
+          }).join('');
+          const body = `
+            <div class="cap-hero-banner">
+              <div class="cap-hero-kicker">Historial vs. Clanes · ${eraTitle}</div>
+              <div class="cap-hero-big">${(res.series || 0).toLocaleString('es-CL')} SERIES</div>
+              <div class="cap-hero-sub">${res.g || 0}G · ${res.e || 0}E · ${res.p || 0}P · ${res.pct || 0}% Efectividad · ${res.favor || 0}/${res.clanes || 0} a favor</div>
+            </div>
+            <div class="cap-list-box">${rowsHtml}</div>
+          `;
+          html = buildPosterShell('Top Rivales · ' + (era === 'EF' ? 'eFootball' : (era === 'PES' ? 'PES Clásico' : 'Global')), body, false);
+        } else if (kind === 'clanVs') {
+          const c = payload.clan;
+          const era = payload.era || 'GLOBAL';
+          const eraKey = era === 'EF' ? 'ef' : (era === 'PES' ? 'pes' : 'global');
+          const st = c[eraKey] || c.global;
+          const eraTitle = era === 'EF' ? 'Era eFootball (2023–2026)' : (era === 'PES' ? 'Era PES Clásico (2018–2022)' : 'Historial Global (PES + eF)');
+          const rivBadge = c.logo ? `<div class="cap-vs-badge"><img src="${c.logo}" alt="${c.nombre}" /></div>` : `<div class="cap-vs-badge">${c.sigla || 'VS'}</div>`;
+          const hasFin = (st.finMI != null && st.finRiv != null && (st.finMI + st.finRiv) > 0);
+          let extraStats = '';
+          if (era === 'EF' && c.ef) {
+            extraStats = `
+              <div class="cap-grid-3">
+                <div class="cap-stat-tile"><strong>${c.ef.vsg}–${c.ef.vse}–${c.ef.vsp}</strong><span>VS (G–E–P)</span></div>
+                <div class="cap-stat-tile"><strong>${c.ef.gf} / ${c.ef.gc}</strong><span>Goles (DIF ${c.ef.dif >= 0 ? '+' + c.ef.dif : c.ef.dif})</span></div>
+                <div class="cap-stat-tile"><strong>${hasFin ? `${c.ef.finMI}–${c.ef.finRiv}` : `${c.ef.pct.toFixed(1)}%`}</strong><span>${hasFin ? 'Finales eF' : 'Efectividad'}</span></div>
+              </div>`;
+          } else {
+            const pesStr = c.pes ? `${c.pes.g}G–${c.pes.e}E–${c.pes.p}P` : '—';
+            extraStats = `
+              <div class="cap-grid-3">
+                <div class="cap-stat-tile"><strong>${st.pct.toFixed(1)}%</strong><span>Efectividad</span></div>
+                <div class="cap-stat-tile"><strong>${hasFin ? `${st.finMI}–${st.finRiv}` : st.ser}</strong><span>${hasFin ? 'Finales Directas' : 'Series Jugadas'}</span></div>
+                <div class="cap-stat-tile"><strong>${era === 'PES' ? 'PES Clásico' : (c.era === 'PES + eF' ? 'Ambas Eras' : c.era)}</strong><span>${c.era === 'PES + eF' && era === 'GLOBAL' ? `PES ${pesStr}` : 'Etapa'}</span></div>
+              </div>`;
+          }
+          const figsMI = (era === 'PES' && c.figurasPES && c.figurasPES.length)
+            ? c.figurasPES.slice(0, 5).map(n => `<span class="cap-skill-pill">★ ${n}</span>`).join('')
+            : ((c.figurasEF && c.figurasEF.length)
+              ? c.figurasEF.slice(0, 5).map(f => `<span class="cap-skill-pill">★ ${f.n} (${f.pg}G-${f.pe}E-${f.pp}P)</span>`).join('')
+              : (c.figurasPES && c.figurasPES.length ? c.figurasPES.slice(0, 5).map(n => `<span class="cap-skill-pill">★ ${n}</span>`).join('') : ''));
+          const figsRiv = (c.figurasRivalEF && c.figurasRivalEF.length && era !== 'PES')
+            ? c.figurasRivalEF.slice(0, 4).map(f => `<span class="cap-skill-pill" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2);">⚔️ ${f.n} (${f.pg}G-${f.pe}E-${f.pp}P)</span>`).join('')
+            : (c.figurasRival && c.figurasRival.length ? c.figurasRival.slice(0, 4).map(n => `<span class="cap-skill-pill" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2);">⚔️ ${n}</span>`).join('') : '');
+          const figsHtml = `
+            ${figsMI ? `<div><div style="font-size:0.64rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#F5CE62;margin-bottom:5px;text-align:center;">Especialistas de Master Invictus</div><div class="cap-skills-mini" style="justify-content:center;">${figsMI}</div></div>` : ''}
+            ${figsRiv ? `<div><div style="font-size:0.64rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#B8B8CA;margin-bottom:5px;text-align:center;">Peligrosos de ${c.nombre}</div><div class="cap-skills-mini" style="justify-content:center;">${figsRiv}</div></div>` : ''}
+          `;
+          const body = `
+            <div style="text-align:center;font-size:0.7rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#F5CE62;">${eraTitle}</div>
+            <div class="cap-vs-box">
+              <div class="cap-vs-side">
+                <div class="cap-vs-badge"><img src="assets/escudo-290.jpg" alt="Master Invictus" /></div>
+                <strong>MASTER INVICTUS</strong>
+                <span>『M.I』</span>
+              </div>
+              <div class="cap-vs-center">
+                <div class="cap-vs-record">${st.g}–${st.e}–${st.p}</div>
+                <div class="cap-vs-sub">${st.ser} Series · ${st.pct.toFixed(1)}%</div>
+              </div>
+              <div class="cap-vs-side">
+                ${rivBadge}
+                <strong>${c.nombre.toUpperCase()}</strong>
+                <span>${c.alias || c.era}</span>
+              </div>
+            </div>
+            ${extraStats}
+            ${figsHtml}
+          `;
+          html = buildPosterShell('Cara a Cara · ' + c.nombre, body, false);
         }
 
         capturePosterHost.innerHTML = html;
+        if (typeof window.__applyCapFormat === 'function') window.__applyCapFormat();
+        window.__lastCapName = (kind === 'clanVs' && payload && payload.clan) ? ('VS_' + payload.clan.nombre) : (kind === 'player' && payload && payload.player ? payload.player.nombre : kind);
         // Disable clicks inside cloned XI pitch nodes in capture mode so screenshot is clean
         capturePosterHost.querySelectorAll('.xi-node').forEach(n => { n.style.pointerEvents = 'none'; });
         captureModal.classList.add('open');
@@ -9893,6 +10513,414 @@
         });
       }
       if (gsInput) gsInput.addEventListener('input', e => renderGlobalSearch(e.target.value));
+
+
+      // ================= v57: ESTUDIO IG (FORMATO 4:5 / 9:16 + DESCARGA PNG HD) =================
+      let activeCapFmt = 'auto';
+      const capFmtGroup = document.getElementById('capFmtGroup');
+      const captureDownloadBtn = document.getElementById('captureDownloadBtn');
+
+      window.__applyCapFormat = function() {
+        const poster = capturePosterHost ? capturePosterHost.querySelector('.cap-poster') : null;
+        if (!poster) return;
+        poster.classList.remove('ig-feed', 'ig-story');
+        if (activeCapFmt === 'feed') poster.classList.add('ig-feed');
+        else if (activeCapFmt === 'story') poster.classList.add('ig-story');
+      };
+
+      if (capFmtGroup) {
+        capFmtGroup.addEventListener('click', e => {
+          const btn = e.target.closest('.cap-fmt-btn');
+          if (!btn) return;
+          activeCapFmt = btn.dataset.capFmt || 'auto';
+          capFmtGroup.querySelectorAll('.cap-fmt-btn').forEach(b => b.classList.toggle('active', b === btn));
+          window.__applyCapFormat();
+        });
+      }
+
+      if (captureDownloadBtn) {
+        captureDownloadBtn.addEventListener('click', async () => {
+          const poster = capturePosterHost ? capturePosterHost.querySelector('.cap-poster') : null;
+          if (!poster) return;
+          if (typeof window.html2canvas !== 'function') {
+            alert('Para descargar el PNG automático necesitas conexión a internet (carga html2canvas). También puedes tomar pantallazo limpio directamente.');
+            return;
+          }
+          const origTxt = captureDownloadBtn.textContent;
+          captureDownloadBtn.disabled = true;
+          captureDownloadBtn.textContent = '⏳ Generando PNG...';
+          try {
+            const canvas = await window.html2canvas(poster, {
+              scale: 2.5,
+              useCORS: true,
+              allowTaint: true,
+              backgroundColor: '#111118',
+              logging: false
+            });
+            const slug = String(window.__lastCapName || 'tarjeta').replace(/[^a-zA-Z0-9_-]+/g, '_');
+            const fmtTag = activeCapFmt === 'feed' ? '4x5' : (activeCapFmt === 'story' ? '9x16' : 'auto');
+            const link = document.createElement('a');
+            link.download = `MasterInvictus_${slug}_${fmtTag}.png`;
+            link.href = canvas.toDataURL('image/png');
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+          } catch (err) {
+            console.error(err);
+            alert('No se pudo exportar por restricciones locales del navegador (si abres el archivo en modo file://, súbelo a GitHub Pages o usa captura de pantalla).');
+          } finally {
+            captureDownloadBtn.disabled = false;
+            captureDownloadBtn.textContent = origTxt;
+          }
+        });
+      }
+
+      const heroClubIgBtn = document.getElementById('heroClubIgBtn');
+      if (heroClubIgBtn) heroClubIgBtn.addEventListener('click', () => {
+        activeCapFmt = 'feed';
+        if (capFmtGroup) capFmtGroup.querySelectorAll('.cap-fmt-btn').forEach(b => b.classList.toggle('active', b.dataset.capFmt === 'feed'));
+        openCaptureModal('club', {});
+      });
+      const palmaresIgBtn = document.getElementById('palmaresIgBtn');
+      if (palmaresIgBtn) palmaresIgBtn.addEventListener('click', () => {
+        activeCapFmt = 'feed';
+        if (capFmtGroup) capFmtGroup.querySelectorAll('.cap-fmt-btn').forEach(b => b.classList.toggle('active', b.dataset.capFmt === 'feed'));
+        openCaptureModal('palmares', {});
+      });
+
+      // ================= v57: HISTORIAL COMPLETO VS. CLANES (3 ERAS + ESPECIALISTAS M.I & RIVAL) =================
+      const HC_DATA = (window.MI_DATA && window.MI_DATA.historialClanes) || { resumen: {}, clanes: [] };
+      let hcEra = 'GLOBAL';
+      let hcQuery = '';
+      let hcSort = 'ser';
+      let hcBal = 'ALL';
+      let hcExpanded = null;
+
+      function renderHistorialClanes() {
+        const noteEl = document.getElementById('hcEraNote');
+        const kpiEl = document.getElementById('hcKpiGrid');
+        const theadEl = document.getElementById('hcThead');
+        const tbodyEl = document.getElementById('hcTbody');
+        const statusEl = document.getElementById('hcStatus');
+        if (!tbodyEl || !HC_DATA.clanes) return;
+
+        const eraKey = hcEra === 'EF' ? 'ef' : (hcEra === 'PES' ? 'pes' : 'global');
+        const res = (HC_DATA.resumen && HC_DATA.resumen[eraKey]) || {};
+
+        if (noteEl) {
+          if (hcEra === 'EF') {
+            noteEl.innerHTML = '<strong>⚡ Era eFootball (2023–2026) — Registro Detallado:</strong> Incluye el conteo completo de <strong>Series, VS individuales (G–E–P), Goles a Favor/Contra, Diferencia, Finales directas</strong> y tanto los <strong>jugadores destacados de Master Invictus</strong> como los <strong>peligrosos de cada clan rival</strong> (actas 2023–2026).';
+          } else if (hcEra === 'PES') {
+            noteEl.innerHTML = '<strong>🏛️ Era PES Clásico (2018–2022) — Archivo Histórico:</strong> Registro de series oficiales (<strong>PG / PE / PP</strong>), finales directas documentadas entre ambos y referentes históricos. Los clanes exclusivos de PES (como <strong>PlayPES</strong>) figuran aquí y se suman al Global.';
+          } else {
+            noteEl.innerHTML = '<strong>🌐 Historial Global (PES + eFootball · 2018–2026):</strong> Suma oficial de ambas eras en los <strong>67 clanes</strong>. En <strong>Black Leyends</strong> (71–15–62) y <strong>Ragnarok</strong> (67–9–56) se conserva el archivo histórico completo previo a jul. 2023. Haz clic en cualquier rival para ver sus especialistas (M.I y Rival).';
+          }
+        }
+
+        if (kpiEl) {
+          if (hcEra === 'EF') {
+            kpiEl.innerHTML = `
+              <div class="hc-kpi dark"><div class="hc-kpi-val">${(res.series || 0).toLocaleString('es-CL')}</div><div class="hc-kpi-lbl">Series eFootball</div><div class="hc-kpi-sub">${res.g || 0}G · ${res.e || 0}E · ${res.p || 0}P (${res.pct || 0}%)</div></div>
+              <div class="hc-kpi"><div class="hc-kpi-val">${(res.vsTot || 0).toLocaleString('es-CL')}</div><div class="hc-kpi-lbl">Cruces VS Totales</div><div class="hc-kpi-sub">${(res.vsG || 0).toLocaleString('es-CL')}G · ${(res.vsE || 0).toLocaleString('es-CL')}E · ${(res.vsP || 0).toLocaleString('es-CL')}P</div></div>
+              <div class="hc-kpi"><div class="hc-kpi-val">+${(res.dif || 0).toLocaleString('es-CL')}</div><div class="hc-kpi-lbl">Diferencia de Gol</div><div class="hc-kpi-sub">${(res.gf || 0).toLocaleString('es-CL')} GF / ${(res.gc || 0).toLocaleString('es-CL')} GC</div></div>
+              <div class="hc-kpi"><div class="hc-kpi-val">${res.titulos || 0} / ${res.finales || 0}</div><div class="hc-kpi-lbl">Finales Ganadas</div><div class="hc-kpi-sub">${res.efFinales || 0}% efectividad · ${res.favor || 0}/${res.clanes || 0} clanes a favor</div></div>
+            `;
+          } else {
+            kpiEl.innerHTML = `
+              <div class="hc-kpi dark"><div class="hc-kpi-val">${(res.series || 0).toLocaleString('es-CL')}</div><div class="hc-kpi-lbl">Series ${hcEra === 'PES' ? 'PES Clásico' : 'Globales'}</div><div class="hc-kpi-sub">${res.clanes || 0} clanes registrados</div></div>
+              <div class="hc-kpi"><div class="hc-kpi-val">${res.g || 0}–${res.e || 0}–${res.p || 0}</div><div class="hc-kpi-lbl">Récord G–E–P</div><div class="hc-kpi-sub">Saldo neto +${(res.g || 0) - (res.p || 0)} series</div></div>
+              <div class="hc-kpi"><div class="hc-kpi-val">${res.pct || 0}%</div><div class="hc-kpi-lbl">Efectividad Global</div><div class="hc-kpi-sub">Rendimiento ponderado (3 pts G / 1 pt E)</div></div>
+              <div class="hc-kpi"><div class="hc-kpi-val">${res.favor || 0} / ${res.clanes || 0}</div><div class="hc-kpi-lbl">Historiales a Favor</div><div class="hc-kpi-sub">Clanes dominados en esta vista</div></div>
+            `;
+          }
+        }
+
+        if (theadEl) {
+          if (hcEra === 'EF') {
+            theadEl.innerHTML = `<tr><th>#</th><th class="col-left">Clan Rival</th><th>Series</th><th>G–E–P</th><th>%</th><th class="hc-hide-sm">VS (G–E–P)</th><th class="hc-hide-sm">GF / GC</th><th class="hc-hide-sm">Finales</th><th>IG</th></tr>`;
+          } else if (hcEra === 'PES') {
+            theadEl.innerHTML = `<tr><th>#</th><th class="col-left">Clan Rival</th><th>Series</th><th>PG–PE–PP</th><th>%</th><th class="hc-hide-sm">Finales</th><th class="hc-hide-sm">Etapa</th><th>IG</th></tr>`;
+          } else {
+            theadEl.innerHTML = `<tr><th>#</th><th class="col-left">Clan Rival</th><th class="hc-hide-sm">Era</th><th>Series</th><th>G–E–P</th><th>%</th><th class="hc-hide-sm">Finales</th><th>IG</th></tr>`;
+          }
+        }
+
+        const q = normText(hcQuery);
+        let list = HC_DATA.clanes.filter(c => {
+          const st = c[eraKey];
+          if (!st) return false;
+          if (hcBal === 'FAVOR' && st.g <= st.p) return false;
+          if (hcBal === 'CONTRA' && st.g > st.p) return false;
+          if (hcBal === 'BOTH' && c.era !== 'PES + eF') return false;
+          if (q) {
+            const figs = [
+              ...(c.figurasEF || []).map(x => x.n),
+              ...(c.figurasRivalEF || []).map(x => x.n),
+              ...(c.figurasPES || []),
+              ...(c.figurasRival || [])
+            ].join(' ');
+            const hay = normText(`${c.nombre} ${c.alias || ''} ${c.era} ${figs}`);
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        list.sort((a, b) => {
+          const sa = a[eraKey], sb = b[eraKey];
+          if (hcSort === 'pct') return (sb.pct - sa.pct) || (sb.ser - sa.ser);
+          if (hcSort === 'g') return (sb.g - sa.g) || (sb.pct - sa.pct);
+          if (hcSort === 'fin') return ((sb.finMI || 0) + (sb.finRiv || 0)) - ((sa.finMI || 0) + (sa.finRiv || 0)) || (sb.ser - sa.ser);
+          if (hcSort === 'az') return a.nombre.localeCompare(b.nombre, 'es');
+          return (sb.ser - sa.ser) || (sb.pct - sa.pct);
+        });
+
+        if (statusEl) {
+          statusEl.textContent = `Mostrando ${list.length} clanes en vista ${hcEra === 'EF' ? 'Era eFootball' : (hcEra === 'PES' ? 'Era PES Clásico' : 'Global (PES + eF)')} · haz clic en una fila para ver especialistas de M.I y del rival`;
+        }
+
+        if (!list.length) {
+          tbodyEl.innerHTML = `<tr><td colspan="9" style="padding:20px;color:var(--ink-muted);">No se encontraron clanes con ese filtro.</td></tr>`;
+          return;
+        }
+
+        const colspan = hcEra === 'EF' ? 9 : 8;
+        const rows = [];
+        list.forEach((c, idx) => {
+          const st = c[eraKey];
+          const balCls = st.g > st.p ? 'hc-bal-pos' : (st.g < st.p ? 'hc-bal-neg' : 'hc-bal-eq');
+          const eraBadgeCls = c.era === 'PES + eF' ? 'both' : (c.era === 'Solo eF' ? 'ef' : 'pes');
+          const hasFin = st.finMI != null && st.finRiv != null && (st.finMI + st.finRiv) > 0;
+          const finTxt = hasFin ? `${st.finMI}–${st.finRiv}` : '—';
+          const isExp = hcExpanded === c.nombre;
+
+          if (hcEra === 'EF') {
+            rows.push(`
+              <tr class="hc-row${isExp ? ' expanded' : ''}" data-hc-clan="${c.nombre}">
+                <td><strong>${idx + 1}</strong></td>
+                <td class="col-left"><span class="hc-clan-name">${c.nombre}${c.alias ? ` <small style="color:var(--ink-muted);font-weight:600;">(${c.alias})</small>` : ''}</span></td>
+                <td><strong>${st.ser}</strong></td>
+                <td class="${balCls}">${st.g}–${st.e}–${st.p}</td>
+                <td><strong>${st.pct.toFixed(1)}%</strong></td>
+                <td class="hc-hide-sm">${st.vsg}–${st.vse}–${st.vsp}</td>
+                <td class="hc-hide-sm">${st.gf}/${st.gc} <small style="color:${st.dif >= 0 ? 'var(--green)' : 'var(--red)'};">(${st.dif >= 0 ? '+' + st.dif : st.dif})</small></td>
+                <td class="hc-hide-sm">${finTxt}</td>
+                <td><button type="button" class="hc-ig-mini" data-hc-ig="${c.nombre}">📸 IG</button></td>
+              </tr>`);
+          } else if (hcEra === 'PES') {
+            rows.push(`
+              <tr class="hc-row${isExp ? ' expanded' : ''}" data-hc-clan="${c.nombre}">
+                <td><strong>${idx + 1}</strong></td>
+                <td class="col-left"><span class="hc-clan-name">${c.nombre}</span></td>
+                <td><strong>${st.ser}</strong></td>
+                <td class="${balCls}">${st.g}–${st.e}–${st.p}</td>
+                <td><strong>${st.pct.toFixed(1)}%</strong></td>
+                <td class="hc-hide-sm">${finTxt}</td>
+                <td class="hc-hide-sm"><span class="hc-era-pill ${eraBadgeCls}">${c.era}</span></td>
+                <td><button type="button" class="hc-ig-mini" data-hc-ig="${c.nombre}">📸 IG</button></td>
+              </tr>`);
+          } else {
+            rows.push(`
+              <tr class="hc-row${isExp ? ' expanded' : ''}" data-hc-clan="${c.nombre}">
+                <td><strong>${idx + 1}</strong></td>
+                <td class="col-left"><span class="hc-clan-name">${c.nombre}${c.notaGlobal ? ' <span title="' + c.notaGlobal + '" style="color:var(--gold);">★</span>' : ''}${c.alias ? ` <small style="color:var(--ink-muted);font-weight:600;">(${c.alias})</small>` : ''}</span></td>
+                <td class="hc-hide-sm"><span class="hc-era-pill ${eraBadgeCls}">${c.era}</span></td>
+                <td><strong>${st.ser}</strong></td>
+                <td class="${balCls}">${st.g}–${st.e}–${st.p}</td>
+                <td><strong>${st.pct.toFixed(1)}%</strong></td>
+                <td class="hc-hide-sm">${finTxt}</td>
+                <td><button type="button" class="hc-ig-mini" data-hc-ig="${c.nombre}">📸 IG</button></td>
+              </tr>`);
+          }
+
+          if (isExp) {
+            const efFigs = (c.figurasEF || []).map(f => `<button type="button" class="hc-fig-chip mi-click" data-hc-player="${f.n.replace(/"/g, '&quot;')}" title="Abrir ficha de ${f.n}">⚡ ${f.n} <span>${f.pg}G-${f.pe}E-${f.pp}P · ${f.pct.toFixed(0)}%</span></button>`).join('');
+            const pesFigs = (c.figurasPES || []).map(n => `<button type="button" class="hc-fig-chip pes-chip mi-click" data-hc-player="${n.replace(/"/g, '&quot;')}" title="Abrir ficha de ${n}">🏛️ ${n}</button>`).join('');
+
+            const rivEfFigs = (c.figurasRivalEF || []).map(f => `<span class="hc-fig-chip riv-chip">⚔️ <b>${f.n}</b> <span>${f.pg}G-${f.pe}E-${f.pp}P · ${f.pct.toFixed(0)}%</span></span>`).join('');
+            const rivCurFigs = (!rivEfFigs && c.figurasRival && c.figurasRival.length)
+              ? c.figurasRival.map(n => `<span class="hc-fig-chip riv-chip">⚔️ <b>${n}</b></span>`).join('')
+              : '';
+
+            const desgloseParts = [];
+            if (c.pes) desgloseParts.push(`<div><strong>🏛️ PES Clásico:</strong> ${c.pes.g}G–${c.pes.e}E–${c.pes.p}P (${c.pes.ser} ser · ${c.pes.pct.toFixed(1)}%${c.pes.finMI != null ? ` · Finales ${c.pes.finMI}–${c.pes.finRiv}` : ''})</div>`);
+            if (c.ef) desgloseParts.push(`<div><strong>⚡ eFootball (23–26):</strong> ${c.ef.g}G–${c.ef.e}E–${c.ef.p}P (${c.ef.ser} ser · ${c.ef.pct.toFixed(1)}% · VS ${c.ef.vsg}-${c.ef.vse}-${c.ef.vsp} · ${c.ef.gf}/${c.ef.gc} goles${(c.ef.finMI + c.ef.finRiv) > 0 ? ` · Finales ${c.ef.finMI}–${c.ef.finRiv}` : ''})</div>`);
+            if (c.notaGlobal) desgloseParts.push(`<div style="color:var(--gold-text);font-size:0.74rem;margin-top:3px;">★ ${c.notaGlobal}</div>`);
+
+            rows.push(`
+              <tr class="hc-detail-row">
+                <td colspan="${colspan}">
+                  <div class="hc-detail-grid">
+                    <div class="hc-detail-box">
+                      <h5>📊 Desglose por Era</h5>
+                      <div style="font-size:0.78rem;line-height:1.55;color:var(--ink);">${desgloseParts.join('')}</div>
+                    </div>
+                    <div class="hc-detail-box">
+                      <h5>⭐ Especialistas de Master Invictus vs. ${c.nombre}</h5>
+                      <div class="hc-fig-chips">${efFigs || ''}${pesFigs || ''}${(!efFigs && !pesFigs) ? '<span style="font-size:0.76rem;color:var(--ink-muted);">Sin registro individual cargado para esta etapa.</span>' : ''}</div>
+                    </div>
+                    <div class="hc-detail-box">
+                      <h5>⚔️ Destacados de ${c.nombre} vs. M.I</h5>
+                      <div class="hc-fig-chips">${rivEfFigs || rivCurFigs || '<span style="font-size:0.76rem;color:var(--ink-muted);">Sin registro individual del rival en esta etapa.</span>'}</div>
+                    </div>
+                  </div>
+                </td>
+              </tr>`);
+          }
+        });
+
+        tbodyEl.innerHTML = rows.join('');
+      }
+
+      const hcEraTabs = document.getElementById('hcEraTabs');
+      if (hcEraTabs) {
+        hcEraTabs.addEventListener('click', e => {
+          const btn = e.target.closest('.hc-era-tab');
+          if (!btn) return;
+          hcEra = btn.dataset.hcEra || 'GLOBAL';
+          hcExpanded = null;
+          hcEraTabs.querySelectorAll('.hc-era-tab').forEach(b => b.classList.toggle('active', b === btn));
+          renderHistorialClanes();
+        });
+      }
+      const hcSearch = document.getElementById('hcSearch');
+      if (hcSearch) hcSearch.addEventListener('input', e => { hcQuery = e.target.value; renderHistorialClanes(); });
+      const hcSortEl = document.getElementById('hcSort');
+      if (hcSortEl) hcSortEl.addEventListener('change', e => { hcSort = e.target.value; renderHistorialClanes(); });
+      const hcBalPills = document.getElementById('hcBalPills');
+      if (hcBalPills) {
+        hcBalPills.addEventListener('click', e => {
+          const btn = e.target.closest('.pill-btn');
+          if (!btn) return;
+          hcBal = btn.dataset.hcBal || 'ALL';
+          hcBalPills.querySelectorAll('.pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+          renderHistorialClanes();
+        });
+      }
+      const hcTbodyEl = document.getElementById('hcTbody');
+      if (hcTbodyEl) {
+        hcTbodyEl.addEventListener('click', e => {
+          const plBtn = e.target.closest('[data-hc-player]');
+          if (plBtn) {
+            e.stopPropagation();
+            if (typeof openIdealPlayerByName === 'function') openIdealPlayerByName(plBtn.dataset.hcPlayer);
+            return;
+          }
+          const igBtn = e.target.closest('[data-hc-ig]');
+          if (igBtn) {
+            e.stopPropagation();
+            const nm = igBtn.dataset.hcIg;
+            const clan = HC_DATA.clanes.find(x => x.nombre === nm);
+            if (clan) {
+              activeCapFmt = 'feed';
+              if (capFmtGroup) capFmtGroup.querySelectorAll('.cap-fmt-btn').forEach(b => b.classList.toggle('active', b.dataset.capFmt === 'feed'));
+              openCaptureModal('clanVs', { clan, era: hcEra });
+            }
+            return;
+          }
+          const row = e.target.closest('tr.hc-row');
+          if (row) {
+            const nm = row.dataset.hcClan;
+            hcExpanded = (hcExpanded === nm) ? null : nm;
+            renderHistorialClanes();
+          }
+        });
+      }
+      const hcTopIgBtn = document.getElementById('hcTopIgBtn');
+      if (hcTopIgBtn) {
+        hcTopIgBtn.addEventListener('click', () => {
+          activeCapFmt = 'feed';
+          if (capFmtGroup) capFmtGroup.querySelectorAll('.cap-fmt-btn').forEach(b => b.classList.toggle('active', b.dataset.capFmt === 'feed'));
+          openCaptureModal('clanesTop', { era: hcEra });
+        });
+      }
+
+      // ================= v57: RANKING HISTÓRICO DE DEFINITORIOS =================
+      const DEF_DATA = (window.MI_DATA && window.MI_DATA.definitorios) || { totales: {}, porAnio: {} };
+      let defYear = 'ALL';
+      let defShowAll = false;
+
+      function renderDefinitorios() {
+        const kpiEl = document.getElementById('defKpiGrid');
+        const tbodyEl = document.getElementById('defTbody');
+        const moreEl = document.getElementById('defMoreWrap');
+        if (!tbodyEl) return;
+
+        const list = (DEF_DATA.porAnio && DEF_DATA.porAnio[defYear]) || [];
+        const totPJ = list.reduce((s, x) => s + x.pj, 0);
+        const totPG = list.reduce((s, x) => s + x.pg, 0);
+        const totPP = list.reduce((s, x) => s + x.pp, 0);
+        const totGF = list.reduce((s, x) => s + x.gf, 0);
+        const totGC = list.reduce((s, x) => s + x.gc, 0);
+        const totPct = totPJ ? ((totPG / totPJ) * 100).toFixed(1) : '0.0';
+        const rey = list.length ? list[0] : null;
+
+        if (kpiEl) {
+          kpiEl.innerHTML = `
+            <div class="hc-kpi dark"><div class="hc-kpi-val">👑 ${rey ? rey.n : '—'}</div><div class="hc-kpi-lbl">Rey del Definitorio</div><div class="hc-kpi-sub">${rey ? `${rey.pg}G–${rey.pp}P (${rey.pct.toFixed(1)}%)` : ''}</div></div>
+            <div class="hc-kpi"><div class="hc-kpi-val">${totPJ}</div><div class="hc-kpi-lbl">Definitorios Jugados</div><div class="hc-kpi-sub">${list.length} jugadores participantes</div></div>
+            <div class="hc-kpi"><div class="hc-kpi-val">${totPG}G – ${totPP}P</div><div class="hc-kpi-lbl">Efectividad ${totPct}%</div><div class="hc-kpi-sub">Partidos decisivos a muerte súbita</div></div>
+            <div class="hc-kpi"><div class="hc-kpi-val">${totGF} / ${totGC}</div><div class="hc-kpi-lbl">Goles en Definitorios</div><div class="hc-kpi-sub">DIF ${totGF - totGC >= 0 ? '+' + (totGF - totGC) : (totGF - totGC)}</div></div>
+          `;
+        }
+
+        const shown = defShowAll ? list : list.slice(0, 12);
+        tbodyEl.innerHTML = shown.map((x, idx) => {
+          const dif = x.gf - x.gc;
+          const pctCls = x.pct >= 60 ? 'hc-bal-pos' : (x.pct < 50 ? 'hc-bal-neg' : 'hc-bal-eq');
+          return `
+            <tr class="hc-row" data-def-player="${x.n.replace(/"/g, '&quot;')}">
+              <td><strong>${idx === 0 ? '👑' : (idx + 1)}</strong></td>
+              <td class="col-left"><strong>${x.n}</strong></td>
+              <td>${x.pj}</td>
+              <td class="hc-bal-pos">${x.pg}</td>
+              <td class="hc-bal-neg">${x.pp}</td>
+              <td class="${pctCls}">${x.pct.toFixed(1)}%</td>
+              <td class="hc-hide-sm">${x.gf} / ${x.gc}</td>
+              <td class="hc-hide-sm" style="color:${dif >= 0 ? 'var(--green)' : 'var(--red)'};font-weight:700;">${dif >= 0 ? '+' + dif : dif}</td>
+            </tr>`;
+        }).join('');
+
+        if (moreEl) {
+          if (list.length > 12) {
+            moreEl.innerHTML = `<button type="button" class="btn-secondary" id="defToggleMoreBtn">${defShowAll ? 'Mostrar Top 12' : `Ver los ${list.length} jugadores`}</button>`;
+            document.getElementById('defToggleMoreBtn').addEventListener('click', () => {
+              defShowAll = !defShowAll;
+              renderDefinitorios();
+            });
+          } else {
+            moreEl.innerHTML = '';
+          }
+        }
+      }
+
+      const defYearPills = document.getElementById('defYearPills');
+      if (defYearPills) {
+        defYearPills.addEventListener('click', e => {
+          const btn = e.target.closest('.pill-btn');
+          if (!btn) return;
+          defYear = btn.dataset.defYr || 'ALL';
+          defShowAll = false;
+          defYearPills.querySelectorAll('.pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+          renderDefinitorios();
+        });
+      }
+      const defTbodyEl = document.getElementById('defTbody');
+      if (defTbodyEl) {
+        defTbodyEl.addEventListener('click', e => {
+          const row = e.target.closest('tr[data-def-player]');
+          if (!row) return;
+          const nm = row.dataset.defPlayer;
+          if (typeof openIdealPlayerByName === 'function') openIdealPlayerByName(nm);
+        });
+      }
+      const defIgBtn = document.getElementById('defIgBtn');
+      if (defIgBtn) {
+        defIgBtn.addEventListener('click', () => {
+          activeCapFmt = 'feed';
+          if (capFmtGroup) capFmtGroup.querySelectorAll('.cap-fmt-btn').forEach(b => b.classList.toggle('active', b.dataset.capFmt === 'feed'));
+          openCaptureModal('definitorios', { year: defYear });
+        });
+      }
 
       // Render inicial
       enhanceHallOfFame();
