@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v58 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v59 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -3627,12 +3627,12 @@ window.MI_DATA = {
         "fetiche": "Gullit",
         "rolVS": "Todoterreno",
         "prime": {
-          "ATQ": 95,
+          "ATQ": 96,
           "PAS": 93,
-          "REG": 93,
+          "REG": 94,
           "DEF": 94,
-          "TAC": 90,
-          "CLU": 92
+          "TAC": 91,
+          "CLU": 93
         },
         "actual": {
           "ATQ": 94,
@@ -3980,12 +3980,12 @@ window.MI_DATA = {
         "fetiche": "Neymar",
         "rolVS": "Abridor de Serie",
         "prime": {
-          "ATQ": 93,
+          "ATQ": 95,
           "PAS": 94,
-          "REG": 92,
-          "DEF": 91,
-          "TAC": 89,
-          "CLU": 92
+          "REG": 93,
+          "DEF": 92,
+          "TAC": 91,
+          "CLU": 93
         },
         "actual": {
           "ATQ": 91,
@@ -5488,9 +5488,9 @@ window.MI_DATA = {
             "prime": {
                 "ATQ": 93,
                 "PAS": 96,
-                "REG": 92,
+                "REG": 91,
                 "DEF": 95,
-                "TAC": 96,
+                "TAC": 94,
                 "CLU": 95
             },
             "habilidades": [

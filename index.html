@@ -5589,6 +5589,137 @@
     .cap-yr-bar.peak { background: linear-gradient(180deg, #F5CE62 0%, #B45309 100%); }
     .cap-yr-lbl { font-size: 0.6rem; color: #B8B8CA; font-weight: 700; }
 
+    /* ================= v59: EXPORTADOR PNG HD 100% LIBRE DE BUGS (html2canvas) ================= */
+    .cap-brand-txt { gap: 3px; line-height: 1.22; }
+    .cap-brand-txt strong { line-height: 1.18; white-space: nowrap; }
+    .cap-brand-txt span { line-height: 1.2; white-space: nowrap; }
+    .cap-tag-pill { border-radius: 14px; line-height: 1.25; padding: 5px 11px; white-space: nowrap; }
+    .cap-skill-pill { border-radius: 12px; line-height: 1.3; padding: 4px 9px; }
+
+    /* Evitar bordes mixtos + border-radius (bug de html2canvas que dibuja corchetes rotos "[") */
+    .cap-aw-mini {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-left: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 9px;
+      padding: 7px 9px 7px 12px;
+    }
+    .cap-aw-mini::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 3px;
+      background: #F5CE62;
+    }
+    .cap-duel-mini-row {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      padding: 5px 8px 5px 11px;
+      line-height: 1.3;
+    }
+    .cap-duel-mini-row.W, .cap-duel-mini-row.L, .cap-duel-mini-row.D {
+      border-left: 1px solid rgba(255, 255, 255, 0.11);
+    }
+    .cap-duel-mini-row::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 3px;
+      background: transparent;
+    }
+    .cap-duel-mini-row.W::before { background: #22C55E; }
+    .cap-duel-mini-row.L::before { background: #E11D3E; }
+    .cap-duel-mini-row.D::before { background: #9CA3AF; }
+
+    /* Aislar estilos del 11 Ideal y Comparador dentro del Poster (evita fugas de Modo Claro + inset shadows + backdrop-filter) */
+    .cap-poster .xi-stage-card {
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      overflow: visible !important;
+    }
+    .cap-xi-pitch-wrap .xi-pitch {
+      min-height: 495px;
+      aspect-ratio: 4 / 4.85;
+      box-shadow: none !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+    }
+    .cap-xi-pitch-wrap .xi-node {
+      width: 86px;
+      padding: 7px 4px 6px;
+      border-radius: 11px;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45) !important;
+      background: linear-gradient(168deg, #1E1D2C 0%, #0E0E17 62%, #210B14 100%) !important;
+    }
+    .cap-xi-pitch-wrap.era-hist .xi-node.filled {
+      background: linear-gradient(168deg, #2D2312 0%, #110F16 58%, #2C0D16 100%) !important;
+    }
+    .cap-xi-pitch-wrap .xi-node.is-mvp {
+      background: linear-gradient(168deg, #3E2E11 0%, #141118 60%, #3E0E19 100%) !important;
+      box-shadow: 0 0 12px rgba(245, 206, 98, 0.35) !important;
+    }
+    .cap-xi-pitch-wrap .xi-pos-badge {
+      border-radius: 6px !important;
+      padding: 2px 6px !important;
+      line-height: 1.15 !important;
+      font-size: 0.64rem !important;
+      top: -8px !important;
+      white-space: nowrap;
+    }
+    .cap-xi-pitch-wrap .xi-avatar {
+      width: 36px;
+      height: 36px;
+      margin-top: 5px;
+      margin-bottom: 4px;
+    }
+    .cap-xi-pitch-wrap .xi-node-name {
+      font-size: 0.64rem;
+      line-height: 1.2;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      word-break: break-word;
+      padding: 1px 1px 0;
+    }
+    .cap-xi-pitch-wrap .xi-node-sub {
+      font-size: 0.56rem;
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: visible;
+      text-overflow: clip;
+      margin-top: 1px;
+    }
+    .cap-poster .cmp-table tr { border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+    .cap-poster .cmp-table td.lbl { color: #B8B8CA; }
+    .cap-poster .cmp-table td.val { color: #FFFFFF; }
+    .cap-poster .cmp-table td.win-a { color: #4ADE80; background: rgba(34, 197, 94, 0.16); }
+    .cap-poster .cmp-table td.win-b { color: #93C5FD; background: rgba(96, 165, 250, 0.18); }
+
+    /* Reglas estrictas durante la clonación de exportación PNG (cero recortes de texto) */
+    .cap-poster.cap-exporting {
+      box-shadow: none !important;
+      border-radius: 18px !important;
+    }
+    .cap-poster.cap-exporting .cap-list-name,
+    .cap-poster.cap-exporting .cap-rk-row span.nm,
+    .cap-poster.cap-exporting .xi-node-name,
+    .cap-poster.cap-exporting .xi-node-sub {
+      overflow: visible !important;
+      text-overflow: clip !important;
+      line-height: 1.28 !important;
+      padding-top: 1px !important;
+      padding-bottom: 1px !important;
+    }
+    .cap-poster.cap-exporting .cap-tag-pill,
+    .cap-poster.cap-exporting .cap-skill-pill,
+    .cap-poster.cap-exporting .xi-pos-badge {
+      box-shadow: none !important;
+    }
+
     @media (max-width: 720px) {
       .hc-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .hc-hide-sm { display: none; }
@@ -6106,7 +6237,7 @@
         <!-- RANKING AUTOMÁTICO DE MULTICAMPEONATOS -->
         <div class="multi-panel">
           <h3 class="panel-title">🏆 Ranking de Multicampeonatos</h3>
-          <p class="panel-sub">Competiciones conquistadas en múltiples ediciones (calculado automáticamente desde nuestra base oficial · pincha cualquiera para ver todas sus ediciones)</p>
+          <p class="panel-sub">Competiciones conquistadas en múltiples ediciones · pincha cualquiera para ver todas sus copas</p>
           <div class="multi-grid" id="multiGrid"></div>
         </div>
 
@@ -6738,8 +6869,8 @@
     </div>
   </footer>
 
-  <!-- Base de datos externa (v58) -->
-  <script src="data.js?v=58"></script>
+  <!-- Base de datos externa (v59) -->
+  <script src="data.js?v=59"></script>
   <script>
     (function () {
       const DATA = window.MI_DATA;
@@ -6965,7 +7096,7 @@
             <div>
               <div class="latest-kicker"><span class="live-dot"></span> Último Título Conquistado</div>
               <div class="latest-title">🏆 ${latestT.torneo}</div>
-              <div class="latest-meta">${fedPart}${datePart} · Actualizado automáticamente desde la vitrina oficial</div>
+              <div class="latest-meta">${fedPart}${datePart} · Última corona incorporada a la vitrina oficial</div>
             </div>
           </div>
           <span class="latest-cta">Ver en el Palmarés →</span>
@@ -8370,7 +8501,7 @@
                   <div class="xi-awards-list">${awardsHtml}</div>
                 </div>
                 ${benchBoxHtml}
-                <p class="xi-info-footnote">💡 <strong>Cómo funciona:</strong> cada carta muestra la posición táctica, silueta o retrato oficial y la <strong>media Prime</strong> de su ficha. Al tocar cualquier jugador asignado se abre su perfil completo con radar hexagonal y huella verificada en el museo.</p>
+
               </div>
             </div>
           </div>
@@ -8716,7 +8847,7 @@
               <div class="riv-h2h-strip">
                 <div class="riv-pending-note">
                   <span><strong>Historial Global (G / E / P):</strong> Pendiente de carga oficial</span>
-                  <span>Se actualiza automáticamente al ingresar el conteo en <code>data.js</code></span>
+                  <span>Registro oficial en actualización</span>
                 </div>
               </div>`;
           }
@@ -9725,7 +9856,7 @@
               <div class="pm-section">
                 <div class="pm-sec-head">
                   <div class="pm-sec-title">🏛️ Huella Verificada en el Museo</div>
-                  <span class="pm-skill-hint">Calculado automáticamente desde las actas</span>
+                  <span class="pm-skill-hint">Verificado en las actas oficiales</span>
                 </div>
                 ${kpisHtml}
                 ${matchesHtml}
@@ -10241,9 +10372,30 @@
 
         capturePosterHost.innerHTML = html;
         if (typeof window.__applyCapFormat === 'function') window.__applyCapFormat();
-        window.__lastCapName = (kind === 'clanVs' && payload && payload.clan) ? ('VS_' + payload.clan.nombre) : (kind === 'player' && payload && payload.player ? payload.player.nombre : kind);
-        // Disable clicks inside cloned XI pitch nodes in capture mode so screenshot is clean
-        capturePosterHost.querySelectorAll('.xi-node').forEach(n => { n.style.pointerEvents = 'none'; });
+        window.__lastCapName = (kind === 'clanVs' && payload && payload.clan)
+          ? ('VS_' + payload.clan.nombre)
+          : (kind === 'player' && payload && payload.player
+            ? payload.player.nombre
+            : (kind === 'xi' && payload && payload.season
+              ? ('11_Ideal_' + payload.season.titulo)
+              : (kind === 'hazana' && payload && payload.hazana
+                ? ('Trofeo_' + payload.hazana.trophyNro)
+                : (kind === 'rivalidad' && payload && payload.rival
+                  ? ('Clasico_' + payload.rival.nombre)
+                  : kind))));
+        // Convert cloned <button class="xi-node"> into clean <div> elements so html2canvas never glitches on UA button styles
+        capturePosterHost.querySelectorAll('button.xi-node').forEach(btn => {
+          const div = document.createElement('div');
+          div.className = btn.className;
+          div.setAttribute('style', btn.getAttribute('style') || '');
+          div.style.pointerEvents = 'none';
+          div.innerHTML = btn.innerHTML;
+          btn.replaceWith(div);
+        });
+        capturePosterHost.querySelectorAll('.xi-node').forEach(n => {
+          n.style.pointerEvents = 'none';
+          n.removeAttribute('data-xi-player');
+        });
         captureModal.classList.add('open');
         document.body.style.overflow = 'hidden';
       }
@@ -10552,6 +10704,74 @@
         });
       }
 
+      function bakeCoverImageDataUrl(img, targetW, targetH, objPos) {
+        try {
+          const nw = img.naturalWidth, nh = img.naturalHeight;
+          if (!nw || !nh || !targetW || !targetH) return null;
+          const mult = 3;
+          const cw = Math.max(1, Math.round(targetW * mult));
+          const ch = Math.max(1, Math.round(targetH * mult));
+          const cv = document.createElement('canvas');
+          cv.width = cw;
+          cv.height = ch;
+          const ctx = cv.getContext('2d');
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = 'high';
+          const srcRatio = nw / nh;
+          const dstRatio = cw / ch;
+          let sx = 0, sy = 0, sw = nw, sh = nh;
+          if (srcRatio > dstRatio) {
+            sw = nh * dstRatio;
+            sx = (nw - sw) / 2;
+          } else {
+            sh = nw / dstRatio;
+            const posStr = String(objPos || '50% 50%').toLowerCase();
+            if (posStr.includes('top') || posStr.endsWith(' 0%') || posStr.endsWith(' 0px')) {
+              sy = 0;
+            } else if (posStr.includes('bottom') || posStr.endsWith(' 100%')) {
+              sy = nh - sh;
+            } else {
+              sy = (nh - sh) / 2;
+            }
+          }
+          ctx.drawImage(img, sx, sy, sw, sh, 0, 0, cw, ch);
+          return cv.toDataURL('image/png');
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function composeExactIgCanvas(rawCanvas, fmt) {
+        if (fmt !== 'feed' && fmt !== 'story') return rawCanvas;
+        const targetW = 1080;
+        const targetH = fmt === 'feed' ? 1350 : 1920;
+        const out = document.createElement('canvas');
+        out.width = targetW;
+        out.height = targetH;
+        const ctx = out.getContext('2d');
+        const bgGrad = ctx.createLinearGradient(0, 0, targetW, targetH);
+        bgGrad.addColorStop(0, '#0C0C14');
+        bgGrad.addColorStop(0.55, '#140F17');
+        bgGrad.addColorStop(1, '#200710');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, targetW, targetH);
+
+        const padX = 24;
+        const padY = 24;
+        const availW = targetW - padX * 2;
+        const availH = targetH - padY * 2;
+        const scale = Math.min(availW / rawCanvas.width, availH / rawCanvas.height);
+        const drawW = Math.round(rawCanvas.width * scale);
+        const drawH = Math.round(rawCanvas.height * scale);
+        const dx = Math.round((targetW - drawW) / 2);
+        const dy = Math.round((targetH - drawH) / 2);
+
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
+        ctx.drawImage(rawCanvas, 0, 0, rawCanvas.width, rawCanvas.height, dx, dy, drawW, drawH);
+        return out;
+      }
+
       if (captureDownloadBtn) {
         captureDownloadBtn.addEventListener('click', async () => {
           const poster = capturePosterHost ? capturePosterHost.querySelector('.cap-poster') : null;
@@ -10564,18 +10784,126 @@
           captureDownloadBtn.disabled = true;
           captureDownloadBtn.textContent = '⏳ Generando PNG...';
           try {
-            const canvas = await window.html2canvas(poster, {
-              scale: 2.5,
+            if (document.fonts && document.fonts.ready) {
+              try { await document.fonts.ready; } catch (e) {}
+            }
+            const liveImgs = Array.from(poster.querySelectorAll('img'));
+            await Promise.all(liveImgs.map(im => {
+              if (im.complete && im.naturalWidth > 0) return Promise.resolve();
+              return new Promise(res => { im.onload = res; im.onerror = res; setTimeout(res, 1500); });
+            }));
+
+            // 1) Pre-recortar cada imagen con object-fit:cover en canvas 3x (html2canvas ignora object-fit)
+            const bakedImgMap = new Map();
+            liveImgs.forEach((im, idx) => {
+              im.setAttribute('data-cap-img-idx', String(idx));
+              const cs = window.getComputedStyle(im);
+              const r = im.getBoundingClientRect();
+              if (cs.objectFit === 'cover' && r.width > 0 && r.height > 0) {
+                const baked = bakeCoverImageDataUrl(im, r.width, r.height, cs.objectPosition);
+                if (baked) bakedImgMap.set(String(idx), baked);
+              }
+            });
+
+            // 2) Congelar coordenadas exactas en px de nodos y badges del 11 Ideal (elimina bugs de transform: translate)
+            const livePitch = poster.querySelector('.xi-pitch');
+            const nodeRects = [];
+            const badgeRects = [];
+            const wmRect = [];
+            if (livePitch) {
+              const pRect = livePitch.getBoundingClientRect();
+              livePitch.querySelectorAll('.xi-node').forEach((nd, idx) => {
+                nd.setAttribute('data-cap-nd-idx', String(idx));
+                const nr = nd.getBoundingClientRect();
+                nodeRects.push({ idx: String(idx), left: nr.left - pRect.left, top: nr.top - pRect.top, width: nr.width });
+                const bd = nd.querySelector('.xi-pos-badge');
+                if (bd) {
+                  bd.setAttribute('data-cap-bd-idx', String(idx));
+                  const br = bd.getBoundingClientRect();
+                  badgeRects.push({ idx: String(idx), left: br.left - nr.left, top: br.top - nr.top });
+                }
+              });
+              const wm = livePitch.querySelector('.xi-pitch-wm');
+              if (wm) {
+                const wr = wm.getBoundingClientRect();
+                wmRect.push({ left: wr.left - pRect.left, top: wr.top - pRect.top });
+              }
+            }
+
+            // 3) Capturar dimensiones explícitas de SVGs (radar hexagonal, líneas de cancha, siluetas)
+            const svgSizes = [];
+            poster.querySelectorAll('svg').forEach((sv, idx) => {
+              sv.setAttribute('data-cap-svg-idx', String(idx));
+              const sr = sv.getBoundingClientRect();
+              svgSizes.push({ idx: String(idx), w: sr.width, h: sr.height });
+            });
+
+            const rawCanvas = await window.html2canvas(poster, {
+              scale: 3,
               useCORS: true,
               allowTaint: true,
-              backgroundColor: '#111118',
-              logging: false
+              backgroundColor: '#0E0E16',
+              logging: false,
+              onclone: (clonedDoc) => {
+                const clonedPoster = clonedDoc.querySelector('#capturePosterHost .cap-poster');
+                if (!clonedPoster) return;
+                clonedPoster.classList.add('cap-exporting');
+
+                clonedPoster.querySelectorAll('img[data-cap-img-idx]').forEach(cim => {
+                  const key = cim.getAttribute('data-cap-img-idx');
+                  if (bakedImgMap.has(key)) {
+                    cim.src = bakedImgMap.get(key);
+                    cim.style.objectFit = 'fill';
+                  }
+                });
+
+                svgSizes.forEach(({ idx, w, h }) => {
+                  const csv = clonedPoster.querySelector(`svg[data-cap-svg-idx="${idx}"]`);
+                  if (csv && w > 0 && h > 0) {
+                    csv.setAttribute('width', String(Math.round(w)));
+                    csv.setAttribute('height', String(Math.round(h)));
+                  }
+                });
+
+                nodeRects.forEach(({ idx, left, top, width }) => {
+                  const cnd = clonedPoster.querySelector(`[data-cap-nd-idx="${idx}"]`);
+                  if (cnd) {
+                    cnd.style.transform = 'none';
+                    cnd.style.left = `${left.toFixed(1)}px`;
+                    cnd.style.top = `${top.toFixed(1)}px`;
+                    cnd.style.width = `${width.toFixed(1)}px`;
+                  }
+                });
+                badgeRects.forEach(({ idx, left, top }) => {
+                  const cbd = clonedPoster.querySelector(`[data-cap-bd-idx="${idx}"]`);
+                  if (cbd) {
+                    cbd.style.transform = 'none';
+                    cbd.style.left = `${left.toFixed(1)}px`;
+                    cbd.style.top = `${top.toFixed(1)}px`;
+                  }
+                });
+                if (wmRect.length) {
+                  const cwm = clonedPoster.querySelector('.xi-pitch-wm');
+                  if (cwm) {
+                    cwm.style.transform = 'none';
+                    cwm.style.left = `${wmRect[0].left.toFixed(1)}px`;
+                    cwm.style.top = `${wmRect[0].top.toFixed(1)}px`;
+                  }
+                }
+              }
             });
+
+            poster.querySelectorAll('[data-cap-img-idx]').forEach(el => el.removeAttribute('data-cap-img-idx'));
+            poster.querySelectorAll('[data-cap-nd-idx]').forEach(el => el.removeAttribute('data-cap-nd-idx'));
+            poster.querySelectorAll('[data-cap-bd-idx]').forEach(el => el.removeAttribute('data-cap-bd-idx'));
+            poster.querySelectorAll('[data-cap-svg-idx]').forEach(el => el.removeAttribute('data-cap-svg-idx'));
+
+            const finalCanvas = composeExactIgCanvas(rawCanvas, activeCapFmt);
             const slug = String(window.__lastCapName || 'tarjeta').replace(/[^a-zA-Z0-9_-]+/g, '_');
             const fmtTag = activeCapFmt === 'feed' ? '4x5' : (activeCapFmt === 'story' ? '9x16' : 'auto');
             const link = document.createElement('a');
             link.download = `MasterInvictus_${slug}_${fmtTag}.png`;
-            link.href = canvas.toDataURL('image/png');
+            link.href = finalCanvas.toDataURL('image/png');
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
