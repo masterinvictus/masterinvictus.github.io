@@ -1,5 +1,5 @@
 // =========================================================================
-// MASTER INVICTUS — BASE DE DATOS OFICIAL v59 (data.js)
+// MASTER INVICTUS — BASE DE DATOS OFICIAL v60 (data.js)
 // =========================================================================
 // ¿GANARON UN NUEVO TÍTULO?
 // Solo agrega UNA línea al principio de `palmares` (justo debajo de [):
@@ -3326,11 +3326,11 @@ window.MI_DATA = {
           "CLU": 97
         },
         "actual": {
-          "ATQ": 84,
-          "PAS": 90,
-          "REG": 85,
-          "DEF": 79,
-          "TAC": 88,
+          "ATQ": 88,
+          "PAS": 91,
+          "REG": 87,
+          "DEF": 87,
+          "TAC": 90,
           "CLU": 86
         },
         "habilidades": [
@@ -3988,11 +3988,11 @@ window.MI_DATA = {
           "CLU": 93
         },
         "actual": {
-          "ATQ": 91,
+          "ATQ": 93,
           "PAS": 92,
           "REG": 92,
-          "DEF": 89,
-          "TAC": 88,
+          "DEF": 90,
+          "TAC": 89,
           "CLU": 91
         },
         "habilidades": [
@@ -4038,8 +4038,8 @@ window.MI_DATA = {
           "ATQ": 86,
           "PAS": 88,
           "REG": 85,
-          "DEF": 89,
-          "TAC": 91,
+          "DEF": 88,
+          "TAC": 89,
           "CLU": 87
         },
         "habilidades": [
@@ -4615,6 +4615,14 @@ window.MI_DATA = {
           "DEF": 94,
           "TAC": 95,
           "CLU": 93
+        },
+        "actual": {
+          "ATQ": 90,
+          "PAS": 92,
+          "REG": 89,
+          "DEF": 92,
+          "TAC": 93,
+          "CLU": 90
         },
         "habilidades": [
           "🎼 Director de Orquesta",
